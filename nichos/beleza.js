@@ -66,7 +66,7 @@ export default {
         { q: 'Tem estacionamento?', a: 'Temos convênio com o estacionamento da quadra, 3 horas por R$ 15. Na rua também tem vaga rotativa, mas é concorrido depois das 17h.' },
       ],
       contato: {
-        whatsapp: '551194120038',
+        whatsapp: '5511994120038',
         telefone: '(11) 4120-0038',
         endereco: 'Rua Domingos Fernandes, 412 — Vila Nova Conceição, São Paulo/SP',
         horario: 'Ter a sex, 9h às 20h · Sáb, 8h às 18h · Dom e seg, fechado',
@@ -147,7 +147,7 @@ export default {
         { q: 'Vocês vendem produto pra levar?', a: 'Sim, pomada, óleo de barba e shampoo. Só vendemos o que a gente usa na cadeira. Se não serve pro seu cabelo, falamos na sua cara.' },
       ],
       contato: {
-        whatsapp: '551193287041',
+        whatsapp: '5511993287041',
         telefone: '(11) 3287-0416',
         endereco: 'Rua Serra de Bragança, 1.084 — Tatuapé, São Paulo/SP',
         horario: 'Seg a sex, 9h às 20h · Sáb, 8h às 18h · Dom, fechado',
@@ -226,7 +226,7 @@ export default {
         { q: 'Atende gestante?', a: 'Atende, com cola sem formol e ventilação. Mas pedimos liberação do obstetra e agendamos no período da manhã, quando o studio está mais vazio.' },
       ],
       contato: {
-        whatsapp: '551195604182',
+        whatsapp: '5511995604182',
         telefone: '(11) 5604-1823',
         endereco: 'Alameda dos Maracatins, 638 — sala 42, Moema, São Paulo/SP',
         horario: 'Ter a sáb, 9h às 19h · Seg, 12h às 18h · Dom, fechado',

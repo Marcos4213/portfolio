@@ -62,7 +62,7 @@ export default {
       ],
 
       contato: {
-        whatsapp: '551197401228',
+        whatsapp: '5511997401228',
         telefone: '(11) 3044-7128',
         endereco: 'Rua Domingos Fernandes, 480 — Vila Nova Conceição, São Paulo/SP',
         horario: 'Seg a sáb, 7h30 às 20h · Dom, 8h às 16h',
@@ -139,7 +139,7 @@ export default {
       ],
 
       contato: {
-        whatsapp: '551195512884',
+        whatsapp: '5511995512884',
         telefone: '(11) 2541-7788',
         endereco: 'Rua Cavadas, 512 — Vila Ré, São Paulo/SP',
         horario: 'Seg a sáb, 8h às 19h · Dom, 8h às 13h',
@@ -217,7 +217,7 @@ export default {
       ],
 
       contato: {
-        whatsapp: '551193388017',
+        whatsapp: '5511993388017',
         telefone: '(11) 3862-9944',
         endereco: 'Rua Clélia, 1.064 — Vila Pompeia, São Paulo/SP',
         horario: 'Seg a sex, 7h às 19h · Sáb, 8h às 14h',
