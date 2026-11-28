@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modelos de página por nicho — 18 demos ao vivo</title>
+<meta name="description" content="Páginas de vendas reais por nicho: pet shop, ótica, gráfica, móveis, uniformes, salão e barbearia. Abra no celular e veja como fica o seu.">
+<meta name="theme-color" content="#0E9F6E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#080C18;--paper:#F7F8FC;--acc:#0E9F6E;--gold:#FFD166;--line:#E6E9F3;--txt:#141B30;--mut:#5C6680;--ease:cubic-bezier(.32,.72,0,1);--ease-out:cubic-bezier(.16,1,.3,1)}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--paper);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.08;letter-spacing:-.025em;font-weight:800}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin-inline:auto;padding-inline:22px}
+.progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:80;background:linear-gradient(90deg,var(--acc),var(--gold));transform:scaleX(0);transform-origin:0 50%}
+.hero{background:radial-gradient(900px 520px at 82% -8%,rgba(14,159,110,.28),transparent 62%),radial-gradient(760px 520px at -12% 92%,rgba(64,110,255,.2),transparent 62%),var(--ink);color:#EDF1FA;padding:96px 0 76px;position:relative;overflow:hidden}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#0A0F1E;background:var(--gold);border-radius:999px;padding:7px 15px}
+.hero h1{font-size:clamp(32px,6.4vw,60px);margin:18px 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(96deg,#12d68a,#7CF5C4 60%,#FFD166);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#B7C1DA;max-width:38rem;font-size:17px}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}
+.pill{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:600;color:#DCE3F3;transition:transform .35s var(--ease),background .35s}
+.pill:hover{transform:translateY(-2px);background:rgba(255,255,255,.14)}
+.nblock{padding:64px 0 20px;scroll-margin-top:20px}
+.nhead{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.nhead .icone{width:54px;height:54px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:24px;box-shadow:0 6px 18px rgba(10,16,40,.06)}
+.nhead h2{font-size:clamp(23px,3.6vw,32px);color:#0B1230}
+.nhead p{font-size:14px;color:var(--mut)}
+.nhead .count{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);background:#E3F5EC;border-radius:999px;padding:6px 13px}
+.vgrid{display:grid;gap:18px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(10,16,40,.06);transition:transform .55s var(--ease),box-shadow .55s var(--ease)}
+.vcard:hover{transform:translateY(-6px);box-shadow:0 26px 56px rgba(10,16,40,.14)}
+.thumb{position:relative;aspect-ratio:16/11;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease);mix-blend-mode:luminosity;opacity:.92}
+.vcard:hover .thumb img{transform:scale(1.06)}
+.thumb .pos{position:absolute;top:12px;left:12px;background:rgba(6,10,22,.78);backdrop-filter:blur(8px);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+.vbody{padding:20px}
+.vbody h3{font-size:19px;color:#0B1230;margin-bottom:5px}
+.vbody p{font-size:13.5px;color:var(--mut);min-height:2.7em}
+.open{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800;font-size:13.5px;color:#0B1230}
+.open .arr{width:28px;height:28px;border-radius:50%;background:#0B1230;color:#fff;display:grid;place-items:center;font-size:12px;transition:transform .35s var(--ease)}
+.vcard:hover .open .arr{transform:translate(3px,-3px)}
+footer{padding:70px 0 90px;text-align:center;color:var(--mut);font-size:13px}
+footer b{color:#0B1230}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(26px);filter:blur(5px);transition:opacity .85s var(--ease-out),transform .85s var(--ease-out),filter .85s var(--ease-out);transition-delay:var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+@media(min-width:700px){.vgrid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;filter:none;transition:none}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">18 demos ao vivo · 6 nichos</span>
+  <h1>Escolha o seu ramo e veja <em>como fica o seu</em>.</h1>
+  <p>Não é mockup. É página real, abre no celular, tem WhatsApp no botão e está no ar agora. Toque no seu nicho.</p>
+  <div class="pills"><a class="pill" href="#beleza">✂️ Salão &amp; Barbearia</a><a class="pill" href="#grafica">🖨️ Gráfica</a><a class="pill" href="#moveis">🛋️ Móveis &amp; Colchões</a><a class="pill" href="#otica">👓 Ótica</a><a class="pill" href="#petshop">🦴 Pet Shop</a><a class="pill" href="#uniformes">👕 Uniformes</a></div>
+</div></header>
+
+<div class="wrap">
+
+  <section class="nblock" id="beleza">
+    <div class="nhead reveal">
+      <span class="icone">✂️</span>
+      <div>
+        <h2>Salão &amp; Barbearia</h2>
+        <p>serviços, equipe e agendamento</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../beleza/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#C4747F,#9C4F5C)">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=640&h=460&fit=crop&q=72&auto=format" alt="Salão com cadeiras e espelhos na luz da manhã" loading="lazy" decoding="async">
+            <span class="pos">premium</span>
+          </div>
+          <div class="vbody">
+            <h3>Casa Amora</h3>
+            <p>Coloração autoral, mechas sob medida e um café que você não precisa pedir</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../beleza/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#B07840,#7A4A22)">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=640&h=460&fit=crop&q=72&auto=format" alt="Barba feita na toalha quente" loading="lazy" decoding="async">
+            <span class="pos">clássico</span>
+          </div>
+          <div class="vbody">
+            <h3>Barbearia Malta</h3>
+            <p>Corte na tesoura, barba na toalha quente e cadeira reservada no seu nome</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../beleza/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#C9A46B,#8A6A3A)">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=640&h=460&fit=crop&q=72&auto=format" alt="Detalhe do olho com cílios aplicados" loading="lazy" decoding="async">
+            <span class="pos">boutique</span>
+          </div>
+          <div class="vbody">
+            <h3>Studio Íris</h3>
+            <p>Um olhar feito pra você acordar pronta — sem rímel e sem retoque</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+  <section class="nblock" id="grafica">
+    <div class="nhead reveal">
+      <span class="icone">🖨️</span>
+      <div>
+        <h2>Gráfica</h2>
+        <p>portfólio e orçamento</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../grafica/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#0B2A5B,#071B3D)">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=640&h=460&fit=crop&q=72&auto=format" alt="Caderno de rascunho com o esboço da papelaria corporativa" loading="lazy" decoding="async">
+            <span class="pos">offset corporativa</span>
+          </div>
+          <div class="vbody">
+            <h3>Pilar Gráfica</h3>
+            <p>Tiragem grande com a mesma cor do primeiro ao último milheiro</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../grafica/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#FFD400,#D9A800)">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=640&h=460&fit=crop&q=72&auto=format" alt="Arquivo conferido antes de entrar na fila do mesmo dia" loading="lazy" decoding="async">
+            <span class="pos">expressa 24h</span>
+          </div>
+          <div class="vbody">
+            <h3>Na Hora Gráfica</h3>
+            <p>Pedido até 11h, na sua mão até as 18h</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../grafica/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#D6218C,#A1156A)">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=640&h=460&fit=crop&q=72&auto=format" alt="Cores do brinde aprovadas no leque Pantone" loading="lazy" decoding="async">
+            <span class="pos">brindes e personalizados</span>
+          </div>
+          <div class="vbody">
+            <h3>Mimo Brindes</h3>
+            <p>Caneca, camiseta e adesivo que a equipe não joga na gaveta</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+  <section class="nblock" id="moveis">
+    <div class="nhead reveal">
+      <span class="icone">🛋️</span>
+      <div>
+        <h2>Móveis &amp; Colchões</h2>
+        <p>vitrine de produtos</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../moveis/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#B4552D,#7E3A1D)">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=640&h=460&fit=crop&q=72&auto=format" alt="Sala montada com sofá de linho e almofadas" loading="lazy" decoding="async">
+            <span class="pos">design autoral premium</span>
+          </div>
+          <div class="vbody">
+            <h3>Casa Terracota</h3>
+            <p>Móvel de madeira maciça feito pra ficar na família</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../moveis/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#6F5BD6,#232A5C)">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=640&h=460&fit=crop&q=72&auto=format" alt="Quarto montado com cama queen e criado-mudo" loading="lazy" decoding="async">
+            <span class="pos">colchões e descanso</span>
+          </div>
+          <div class="vbody">
+            <h3>Nuvem Azul Colchões</h3>
+            <p>Você deita, testa e só compra se dormir bem</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../moveis/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#6E7A46,#4A5330)">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=640&h=460&fit=crop&q=72&auto=format" alt="Sala planejada entregue e montada" loading="lazy" decoding="async">
+            <span class="pos">planejados sob medida</span>
+          </div>
+          <div class="vbody">
+            <h3>Casa Prumo</h3>
+            <p>Projeto 3D antes de cortar a primeira chapa</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+  <section class="nblock" id="otica">
+    <div class="nhead reveal">
+      <span class="icone">👓</span>
+      <div>
+        <h2>Ótica</h2>
+        <p>produtos, marcas e localização</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../otica/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#C9A24B,#8A6B2A)">
+            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=640&h=460&fit=crop&q=72&auto=format" alt="Armação de grau em acetato sobre fundo claro" loading="lazy" decoding="async">
+            <span class="pos">boutique de grife</span>
+          </div>
+          <div class="vbody">
+            <h3>Óptica Áurea</h3>
+            <p>Armação de grife com ajuste de alfaiate</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../otica/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#1D4ED8,#173FA8)">
+            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=640&h=460&fit=crop&q=72&auto=format" alt="Armação de grau a partir de R$ 129 na vitrine" loading="lazy" decoding="async">
+            <span class="pos">popular com exame gratuito</span>
+          </div>
+          <div class="vbody">
+            <h3>Ótica Visão Certa</h3>
+            <p>Exame grátis, preço na parede, óculos em 3 dias</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../otica/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#E8452C,#A82A18)">
+            <img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=640&h=460&fit=crop&q=72&auto=format" alt="Óculos de sol polarizado na areia da praia" loading="lazy" decoding="async">
+            <span class="pos">infantil e esportivo</span>
+          </div>
+          <div class="vbody">
+            <h3>Ótica Pique</h3>
+            <p>Óculos que aguentam criança e acompanham seu treino</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+  <section class="nblock" id="petshop">
+    <div class="nhead reveal">
+      <span class="icone">🦴</span>
+      <div>
+        <h2>Pet Shop</h2>
+        <p>fotos, serviços e agendamento</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../petshop/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#0C6B4F,#084A37)">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=640&h=460&fit=crop&q=72&auto=format" alt="Cão de pelo longo recebendo escovação na mesa de tosa" loading="lazy" decoding="async">
+            <span class="pos">premium — spa e hotel para cães e gatos de apartamento</span>
+          </div>
+          <div class="vbody">
+            <h3>Casa Lume Pet Spa</h3>
+            <p>Spa e hotel para quem trata o pet como membro da família</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../petshop/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#D9622B,#A8431A)">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=640&h=460&fit=crop&q=72&auto=format" alt="Bulldog francês com bandana limpa depois do banho" loading="lazy" decoding="async">
+            <span class="pos">popular de bairro — banho e tosa acessível, atendimento de confiança</span>
+          </div>
+          <div class="vbody">
+            <h3>Amigo Fiel Pet Shop</h3>
+            <p>Preço de bairro, cuidado de quem conhece seu cachorro pelo nome</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../petshop/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#0F5E6E,#0A424E)">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=640&h=460&fit=crop&q=72&auto=format" alt="Cão descansando na grama depois da turma da creche" loading="lazy" decoding="async">
+            <span class="pos">creche e escola de comportamento — adestramento positivo</span>
+          </div>
+          <div class="vbody">
+            <h3>Escola Matilha</h3>
+            <p>Creche, adestramento e comportamento pra cão que não pode ficar sozinho</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+  <section class="nblock" id="uniformes">
+    <div class="nhead reveal">
+      <span class="icone">👕</span>
+      <div>
+        <h2>Uniformes</h2>
+        <p>catálogo e pedidos de cotação</p>
+      </div>
+      <span class="count">3 modelos</span>
+    </div>
+    <div class="vgrid">
+        <a class="vcard reveal" href="../uniformes/1/" style="--d:0ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#2A5C82,#1B3F5C)">
+            <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=640&h=460&fit=crop&q=72&auto=format" alt="Camisa social do fardamento corporativo" loading="lazy" decoding="async">
+            <span class="pos">fardamento corporativo B2B</span>
+          </div>
+          <div class="vbody">
+            <h3>Aliança Fardamentos</h3>
+            <p>Fardamento que aguenta segunda de manhã e reunião com cliente</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../uniformes/2/" style="--d:80ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#2F7A4F,#1E5636)">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=640&h=460&fit=crop&q=72&auto=format" alt="Camiseta do kit escolar em malha reforçada" loading="lazy" decoding="async">
+            <span class="pos">uniforme escolar por série</span>
+          </div>
+          <div class="vbody">
+            <h3>Turma Nova Uniformes</h3>
+            <p>Kit completo por série, entregue antes da primeira chamada</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+        <a class="vcard reveal" href="../uniformes/3/" style="--d:160ms">
+          <div class="thumb" style="background:linear-gradient(135deg,#9BE015,#6FA30B)">
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=640&h=460&fit=crop&q=72&auto=format" alt="Camisa de time com número nas costas" loading="lazy" decoding="async">
+            <span class="pos">esportivo e times amadores</span>
+          </div>
+          <div class="vbody">
+            <h3>Linha de Fundo</h3>
+            <p>A camisa do time com nome e número de quem joga de verdade</p>
+            <span class="open">Abrir demo <span class="arr">↗</span></span>
+          </div>
+        </a>
+    </div>
+  </section>
+</div>
+
+<footer><div class="wrap">
+  <b>Marcos · páginas de vendas que vendem</b><br>
+  <a href="./qr.html">QR codes das demos</a> · <a href="../">← voltar ao portfólio</a>
+</div></footer>
+
+<script>
+(()=>{const b=document.querySelector('.progress');const r=matchMedia('(prefers-reduced-motion: reduce)').matches;
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;b.style.transform='scaleX('+(m>0?Math.min(scrollY/m,1):0)+')'},{passive:true});
+const els=[...document.querySelectorAll('.reveal')];
+if(r){els.forEach(e=>e.classList.add('in'))}else{const p=new Set(els);const show=e=>{if(p.has(e)){p.delete(e);e.classList.add('in')}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(e.target)}),{rootMargin:'0px 0px -8% 0px',threshold:.05});
+els.forEach(e=>io.observe(e));
+const sweep=()=>{if(!p.size)return;const l=innerHeight*.94;for(const e of p){if(e.getBoundingClientRect().top<l)show(e)}};
+addEventListener('scroll',sweep,{passive:true});sweep();setTimeout(()=>els.forEach(show),4000)}})();
+</script>
+</body>
+</html>

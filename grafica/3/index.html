@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mimo Brindes — Canecas, camisetas e brindes personalizados em Pinheiros</title>
+<meta name="description" content="Brindes personalizados em Pinheiros: caneca, camiseta, adesivo, garrafa gravada e kit de onboarding em lote pequeno com envio individual.">
+<meta name="theme-color" content="#D6218C">
+<meta property="og:title" content="Mimo Brindes — Canecas, camisetas e brindes personalizados em Pinheiros">
+<meta property="og:description" content="Brindes personalizados em Pinheiros: caneca, camiseta, adesivo, garrafa gravada e kit de onboarding em lote pequeno com envio individual.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&h=630&fit=crop&q=72&auto=format">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#D6218C;
+  --accent-d:#A1156A;
+  --glow:rgba(214,33,140,.28);
+  --glow2:rgba(124,58,237,.22);
+  --grad:#D6218C,#7C3AED 60%,#FF9BD2;
+  --font-display:'Outfit',sans-serif;
+}
+/* ============================================================
+   demo.css — design system das páginas de demonstração
+   Variáveis de tema injetadas pelo build (--accent, --accent-d,
+   --glow, --glow2, --grad, --font-display).
+   ============================================================ */
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+  --ink:#080C18;
+  --ink2:#0E1428;
+  --paper:#F7F8FC;
+  --card:#FFFFFF;
+  --line:#E6E9F3;
+  --txt:#141B30;
+  --mut:#5C6680;
+  --gold:#FFD166;
+  --r:22px;
+  --ease:cubic-bezier(.32,.72,0,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --shadow-sm:0 6px 18px rgba(10,16,40,.06);
+  --shadow:0 14px 40px rgba(10,16,40,.10);
+  --shadow-lg:0 30px 70px rgba(10,16,40,.18);
+}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+
+body{
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  background:var(--ink);
+  color:#EDF1FA;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+
+h1,h2,h3,h4{font-family:var(--font-display,'Sora'),sans-serif;line-height:1.06;letter-spacing:-.025em;font-weight:800}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit}
+
+.wrap{width:100%;max-width:1140px;margin-inline:auto;padding-inline:22px}
+
+/* ---------- progresso de scroll ---------- */
+.progress{
+  position:fixed;inset:0 0 auto 0;height:3px;z-index:80;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  transform:scaleX(0);transform-origin:0 50%;
+  will-change:transform;
+}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:14px;left:0;right:0;z-index:70;pointer-events:none}
+.nav-in{
+  pointer-events:auto;width:max-content;max-width:calc(100vw - 28px);margin-inline:auto;
+  display:flex;align-items:center;gap:18px;
+  background:rgba(10,15,32,.72);
+  backdrop-filter:blur(20px) saturate(160%);
+  -webkit-backdrop-filter:blur(20px) saturate(160%);
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:999px;padding:9px 9px 9px 20px;
+  box-shadow:0 14px 44px rgba(0,0,0,.42);
+  transition:transform .5s var(--ease),background .5s var(--ease);
+}
+.nav.is-scrolled .nav-in{background:rgba(10,15,32,.9)}
+.brand{font-family:var(--font-display,'Sora');font-weight:800;font-size:15px;letter-spacing:.01em;white-space:nowrap}
+.brand em{color:var(--accent);font-style:normal}
+.nav a.nl{color:#C3CCE4;text-decoration:none;font-size:13.5px;display:none;transition:color .3s}
+.nav a.nl:hover{color:#fff}
+.nav-cta{
+  background:var(--accent);color:#04160F;font-weight:800;font-size:13.5px;
+  text-decoration:none;border-radius:999px;padding:10px 18px;
+  display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
+  transition:transform .4s var(--ease),background .4s var(--ease),box-shadow .4s var(--ease);
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 10px 26px var(--glow)}
+.nav-cta:active{transform:scale(.98)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:grid;align-items:center;
+  padding:132px 0 72px;overflow:hidden;
+  background:
+    radial-gradient(900px 520px at 82% -8%,var(--glow),transparent 62%),
+    radial-gradient(760px 520px at -12% 92%,var(--glow2),transparent 62%),
+    var(--ink);
+}
+.hero-blob{
+  position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;
+  pointer-events:none;will-change:transform;
+}
+.hero-blob.b1{width:420px;height:420px;background:var(--accent);top:-140px;right:-90px}
+.hero-blob.b2{width:360px;height:360px;background:var(--gold);bottom:-160px;left:-120px;opacity:.22}
+.hero-grid{position:relative;display:grid;gap:46px;align-items:center}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;color:#0A0F1E;
+  background:var(--gold);border-radius:999px;padding:7px 15px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#0A0F1E;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.82)}}
+
+.hero h1{font-size:clamp(36px,7.2vw,74px);margin:20px 0 18px;font-weight:800}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(96deg,var(--grad));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  background-size:220% 100%;
+  animation:shift 9s ease-in-out infinite;
+}
+@keyframes shift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+.hero p.sub{font-size:17.5px;color:#B7C1DA;max-width:35rem;line-height:1.66}
+
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;border-radius:999px;
+  padding:16px 27px;font-weight:800;font-size:15px;text-decoration:none;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .4s var(--ease),border-color .4s;
+  will-change:transform;
+}
+.btn-p{background:var(--accent);color:#04160F}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 18px 38px var(--glow)}
+.btn-p:active{transform:scale(.975)}
+.btn-g{border:1px solid rgba(255,255,255,.24);color:#fff}
+.btn-g:hover{border-color:#fff;transform:translateY(-3px)}
+.btn .arr{
+  width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.15);
+  display:inline-flex;align-items:center;justify-content:center;font-size:14px;
+  transition:transform .4s var(--ease);
+}
+.btn:hover .arr{transform:translate(3px,-3px)}
+
+.hero-proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px}
+.hp b{font-family:var(--font-display,'Sora');font-size:23px;display:block;letter-spacing:-.02em}
+.hp span{font-size:12.5px;color:#8D98B4}
+
+/* mockup com tilt */
+.hero-shot{
+  border-radius:30px;padding:10px;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.13);
+  box-shadow:var(--shadow-lg);
+  transform-style:preserve-3d;
+  transition:transform .5s var(--ease-out);
+  will-change:transform;
+}
+.hero-shot .core{border-radius:21px;overflow:hidden;background:var(--ink2);position:relative}
+.hero-shot img{width:100%;height:340px;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hero-shot:hover img{transform:scale(1.04)}
+.hero-shot .cap{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:13px 10px 5px;font-size:13px;color:#B7C1DA;
+}
+.cap .live{
+  background:var(--accent);color:#04160F;font-weight:800;font-size:11px;
+  border-radius:999px;padding:4px 11px;
+}
+
+/* ---------- marquee ---------- */
+.strip{
+  border-block:1px solid rgba(255,255,255,.1);overflow:hidden;
+  padding:14px 0;background:#0A1024;
+}
+.marquee{
+  display:flex;gap:46px;white-space:nowrap;width:max-content;
+  animation:scroll 28s linear infinite;
+  font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#8D98B4;
+}
+.marquee span{display:inline-flex;align-items:center;gap:46px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- seções claras ---------- */
+.light{background:var(--paper);color:var(--txt);border-radius:30px 30px 0 0;position:relative}
+.sec{padding:92px 0;position:relative}
+.kicker{
+  font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-d);
+}
+.sec h2{font-size:clamp(27px,4.6vw,45px);margin:13px 0 12px;color:#0B1230}
+.sec .lede{color:var(--mut);max-width:40rem;font-size:16px}
+
+/* ---------- cards de serviço/produto ---------- */
+.cards{display:grid;gap:16px;margin-top:38px}
+.card{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:26px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:transform .55s var(--ease),box-shadow .55s var(--ease),border-color .55s var(--ease);
+}
+.card::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;
+  border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%);
+  opacity:0;transition:opacity .55s var(--ease);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.card:hover::after{opacity:.85}
+.card h3{font-size:19px;color:#0B1230;margin-bottom:7px}
+.card p{font-size:14px;color:var(--mut);line-height:1.6}
+.card .row{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);
+}
+.card .preco{font-family:var(--font-display,'Sora');font-weight:800;font-size:19px;color:#0B1230}
+.card .meta{font-size:12px;color:var(--mut);font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+
+/* ---------- galeria ---------- */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:38px}
+.gal figure{
+  position:relative;overflow:hidden;border-radius:18px;background:#E9ECF5;
+  aspect-ratio:1/1;box-shadow:var(--shadow-sm);
+}
+.gal figure:first-child{grid-column:span 2;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{
+  position:absolute;inset:auto 0 0 0;padding:22px 16px 13px;
+  font-size:12.5px;color:#fff;font-weight:600;
+  background:linear-gradient(transparent,rgba(6,10,22,.82));
+  opacity:0;transform:translateY(8px);
+  transition:opacity .45s var(--ease),transform .45s var(--ease);
+}
+.gal figure:hover figcaption{opacity:1;transform:none}
+
+/* ---------- equipe ---------- */
+.team{display:grid;gap:14px;margin-top:38px}
+.member{
+  display:flex;gap:16px;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:18px;padding:18px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+.member:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{
+  width:54px;height:54px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-family:var(--font-display,'Sora');
+  font-weight:800;font-size:19px;color:#04160F;
+  background:linear-gradient(135deg,var(--accent),var(--gold));
+}
+.member b{display:block;font-size:15.5px;color:#0B1230}
+.member span{font-size:13px;color:var(--mut)}
+
+/* ---------- depoimentos ---------- */
+.deps{display:grid;gap:14px;margin-top:38px}
+.dep{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:26px;box-shadow:var(--shadow-sm);position:relative;
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+.dep:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.dep .stars{color:var(--gold);letter-spacing:2px;font-size:14px;margin-bottom:12px}
+.dep p{font-size:15px;color:#2A3350;line-height:1.65}
+.dep .who{display:flex;align-items:center;gap:11px;margin-top:18px}
+.dep .who .avatar{width:40px;height:40px;font-size:14px}
+.dep .who b{font-size:14px;color:#0B1230;display:block}
+.dep .who span{font-size:12.5px;color:var(--mut)}
+
+/* ---------- pacotes ---------- */
+.packs{display:grid;gap:16px;margin-top:38px}
+.pack{
+  background:#0B1230;color:#fff;border-radius:24px;padding:30px;
+  display:grid;gap:16px;position:relative;overflow:hidden;
+}
+.pack.best{border:1px solid var(--accent);box-shadow:0 0 0 4px var(--glow)}
+.pack .tag{
+  position:absolute;top:0;right:0;background:var(--accent);color:#04160F;
+  font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  padding:7px 16px;border-bottom-left-radius:14px;
+}
+.pack h3{font-size:20px}
+.pack .v{font-family:var(--font-display,'Sora');font-size:38px;font-weight:800;letter-spacing:-.03em}
+.pack .v small{font-size:14px;color:#9FAAC7;font-weight:500}
+.pack ul{list-style:none;display:grid;gap:9px;font-size:14px;color:#CFD7EA}
+.pack li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:9px}
+.pack a{
+  margin-top:6px;background:var(--accent);color:#04160F;text-decoration:none;
+  font-weight:800;font-size:14px;border-radius:999px;padding:13px;text-align:center;
+  transition:transform .4s var(--ease),filter .4s;
+}
+.pack a:hover{transform:translateY(-2px);filter:brightness(1.08)}
+
+/* ---------- FAQ ---------- */
+.faq{margin-top:32px;display:grid;gap:10px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:18px 22px;transition:box-shadow .4s var(--ease),border-color .4s;
+}
+.faq details[open]{box-shadow:var(--shadow-sm);border-color:rgba(0,0,0,.08)}
+.faq summary{
+  font-weight:800;cursor:pointer;font-size:15px;color:#0B1230;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-family:var(--font-display,'Sora');font-size:20px;
+  color:var(--accent-d);transition:transform .4s var(--ease);
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{font-size:14.5px;color:var(--mut);margin-top:12px;line-height:1.65}
+
+/* ---------- CTA final ---------- */
+.final{
+  background:#0B1230;border-radius:26px;padding:52px 30px;text-align:center;
+  color:#fff;margin-top:44px;position:relative;overflow:hidden;
+}
+.final::before{
+  content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,var(--glow),transparent 70%);
+  top:-240px;left:50%;transform:translateX(-50%);
+}
+.final h2{color:#fff;position:relative;font-size:clamp(26px,4vw,38px)}
+.final p{color:#A8B3CE;max-width:32rem;margin:12px auto 0;position:relative}
+.final .btn{margin-top:26px;position:relative}
+
+/* ---------- footer ---------- */
+footer{padding:30px 0 96px;text-align:center;font-size:12.5px;color:#8D98B4;background:var(--paper)}
+footer b{color:#3C4763}
+
+/* ---------- whatsapp flutuante ---------- */
+.wa-float{
+  position:fixed;bottom:18px;right:18px;z-index:75;
+  background:#25D366;color:#fff;font-weight:800;text-decoration:none;
+  border-radius:999px;padding:15px 22px;
+  display:inline-flex;align-items:center;gap:9px;
+  box-shadow:0 16px 38px rgba(0,0,0,.34);
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+}
+.wa-float:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 22px 46px rgba(0,0,0,.42)}
+.wa-float svg{width:19px;height:19px;flex:0 0 auto}
+
+/* ---------- reveal / motion ----------
+   Padrão: VISÍVEL. Só esconde quando o JS confirmou que está
+   rodando (html.js), pra nunca sumir conteúdo se o JS falhar. */
+.reveal{opacity:1}
+.js .reveal{
+  opacity:0;transform:translateY(30px);filter:blur(6px);
+  transition:opacity .9s var(--ease-out),transform .9s var(--ease-out),filter .9s var(--ease-out);
+  transition-delay:var(--d,0ms);
+  will-change:opacity,transform;
+}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+
+.parallax{will-change:transform}
+
+/* ---------- responsivo ---------- */
+@media(min-width:760px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .deps{grid-template-columns:repeat(3,1fr)}
+  .gal{grid-template-columns:repeat(4,1fr)}
+  .gal figure:first-child{grid-column:span 2;aspect-ratio:1/1}
+  .packs{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+}
+@media(min-width:900px){
+  .nav a.nl{display:inline}
+  .hero-grid{grid-template-columns:1.06fr .94fr}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .gal figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .sec{padding:104px 0}
+}
+@media(max-width:759px){
+  .hero{padding-top:118px}
+  .hero-shot img{height:250px}
+  .sec{padding:66px 0}
+  .gal figure:first-child{aspect-ratio:16/11}
+  /* galeria com número par de fotos não deixa célula vazia no fim */
+  .gal figure:last-child:nth-child(even){grid-column:span 2;aspect-ratio:16/11}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;filter:none;transition:none}
+  .marquee{animation:none}
+  .hero h1 em{animation:none}
+  .hero-blob{display:none}
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <span class="brand"><em>Mimo</em></span>
+    <a class="nl" href="#itens">Serviços</a><a class="nl" href="#galeria">Fotos</a><a class="nl" href="#depoimentos">Avaliações</a><a class="nl" href="#faq">Dúvidas</a>
+    <a class="nav-cta" href="https://wa.me/5511962440759?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mimo%20Brindes%20e%20quero%20montar%20meu%20kit." target="_blank" rel="noopener">Montar meu kit ↗</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="hero-blob b1 parallax" data-parallax="0.16" aria-hidden="true"></span>
+  <span class="hero-blob b2 parallax" data-parallax="-0.1" aria-hidden="true"></span>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow reveal"><i></i>Pinheiros · Personalização em lote pequeno</span>
+      <h1 class="reveal" style="--d:60ms">Brinde de campanha que <em>não vai pro fundo da gaveta</em>.</h1>
+      <p class="sub reveal" style="--d:120ms">Canecas, camisetas, garrafas e adesivos com a sua marca. A gente monta o kit, embala e envia direto pro endereço de cada pessoa.</p>
+      <div class="hero-ctas reveal" style="--d:160ms">
+        <a class="btn btn-p" href="https://wa.me/5511962440759?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mimo%20Brindes%20e%20quero%20montar%20meu%20kit." target="_blank" rel="noopener">Montar meu kit <span class="arr">↗</span></a>
+        <a class="btn btn-g" href="#itens">Ver portfólio</a>
+      </div>
+      <div class="hero-proof"><div class="hp reveal" style="--d:180ms"><b data-count="180" data-label="180">180</b><span>empresas atendidas</span></div><div class="hp reveal" style="--d:270ms"><b data-count="4.9" data-label="4,9">4,9</b><span>no Google</span></div><div class="hp reveal" style="--d:360ms"><b>4 dias</b><span>pra aprovar a arte</span></div></div>
+    </div>
+    <div class="hero-shot reveal" data-tilt style="--d:220ms">
+      <div class="core">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=880&h=680&fit=crop&q=72&auto=format" alt="Cores do brinde aprovadas no leque Pantone" fetchpriority="high" decoding="async">
+        <div class="cap"><span>Pinheiros · São Paulo</span><span class="live">● no ar</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true">
+  <div class="marquee">
+    <span>Caneca cerâmica · Camiseta DTF · Adesivo recortado · Garrafa inox gravada · Kit onboarding · Ecobag personalizada · </span><span>Caneca cerâmica · Camiseta DTF · Adesivo recortado · Garrafa inox gravada · Kit onboarding · Ecobag personalizada · </span>
+  </div>
+</div>
+
+<div class="light"><div class="wrap">
+
+  <section class="sec" id="itens">
+    <span class="kicker reveal">Serviços</span>
+    <h2 class="reveal">O que a gente faz por você</h2>
+    <p class="lede reveal">Preço claro, sem surpresa no balcão.</p>
+    <div class="cards" data-stagger="80">
+      <article class="card reveal">
+        <h3>Caneca cerâmica</h3>
+        <p>Sublimação 325ml, arte em toda a volta e caixa individual.</p>
+        <div class="row">
+          <span class="preco">R$ 34</span>
+          <span class="meta">50 un · 7 dias</span>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Camiseta DTF</h3>
+        <p>Algodão penteado 30.1, estampa frente e costas em alta definição.</p>
+        <div class="row">
+          <span class="preco">R$ 49</span>
+          <span class="meta">30 un · 8 dias</span>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Adesivo recortado</h3>
+        <p>Vinil premium com laminação, formato livre e corte no contorno.</p>
+        <div class="row">
+          <span class="preco">R$ 2,90</span>
+          <span class="meta">a partir de 100 un · 4 dias</span>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Garrafa inox gravada</h3>
+        <p>Gravura a laser 500ml, tampa esportiva e nome de cada pessoa.</p>
+        <div class="row">
+          <span class="preco">R$ 79</span>
+          <span class="meta">25 un · 6 dias</span>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Kit onboarding</h3>
+        <p>Sacola, caderno, caneta e caneca dentro da caixa com a marca.</p>
+        <div class="row">
+          <span class="preco">R$ 129</span>
+          <span class="meta">20 kits · 10 dias</span>
+        </div>
+      </article>
+      <article class="card reveal">
+        <h3>Ecobag personalizada</h3>
+        <p>Algodão cru 140g com serigrafia em uma cor e alça reforçada.</p>
+        <div class="row">
+          <span class="preco">R$ 27</span>
+          <span class="meta">50 un · 7 dias</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="galeria">
+    <span class="kicker reveal">Por dentro</span>
+    <h2 class="reveal">Dá uma olhada antes de vir.</h2>
+    <p class="lede reveal">Fotos reais do espaço, do trabalho e do resultado.</p>
+    <div class="gal" data-stagger="70">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1616628188859-7a11abb6fcc9?w=900&h=900&fit=crop&q=72&auto=format" alt="Arte do brinde desenhada à mão antes do vetor" loading="eager" decoding="async">
+        <figcaption>Arte do brinde desenhada à mão antes do vetor</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=900&h=900&fit=crop&q=72&auto=format" alt="Rascunho do kit de onboarding" loading="eager" decoding="async">
+        <figcaption>Rascunho do kit de onboarding</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=900&h=900&fit=crop&q=72&auto=format" alt="Papel do adesivo antes do recorte" loading="eager" decoding="async">
+        <figcaption>Papel do adesivo antes do recorte</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=900&h=900&fit=crop&q=72&auto=format" alt="Briefing do brinde de campanha na mesa" loading="eager" decoding="async">
+        <figcaption>Briefing do brinde de campanha na mesa</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&h=900&fit=crop&q=72&auto=format" alt="Cores do brinde aprovadas no leque Pantone" loading="eager" decoding="async">
+        <figcaption>Cores do brinde aprovadas no leque Pantone</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1616628188859-7a11abb6fcc9?w=900&h=900&fit=crop&q=72&auto=format" alt="Arte do brinde desenhada à mão antes do vetor" loading="eager" decoding="async">
+        <figcaption>Arte do brinde desenhada à mão antes do vetor</figcaption>
+      </figure>
+    </div>
+  </section>
+
+
+  <section class="sec" id="depoimentos">
+    <span class="kicker reveal">Quem já é cliente</span>
+    <h2 class="reveal">A melhor propaganda é quem volta.</h2>
+    <div class="deps" data-stagger="90">
+      <article class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>“Pedimos 120 kits de onboarding e eles enviaram direto pra casa de cada pessoa nova. Chegou tudo certo e a caixa ficou com cara de presente, não de brinde corporativo.”</p>
+        <div class="who">
+          <div class="avatar">B</div>
+          <div><b>Bianca Toledo</b><span>People · Fintech Norte</span></div>
+        </div>
+      </article>
+      <article class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>“Caneca e ecobag pro evento de aniversário. A arte voltou no mesmo dia com ajuste de cor e a produção saiu antes do prazo que a gente tinha pedido.”</p>
+        <div class="who">
+          <div class="avatar">A</div>
+          <div><b>André Sampaio</b><span>Marketing · Cervejaria Bairro</span></div>
+        </div>
+      </article>
+      <article class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>“Comecei com 50 adesivos e hoje faço camiseta e garrafa com eles. Entendem lote pequeno sem cobrar como se fosse indústria.”</p>
+        <div class="who">
+          <div class="avatar">P</div>
+          <div><b>Paula Rezende</b><span>Fundadora · Loja Térmica</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="sec" id="faq">
+    <span class="kicker reveal">Dúvidas</span>
+    <h2 class="reveal">Perguntas que todo mundo faz.</h2>
+    <div class="faq" data-stagger="60">
+      <details class="reveal">
+        <summary>Qual o pedido mínimo de brinde?</summary>
+        <p>Caneca, camiseta e ecobag a partir de 20 unidades. Adesivo sai a partir de 100 e garrafa a partir de 25.</p>
+      </details>
+      <details class="reveal">
+        <summary>Como funciona a aprovação da arte?</summary>
+        <p>Você manda o logo, a gente devolve o mockup em até 4 dias e só produz depois do seu &quot;pode ir&quot;.</p>
+      </details>
+      <details class="reveal">
+        <summary>Posso misturar produtos no mesmo pedido?</summary>
+        <p>Pode. Montamos o kit com itens diferentes e cada embalagem já vai com o nome de quem recebe.</p>
+      </details>
+      <details class="reveal">
+        <summary>Vocês enviam pra vários endereços?</summary>
+        <p>Sim. Recebemos a planilha com nome e endereço e despachamos individualmente, com código de rastreio por pessoa.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="sec" id="contato">
+    <div class="final reveal">
+      <h2>Montar meu kit em 1 minuto.</h2>
+      <p>Seg a sex, 9h às 18h · Sáb, 9h às 13h · Rua Fradique Coutinho, 690 — Pinheiros, São Paulo/SP</p>
+      <a class="btn btn-p" href="https://wa.me/5511962440759?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mimo%20Brindes%20e%20quero%20montar%20meu%20kit." target="_blank" rel="noopener">Chamar no WhatsApp <span class="arr">↗</span></a>
+    </div>
+  </section>
+</div></div>
+
+<footer>
+  <div class="wrap">
+    <b>Mimo Brindes</b> · Rua Fradique Coutinho, 690 — Pinheiros, São Paulo/SP<br>
+    (11) 3031-0759 · @mimobrindes<br><br>
+    Página demonstrativa · <a href="../../modelos/" style="color:inherit">ver outros modelos</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511962440759?text=Ol%C3%A1!%20Gostaria%20de%20ver%20os%20servi%C3%A7os%20e%20pre%C3%A7os." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+  WhatsApp
+</a>
+
+<script>/* ============================================================
+   motion.js — revelação por scroll, parallax, contadores, tilt
+   Progressive enhancement: sem JS a página continua legível.
+   ============================================================ */
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- barra de progresso ---------- */
+  const bar = document.querySelector('.progress');
+  const nav = document.querySelector('.nav');
+  let ticking = false;
+
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      if (bar) bar.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`;
+      if (nav) nav.classList.toggle('is-scrolled', scrollY > 40);
+      ticking = false;
+    });
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- reveal com stagger ---------- */
+  const revealEls = [...document.querySelectorAll('.reveal')];
+  if (reduce) {
+    revealEls.forEach(el => el.classList.add('in'));
+  } else {
+    // stagger automático por container
+    document.querySelectorAll('[data-stagger]').forEach(group => {
+      const step = Number(group.dataset.stagger) || 90;
+      [...group.children].forEach((child, i) => {
+        if (child.classList.contains('reveal')) child.style.setProperty('--d', `${i * step}ms`);
+      });
+    });
+
+    const pending = new Set(revealEls);
+
+    const show = (el) => {
+      if (!pending.has(el)) return;
+      pending.delete(el);
+      el.classList.add('in');
+    };
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) show(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+    revealEls.forEach(el => io.observe(el));
+
+    // rede de segurança: revela tudo que já passou da dobra,
+    // mesmo em scroll muito rápido (flick) ou salto por âncora
+    const sweep = () => {
+      if (!pending.size) return;
+      const limit = innerHeight * 0.94;
+      for (const el of pending) {
+        if (el.getBoundingClientRect().top < limit) show(el);
+      }
+    };
+    addEventListener('scroll', sweep, { passive: true });
+    addEventListener('resize', sweep, { passive: true });
+    sweep();
+
+    // último recurso: nada fica invisível pra sempre
+    setTimeout(() => revealEls.forEach(show), 4000);
+  }
+
+  /* ---------- contadores ---------- */
+  const counters = [...document.querySelectorAll('[data-count]')];
+  if (counters.length && !reduce) {
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const raw = el.dataset.count;
+        const target = parseFloat(raw.replace(',', '.'));
+        const suffix = el.dataset.suffix || '';
+        const decimals = (raw.split(/[.,]/)[1] || '').length;
+        const dur = 1200;
+        const t0 = performance.now();
+        const tick = (t) => {
+          const p = Math.min((t - t0) / dur, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const val = target * eased;
+          el.textContent = (decimals
+            ? val.toFixed(decimals).replace('.', ',')
+            : Math.round(val).toLocaleString('pt-BR')) + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        cio.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(el => cio.observe(el));
+  } else {
+    counters.forEach(el => {
+      el.textContent = el.dataset.count + (el.dataset.suffix || '');
+    });
+  }
+
+  if (reduce) return;
+
+  /* ---------- parallax ---------- */
+  const pEls = [...document.querySelectorAll('[data-parallax]')];
+  if (pEls.length) {
+    let raf = 0;
+    const run = () => {
+      const vh = innerHeight;
+      pEls.forEach(el => {
+        const speed = parseFloat(el.dataset.parallax) || 0.12;
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        const offset = (r.top + r.height / 2 - vh / 2) * -speed;
+        el.style.transform = `translate3d(0,${offset.toFixed(2)}px,0)`;
+      });
+      raf = 0;
+    };
+    addEventListener('scroll', () => {
+      if (!raf) raf = requestAnimationFrame(run);
+    }, { passive: true });
+    run();
+  }
+
+  /* ---------- tilt 3D no mockup ---------- */
+  const tilt = document.querySelector('[data-tilt]');
+  if (tilt && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    const max = 7;
+    tilt.addEventListener('pointermove', (e) => {
+      const r = tilt.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      tilt.style.transform =
+        `perspective(900px) rotateY(${px * max}deg) rotateX(${-py * max}deg) translateY(-2px)`;
+    });
+    tilt.addEventListener('pointerleave', () => {
+      tilt.style.transform = 'perspective(900px) rotateY(0) rotateX(0)';
+    });
+  }
+
+  /* ---------- brilho que segue o cursor nos cards ---------- */
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
