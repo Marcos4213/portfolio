@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../_kit/fonts/InstrumentSerif-normal-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../_kit/fonts/InterTight-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-1600.webp">
+<link rel="preload" as="image" href="img/hero-1600.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" imagesizes="100vw">
 <link rel="stylesheet" href="../_kit/fonts.css">
 <link rel="stylesheet" href="../_kit/kit.css">
 <style>
@@ -48,6 +48,9 @@ body{font-size:16px;letter-spacing:-.005em}
 .hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;transform:scale(1.08);animation:zoom 2.2s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes zoom{to{transform:scale(1)}}
+@media(max-width:700px){.hero>img{object-position:72% 30%}}
+.hero .wrap>*{min-width:0;max-width:100%}
+.hero .kicker{display:flex;flex-wrap:wrap;line-height:1.4}
 @media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgba(16,32,27,.55) 0%,rgba(16,32,27,.62) 40%,rgba(16,32,27,.92) 100%)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,32,27,.9) 0%,rgba(16,32,27,.55) 45%,rgba(16,32,27,.05) 80%),linear-gradient(0deg,rgba(16,32,27,.7),transparent 50%)}
 .hero .wrap{position:relative;z-index:2;padding:130px 0 46px;display:grid;gap:28px}
@@ -166,7 +169,9 @@ body{font-size:16px;letter-spacing:-.005em}
 /* BENTO */
 .bento{padding:0 0 110px}
 .bgrid{display:grid;gap:14px;margin-top:40px}
-@media(min-width:900px){.bgrid{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.b-a{grid-column:span 2;grid-row:span 2}.b-b{grid-column:span 2}.b-e{grid-column:span 2}}
+@media(min-width:900px){.bgrid{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.b-a{grid-column:span 2;grid-row:span 2}.b-b{grid-column:span 2}.b-e{grid-column:span 2}.b-f{grid-column:span 2}}
+.tile.dark strong small{font:500 1rem var(--f-body);color:#fff;opacity:.8;margin-left:6px}
+.tile.soft{background:var(--bg2);border-color:transparent}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:200px}
 .tile h3{font:400 1.7rem/1.05 var(--f-display)}
 .tile p{color:var(--ink2);font-size:.9rem}
@@ -175,7 +180,7 @@ body{font-size:16px;letter-spacing:-.005em}
 .tile.img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(16,32,27,.88))}
 .tile.img>*:not(img){position:relative;z-index:2}
 .tile.img p{color:rgba(255,255,255,.85)}
-.tile .pill{align-self:flex-start;font-size:.72rem;font-weight:600;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:999px;padding:.4em .8em}
+.tile .pill{align-self:flex-start;font-size:.74rem;font-weight:600;color:#fff;background:rgba(16,32,27,.78);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);border-radius:999px;padding:.45em .9em}
 .fototipos{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
 .fototipos span{height:56px;border-radius:10px;transform:scaleY(.2);transform-origin:bottom;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .tile.is-in .fototipos span{transform:none}
@@ -229,6 +234,20 @@ body{font-size:16px;letter-spacing:-.005em}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{margin-top:10px;color:var(--ink2)}
 
+/* ONDE ESTAMOS */
+.local{padding:0 0 110px}
+.lbox{display:grid;border-radius:30px;overflow:hidden;background:var(--forest);color:#fff}
+@media(min-width:960px){.lbox{grid-template-columns:1.15fr .85fr}}
+.lbox figure{margin:0;position:relative;min-height:320px}
+.lbox figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lbox figure figcaption{position:absolute;left:16px;bottom:16px;background:rgba(16,32,27,.78);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px);border-radius:999px;padding:.45em .9em;font-size:.76rem;font-weight:600}
+.lbox .in{padding:clamp(26px,4vw,52px);display:grid;gap:18px;align-content:center}
+.lbox .h2 i{color:var(--peach)}
+.lbox dl{display:grid;gap:14px;margin:0}
+.lbox dt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#A9C2B5;font-weight:600}
+.lbox dd{margin:3px 0 0;font-size:1rem}
+.lbox .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.mbar.dk a{background:var(--peach);color:var(--ink);box-shadow:0 0 0 1px rgba(255,255,255,.35),0 18px 40px -14px rgba(0,0,0,.6)}
 .ft{background:var(--ink);color:#C7D1CB;padding:60px 0 110px;font-size:.88rem}
 .ft .wrap{display:grid;gap:28px}
 @media(min-width:900px){.ft .wrap{grid-template-columns:1.3fr 1fr 1fr 1fr}}
@@ -256,7 +275,7 @@ body{font-size:16px;letter-spacing:-.005em}
 <main id="top">
   <!-- 1 HERO -->
   <section class="hero">
-    <img src="img/hero-1600.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="100vw" alt="Biomédica com luvas avaliando a pele do rosto de uma paciente" fetchpriority="high">
+    <img src="img/hero-1600.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="100vw" alt="Esteticista de luvas fazendo limpeza de pele com caneta de alta frequência" fetchpriority="high">
     <div class="wrap">
       <p class="kicker anim" style="color:#CFE0D5">Cambuí · Campinas · avaliação com biomédica</p>
       <h1 class="anim">Pele tratada <i>com método</i>, não com promessa.</h1>
@@ -375,10 +394,10 @@ body{font-size:16px;letter-spacing:-.005em}
       <p style="color:var(--ink2);max-width:28em">Preço por sessão e pacote, número médio de sessões e a resposta para a pergunta que todo mundo faz: dói?</p>
     </div>
     <div class="track" id="track">
-      <article class="pcard"><figure><img src="img/tratamento-800.webp" alt="Aplicação de peeling no rosto com luvas" loading="lazy"><span class="idx">01 · Melasma</span></figure><div class="bd"><h3>Clareamento de melasma</h3><p>Peeling químico seriado com ácidos seguros para a sua pele, mais o home care certo. Laser só quando a mancha estabiliza.</p><dl><div><dt>Sessões</dt><dd>6, a cada 15 dias</dd></div><div><dt>Dói?</dt><dd>Arde por 2 min</dd></div><div><dt>Por sessão</dt><dd>R$ 380</dd></div><div><dt>Pacote</dt><dd>R$ 1.990</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero saber mais sobre o protocolo de melasma.">Quero esse protocolo</a></div></article>
+      <article class="pcard"><figure><img src="img/peeling-800.webp" alt="Aplicação de peeling químico com pincel no rosto da paciente" loading="lazy"><span class="idx">01 · Melasma</span></figure><div class="bd"><h3>Clareamento de melasma</h3><p>Peeling químico seriado com ácidos seguros para a sua pele, mais o home care certo. Laser só quando a mancha estabiliza.</p><dl><div><dt>Sessões</dt><dd>6, a cada 15 dias</dd></div><div><dt>Dói?</dt><dd>Arde por 2 min</dd></div><div><dt>Por sessão</dt><dd>R$ 380</dd></div><div><dt>Pacote</dt><dd>R$ 1.990</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero saber mais sobre o protocolo de melasma.">Quero esse protocolo</a></div></article>
       <article class="pcard"><figure><img src="img/limpeza-800.webp" alt="Limpeza de pele com discos de algodão" loading="lazy"><span class="idx">02 · Acne</span></figure><div class="bd"><h3>Controle da acne adulta</h3><p>Limpeza profunda com extração, alta frequência e LED azul anti-inflamatório. Ajustamos o skincare para não rebotar a oleosidade.</p><dl><div><dt>Sessões</dt><dd>5, semanais</dd></div><div><dt>Dói?</dt><dd>Só na extração</dd></div><div><dt>Por sessão</dt><dd>R$ 260</dd></div><div><dt>Pacote</dt><dd>R$ 1.090</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero saber mais sobre o protocolo para acne.">Quero esse protocolo</a></div></article>
       <article class="pcard"><figure><img src="img/laser-800.webp" alt="Paciente de óculos de proteção durante depilação a laser" loading="lazy"><span class="idx">03 · Pelos</span></figure><div class="bd"><h3>Depilação a laser de diodo</h3><p>Laser de diodo 808 nm com ponteira resfriada, seguro até o fototipo VI. Fazemos teste de pele antes da primeira sessão.</p><dl><div><dt>Sessões</dt><dd>8 a 10, mensais</dd></div><div><dt>Dói?</dt><dd>Um beliscão gelado</dd></div><div><dt>Axila</dt><dd>R$ 89 / sessão</dd></div><div><dt>Pernas</dt><dd>R$ 390 / sessão</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero fazer teste para depilação a laser.">Agendar teste de pele</a></div></article>
-      <article class="pcard"><figure><img src="img/dra-atendendo-800.webp" alt="Biomédica aplicando tecnologia no rosto da paciente" loading="lazy"><span class="idx">04 · Flacidez</span></figure><div class="bd"><h3>Ultrassom microfocado</h3><p>Estimula colágeno nas camadas profundas para redefinir o contorno do rosto e da papada, sem cortes e sem afastamento.</p><dl><div><dt>Sessões</dt><dd>1 por ano</dd></div><div><dt>Dói?</dt><dd>Desconforto leve</dd></div><div><dt>Rosto</dt><dd>R$ 2.400</dd></div><div><dt>Papada</dt><dd>R$ 1.100</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero avaliar o ultrassom microfocado para flacidez.">Avaliar meu caso</a></div></article>
+      <article class="pcard"><figure><img src="img/ultrassom-800.webp" style="object-position:50% 70%" alt="Aparelho de ultrassom deslizando no contorno do rosto da paciente" loading="lazy"><span class="idx">04 · Flacidez</span></figure><div class="bd"><h3>Ultrassom microfocado</h3><p>Estimula colágeno nas camadas profundas para redefinir o contorno do rosto e da papada, sem cortes e sem afastamento.</p><dl><div><dt>Sessões</dt><dd>1 por ano</dd></div><div><dt>Dói?</dt><dd>Desconforto leve</dd></div><div><dt>Rosto</dt><dd>R$ 2.400</dd></div><div><dt>Papada</dt><dd>R$ 1.100</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero avaliar o ultrassom microfocado para flacidez.">Avaliar meu caso</a></div></article>
       <article class="pcard"><figure><img src="img/drenagem-800.webp" alt="Massagem de drenagem linfática nas costas" loading="lazy"><span class="idx">05 · Corpo</span></figure><div class="bd"><h3>Drenagem e modelagem</h3><p>Drenagem linfática manual com método próprio, para retenção, pós-operatório e TPM. Combinável com radiofrequência.</p><dl><div><dt>Sessões</dt><dd>10, 2x por semana</dd></div><div><dt>Dói?</dt><dd>Não, relaxa</dd></div><div><dt>Por sessão</dt><dd>R$ 160</dd></div><div><dt>Pacote</dt><dd>R$ 1.350</dd></div></dl></div><div class="go"><a class="btn btn-f" data-wa="Olá, Sálvia! Quero saber sobre o pacote de drenagem.">Quero esse protocolo</a></div></article>
       <span class="end-sp"></span>
     </div>
@@ -392,14 +411,14 @@ body{font-size:16px;letter-spacing:-.005em}
       <div class="grid">
         <div class="vimgs" aria-hidden="true">
           <img class="on" src="img/recepcao-800.webp" alt="" loading="lazy">
-          <img src="img/tratamento2-800.webp" alt="" loading="lazy">
+          <img src="img/lupa-800.webp" alt="" loading="lazy">
           <img src="img/serum-800.webp" alt="" loading="lazy">
           <img src="img/sorriso-800.webp" alt="" loading="lazy">
         </div>
         <div class="vsteps">
           <span class="vline"><i></i></span>
           <div class="vstep on" data-i="0"><span class="n">1</span><h3>Conversa sem pressa</h3><p>Rotina, medicamentos, gestação, o que você já tentou. Recepção com chá e sala individual, sem plateia.</p><span class="t">10 min</span><img class="m" src="img/recepcao-800.webp" alt="Recepção da clínica com balcão e luminárias" loading="lazy"></div>
-          <div class="vstep" data-i="1"><span class="n">2</span><h3>Análise da pele com luz e lupa</h3><p>Avaliamos a profundidade da mancha, o tipo de acne e a espessura da pele. Fotos padronizadas para comparar depois.</p><span class="t">15 min</span><img class="m" src="img/tratamento2-800.webp" alt="Biomédica analisando a pele da paciente" loading="lazy"></div>
+          <div class="vstep" data-i="1"><span class="n">2</span><h3>Análise da pele com luz e lupa</h3><p>Avaliamos a profundidade da mancha, o tipo de acne e a espessura da pele. Fotos padronizadas para comparar depois.</p><span class="t">15 min</span><img class="m" src="img/lupa-800.webp" alt="Análise de mancha na pele com lupa" loading="lazy"></div>
           <div class="vstep" data-i="2"><span class="n">3</span><h3>Plano por escrito</h3><p>Você sai com o protocolo, as sessões, o preço de cada uma, o pacote e o skincare de casa, em PDF no seu WhatsApp.</p><span class="t">10 min</span><img class="m" src="img/serum-800.webp" alt="Frasco de sérum sobre superfície clara" loading="lazy"></div>
           <div class="vstep" data-i="3"><span class="n">4</span><h3>Você decide sem pressão</h3><p>Ninguém liga cobrando. Se quiser começar no mesmo dia, temos horário. Se não, o plano vale por 30 dias.</p><span class="t">sem compromisso</span><img class="m" src="img/sorriso-800.webp" alt="Paciente sorrindo com pele uniforme" loading="lazy"></div>
         </div>
@@ -415,9 +434,10 @@ body{font-size:16px;letter-spacing:-.005em}
       <div class="bgrid">
         <div class="tile img b-a" data-reveal><img src="img/ponteira-800.webp" srcset="img/ponteira-800.webp 800w, img/ponteira-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" alt="Ponteira de laser sobre a pele" loading="lazy"><span class="pill">Equipamentos com registro na Anvisa</span><div><h3>Laser de diodo 808 nm com ponteira resfriada</h3><p>Resfria a pele a 5 °C enquanto o laser atua no folículo. Menos dor e segurança para peles morenas e negras.</p></div></div>
         <div class="tile b-b" data-reveal><div><h3>Atendemos todos os fototipos</h3><p>Parâmetros ajustados para cada tom de pele, com teste antes da primeira sessão.</p></div><div class="fototipos" aria-hidden="true"><span style="background:#F6DFCF"></span><span style="background:#EBC6A8"></span><span style="background:#D6A47F"></span><span style="background:#B07B54"></span><span style="background:#7E5336"></span><span style="background:#4A2F20"></span></div></div>
-        <div class="tile" data-reveal><h3>Biossegurança</h3><ul class="checks"><li>Agulhas e lixas descartáveis</li><li>Autoclave com laudo mensal</li><li>Alvará sanitário em dia</li></ul></div>
-        <div class="tile dark" data-reveal><strong data-count="98" data-suffix="%">0</strong><p>das pacientes de melasma terminaram o protocolo com melhora visível na reavaliação</p></div>
-        <div class="tile img b-e" data-reveal><img src="img/led-800.webp" alt="Paciente recebendo terapia com luz de LED vermelha" loading="lazy"><span class="pill">Fotobiomodulação</span><div><h3>LED vermelho e azul</h3><p>Acelera a cicatrização e acalma a pele depois de peelings e extrações.</p></div></div>
+        <div class="tile" data-reveal><h3>Biossegurança</h3><ul class="checks"><li>Lancetas, lençóis e lixas descartáveis</li><li>Autoclave com laudo mensal</li><li>Alvará sanitário em dia</li></ul></div>
+        <div class="tile dark" data-reveal><strong>3<small>sessões</small></strong><p>entre cada reavaliação com foto padronizada: mesma luz, mesmo ângulo, para decidir o próximo passo com você</p></div>
+        <div class="tile img b-e" data-reveal><img src="img/led-800.webp" alt="Paciente recebendo terapia com luz de LED vermelha" loading="lazy"><span class="pill">Fotobiomodulação</span><div><h3>LED vermelho e azul</h3><p>Usado para acalmar a pele depois de peelings e extrações.</p></div></div>
+        <div class="tile soft b-f" data-reveal><h3>Quando não é estética, a gente encaminha</h3><p>Pinta que mudou de cor, acne hormonal intensa ou queda de cabelo: você sai da avaliação com encaminhamento para a dermatologista parceira, antes de qualquer sessão.</p></div>
       </div>
     </div>
   </section>
@@ -458,9 +478,30 @@ body{font-size:16px;letter-spacing:-.005em}
       <div>
         <details><summary>A avaliação é gratuita mesmo?</summary><p>Sim. Não cobramos e você não precisa fechar nada. Ela existe porque, sem avaliar, qualquer indicação seria chute.</p></details>
         <details><summary>Sou morena ou negra. O laser pode manchar?</summary><p>Com o equipamento errado, sim. O nosso laser de diodo tem parâmetros para fototipos altos, e fazemos teste numa pequena área 7 dias antes.</p></details>
-        <details><summary>Melasma tem cura?</summary><p>Melasma tem controle. Com o protocolo e o protetor certo, ele clareia muito e fica estável. Somos honestas sobre isso desde a avaliação.</p></details>
+        <details><summary>Melasma tem cura?</summary><p>Melasma tem controle. Com o protocolo e o protetor certo, ele costuma clarear e ficar mais estável, mas a resposta varia de pele para pele. Somos honestas sobre isso desde a avaliação.</p></details>
         <details><summary>Posso parcelar o pacote?</summary><p>Em até 10x sem juros no cartão, ou 7% de desconto no Pix à vista. Você também pode pagar sessão por sessão.</p></details>
         <details><summary>Atendem gestantes?</summary><p>Fazemos drenagem e limpeza de pele adaptadas. Peelings, ácidos e laser ficam para depois da gestação e da amamentação.</p></details>
+      </div>
+    </div>
+  </section>
+  <!-- 9 ONDE ESTAMOS -->
+  <section class="local" id="local">
+    <div class="wrap">
+      <div class="lbox" data-reveal>
+        <figure><img src="img/sala-proc-800.webp" srcset="img/sala-proc-800.webp 800w, img/sala-proc-1600.webp 1600w" sizes="(min-width:960px) 56vw, 100vw" alt="Sala de procedimento individual com maca, bancada e orquídea" loading="lazy"><figcaption>Sala individual de procedimento</figcaption></figure>
+        <div class="in">
+          <p class="kicker" style="color:#CFE0D5">Onde estamos</p>
+          <h2 class="h2">Venha conhecer <i>a clínica.</i></h2>
+          <dl>
+            <div><dt>Endereço</dt><dd>R. Coronel Quirino, 1.140, sala 32 · Cambuí, Campinas</dd></div>
+            <div><dt>Horários</dt><dd>Seg a sex, 9h às 20h · Sáb, 9h às 14h</dd></div>
+            <div><dt>Chegando</dt><dd>Estacionamento conveniado no prédio · recepção no 3º andar</dd></div>
+          </dl>
+          <div class="ctas">
+            <a class="btn btn-p" data-wa="Olá, Sálvia! Quero agendar a avaliação facial gratuita na clínica do Cambuí.">Agendar avaliação gratuita</a>
+            <a class="btn btn-g" href="https://maps.google.com/?q=Cambu%C3%AD,+Campinas" target="_blank" rel="noopener">Ver no mapa</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -472,7 +513,7 @@ body{font-size:16px;letter-spacing:-.005em}
     <div><h4>Endereço</h4><p>R. Coronel Quirino, 1.140, sala 32<br>Cambuí · Campinas, SP</p></div>
     <div><h4>Horários</h4><p>Seg a sex · 9h às 20h<br>Sáb · 9h às 14h</p></div>
     <div><h4>Fale com a gente</h4><p><a data-wa="Olá, Sálvia! Tenho uma dúvida.">WhatsApp</a><br>@salvia.estetica</p></div>
-    <p class="legal">© <span data-year></span> Sálvia Estética Avançada · Responsável técnica: Dra. Helena Prado, CRBM-1 00000 (fictício) · Demonstração criada por DevBrasil Sites. Marca e dados fictícios.</p>
+    <p class="legal">© <span data-year></span> Sálvia Estética Avançada · Responsável técnica: Dra. Helena Prado, CRBM-1 00000 (fictício) · Demonstração. Marca e dados fictícios.</p>
   </div>
 </footer>
 <div class="mbar" id="mbar"><a class="btn btn-f" href="#agenda">Agendar avaliação gratuita</a></div>
@@ -491,18 +532,28 @@ const mm = gsap.matchMedia();
 
 // barra fixa
 const mbar = $('#mbar');
-addEventListener('scroll', () => { const a = $('#agenda').getBoundingClientRect(); mbar.classList.toggle('on', scrollY > innerHeight * .9 && (a.top > innerHeight || a.bottom < 0)); }, { passive: true });
+const off = (el) => { const r = el.getBoundingClientRect(); return r.top > innerHeight || r.bottom < 0; };
+const updBar = () => {
+  mbar.classList.toggle('on', scrollY > innerHeight * .9 && off($('#agenda')) && off($('#local')) && off($('.ft')));
+  // nas seções escuras a barra vira pêssego para não sumir (verde sobre verde)
+  const y = innerHeight - 40;
+  const dark = $$('.deps, .proofbar, .hero, .lbox').some(el => { const r = el.getBoundingClientRect(); return r.top < y && r.bottom > y; });
+  mbar.classList.toggle('dk', dark);
+};
+addEventListener('scroll', updBar, { passive: true }); addEventListener('resize', updBar);
 
 // ---------- diagnóstico ----------
 const qs = $$('.q'); const dots = $$('.steps-dots i'); const A = {}; let k = 0;
 const go = (i) => { qs.forEach((q, j) => q.classList.toggle('on', j === i)); dots.forEach((d, j) => d.classList.toggle('on', j <= i)); };
-qs.forEach((q, i) => $$('button', q).forEach(b => b.addEventListener('click', () => { A[q.dataset.k] = b.dataset.v; k = i + 1; if (k < qs.length) go(k); else result(); })));
-$$('.chip[data-pre]').forEach(c => c.addEventListener('click', () => { A.queixa = c.dataset.pre; k = 1; go(1); }));
+qs.forEach((q, i) => $$('button', q).forEach(b => b.addEventListener('click', () => { A[q.dataset.k] = b.dataset.v; if (q.dataset.k === 'queixa') herdar(b.dataset.v); k = i + 1; if (k < qs.length) go(k); else result(); })));
+const MOTIVO = { manchas: 'Manchas e melasma', acne: 'Acne e oleosidade', pelos: 'Depilação a laser', flacidez: 'Flacidez', corpo: 'Corpo e drenagem' };
+const herdar = (q) => { if (MOTIVO[q]) { $('#svc').value = MOTIVO[q]; upd(); } };
+$$('.chip[data-pre]').forEach(c => c.addEventListener('click', () => { A.queixa = c.dataset.pre; herdar(A.queixa); k = 1; go(1); }));
 const P = {
   manchas: { t: 'Protocolo clareador de melasma', x: 'Peeling químico seriado e home care com despigmentantes e protetor com cor. O laser entra só depois que a mancha estabiliza.', s: '6 sessões', v: 'R$ 380', p: 'R$ 1.990' },
   acne: { t: 'Controle da acne adulta', x: 'Limpeza profunda com extração, alta frequência e LED azul, mais skincare que controla a oleosidade sem ressecar.', s: '5 sessões', v: 'R$ 260', p: 'R$ 1.090' },
   pelos: { t: 'Depilação a laser de diodo', x: 'Laser 808 nm com ponteira resfriada. Teste de pele 7 dias antes da primeira sessão.', s: '8 a 10 sessões', v: 'a partir de R$ 89', p: 'por área' },
-  flacidez: { t: 'Ultrassom microfocado', x: 'Estímulo de colágeno profundo para redefinir o contorno. Pode ser combinado com bioestimulador.', s: '1 sessão/ano', v: 'R$ 2.400', p: 'rosto' },
+  flacidez: { t: 'Ultrassom microfocado', x: 'Estímulo de colágeno profundo para redefinir o contorno. Pode ser combinado com radiofrequência.', s: '1 sessão/ano', v: 'R$ 2.400', p: 'rosto' },
   corpo: { t: 'Drenagem e modelagem', x: 'Drenagem linfática manual combinada com radiofrequência, conforme a avaliação.', s: '10 sessões', v: 'R$ 160', p: 'R$ 1.350' },
 };
 function result() {
@@ -514,6 +565,7 @@ function result() {
   $('#rt').textContent = r.t; $('#rx').textContent = r.x + extra;
   $('#rp').innerHTML = `<div><b>${r.s}</b><small>média</small></div><div><b>${r.v}</b><small>por sessão</small></div><div><b>${r.p}</b><small>pacote</small></div>`;
   $('#rc').href = wa(`Olá, Dra. Helena! Fiz o pré-diagnóstico no site:\n• Quero tratar: ${A.queixa}\n• Fototipo: ${A.tom}\n• Há quanto tempo: ${A.tempo}\n• Quero começar: ${A.quando}\nIndicação: ${r.t}. Quero agendar a avaliação gratuita.`);
+  herdar(A.queixa);
   qs.forEach(q => q.classList.remove('on')); dots.forEach(d => d.classList.add('on')); $('.res').classList.add('on');
 }
 $('.back').addEventListener('click', () => { $('.res').classList.remove('on'); k = 0; go(0); });

@@ -13,8 +13,8 @@ export const DEPOIMENTOS = {
   ],
   // 2 — Sálvia Estética Avançada
   salvia: [
-    { nome: 'Camila R.', contexto: 'Protocolo melasma · 6 sessões', nota: 5, texto: 'A Dra. Helena me explicou por que o laser que fiz antes piorou a mancha. Aqui começamos com peeling e protetor certo. Hoje saio sem base.' },   // TROCAR
-    { nome: 'Larissa T.', contexto: 'Depilação a laser · pele morena', nota: 5, texto: 'Tinha medo de mancha por ser morena. Fizeram teste antes, a máquina é própria para fototipo alto e na 4ª sessão já quase não tinha pelo.' },   // TROCAR
+    { nome: 'Camila R.', contexto: 'Protocolo melasma · 6 sessões', nota: 5, texto: 'A Dra. Helena passou 40 minutos entendendo a minha rotina antes de indicar qualquer coisa. Saí com o plano por escrito, o protetor certo e a data de cada reavaliação. Me senti acompanhada, não vendida.' },   // TROCAR
+    { nome: 'Larissa T.', contexto: 'Depilação a laser · pele morena', nota: 5, texto: 'Tinha medo de mancha por ser morena. Fizeram o teste numa área pequena, esperaram 7 dias e me explicaram cada regulagem do aparelho. As sessões são rápidas e a equipe pergunta como eu estou o tempo todo.' },   // TROCAR
     { nome: 'Fernanda O.', contexto: 'Acne adulta', nota: 5, texto: 'O que mais gostei foi o plano por escrito: quantas sessões, quanto custa cada uma e o que eu faço em casa. Nada de pacote empurrado.' },   // TROCAR
   ],
   // 3 — Cereja Studio
