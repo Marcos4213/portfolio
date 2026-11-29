@@ -1,1002 +1,723 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aliança Fardamentos — Uniforme corporativo no Brás</title>
-<meta name="description" content="Fardamento corporativo em São Paulo. Camisa, polo, jaleco e colete com prova de peça antes do lote.">
-<meta name="theme-color" content="#1D4E89">
-<meta property="og:title" content="Aliança Fardamentos — Uniforme corporativo no Brás">
-<meta property="og:description" content="Fardamento corporativo em São Paulo. Camisa, polo, jaleco e colete com prova de peça antes do lote.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="wa" content="5511930729435">
+<title>Aliança Fardamentos · Uniforme profissional para empresas · Brás, São Paulo</title>
+<meta name="description" content="Fardamento corporativo com fábrica própria no Brás: polo bordada, operacional com refletivo, jaleco e dólmã. Kit de prova na sua empresa, reposição com a mesma cor e faturamento para CNPJ.">
+<meta name="theme-color" content="#0E1B2C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF6A13'/%3E%3Cpath d='M18 50 32 13l14 37' fill='none' stroke='%23fff' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M21 38h22' stroke='%230E1B2C' stroke-width='4' stroke-dasharray='4 3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../../assets/uniformes/alianca/rolls.webp">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
-a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
-/* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
+:root{--ink:#0E1B2C;--ink2:#16273D;--steel:#5B6B7F;--line:#D9D6CE;--paper:#F3F1EC;--white:#fff;--or:#FF6A13;--or2:#E2560A;--ok:#1F9D63;
+--h:'Barlow Condensed',system-ui,sans-serif;--b:'Barlow',system-ui,sans-serif;--r:14px;--sh:0 20px 50px -20px rgba(14,27,44,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--b);color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:800;text-transform:uppercase;letter-spacing:-.005em;line-height:.95}
+.eyebrow{font-family:var(--h);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:14px;color:var(--or);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:0;border-top:2px dashed currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--h);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:17px;padding:16px 24px;border-radius:10px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn-or{background:var(--or);color:#fff;box-shadow:0 12px 30px -10px rgba(255,106,19,.7)}
+.btn-or:hover{background:var(--or2);transform:translateY(-2px)}
+.btn-gh{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-gh:hover{border-color:#fff}
+.btn-ink{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px}
+html.js [data-r]{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*90ms),transform .8s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*90ms)}
+html.js [data-r].in{opacity:1;transform:none}
+section{position:relative}
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+.top.sol{background:rgba(14,27,44,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff}
+.logo svg{width:38px;height:38px}
+.logo b{font-family:var(--h);font-weight:800;font-size:24px;letter-spacing:.04em;line-height:.9;display:block}
+.logo small{font-family:var(--h);font-weight:600;font-size:11px;letter-spacing:.32em;opacity:.7}
+.nav{display:flex;gap:28px;font-family:var(--h);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:15px;color:rgba(255,255,255,.8)}
+.nav a:hover{color:#fff}
+.top .btn{padding:11px 16px;font-size:15px}
+@media(max-width:900px){.nav{display:none}.top .btn{padding:10px 12px;font-size:13px}}
+.hero{height:100vh;height:100svh;min-height:600px;background:var(--ink);color:#fff;overflow:hidden}
+.frames{position:absolute;inset:0}
+.frames figure{position:absolute;inset:0;opacity:0}
+.frames figure:first-child{opacity:1}
+.frames img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,27,44,.94) 0%,rgba(14,27,44,.72) 42%,rgba(14,27,44,.15) 75%),linear-gradient(0deg,rgba(14,27,44,.85),transparent 40%);pointer-events:none}
+.hero-in{position:relative;z-index:2;height:100%;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:60px}
+.hero h1{font-size:clamp(44px,6.2vw,88px);margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);max-width:540px;color:rgba(255,255,255,.82)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.proof{display:flex;gap:26px;margin-top:34px;font-size:14px;color:rgba(255,255,255,.75);flex-wrap:wrap}
+.proof b{display:block;font-family:var(--h);font-size:30px;color:#fff;line-height:1}
+.steps{justify-self:end;width:min(360px,100%);background:rgba(14,27,44,.55);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);border-radius:18px;padding:22px}
+.steps .lbl{font-family:var(--h);letter-spacing:.2em;font-size:12px;text-transform:uppercase;color:rgba(255,255,255,.6);display:flex;justify-content:space-between}
+.bar{height:3px;background:rgba(255,255,255,.15);border-radius:3px;margin:12px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;width:25%;background:var(--or);transition:width .3s}
+.step{padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.16);opacity:.45;transition:opacity .35s}
+.step:last-child{border:0}
+.step.on{opacity:1}
+.step h3{font-family:var(--h);font-weight:700;font-size:21px;text-transform:uppercase;letter-spacing:.03em;display:flex;gap:10px;align-items:baseline}
+.step h3 span{color:var(--or);font-size:15px}
+.step p{font-size:14.5px;color:rgba(255,255,255,.78);margin-top:4px;max-height:0;overflow:hidden;transition:max-height .45s}
+.step.on p{max-height:120px}
+@media(max-width:900px){
+ .hero::after{background:linear-gradient(0deg,rgba(14,27,44,.97) 34%,rgba(14,27,44,.6) 66%,rgba(14,27,44,.3))}
+ .hero-in{grid-template-columns:1fr;align-content:end;gap:16px;padding:90px 0 22px}
+ .hero h1{font-size:clamp(36px,10.4vw,52px);margin:12px 0 12px}
+ .hero p.lead{font-size:15.5px}
+ .hero .ctas{margin-top:16px}.hero .ctas .btn{padding:14px 18px;font-size:15px}.proof{display:none}
+ .steps{justify-self:stretch;width:100%;padding:12px 16px}
+ .step{padding:8px 0}.step h3{font-size:17px}.step p{font-size:13.5px}
+ .step:not(.on){display:none}
 }
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#eef1f4;--ink:#121820;--mut:#546170;--acc:#1d4e89;--on-acc:#fff;--line:#d5dde6;--card:#ffffff;--soft:#e4ebf3;--display:'Barlow Condensed',sans-serif;--sans:'Barlow',sans-serif;--shadow:none}
-
+.clientes{background:var(--ink2);color:rgba(255,255,255,.55);padding:22px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
+.mq{display:flex;gap:64px;width:max-content;animation:mq 38s linear infinite;align-items:center}
+.mq span{font-family:var(--h);font-weight:700;font-size:22px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.mq span i{width:8px;height:8px;border-radius:2px;background:var(--or);opacity:.7;transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sec{padding:110px 0}
+.sec-h{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:48px}
+.sec-h h2{font-size:clamp(38px,5vw,68px);margin-top:14px}
+.sec-h p{color:var(--steel);font-size:18px;max-width:520px}
+@media(max-width:900px){.sec{padding:72px 0}.sec-h{grid-template-columns:1fr;gap:14px;margin-bottom:30px}.sec-h p{font-size:16.5px}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tab{padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);font-family:var(--h);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:15px;background:#fff;transition:.25s}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg{display:grid;grid-template-columns:1.05fr 1fr;background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--sh);min-height:520px}
+.seg-img{position:relative;overflow:hidden;background:#ccc}
+.seg-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.seg-img .tag{position:absolute;left:18px;bottom:18px;background:rgba(14,27,44,.85);color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;backdrop-filter:blur(8px)}
+.seg-img .tag b{font-family:var(--h);text-transform:uppercase;letter-spacing:.06em;color:var(--or)}
+.seg-txt{padding:40px}
+.seg-txt h3{font-size:40px}
+.seg-txt>p{color:var(--steel);margin:10px 0 22px}
+.pecas{display:grid;gap:10px}
+.peca{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;align-items:center}
+.peca b{font-weight:600}
+.peca small{grid-column:1;color:var(--steel);font-size:14px}
+.peca .pr{grid-row:1/3;grid-column:2;text-align:right;font-family:var(--h);font-weight:700;font-size:22px}
+.peca .pr small{display:block;font-family:var(--b);font-weight:400;font-size:12px}
+.seg-txt .nr{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 22px}
+.nr span{font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px;background:#FFF1E8;color:var(--or2)}
+@media(max-width:900px){.seg{grid-template-columns:1fr;min-height:0}.seg-img{height:280px}.seg-txt{padding:24px 20px}.seg-txt h3{font-size:32px}
+.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}.tab{white-space:nowrap}}
+.cfg{background:var(--ink);color:#fff}
+.cfg .sec-h p{color:rgba(255,255,255,.7)}
+.cfg-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.stage{position:sticky;top:90px;background:radial-gradient(120% 90% at 50% 20%,#24395A,#0B1522);border-radius:24px;border:1px solid rgba(255,255,255,.08);aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:32px 32px;-webkit-mask:radial-gradient(circle at 50% 50%,#000 30%,transparent 75%);mask:radial-gradient(circle at 50% 50%,#000 30%,transparent 75%)}
+.stage svg{width:74%;height:auto;position:relative;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.stage .vista{position:absolute;top:16px;left:16px;display:flex;background:rgba(255,255,255,.08);border-radius:999px;padding:4px;z-index:2}
+.vista button{padding:8px 14px;border-radius:999px;font-family:var(--h);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:rgba(255,255,255,.7)}
+.vista button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.stage .selo{position:absolute;right:16px;top:16px;font-size:12px;background:rgba(255,106,19,.15);color:#FFB487;border:1px solid rgba(255,106,19,.35);padding:7px 10px;border-radius:8px}
+.ctl{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:20px;margin-bottom:14px}
+.ctl>label,.ctl>.t{display:flex;justify-content:space-between;font-family:var(--h);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:rgba(255,255,255,.65);margin-bottom:12px}
+.ctl .t em,.ctl label em{font-style:normal;color:#fff;letter-spacing:.04em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 14px;border-radius:10px;border:1.5px solid rgba(255,255,255,.18);font-weight:600;font-size:15px;transition:.2s}
+.chip[aria-pressed=true]{border-color:var(--or);background:rgba(255,106,19,.14)}
+.cores{display:flex;gap:10px;flex-wrap:wrap}
+.cor{width:40px;height:40px;border-radius:50%;border:3px solid transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);transition:.2s}
+.cor[aria-pressed=true]{border-color:var(--or);transform:scale(1.08)}
+.ctl input[type=text]{width:100%;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);border-radius:10px;padding:13px 14px;color:#fff;font:600 16px var(--b);outline:none}
+.ctl input[type=text]:focus{border-color:var(--or)}
+input[type=range]{width:100%;accent-color:var(--or);height:28px}
+.total{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 16px}
+.total div{background:rgba(255,255,255,.06);border-radius:14px;padding:14px 16px}
+.total small{display:block;color:rgba(255,255,255,.6);font-size:13px}
+.total b{font-family:var(--h);font-size:30px;font-weight:700}
+.total .full{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;background:rgba(255,106,19,.12);border:1px solid rgba(255,106,19,.3)}
+.total .full>div{background:none;padding:0}
+.cfg .nota{font-size:13px;color:rgba(255,255,255,.55);margin-top:12px}
+@media(max-width:900px){.cfg-grid{grid-template-columns:1fr}.stage{position:relative;top:0;aspect-ratio:1/.95}}
+.grade-g{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;align-items:center}
+.kit{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.3;box-shadow:var(--sh)}
+.kit img{width:100%;height:100%;object-fit:cover}
+.kit .card{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.kit .card .n{width:52px;height:52px;border-radius:12px;background:var(--or);color:#fff;display:grid;place-items:center;font-family:var(--h);font-size:24px;font-weight:800}
+.medidas{background:#fff;border-radius:22px;padding:28px;box-shadow:var(--sh)}
+.med-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.med-top h3{font-size:30px}
+.seg2{display:flex;background:var(--paper);border-radius:999px;padding:4px}
+.seg2 button{padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.seg2 button[aria-pressed=true]{background:var(--ink);color:#fff}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:11px 6px;border-bottom:1px solid var(--line);font-size:15px}
+th{font-family:var(--h);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px;color:var(--steel)}
+td:first-child{font-family:var(--h);font-weight:800;font-size:19px}
+tr.hl td{background:#FFF1E8}
+.acha{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-top:18px;align-items:end}
+.acha label{font-size:13px;color:var(--steel);font-weight:600}
+.acha input{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font:600 16px var(--b);margin-top:4px}
+.acha output{font-family:var(--h);font-weight:800;font-size:15px;background:var(--ink);color:#fff;border-radius:10px;padding:12px 14px;text-transform:uppercase;letter-spacing:.06em;min-width:120px;text-align:center}
+@media(max-width:900px){.grade-g{grid-template-columns:1fr}.medidas{padding:20px}.acha{grid-template-columns:1fr 1fr}.acha output{grid-column:1/-1}th,td{padding:9px 4px;font-size:14px}}
+.fab{color:#fff;background:#0B1522;overflow:hidden}
+.fab .bg{position:absolute;inset:0}
+.fab .bg img{width:100%;height:120%;object-fit:cover;opacity:.32}
+.fab .wrap{position:relative}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border-radius:20px;overflow:hidden;margin-top:50px}
+.nums div{background:rgba(11,21,34,.82);backdrop-filter:blur(6px);padding:30px 24px}
+.nums b{font-family:var(--h);font-weight:800;font-size:clamp(44px,5vw,70px);line-height:1;color:#fff}
+.nums b small{font-size:.45em;color:var(--or)}
+.nums p{color:rgba(255,255,255,.7);font-size:15px;margin-top:8px}
+@media(max-width:900px){.nums{grid-template-columns:1fr 1fr}.nums div{padding:20px 16px}}
+.proc{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;margin-top:20px}
+.proc svg.linha{position:absolute;left:0;top:30px;width:100%;height:4px;overflow:visible}
+.etapa{position:relative;padding-top:74px}
+.etapa .bol{position:absolute;top:8px;left:0;width:48px;height:48px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--h);font-weight:800;font-size:20px;transition:.4s}
+.etapa.on .bol{background:var(--or);border-color:var(--or);color:#fff}
+.etapa h3{font-family:var(--h);font-weight:700;font-size:23px;text-transform:uppercase;line-height:1.05}
+.etapa p{color:var(--steel);font-size:15px;margin-top:8px}
+.etapa .d{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--or2);background:#FFF1E8;border-radius:6px;padding:4px 8px}
+@media(max-width:900px){.proc{grid-template-columns:1fr;gap:0}.proc svg.linha{display:none}
+.etapa{padding:0 0 26px 40px;border-left:2px dashed var(--line);margin-left:23px}.etapa .bol{left:-25px;top:0}.etapa:last-child{border-color:transparent}}
+.portal{background:linear-gradient(180deg,var(--paper),#E7E4DC)}
+.portal-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.portal ul{list-style:none;display:grid;gap:14px;margin:24px 0 28px}
+.portal li{display:grid;grid-template-columns:28px 1fr;gap:12px}
+.portal li svg{width:28px;height:28px;color:var(--or)}
+.portal li b{display:block}
+.portal li span{color:var(--steel);font-size:15px}
+.note{perspective:1600px}
+.lid{background:#1a1d22;border-radius:18px 18px 4px 4px;padding:12px;box-shadow:0 40px 80px -30px rgba(14,27,44,.6);transform-origin:50% 100%}
+.scr{background:#F6F7F9;border-radius:8px;overflow:hidden;aspect-ratio:16/10;display:grid;grid-template-columns:150px 1fr;font-size:11.5px;position:relative}
+.base{height:16px;background:linear-gradient(#cfd3d9,#9aa0a8);border-radius:0 0 18px 18px;margin:0 -5%;position:relative}
+.base::after{content:"";position:absolute;left:50%;top:0;width:18%;height:6px;transform:translateX(-50%);background:#8b9099;border-radius:0 0 8px 8px}
+.side{background:var(--ink);color:rgba(255,255,255,.75);padding:14px 10px;display:flex;flex-direction:column;gap:6px}
+.side b{color:#fff;font-family:var(--h);font-size:15px;letter-spacing:.06em;margin-bottom:8px}
+.side span{padding:6px 8px;border-radius:6px}
+.side span.on{background:rgba(255,106,19,.2);color:#fff}
+.main{padding:12px 14px;overflow:hidden;position:relative}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.kpis div{background:#fff;border-radius:8px;padding:8px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.kpis small{color:#7a8493;display:block;font-size:10px}
+.kpis b{font-family:var(--h);font-size:18px}
+.rows{height:64%;overflow:hidden;background:#fff;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.rows-in{animation:rows 18s linear infinite}
+.r{display:grid;grid-template-columns:1.4fr 1fr .5fr .8fr;gap:6px;padding:7px 10px;border-bottom:1px solid #eef0f3;align-items:center}
+.r.hd{font-weight:700;color:#7a8493}
+.st{font-size:10px;font-weight:700;padding:2px 6px;border-radius:999px;text-align:center}
+.st.ok{background:#E3F5EC;color:#137a4b}.st.pd{background:#FFF1E8;color:#C2490A}.st.en{background:#E7EEFB;color:#2346A0}
+@keyframes rows{to{transform:translateY(-50%)}}
+.toast{position:absolute;right:12px;bottom:12px;background:var(--ink);color:#fff;border-radius:10px;padding:9px 12px;display:flex;gap:8px;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:toast 6s ease-in-out infinite;font-size:11px;max-width:72%}
+.toast i{width:18px;height:18px;border-radius:50%;background:var(--ok);flex:none;display:grid;place-items:center;font-style:normal;font-size:11px}
+@keyframes toast{0%,8%{opacity:0;transform:translateY(14px)}14%,70%{opacity:1;transform:none}78%,100%{opacity:0;transform:translateY(-6px)}}
+@media(max-width:900px){.portal-g{grid-template-columns:1fr;gap:30px}.scr{grid-template-columns:78px 1fr;font-size:8.5px}.side{padding:10px 6px}.side b{font-size:11px}.kpis{gap:4px}.kpis div{padding:5px}.kpis small{font-size:7.5px}.kpis b{font-size:13px}.r{padding:4px 6px;gap:3px}.st{font-size:7.5px;padding:1px 3px}.toast{font-size:8.5px;padding:6px 8px;right:6px;bottom:6px}}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.case{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.case .im{aspect-ratio:4/3;overflow:hidden}
+.case .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.case:hover .im img{transform:scale(1.05)}
+.case .tx{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.case .seg-l{font-family:var(--h);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--or2)}
+.case blockquote{font-size:16.5px;line-height:1.5}
+.case .who{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);font-size:14px}
+.case .who b{display:block}
+.case .who span{color:var(--steel)}
+.case .kpi{font-family:var(--h);font-weight:800;font-size:28px;color:var(--ink);text-align:right;line-height:1;flex:none}
+.case .kpi small{display:block;font-family:var(--b);font-weight:500;font-size:11px;color:var(--steel)}
+.estrelas{display:flex;align-items:center;gap:12px;margin-top:26px;color:var(--steel);font-size:15px;flex-wrap:wrap}
+.estrelas b{color:var(--ink)}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+.orc{background:var(--ink);color:#fff}
+.orc-g{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form{background:#fff;color:var(--ink);border-radius:22px;padding:30px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6);align-self:start}
+.form h3{font-size:34px}
+.form .sub{color:var(--steel);margin:6px 0 20px;font-size:15px}
+.f{display:grid;gap:6px;margin-bottom:14px}
+.f label,.f .lb{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--steel);text-transform:uppercase}
+.f input,.f select{border:1.5px solid var(--line);border-radius:10px;padding:13px 12px;font:500 16px var(--b);background:#fff;width:100%;color:var(--ink)}
+.f input:focus,.f select:focus{outline:none;border-color:var(--or)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ck{display:flex;flex-wrap:wrap;gap:8px}
+.ck label{white-space:nowrap;display:flex;gap:6px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14.5px;font-weight:600;color:var(--ink);text-transform:none;letter-spacing:0;cursor:pointer}
+.ck input{accent-color:var(--or)}
+.ck label:has(input:checked){border-color:var(--or);background:#FFF1E8}
+.form .btn{width:100%;justify-content:center;margin-top:8px}
+.garant{display:grid;gap:12px;margin-top:26px}
+.garant div{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:rgba(255,255,255,.82)}
+.garant svg{width:22px;height:22px;flex:none;color:var(--or);margin-top:2px}
+.faq details{border-bottom:1px solid rgba(255,255,255,.14);padding:18px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--h);font-size:26px;line-height:1;color:var(--or);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:rgba(255,255,255,.72);margin-top:10px;font-size:15.5px}
+@media(max-width:900px){.orc-g{grid-template-columns:1fr}.form{padding:22px 18px}.f2{grid-template-columns:1fr}}
+footer{background:#08111C;color:rgba(255,255,255,.6);padding:50px 0 110px;font-size:14.5px}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+footer h4{font-family:var(--h);color:#fff;letter-spacing:.12em;text-transform:uppercase;font-size:14px;margin-bottom:10px}
+footer p{margin-bottom:6px}
+.demo-tag{margin-top:30px;font-size:12px;opacity:.6}
+@media(max-width:900px){.ft{grid-template-columns:1fr}}
+.fab-wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;padding:14px 18px;border-radius:999px;box-shadow:0 14px 30px -8px rgba(0,0,0,.4);font-size:15px}
+.fab-wa svg{width:22px;height:22px}
+@media(max-width:600px){.fab-wa span{display:none}.fab-wa{padding:15px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body data-layout="industrial" data-modulos="10" data-metodologia="Projeto de fardamento — da medida à entrega, com simulador de lote">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+<body>
+<header class="top" data-topbar>
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Aliança Fardamentos">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A13"/><path d="M18 50 32 13l14 37" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M21 38h22" stroke="#0E1B2C" stroke-width="4" stroke-dasharray="4 3"/></svg>
+      <span><b>ALIANÇA</b><small>FARDAMENTOS</small></span>
+    </a>
+    <nav class="nav"><a href="#segmentos">Segmentos</a><a href="#monte">Monte a peça</a><a href="#grade">Grade</a><a href="#portal">Reposição</a><a href="#orcamento">Orçamento</a></nav>
+    <a class="btn btn-or" data-wa="Olá, Aliança! Quero falar com um consultor sobre uniforme para a minha empresa.">Falar com consultor</a>
+  </div>
+</header>
 
-<nav class="nav">
-  <a class="brand" href="#conteudo">Aliança</a>
-  <div class="nav-links"><a href="#projeto">Projeto</a><a href="#orcamento">Orçamento</a><a href="#pecas">Peças</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20or%C3%A7ar%20fardamento%20na%20Alian%C3%A7a.">Orçar fardamento</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#projeto">Projeto</a><a href="#orcamento">Orçamento</a><a href="#pecas">Peças</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20or%C3%A7ar%20fardamento%20na%20Alian%C3%A7a.">Orçar fardamento</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-split">
+<!-- 1. HERO fixado: do rolo à equipe -->
+<section class="hero" id="topo">
+  <div class="frames" aria-hidden="true">
+    <figure><img src="../../assets/uniformes/alianca/rolls.webp" alt=""></figure>
+    <figure><img src="../../assets/uniformes/alianca/sewing.webp" alt=""></figure>
+    <figure><img src="../../assets/uniformes/alianca/embroid.webp" alt=""></figure>
+    <figure><img src="../../assets/uniformes/alianca/team.webp" alt=""></figure>
+  </div>
+  <div class="wrap hero-in">
     <div>
-      <span class="kicker rise">Brás · uniforme que aguenta segunda-feira</span>
-      <h1 class="rise">Fardamento com a mesma cor no primeiro e no centésimo.</h1>
-      <p class="lede rise">Camisa, polo, calça, jaleco e colete. A gente mede a equipe, faz uma prova e só então corta o lote. Empresa não pode receber manga curta quando pediu longa.</p>
-      <div class="hero-actions">
-      <a class="btn" href="#orcamento">Simular o lote</a>
-      <a class="btn ghost" href="#projeto">Ver o projeto</a>
-    </div>
-      <div class="stats"><div><b data-count="15">15</b><span>dias a prova</span></div><div><b>20</b><span>peças no mínimo</span></div><div><b data-count="4.8">4,8</b><span>no Google</span></div></div>
-    </div>
-    <div class="hero-media rise" data-parallax="0.12"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Camisa social pronta para fardamento" width="1000" height="1200" loading="eager" decoding="async" fetchpriority="high"><span class="cap">Prova de peça</span></div>
-  </div></header>
-<section class="stack" id="projeto"><div class="wrap"><div class="sec-h rise"><span class="kicker">O projeto</span><h2>Quatro etapas. Pular uma custa o lote.</h2></div><article class="stack-card" style="--i:0">
-      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&h=700&q=70" alt="Malha e camiseta de referência" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">01</span><h3>Peça e tecido</h3><p>O que a equipe faz o dia inteiro muda o tecido. Escritório não usa o brim de quem sobe em escada.</p></div>
-    </article><article class="stack-card" style="--i:1">
-      <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=900&h=700&q=70" alt="Peça no cabide antes da entrega" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">02</span><h3>Grade de tamanhos</h3><p>A gente mede ou recebe a lista. Chutar P M G é como errar o pedido.</p></div>
-    </article><article class="stack-card" style="--i:2">
-      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=700&q=70" alt="Moletom para equipe de campo" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">03</span><h3>Prova pilot</h3><p>Uma peça aprovada antes de cortar as outras. Logo torto se vê aqui, não na foto da equipe.</p></div>
-    </article><article class="stack-card" style="--i:3">
-      <img src="https://images.unsplash.com/photo-1622445275576-721325763afe?auto=format&fit=crop&w=900&h=700&q=70" alt="Boné com área de logo" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">04</span><h3>Entrega por setor</h3><p>Separado por nome ou por setor, como o RH pedir. Não uma caixa só com tudo misturado.</p></div>
-    </article></div></section>
-<section id="orcamento"><div class="wrap"><div class="sec-h rise"><span class="kicker">Faixa do lote</span><h2>Peça, quantidade, logo.</h2><p>Estimativa por pessoa, para o lote inteiro. A prova pode ajustar tecido.</p></div>
-    <div class="sim" data-sim data-base="68" data-wa="5511930729435" data-nome="Aliança Fardamentos">
-      <div class="sim-step" data-sim-step data-titulo="Peça principal"><h3>Peça principal</h3><p style="color:var(--mut)">O que mais se repete na equipe.</p><div class="opts"><button type="button" data-label="Camisa social" data-fator="1.4" data-soma="0" aria-pressed="true"><b>Camisa social</b><small style="display:block;font-weight:500;color:var(--mut)">Manga longa</small></button><button type="button" data-label="Polo piquê" data-fator="1" data-soma="0" aria-pressed="false"><b>Polo piquê</b><small style="display:block;font-weight:500;color:var(--mut)">O mais pedido</small></button><button type="button" data-label="Jaleco" data-fator="1.25" data-soma="0" aria-pressed="false"><b>Jaleco</b><small style="display:block;font-weight:500;color:var(--mut)">Bordado no peito</small></button><button type="button" data-label="Colete operacional" data-fator="1.7" data-soma="0" aria-pressed="false"><b>Colete operacional</b></button></div></div><div class="sim-step" data-sim-step data-titulo="Pessoas"><h3>Pessoas</h3><p style="color:var(--mut)">Tamanho da equipe neste pedido.</p><div class="opts"><button type="button" data-label="20" data-fator="20" data-soma="0" aria-pressed="true"><b>20</b></button><button type="button" data-label="50" data-fator="48" data-soma="0" aria-pressed="false"><b>50</b></button><button type="button" data-label="100" data-fator="92" data-soma="0" aria-pressed="false"><b>100</b></button><button type="button" data-label="200" data-fator="170" data-soma="0" aria-pressed="false"><b>200</b></button></div></div><div class="sim-step" data-sim-step data-titulo="Logo"><h3>Logo</h3><p style="color:var(--mut)">Como a marca entra.</p><div class="opts"><button type="button" data-label="Bordado 1 posição" data-fator="1" data-soma="0" aria-pressed="true"><b>Bordado 1 posição</b></button><button type="button" data-label="Silk 1 cor" data-fator="0.92" data-soma="0" aria-pressed="false"><b>Silk 1 cor</b></button><button type="button" data-label="Bordado peito e costas" data-fator="1.18" data-soma="0" aria-pressed="false"><b>Bordado peito e costas</b></button></div></div>
-      <div class="sim-box">
-        <span>Estimativa</span>
-        <output data-sim-preco>R$ 0</output>
-        <small data-sim-unit></small>
-        <a class="btn" data-sim-cta href="#">Receber este orçamento no WhatsApp</a>
-        <small>Valor de referência para a conversa. O fechado sai depois da arte ou da medida.</small>
+      <span class="eyebrow">Fábrica própria no Brás · desde 2004</span>
+      <h1 class="h">Fardamento que aguenta o turno inteiro <em>e a reposição do ano que vem.</em></h1>
+      <p class="lead">Polo bordada, operacional com refletivo, jaleco e dólmã para equipes de 20 a 2.000 pessoas. Kit de prova na sua empresa antes de produzir, mesma cor em toda reposição e faturamento em 28 dias no CNPJ.</p>
+      <div class="ctas">
+        <a class="btn btn-or" href="#orcamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Orçamento em 2 horas</a>
+        <a class="btn btn-gh" href="#monte">Montar a peça agora</a>
+      </div>
+      <div class="proof">
+        <div><b data-count="1240">1.240</b>empresas vestidas</div>
+        <div><b>4,9★</b>187 avaliações no Google</div>
+        <div><b>0,8%</b>de troca por tamanho</div>
       </div>
     </div>
-  </div></section>
-<section id="pecas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Referência unitária</span><h2>Antes de multiplicar pela equipe.</h2></div>
-      <table class="menu-table"><thead><tr><th>Serviço</th><th>Tempo</th><th>Valor</th><th></th></tr></thead><tbody><tr>
-        <td><b>Camisa social</b><div style="color:var(--mut);font-size:14px">Tecido engomável, do P ao GG</div></td>
-        <td>a unidade, lote de 20</td>
-        <td><b>R$ 89</b></td>
-        <td><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Camisa%20social%20na%20Alian%C3%A7a%20Fardamentos.">Pedir</a></td>
-      </tr><tr>
-        <td><b>Polo piquê</b><div style="color:var(--mut);font-size:14px">Malha, bordado incluso no lote</div></td>
-        <td>a unidade</td>
-        <td><b>R$ 68</b></td>
-        <td><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Polo%20piqu%C3%AA%20na%20Alian%C3%A7a%20Fardamentos.">Pedir</a></td>
-      </tr><tr>
-        <td><b>Calça operacional</b><div style="color:var(--mut);font-size:14px">Com bolso, do 36 ao 52</div></td>
-        <td>a unidade</td>
-        <td><b>R$ 110</b></td>
-        <td><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Cal%C3%A7a%20operacional%20na%20Alian%C3%A7a%20Fardamentos.">Pedir</a></td>
-      </tr><tr>
-        <td><b>Jaleco</b><div style="color:var(--mut);font-size:14px">Manga longa, bordado</div></td>
-        <td>a unidade</td>
-        <td><b>R$ 79</b></td>
-        <td><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Jaleco%20na%20Alian%C3%A7a%20Fardamentos.">Pedir</a></td>
-      </tr><tr>
-        <td><b>Jaqueta softshell</b><div style="color:var(--mut);font-size:14px">Equipe externa</div></td>
-        <td>a unidade</td>
-        <td><b>R$ 189</b></td>
-        <td><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Jaqueta%20softshell%20na%20Alian%C3%A7a%20Fardamentos.">Pedir</a></td>
-      </tr></tbody></table>
-    </div></section>
-<section id="fotos"><div class="wrap"><div class="sec-h rise"><span class="kicker">Prova</span><h2>A peça antes do lote.</h2></div>
-    <div class="film" data-carousel>
-      <div class="track"><figure><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&h=700&q=70" alt="Camisa social" width="900" height="700" loading="lazy" decoding="async"><figcaption>Camisa social</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&h=700&q=70" alt="Camiseta em malha" width="900" height="700" loading="lazy" decoding="async"><figcaption>Camiseta em malha</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&h=700&q=70" alt="Moletom de campo" width="900" height="700" loading="lazy" decoding="async"><figcaption>Moletom de campo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=900&h=700&q=70" alt="Peça pronta no cabide" width="900" height="700" loading="lazy" decoding="async"><figcaption>Peça pronta no cabide</figcaption></figure></div>
-      <div class="film-nav"><button type="button" data-prev aria-label="Anterior">←</button><button type="button" data-next aria-label="Próxima">→</button></div>
+    <aside class="steps" aria-label="Como a sua peça é feita">
+      <div class="lbl"><span>Do rolo à equipe</span><span id="stepN">01 / 04</span></div>
+      <div class="bar"><i id="stepBar"></i></div>
+      <div class="step on"><h3><span>01</span>Tecido em lote fechado</h3><p>Piquê 220 g/m² e brim 8,5 oz comprados por lote: a cor da reposição sai igual à do primeiro pedido.</p></div>
+      <div class="step"><h3><span>02</span>Corte e costura</h3><p>Molde próprio do PP ao G4, masculino e feminino. Costura dupla em ombro e lateral, que não abre na lavagem industrial.</p></div>
+      <div class="step"><h3><span>03</span>Bordado do seu logo</h3><p>14 bordadeiras de 12 cabeças. O logo é digitalizado uma vez e sai idêntico em 20 ou 20 mil peças.</p></div>
+      <div class="step"><h3><span>04</span>Equipe vestida</h3><p>Entrega separada por filial, com nome e tamanho de cada funcionário na etiqueta do pacote.</p></div>
+    </aside>
+  </div>
+</section>
+
+<!-- 2. Clientes -->
+<div class="clientes" aria-label="Empresas atendidas (exemplos)">
+  <div class="mq">
+    <span><i></i>Metalúrgica Ferro Sul</span><span><i></i>Rede Bom Prato Express</span><span><i></i>Hospital Santa Clara</span><span><i></i>TransVale Logística</span><span><i></i>Padaria Real</span><span><i></i>Condomínio Jardins</span><span><i></i>Auto Center Ipiranga</span><span><i></i>Clínica Vida Plena</span>
+    <span><i></i>Metalúrgica Ferro Sul</span><span><i></i>Rede Bom Prato Express</span><span><i></i>Hospital Santa Clara</span><span><i></i>TransVale Logística</span><span><i></i>Padaria Real</span><span><i></i>Condomínio Jardins</span><span><i></i>Auto Center Ipiranga</span><span><i></i>Clínica Vida Plena</span>
+  </div>
+</div>
+
+<!-- 3. Segmentos -->
+<section class="sec" id="segmentos">
+  <div class="wrap">
+    <div class="sec-h">
+      <div data-r><span class="eyebrow">Linhas por segmento</span><h2 class="h">Cada operação gasta o uniforme de um jeito.</h2></div>
+      <p data-r="1">Chão de fábrica pede refletivo e brim que não rasga no joelho. Cozinha pede tecido que respira a 40 °C. Recepção pede polo que não amassa até as 18h. A gente começa pela rotina da sua equipe, não pelo catálogo.</p>
     </div>
-  </div></section>
-<section id="como"><div class="wrap"><div class="sec-h rise"><span class="kicker">RH</span><h2>O que a gente precisa de você.</h2></div><ol class="steps"><li class="rise"><b>Logo em vetor</b><div style="color:var(--mut)">PNG de WhatsApp estoura no bordado. Se não tiver vetor, a vetorização entra à parte.</div></li><li class="rise"><b>Lista de nomes e tamanhos</b><div style="color:var(--mut)">Planilha simples. Sem isso o prazo não começa.</div></li><li class="rise"><b>Um responsável que aprova</b><div style="color:var(--mut)">Três pessoas aprovando a cor atrasam mais que a máquina.</div></li></ol></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem veste a equipe</span><h2>O uniforme velho denuncia a empresa.</h2></div><div class="quotes"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A prova pegou a gola errada antes de cortar 120. Isso pagou o projeto.”</p><footer><b>Sérgio Bittencourt</b> · Facilities, 120 pessoas</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Chegou separado por andar. A recepção não ficou catando tamanho.”</p><footer><b>Luciana Prado</b> · Clínica, jaleco</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="4 de 5">★★★★</div><p>“A jaqueta aguentou o inverno de obra. O prazo foi o que prometeram, nem um dia a menos — e tudo bem, porque cumpriram.”</p><footer><b>Fábio Menezes</b> · Operação externa</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Contrato</span><h2>Reposição e prazo.</h2></div><div class="faq"><details class="rise"><summary>Contratam funcionário novo no meio do ano?</summary><p>Sim, reposição avulsa com o mesmo tecido enquanto o lote existir. Depois, a cor pode variar um ponto e a gente avisa.</p></details><details class="rise"><summary>Fazem feminino e masculino?</summary><p>Modelagem dos dois. A grade não é “unissex apertado”.</p></details><details class="rise"><summary>Qual o prazo do lote?</summary><p>Depois da prova aprovada, em geral 20 dias úteis para até 100 peças da mesma modelagem.</p></details></div></div></section>
-<section id="onde"><div class="wrap loc">
-    <div class="rise"><div class="sec-h rise"><span class="kicker">Prova</span><h2>Brás. A prova pode ser aqui ou na sua empresa, na capital.</h2></div>
-      <p><b>Rua Oriente, 640 — Brás, São Paulo/SP</b></p>
-      <p>Seg a sex, 8h às 18h · Sáb, 8h às 12h</p>
-      <p style="margin-top:12px"><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20ir%20na%20Alian%C3%A7a%20Fardamentos.">Chamar no WhatsApp</a></p>
+    <div class="tabs" role="tablist" data-r>
+      <button class="tab" role="tab" aria-selected="true" data-seg="0">Indústria e obra</button>
+      <button class="tab" role="tab" aria-selected="false" data-seg="1">Saúde e clínicas</button>
+      <button class="tab" role="tab" aria-selected="false" data-seg="2">Cozinha e food service</button>
+      <button class="tab" role="tab" aria-selected="false" data-seg="3">Escritório e varejo</button>
     </div>
-    <iframe title="Mapa de Aliança Fardamentos" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Oriente%2C%20640%20%E2%80%94%20Br%C3%A1s%2C%20S%C3%A3o%20Paulo%2FSP&z=16&output=embed"></iframe>
-  </div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Manda o tamanho da equipe e a peça.</h2>
-    <p>Com isso a faixa do simulador vira conversa de verdade.</p>
-    <p>Rua Oriente, 640 — Brás, São Paulo/SP · Seg a sex, 8h às 18h · Sáb, 8h às 12h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20um%20projeto%20de%20fardamento%20na%20Alian%C3%A7a.%20Vou%20dizer%20a%20pe%C3%A7a%20e%20quantas%20pessoas.">Pedir o projeto</a>
-  </div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Aliança Fardamentos</b> · Rua Oriente, 640 — Brás, São Paulo/SP<br>
-  Seg a sex, 8h às 18h · Sáb, 8h às 12h · (11) 2692-4410 · @aliancafardamentos<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20or%C3%A7ar%20fardamento%20na%20Alian%C3%A7a.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
+    <div class="seg" data-r>
+      <div class="seg-img"><img id="segImg" src="../../assets/uniformes/alianca/hivis.webp" alt="Técnico com colete refletivo e capacete" loading="lazy"><div class="tag" id="segTag"><b>NBR 15292</b> · faixa refletiva certificada</div></div>
+      <div class="seg-txt">
+        <h3 class="h" id="segH">Indústria, obra e logística</h3>
+        <p id="segP">Brim pesado, costura tripla e refletivo de verdade. Peça que passa na vistoria do técnico de segurança e aguenta 80 lavagens industriais.</p>
+        <div class="pecas" id="segPecas"></div>
+        <div class="nr" id="segNr"></div>
+        <a class="btn btn-ink" id="segCta" data-wa="Olá, Aliança! Preciso de uniforme para indústria/obra. Pode me passar valores?">Pedir valores deste segmento</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Configurador -->
+<section class="sec cfg" id="monte">
+  <div class="wrap">
+    <div class="sec-h">
+      <div data-r><span class="eyebrow">Monte a peça</span><h2 class="h">Veja o uniforme da sua equipe antes de pedir.</h2></div>
+      <p data-r="1">Escolha o modelo, a cor e onde vai o logo. O preço muda na hora, por faixa de quantidade, e o mockup vai pronto para o consultor no WhatsApp.</p>
+    </div>
+    <div class="cfg-grid">
+      <div class="stage" data-r>
+        <div class="vista"><button aria-pressed="true" data-vista="f">Frente</button><button aria-pressed="false" data-vista="c">Costas</button></div>
+        <span class="selo">Mockup ilustrativo</span>
+        <svg id="peca" viewBox="0 0 400 400" role="img" aria-label="Pré-visualização do uniforme">
+          <defs>
+            <linearGradient id="sombra" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".08"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+            <filter id="trama" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .09 0"/></filter>
+            <path id="corpoPath" d="M128 36 166 22c10 16 58 16 68 0l38 14 78 56-28 68-22-14 4 222c-68 14-140 14-208 0l4-222-22 14-28-68z"/>
+            <clipPath id="corpoClip"><use href="#corpoPath"/></clipPath>
+          </defs>
+          <g id="giro">
+          <use href="#corpoPath" id="tinta" fill="#1F2F4A"/>
+          <g clip-path="url(#corpoClip)">
+            <rect width="400" height="400" fill="url(#sombra)"/>
+            <rect width="400" height="400" filter="url(#trama)"/>
+            <g id="refletivo" style="display:none"><rect x="0" y="284" width="400" height="16" fill="#D3D7DC"/><rect x="0" y="314" width="400" height="16" fill="#D3D7DC"/><rect x="0" y="284" width="400" height="46" fill="url(#sombra)"/></g>
+            <path d="M60 100 84 154M340 100l-24 54" stroke="#000" stroke-opacity=".22" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+            <path d="M98 352c66 12 138 12 204 0" stroke="#000" stroke-opacity=".22" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+          </g>
+          <path d="M166 24c10 16 58 16 68 0" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2"/>
+          <g id="golaPolo">
+            <path d="M166 24 200 78 234 24l-8-6c-8 12-44 12-52 0z" fill="#000" fill-opacity=".25"/>
+            <path d="M166 24l-6 6 30 42 10-6zM234 24l6 6-30 42-10-6z" id="gola" fill="#1F2F4A" stroke="#000" stroke-opacity=".3"/>
+            <rect x="192" y="66" width="16" height="70" rx="2" fill="#000" fill-opacity=".12"/>
+            <circle cx="200" cy="86" r="3.2" fill="#fff" fill-opacity=".7"/><circle cx="200" cy="106" r="3.2" fill="#fff" fill-opacity=".7"/><circle cx="200" cy="126" r="3.2" fill="#fff" fill-opacity=".7"/>
+          </g>
+          <g id="bolsos" style="display:none">
+            <rect x="110" y="140" width="62" height="70" rx="6" fill="#000" fill-opacity=".12" stroke="#000" stroke-opacity=".25" stroke-dasharray="3 3"/>
+            <rect x="228" y="140" width="62" height="70" rx="6" fill="#000" fill-opacity=".12" stroke="#000" stroke-opacity=".25" stroke-dasharray="3 3"/>
+            <line x1="200" y1="44" x2="200" y2="362" stroke="#000" stroke-opacity=".2" stroke-width="2"/>
+          </g>
+          <g id="logoPeito" transform="translate(262 140) scale(.9)">
+            <circle r="13" cx="-24" fill="none" stroke="#FF6A13" stroke-width="3"/><path d="M-31 7-24-7l7 14" fill="none" stroke="#FF6A13" stroke-width="3"/>
+            <text id="logoTxt" x="-7" y="5" font-family="Barlow Condensed" font-weight="800" font-size="15" fill="#fff" letter-spacing=".5">SUA EMPRESA</text>
+          </g>
+          <g id="logoManga" transform="translate(322 104) rotate(32)" style="display:none"><rect x="-22" y="-10" width="44" height="20" rx="3" fill="#FF6A13"/><text x="0" y="5" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="11" fill="#fff">LOGO</text></g>
+          </g>
+          <g id="logoCostas" style="display:none"><text id="costasTxt" x="200" y="160" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="40" fill="#fff" letter-spacing="1">SUA EMPRESA</text><text x="200" y="190" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="16" fill="#fff" fill-opacity=".75" letter-spacing="4">EQUIPE DE CAMPO</text></g>
+        </svg>
+      </div>
+      <div>
+        <div class="ctl" data-r><div class="t">Modelo <em id="tModelo">Polo piquê</em></div>
+          <div class="chips" data-grupo="modelo">
+            <button class="chip" aria-pressed="true" data-v="polo" data-base="46.9">Polo piquê</button>
+            <button class="chip" aria-pressed="false" data-v="camiseta" data-base="29.9">Camiseta fio 30</button>
+            <button class="chip" aria-pressed="false" data-v="operacional" data-base="72">Operacional brim</button>
+          </div></div>
+        <div class="ctl" data-r="1"><div class="t">Cor <em id="tCor">Marinho</em></div>
+          <div class="cores">
+            <button class="cor" aria-pressed="true" data-c="#1F2F4A" data-n="Marinho" style="background:#1F2F4A" aria-label="Marinho"></button>
+            <button class="cor" aria-pressed="false" data-c="#1E1F22" data-n="Preto" style="background:#1E1F22" aria-label="Preto"></button>
+            <button class="cor" aria-pressed="false" data-c="#8A9099" data-n="Cinza mescla" style="background:#8A9099" aria-label="Cinza mescla"></button>
+            <button class="cor" aria-pressed="false" data-c="#EDEDEA" data-n="Branco" style="background:#EDEDEA" aria-label="Branco"></button>
+            <button class="cor" aria-pressed="false" data-c="#6B1F2A" data-n="Vinho" style="background:#6B1F2A" aria-label="Vinho"></button>
+            <button class="cor" aria-pressed="false" data-c="#1E5B3A" data-n="Verde bandeira" style="background:#1E5B3A" aria-label="Verde bandeira"></button>
+            <button class="cor" aria-pressed="false" data-c="#2346A0" data-n="Azul royal" style="background:#2346A0" aria-label="Azul royal"></button>
+            <button class="cor" aria-pressed="false" data-c="#E8590C" data-n="Laranja segurança" style="background:#E8590C" aria-label="Laranja segurança"></button>
+          </div></div>
+        <div class="ctl" data-r="2"><label for="nomeEmp">Nome da empresa no bordado <em id="tCount">0/18</em></label>
+          <input type="text" id="nomeEmp" maxlength="18" placeholder="Ex.: Ferro Sul" autocomplete="organization"></div>
+        <div class="ctl" data-r="3"><div class="t">Aplicação <em id="tApl">Bordado no peito</em></div>
+          <div class="chips" data-grupo="apl">
+            <button class="chip" aria-pressed="true" data-v="peito" data-add="6.9" data-n="Bordado no peito">Bordado peito</button>
+            <button class="chip" aria-pressed="false" data-v="manga" data-add="11.4" data-n="Peito + manga">+ Manga</button>
+            <button class="chip" aria-pressed="false" data-v="costas" data-add="16.7" data-n="Peito + costas (silk)">+ Costas</button>
+            <button class="chip" aria-pressed="false" data-v="refl" data-add="17.9" data-n="Peito + faixa refletiva">+ Refletivo</button>
+          </div></div>
+        <div class="ctl" data-r="4"><div class="t">Quantidade <em id="tQtd">60 peças</em></div>
+          <input type="range" id="qtd" min="20" max="1000" step="10" value="60" aria-label="Quantidade de peças">
+          <div class="total">
+            <div><small>Valor por peça</small><b id="vUn">R$ 0</b></div>
+            <div><small>Prazo de produção</small><b id="vPz">15 dias</b></div>
+            <div class="full"><div><small>Total estimado</small><b id="vTot">R$ 0</b></div><small id="vFx" style="text-align:right">faixa 50–99<br>−6% no unitário</small></div>
+          </div>
+          <a class="btn btn-or" id="cfgCta" href="#" style="width:100%;justify-content:center">Mandar este mockup no WhatsApp</a>
+          <p class="nota">Valores de referência para pagamento em PIX. Cartão em até 6x; boleto faturado em 28 dias para CNPJ com cadastro aprovado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 5. Grade sem erro -->
+<section class="sec" id="grade">
+  <div class="wrap grade-g">
+    <div class="kit" data-r>
+      <img src="../../assets/uniformes/alianca/team2.webp" alt="Equipe de produção vestindo uniforme azul com touca" loading="lazy">
+      <div class="card"><span class="n">48h</span><div><b>Kit de prova na sua empresa</b><br><span style="color:var(--steel);font-size:14px">Levamos todos os tamanhos. Cada funcionário veste, a gente anota. Zero achismo.</span></div></div>
+    </div>
+    <div>
+      <span class="eyebrow" data-r>Grade sem erro</span>
+      <h2 class="h" data-r style="font-size:clamp(38px,5vw,64px);margin:14px 0 14px">Trocar 40 polos por tamanho errado custa caro. Aqui não acontece.</h2>
+      <p data-r style="color:var(--steel);margin-bottom:22px">Nosso molde é medido em centímetro, não no "veste grande". Use a tabela ou digite altura e peso: a gente sugere o tamanho de cada pessoa da equipe.</p>
+      <div class="medidas" data-r>
+        <div class="med-top"><h3 class="h">Polo piquê</h3><div class="seg2"><button aria-pressed="true" data-mod="m">Masculina</button><button aria-pressed="false" data-mod="f">Feminina</button></div></div>
+        <table><thead><tr><th>Tam.</th><th>Tórax</th><th>Compr.</th><th>Altura</th></tr></thead><tbody id="tabMed"></tbody></table>
+        <div class="acha"><div><label for="alt">Altura (cm)</label><input id="alt" type="number" inputmode="numeric" value="175" min="140" max="210"></div><div><label for="peso">Peso (kg)</label><input id="peso" type="number" inputmode="numeric" value="82" min="40" max="160"></div><output id="sug">Tamanho G</output></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Fábrica em números -->
+<section class="sec fab">
+  <div class="bg"><img src="../../assets/uniformes/alianca/factory.webp" alt="" loading="lazy" id="fabBg"></div>
+  <div class="wrap">
+    <div class="sec-h" style="margin-bottom:0">
+      <div data-r><span class="eyebrow">Fábrica própria</span><h2 class="h" style="color:#fff">Sem atravessador entre o seu pedido e a máquina.</h2></div>
+      <p data-r="1" style="color:rgba(255,255,255,.75)">Corte, costura, bordado e silk no mesmo prédio, no Brás. Você pode visitar a produção do seu lote. E muito cliente visita.</p>
+    </div>
+    <div class="nums" data-r>
+      <div><b data-count="38000">38.000</b><p>peças produzidas por mês</p></div>
+      <div><b data-count="14">14</b><p>bordadeiras de 12 cabeças</p></div>
+      <div><b><span data-count="15">15</span><small> dias</small></b><p>úteis do mockup aprovado à entrega</p></div>
+      <div><b><span data-count="22">22</span><small> anos</small></b><p>vestindo empresas de São Paulo</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Processo -->
+<section class="sec" id="processo">
+  <div class="wrap">
+    <div class="sec-h"><div data-r><span class="eyebrow">Como funciona</span><h2 class="h">Cinco etapas. Você aprova cada uma.</h2></div><p data-r="1">Nada entra em produção sem a sua assinatura no mockup e na grade. É assim que a troca fica abaixo de 1%.</p></div>
+    <div class="proc" id="proc">
+      <svg class="linha" viewBox="0 0 1000 4" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="2" x2="1000" y2="2" stroke="#D9D6CE" stroke-width="3" stroke-dasharray="8 8"/><line id="linhaOn" x1="0" y1="2" x2="1000" y2="2" stroke="#FF6A13" stroke-width="3" stroke-dasharray="1000" stroke-dashoffset="1000"/></svg>
+      <div class="etapa"><span class="bol">1</span><h3>Conversa e briefing</h3><p>O consultor entende função, clima e lavagem de cada setor.</p><span class="d">no mesmo dia</span></div>
+      <div class="etapa"><span class="bol">2</span><h3>Mockup e peça-piloto</h3><p>Seu logo digitalizado e uma amostra física para você pegar na mão.</p><span class="d">3 dias úteis</span></div>
+      <div class="etapa"><span class="bol">3</span><h3>Kit de prova e grade</h3><p>Visita com todos os tamanhos. Lista nominal fechada e assinada.</p><span class="d">48 horas</span></div>
+      <div class="etapa"><span class="bol">4</span><h3>Produção do lote</h3><p>Fotos e vídeo do seu pedido na máquina, direto no WhatsApp.</p><span class="d">10 a 12 dias úteis</span></div>
+      <div class="etapa"><span class="bol">5</span><h3>Entrega por filial</h3><p>Pacote individual com nome e tamanho. NF-e e boleto em 28 dias.</p><span class="d">frota própria na Grande SP</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Portal de reposição (tela rodando) -->
+<section class="sec portal" id="portal">
+  <div class="wrap portal-g">
+    <div>
+      <span class="eyebrow" data-r>Portal de reposição</span>
+      <h2 class="h" data-r style="font-size:clamp(38px,5vw,62px);margin:14px 0 0">Contratou alguém na segunda? A polo dele chega na sexta.</h2>
+      <ul>
+        <li data-r><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>Cadastro de cada funcionário</b><span>Nome, setor e tamanho ficam salvos. Reposição em 2 cliques.</span></div></li>
+        <li data-r="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>A partir de 1 peça, mesma cor</b><span>Molde, linha de bordado e lote de tecido ficam arquivados.</span></div></li>
+        <li data-r="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>Controle de entrega por filial</b><span>O RH vê quem recebeu, quanto gastou e o que está a caminho.</span></div></li>
+      </ul>
+      <a class="btn btn-ink" data-r data-wa="Olá, Aliança! Quero conhecer o portal de reposição de uniformes.">Quero ver o portal funcionando</a>
+    </div>
+    <div class="note" data-r>
+      <div class="lid" id="lid">
+        <div class="scr" role="img" aria-label="Tela do portal de reposição com lista de funcionários e pedidos">
+          <div class="side"><b>ALIANÇA</b><span class="on">Equipe</span><span>Reposições</span><span>Filiais</span><span>Notas fiscais</span><span>Relatórios</span></div>
+          <div class="main">
+            <div class="kpis"><div><small>Funcionários</small><b>312</b></div><div><small>Reposições no mês</small><b>27</b></div><div><small>Em produção</small><b>2 lotes</b></div></div>
+            <div class="rows"><div class="rows-in" id="rowsIn"></div></div>
+            <div class="toast"><i>✓</i><span id="toastTx">Reposição aprovada · 3 polos G · Filial Osasco</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="base"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Cases e depoimentos -->
+<!-- TROCAR DEPOIMENTOS: os 3 depoimentos abaixo são exemplos plausíveis. Substitua texto, nome, cargo, empresa e números pelos reais. -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-h"><div data-r><span class="eyebrow">Quem já veste Aliança</span><h2 class="h">Gestor de RH dorme melhor.</h2></div><p data-r="1">Três equipes, três rotinas diferentes. Em comum: nenhuma voltou a comprar uniforme pela cotação mais barata.</p></div>
+    <div class="cases">
+      <article class="case" data-r><div class="im"><img src="../../assets/uniformes/alianca/industria.webp" alt="Operadora de produção com uniforme azul e touca" loading="lazy"></div><div class="tx"><span class="seg-l">Indústria · 420 funcionários</span><blockquote>“Antes cada reposição vinha num azul diferente. Faz três anos que a fábrica inteira tem a mesma cor, e o kit de prova acabou com as trocas.”</blockquote><div class="who"><div><b>Renata Albuquerque</b><span>Coordenadora de RH · Ferro Sul</span></div><div class="kpi">−92%<small>trocas por tamanho</small></div></div></div></article>
+      <article class="case" data-r="1"><div class="im"><img src="../../assets/uniformes/alianca/chefs.webp" alt="Equipe de cozinha com dólmã branca e chapéu" loading="lazy"></div><div class="tx"><span class="seg-l">Food service · 9 lojas</span><blockquote>“Dólmã que respira e aguenta água sanitária. Abrimos duas lojas no ano e o uniforme chegou antes da inauguração nas duas.”</blockquote><div class="who"><div><b>Marcelo Tavares</b><span>Sócio · Rede Bom Prato Express</span></div><div class="kpi">12 dias<small>da aprovação à entrega</small></div></div></div></article>
+      <article class="case" data-r="2"><div class="im"><img src="../../assets/uniformes/alianca/scrubs.webp" alt="Profissional de saúde com scrub verde-água" loading="lazy"></div><div class="tx"><span class="seg-l">Saúde · 3 unidades</span><blockquote>“O scrub com nome bordado mudou a percepção dos pacientes. E o portal acabou com a bagunça de pedir peça para cada contratado.”</blockquote><div class="who"><div><b>Dra. Paula Menezes</b><span>Diretora · Clínica Vida Plena</span></div><div class="kpi">3 dias<small>para vestir um contratado</small></div></div></div></article>
+    </div>
+    <div class="estrelas" data-r><svg width="96" height="18" viewBox="0 0 96 18" aria-hidden="true"><g fill="#FFB400"><path id="st" d="M9 0l2.6 5.7 6.2.6-4.7 4.1 1.4 6.1L9 13.3 3.5 16.5l1.4-6.1L.2 6.3l6.2-.6z"/><use href="#st" x="19.5"/><use href="#st" x="39"/><use href="#st" x="58.5"/><use href="#st" x="78"/></g></svg><span><b>4,9 de 5</b> em 187 avaliações no Google · atendimento de seg. a sex., das 7h às 18h</span></div>
+  </div>
+</section>
+<!-- /TROCAR DEPOIMENTOS -->
+
+<!-- 10. Orçamento + FAQ -->
+<section class="sec orc" id="orcamento">
+  <div class="wrap orc-g">
+    <div>
+      <span class="eyebrow" data-r>Orçamento em 2 horas úteis</span>
+      <h2 class="h" data-r style="font-size:clamp(40px,5vw,66px);margin:14px 0 14px;color:#fff">Conte o tamanho da sua equipe. O resto é com a gente.</h2>
+      <div class="garant">
+        <div data-r><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Troca de tamanho grátis</b> em até 30 dias, sem burocracia.</span></div>
+        <div data-r="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Prazo no contrato.</b> Se atrasar, o frete e 5% do pedido ficam por nossa conta.</span></div>
+        <div data-r="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg><span><b>PIX com 4% de desconto</b>, cartão em até 6x ou boleto faturado em 28 dias para CNPJ.</span></div>
+      </div>
+      <div class="faq" style="margin-top:34px" data-r>
+        <details><summary>Qual é o pedido mínimo?</summary><p>20 peças por modelo, podendo misturar tamanhos e cores. Na reposição pelo portal, a partir de 1 peça.</p></details>
+        <details><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. Frota própria na Grande São Paulo e transportadora parceira para todo o Brasil, com seguro e rastreio.</p></details>
+        <details><summary>O bordado desbota ou solta?</summary><p>Usamos linha poliéster 120/2 de alta solidez. Cada cor passa por 80 ciclos de lavagem industrial a 60 °C antes de ser liberada.</p></details>
+        <details><summary>Atendem norma de EPI?</summary><p>Faixa refletiva com certificado (NBR 15292) e tecidos com laudo. Para EPI com CA específico, indicamos o fornecedor homologado e entregamos junto.</p></details>
+      </div>
+    </div>
+    <form class="form" id="orcForm" data-r novalidate>
+      <h3 class="h">Pedido de orçamento</h3>
+      <p class="sub">Leva 1 minuto. Você recebe valores e o mockup com o seu logo no WhatsApp.</p>
+      <div class="f2">
+        <div class="f"><label for="oEmp">Empresa</label><input id="oEmp" placeholder="Nome da empresa" autocomplete="organization"></div>
+        <div class="f"><label for="oNome">Seu nome</label><input id="oNome" placeholder="Como te chamamos?" autocomplete="name"></div>
+      </div>
+      <div class="f2">
+        <div class="f"><label for="oQtd">Funcionários</label><select id="oQtd"><option>20 a 50</option><option>51 a 150</option><option>151 a 500</option><option>Mais de 500</option></select></div>
+        <div class="f"><label for="oSeg">Segmento</label><select id="oSeg"><option>Indústria / obra</option><option>Saúde / clínica</option><option>Cozinha / food service</option><option>Escritório / varejo</option><option>Outro</option></select></div>
+      </div>
+      <div class="f"><span class="lb">Peças que precisa</span><div class="ck">
+        <label><input type="checkbox" value="Polo" checked>Polo</label><label><input type="checkbox" value="Camiseta">Camiseta</label><label><input type="checkbox" value="Operacional brim">Operacional</label><label><input type="checkbox" value="Calça">Calça</label><label><input type="checkbox" value="Jaleco/scrub">Jaleco / scrub</label><label><input type="checkbox" value="Dólmã/avental">Dólmã / avental</label><label><input type="checkbox" value="Jaqueta">Jaqueta</label>
+      </div></div>
+      <div class="f"><label for="oPz">Para quando?</label><select id="oPz"><option>Sem pressa (30 dias ou mais)</option><option>Até 20 dias</option><option>Urgente: menos de 15 dias</option></select></div>
+      <button class="btn btn-or" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.1.1.7-.1 1.3z"/></svg>Receber orçamento no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="logo" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF6A13"/><path d="M18 50 32 13l14 37" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M21 38h22" stroke="#0E1B2C" stroke-width="4" stroke-dasharray="4 3"/></svg><span><b>ALIANÇA</b><small>FARDAMENTOS</small></span></a><p style="margin-top:14px;max-width:340px">Uniforme profissional com fábrica própria. Corte, costura, bordado e silk no Brás desde 2004.</p></div>
+      <div><h4>Fábrica e showroom</h4><p>Rua Rodrigues dos Santos, 410 · Brás</p><p>São Paulo · SP · 03009-010</p><p>Seg. a sex. 7h–18h · sáb. 8h–12h</p></div>
+      <div><h4>Comercial</h4><p><a data-wa="Olá, Aliança! Vim pelo site e quero um orçamento de uniforme.">WhatsApp do consultor</a></p><p>CNPJ 00.000.000/0001-00</p><p>NF-e em todos os pedidos</p></div>
+    </div>
+    <p class="demo-tag">Página demonstrativa criada por Marcos Paulo · marca e dados fictícios.</p>
+  </div>
+</footer>
+
+<a class="fab-wa" data-wa="Olá, Aliança! Vim pelo site e quero falar sobre uniforme para a minha equipe." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>Falar com consultor</span></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script src="../../assets/uniformes/core.js"></script>
+<script>
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const brl = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const IMG = '../../assets/uniformes/alianca/';
+const GS = window.ScrollTrigger && !U.reduz;
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
-
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
-
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
+/* 1. hero fixado: quadros trocam com a rolagem */
+const frames = $$('.frames figure'), steps = $$('.step');
+let atual = -1;
+const setStep = (i) => { if (i === atual) return; atual = i; steps.forEach((s, k) => s.classList.toggle('on', k === i)); $('#stepN').textContent = `0${i + 1} / 04`; $('#stepBar').style.width = `${(i + 1) * 25}%`; };
+setStep(0);
+if (GS) {
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=240%', pin: true, scrub: .6, anticipatePin: 1,
+    onUpdate: (st) => setStep(Math.min(3, Math.floor(st.progress * 4))) } });
+  frames.forEach((f, i) => {
+    tl.fromTo(f.querySelector('img'), { scale: 1.14 }, { scale: 1, duration: 1, ease: 'none' }, i);
+    if (i > 0) tl.fromTo(f, { opacity: 0, clipPath: 'inset(0 0 0 100%)' }, { opacity: 1, clipPath: 'inset(0 0 0 0%)', duration: .4, ease: 'power2.out' }, i - .25);
   });
+} else {
+  frames.forEach(f => f.style.transition = 'opacity .8s');
+  let i = 0; setInterval(() => { i = (i + 1) % 4; frames.forEach((f, k) => f.style.opacity = k === i ? 1 : 0); setStep(i); }, 3800);
+}
 
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
+/* 3. segmentos */
+const SEG = [
+  { img: 'hivis.webp', alt: 'Técnico com colete refletivo e capacete', tag: '<b>NBR 15292</b> · faixa refletiva certificada', h: 'Indústria, obra e logística',
+    p: 'Brim pesado, costura tripla e refletivo de verdade. Peça que passa na vistoria do técnico de segurança e aguenta 80 lavagens industriais.',
+    pecas: [['Camisa operacional brim 8,5 oz', 'Dois bolsos, refletivo opcional', 72], ['Calça brim com reforço', 'Costura tripla no gancho e joelho', 79], ['Colete refletivo bordado', 'Classe 2, nome nas costas', 39]],
+    nr: ['Refletivo certificado', 'Antichama sob consulta', 'Lavagem industrial'], wa: 'indústria/obra' },
+  { img: 'scrubs.webp', alt: 'Profissional de saúde com scrub verde-água', tag: '<b>Gabardine antimicrobiano</b> · seca em 2 h', h: 'Saúde, clínicas e laboratórios',
+    p: 'Scrub anatômico que não marca, jaleco que não amarela e nome bordado no peito. O paciente percebe o cuidado antes da consulta.',
+    pecas: [['Conjunto scrub anatômico', 'Gola V, 5 bolsos, 12 cores', 129], ['Jaleco gabardine com nome', 'Manga longa, botão de pressão', 95], ['Touca de tecido bordada', 'Elástico regulável, lavável', 22]],
+    nr: ['Antimicrobiano', 'Não amassa', 'Nome bordado'], wa: 'saúde/clínica' },
+  { img: 'chefs.webp', alt: 'Equipe de cozinha com dólmã branca e chapéu', tag: '<b>Tricoline respirável</b> · aguenta água sanitária', h: 'Cozinha, padaria e food service',
+    p: 'Dólmã que respira perto do forno, avental que não mancha e boné com tela. Equipe padronizada até no balcão do delivery.',
+    pecas: [['Dólmã tricoline manga 3/4', 'Botão de pressão inox', 99], ['Avental de lona encerada', 'Bolso duplo, alça regulável', 54], ['Boné com tela + rede', 'Bordado frontal', 24]],
+    nr: ['Respirável', 'Vigilância sanitária', 'Lava a 60 °C'], wa: 'cozinha/food service' },
+  { img: 'polo2.webp', alt: 'Funcionário com polo marinho bordada', tag: '<b>Piquê 220 g/m²</b> · não amassa até as 18 h', h: 'Escritório, varejo e atendimento',
+    p: 'Polo com caimento de marca, camisa social que dispensa ferro e jaqueta para o ar-condicionado. Uniforme que o funcionário usa até fora do trabalho.',
+    pecas: [['Polo piquê bordada', 'Gola com friso na cor da marca', 46.9], ['Camisa social antirrugas', 'Masculina e feminina', 89], ['Jaqueta softshell', 'Corta-vento, logo emborrachado', 139]],
+    nr: ['Antirrugas', 'Modelagem feminina', 'Fio tinto'], wa: 'escritório/varejo' },
+];
+const pintaSeg = (i) => {
+  const s = SEG[i], img = $('#segImg');
+  img.style.opacity = 0;
+  setTimeout(() => { img.onload = () => img.style.opacity = 1; img.src = IMG + s.img; img.alt = s.alt; if (img.complete) img.style.opacity = 1; }, 200);
+  $('#segTag').innerHTML = s.tag; $('#segH').textContent = s.h; $('#segP').textContent = s.p;
+  $('#segPecas').innerHTML = s.pecas.map(([n, d, p]) => `<div class="peca"><b>${n}</b><small>${d}</small><span class="pr"><small>a partir de</small>${brl(p)}</span></div>`).join('');
+  $('#segNr').innerHTML = s.nr.map(t => `<span>${t}</span>`).join('');
+  $('#segCta').href = U.waUrl(`Olá, Aliança! Preciso de uniforme para ${s.wa}. Pode me passar valores de: ${s.pecas.map(p => p[0]).join(', ')}?`);
+  $$('.tab').forEach((t, k) => t.setAttribute('aria-selected', k === i));
+};
+$$('.tab').forEach(t => t.addEventListener('click', () => pintaSeg(+t.dataset.seg)));
+pintaSeg(0);
 
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
+/* 4. configurador */
+const st = { modelo: 'polo', base: 46.9, cor: '#1F2F4A', corN: 'Marinho', apl: 'peito', add: 6.9, aplN: 'Bordado no peito', vista: 'f' };
+const claro = (hex) => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * .299 + ((n >> 8) & 255) * .587 + (n & 255) * .114) > 160; };
+function pinta() {
+  $('#tinta').setAttribute('fill', st.cor); $('#gola').setAttribute('fill', st.cor);
+  const txt = claro(st.cor) ? '#0E1B2C' : '#fff';
+  $('#logoTxt').setAttribute('fill', txt); $$('#logoCostas text').forEach(t => t.setAttribute('fill', txt));
+  const nome = ($('#nomeEmp').value.trim() || 'Sua empresa').toUpperCase();
+  $('#logoTxt').textContent = nome.length > 11 ? nome.slice(0, 10) + '…' : nome; $('#costasTxt').textContent = nome;
+  $('#costasTxt').setAttribute('font-size', nome.length > 12 ? 30 : 40);
+  $('#tCount').textContent = `${$('#nomeEmp').value.length}/18`;
+  const f = st.vista === 'f';
+  $('#golaPolo').style.display = f && st.modelo === 'polo' ? '' : 'none';
+  $('#bolsos').style.display = f && st.modelo === 'operacional' ? '' : 'none';
+  $('#logoPeito').style.display = f ? '' : 'none';
+  $('#logoManga').style.display = f && st.apl === 'manga' ? '' : 'none';
+  $('#logoCostas').style.display = !f && (st.apl === 'costas' || st.apl === 'refl') ? '' : 'none';
+  $('#refletivo').style.display = st.apl === 'refl' ? '' : 'none';
+  $('#giro').setAttribute('transform', f ? '' : 'translate(400 0) scale(-1 1)');
+  const q = +$('#qtd').value, fx = q >= 300 ? [.84, '300+', '−16%'] : q >= 100 ? [.89, '100–299', '−11%'] : q >= 50 ? [.94, '50–99', '−6%'] : [1, '20–49', 'preço cheio'];
+  const un = (st.base + st.add) * fx[0];
+  $('#vUn').textContent = brl(un); $('#vTot').textContent = brl(un * q);
+  $('#vFx').innerHTML = `faixa ${fx[1]}<br>${fx[2]}${fx[0] < 1 ? ' no unitário' : ''}`;
+  $('#vPz').textContent = q <= 100 ? '15 dias' : q <= 300 ? '18 dias' : '22 dias';
+  $('#tQtd').textContent = `${q} peças`; $('#tCor').textContent = st.corN; $('#tApl').textContent = st.aplN;
+  $('#tModelo').textContent = $(`[data-grupo=modelo] [data-v=${st.modelo}]`).textContent;
+  const cta = $('#cfgCta');
+  cta.href = U.waUrl(`Olá, Aliança! Montei no site: ${$('#tModelo').textContent}, cor ${st.corN}, ${st.aplN}, nome "${nome}", ${q} peças. Valor estimado ${brl(un)} por peça (${brl(un * q)} no total). Pode me mandar o mockup?`);
+  cta.target = '_blank'; cta.rel = 'noopener';
+}
+const grupo = (sel, fn) => $$(sel).forEach(b => b.addEventListener('click', () => { $$(sel).forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b); pinta(); }));
+grupo('[data-grupo=modelo] .chip', b => { st.modelo = b.dataset.v; st.base = +b.dataset.base; });
+grupo('[data-grupo=apl] .chip', b => { st.apl = b.dataset.v; st.add = +b.dataset.add; st.aplN = b.dataset.n; st.vista = (st.apl === 'costas' || st.apl === 'refl') ? 'c' : 'f'; $$('.vista button').forEach(x => x.setAttribute('aria-pressed', x.dataset.vista === st.vista)); });
+grupo('.cor', b => { st.cor = b.dataset.c; st.corN = b.dataset.n; });
+grupo('.vista button', b => { st.vista = b.dataset.vista; });
+$('#nomeEmp').addEventListener('input', pinta); $('#qtd').addEventListener('input', pinta);
+pinta();
 
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
+/* 5. tabela de medidas + sugestão de tamanho */
+const MED = { m: [['P', '100', '70', '160–168'], ['M', '106', '72', '168–175'], ['G', '112', '74', '175–182'], ['GG', '120', '76', '180–188'], ['G1', '128', '78', '182–192'], ['G2', '136', '80', '185–195']],
+              f: [['P', '88', '62', '150–158'], ['M', '94', '64', '158–165'], ['G', '100', '66', '163–170'], ['GG', '108', '68', '167–175'], ['G1', '116', '70', '170–178'], ['G2', '124', '72', '172–180']] };
+let mod = 'm';
+function sugere() {
+  const a = +$('#alt').value || 0, p = +$('#peso').value || 0, imc = a ? p / Math.pow(a / 100, 2) : 0;
+  let idx = mod === 'm' ? (a < 168 ? 0 : a < 175 ? 1 : a < 182 ? 2 : a < 188 ? 3 : 4) : (a < 158 ? 0 : a < 165 ? 1 : a < 170 ? 2 : a < 175 ? 3 : 4);
+  if (imc > 27) idx++; if (imc > 31) idx++; if (imc && imc < 20) idx--;
+  idx = Math.max(0, Math.min(5, idx));
+  $('#tabMed').innerHTML = MED[mod].map((r, k) => `<tr class="${k === idx ? 'hl' : ''}">${r.map((c, j) => `<td>${c}${j === 1 || j === 2 ? ' cm' : ''}</td>`).join('')}</tr>`).join('');
+  $('#sug').textContent = a && p ? `Tamanho ${MED[mod][idx][0]}` : '—';
+}
+$$('.seg2 button').forEach(b => b.addEventListener('click', () => { $$('.seg2 button').forEach(x => x.setAttribute('aria-pressed', x === b)); mod = b.dataset.mod; sugere(); }));
+$('#alt').addEventListener('input', sugere); $('#peso').addEventListener('input', sugere); sugere();
 
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
+/* 6/7/8. parallax, linha do processo e notebook que levanta */
+const etapas = $$('.etapa');
+if (GS) {
+  gsap.to('#fabBg', { yPercent: -14, ease: 'none', scrollTrigger: { trigger: '.fab', start: 'top bottom', end: 'bottom top', scrub: true } });
+  ScrollTrigger.create({ trigger: '#proc', start: 'top 75%', end: 'bottom 50%', scrub: true,
+    onUpdate: (s) => { $('#linhaOn').setAttribute('stroke-dashoffset', 1000 - s.progress * 1000); etapas.forEach((e, k) => e.classList.toggle('on', s.progress >= k / 5)); } });
+  gsap.fromTo('#lid', { rotateX: 32, y: 30 }, { rotateX: 0, y: 0, ease: 'none', scrollTrigger: { trigger: '.note', start: 'top 95%', end: 'center 60%', scrub: true } });
+} else etapas.forEach(e => e.classList.add('on'));
 
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
+/* 8. portal: linhas que rolam e notificações */
+const nomes = [['Ana Souza', 'Produção', 'M', 'ok'], ['Carlos Lima', 'Expedição', 'GG', 'en'], ['Júlia Prado', 'Qualidade', 'P', 'ok'], ['Rafael Nunes', 'Manutenção', 'G', 'pd'], ['Bianca Rocha', 'Recepção', 'M', 'ok'], ['Diego Alves', 'Logística', 'G1', 'en'], ['Larissa Melo', 'RH', 'P', 'ok'], ['Thiago Reis', 'Produção', 'G', 'pd'], ['Camila Dias', 'Financeiro', 'M', 'ok'], ['Pedro Costa', 'Segurança', 'GG', 'en']];
+const lbl = { ok: 'Entregue', en: 'A caminho', pd: 'Produzindo' };
+const linha = ([n, s, t, k]) => `<div class="r"><span>${n}</span><span>${s}</span><span>${t}</span><span class="st ${k}">${lbl[k]}</span></div>`;
+$('#rowsIn').innerHTML = '<div class="r hd"><span>Funcionário</span><span>Setor</span><span>Tam.</span><span>Status</span></div>' + nomes.map(linha).join('') + '<div class="r hd"><span>Funcionário</span><span>Setor</span><span>Tam.</span><span>Status</span></div>' + nomes.map(linha).join('');
+const toasts = ['Reposição aprovada · 3 polos G · Filial Osasco', 'Novo funcionário · Diego Alves · kit G1 pedido', 'Lote 2.184 saiu para entrega · 46 peças', 'NF-e 18.402 emitida · boleto em 28 dias'];
+let ti = 0; setInterval(() => { ti = (ti + 1) % toasts.length; $('#toastTx').textContent = toasts[ti]; }, 6000);
 
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
+/* 10. formulário -> WhatsApp */
+$('#orcForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const pecas = $$('#orcForm .ck input:checked').map(i => i.value).join(', ') || 'a definir';
+  U.abrirWA(`Olá, Aliança! Sou ${$('#oNome').value || '(nome)'}, da empresa ${$('#oEmp').value || '(empresa)'}. Somos ${$('#oQtd').value} funcionários, segmento ${$('#oSeg').value}. Preciso de: ${pecas}. Prazo: ${$('#oPz').value}. Pode me mandar o orçamento?`);
+});
 })();
 </script>
 </body>

@@ -1,946 +1,635 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Turma Nova Uniformes — Kit escolar por série em São Caetano</title>
-<meta name="description" content="Uniforme escolar por série. Kit completo com preço na hora e retirada antes das aulas.">
-<meta name="theme-color" content="#1D4ED8">
-<meta property="og:title" content="Turma Nova Uniformes — Kit escolar por série em São Caetano">
-<meta property="og:description" content="Uniforme escolar por série. Kit completo com preço na hora e retirada antes das aulas.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="wa" content="5511930729435">
+<title>Turma Nova Uniformes · Uniforme escolar por série, sem fila · São Caetano do Sul</title>
+<meta name="description" content="Encontre a escola, escolha a série e reserve o kit de uniforme com nome bordado. Retirada sem fila na Nova Gerty, troca de tamanho garantida e 3x sem juros.">
+<meta name="theme-color" content="#1B2A6B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFC531'/%3E%3Cpath d='M22 16l-10 6 4 9 5-2v19h22V29l5 2 4-9-10-6c-2 4-6 6-10 6s-8-2-10-6z' fill='%231B2A6B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../../assets/uniformes/turma/hero.webp">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
-a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
+:root{--navy:#1B2A6B;--navy2:#13205A;--sun:#FFC531;--coral:#FF6B5B;--mint:#CDEFE3;--mint2:#2E9C7A;--sky:#DCE8FF;--cream:#FFFBF3;--ink:#1D2340;--mut:#5E6584;--line:#ECE6D8;
+--h:'Fredoka',system-ui,sans-serif;--b:'Nunito Sans',system-ui,sans-serif;--sh:0 18px 44px -18px rgba(27,42,107,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--b);color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3,.h{font-family:var(--h);font-weight:600;line-height:1.05;letter-spacing:-.01em}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;color:var(--navy)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--mint2);box-shadow:0 0 0 4px rgba(46,156,122,.18)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--h);font-weight:600;font-size:18px;padding:15px 24px;border-radius:16px;transition:transform .2s,box-shadow .2s}
+.btn-sun{background:var(--sun);color:var(--navy);box-shadow:0 6px 0 #E0A300}
+.btn-sun:hover{transform:translateY(-2px);box-shadow:0 8px 0 #E0A300}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 6px 0 #0D1748}
+.btn-navy:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+html.js [data-r]{opacity:0;transform:translateY(22px) scale(.98);transition:opacity .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*80ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*80ms)}
+html.js [data-r].in{opacity:1;transform:none}
+section{position:relative}
+.sec{padding:100px 0}
+.sec-h{text-align:center;max-width:720px;margin:0 auto 44px}
+.sec-h h2{font-size:clamp(34px,4.6vw,56px);color:var(--navy);margin:14px 0 12px}
+.sec-h p{color:var(--mut);font-size:18px}
+@media(max-width:860px){.sec{padding:70px 0}.sec-h{margin-bottom:30px}.sec-h p{font-size:16.5px}}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,251,243,.88);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.sol{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--h);font-weight:700;font-size:23px;color:var(--navy);line-height:1;display:block}
+.logo small{font-size:11.5px;font-weight:700;color:var(--mut);letter-spacing:.06em}
+.nav{display:flex;gap:26px;font-weight:700;font-size:15px;color:var(--mut)}
+.nav a:hover{color:var(--navy)}
+.sacola{position:relative;display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:14px;padding:11px 14px;font-weight:700;font-size:15px}
+.sacola svg{width:20px;height:20px}
+.sacola .n{background:var(--sun);color:var(--navy);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;font-weight:800;padding:0 6px;transition:transform .3s}
+.sacola .n.pop{transform:scale(1.35)}
+@media(max-width:860px){.nav{display:none}.sacola span.t{display:none}}
 /* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
-}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#f7fbff;--ink:#1b2433;--mut:#51627a;--acc:#1d4ed8;--on-acc:#fff;--line:#dbe7f5;--card:#ffffff;--soft:#e7f0ff;--display:'Baloo 2',sans-serif;--sans:'Source Sans 3',sans-serif}
-
+.hero{padding:40px 0 70px;overflow:hidden}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,72px);color:var(--navy);margin:18px 0 16px}
+.hero h1 .mk{position:relative;white-space:nowrap}
+.hero h1 .mk svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.36em;z-index:-1}
+.hero .lead{font-size:19px;color:var(--mut);max-width:540px}
+.busca{margin-top:26px;background:#fff;border-radius:22px;padding:10px;box-shadow:var(--sh);border:1.5px solid var(--line);position:relative;max-width:560px}
+.busca label{display:block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:6px 10px 2px}
+.busca .row{display:flex;gap:8px;align-items:center}
+.busca input{flex:1;min-width:0;border:0;outline:none;font:700 18px var(--b);color:var(--ink);padding:8px 10px;background:transparent}
+.busca .btn{padding:12px 18px;font-size:16px;box-shadow:none}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:18px;box-shadow:0 24px 50px -20px rgba(27,42,107,.4);padding:8px;display:none;z-index:20;border:1px solid var(--line)}
+.sug.on{display:block}
+.sug button{display:flex;width:100%;align-items:center;gap:12px;padding:10px;border-radius:12px;text-align:left}
+.sug button:hover,.sug button.f{background:var(--cream)}
+.sug .bra{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-family:var(--h);font-weight:700;color:#fff;font-size:13px;flex:none}
+.sug b{display:block;font-size:15.5px}
+.sug small{color:var(--mut);font-size:13px}
+.esc-ok{margin-top:14px;display:none;align-items:center;gap:10px;font-weight:700;color:var(--mint2);font-size:15px}
+.esc-ok.on{display:flex}
+.trust{display:flex;gap:20px;margin-top:26px;flex-wrap:wrap;color:var(--mut);font-size:14.5px;font-weight:600}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:20px;height:20px;color:var(--coral)}
+.vis{position:relative;aspect-ratio:1/1.05}
+.blob{position:absolute;inset:4% 2% 0 6%;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;overflow:hidden;background:var(--sky);animation:blob 14s ease-in-out infinite}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+@keyframes blob{50%{border-radius:56% 44% 52% 48%/44% 56% 44% 56%}}
+.flt{position:absolute;background:#fff;border-radius:18px;padding:12px 14px;box-shadow:var(--sh);display:flex;gap:10px;align-items:center;font-size:14px;font-weight:700;animation:flt 6s ease-in-out infinite}
+.flt small{display:block;font-weight:600;color:var(--mut);font-size:12.5px}
+.flt .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
+.f1{left:-4%;top:14%}.f2{right:-2%;top:46%;animation-delay:-2s}.f3{left:6%;bottom:4%;animation-delay:-4s}
+@keyframes flt{50%{transform:translateY(-10px)}}
+.star{position:absolute;color:var(--sun);animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:860px){.hero{padding:22px 0 50px}.hero-g{grid-template-columns:1fr;gap:26px}.hero h1{font-size:clamp(36px,10vw,46px);margin:14px 0 12px}.hero .lead{font-size:16.5px}.vis{max-width:420px;margin:0 auto;width:100%}.f1{left:0}.f2{right:0}.trust{gap:12px;font-size:13.5px}}
+/* kit */
+.kit{background:#fff;border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.series{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.series button{padding:11px 18px;border-radius:14px;font-weight:800;font-size:15px;background:var(--cream);border:1.5px solid var(--line);color:var(--mut);transition:.2s}
+.series button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.kit-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+.manequim{position:sticky;top:90px;border-radius:28px;background:radial-gradient(circle at 50% 35%,#fff,var(--sky));aspect-ratio:1/1.02;display:grid;place-items:center;overflow:hidden;border:1.5px solid var(--line)}
+.manequim svg{width:76%;transition:transform .5s}
+.manequim .esc{position:absolute;left:16px;top:16px;background:#fff;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:800;color:var(--navy);box-shadow:0 6px 16px -8px rgba(0,0,0,.2)}
+.manequim .dica{position:absolute;bottom:14px;left:14px;right:14px;text-align:center;font-size:13px;color:var(--mut);font-weight:600}
+.itens{display:grid;gap:10px}
+.item{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;background:var(--cream);border:1.5px solid var(--line);border-radius:18px;padding:10px 14px 10px 10px;transition:.25s}
+.item.off{opacity:.5}
+.item img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.item b{display:block;font-size:16px}
+.item small{color:var(--mut);font-size:13.5px}
+.qtd{display:flex;align-items:center;gap:6px;background:#fff;border-radius:12px;padding:4px;border:1.5px solid var(--line)}
+.qtd button{width:32px;height:32px;border-radius:9px;font-weight:800;font-size:18px;color:var(--navy)}
+.qtd button:hover{background:var(--sky)}
+.qtd output{min-width:18px;text-align:center;font-weight:800}
+.item .pr{grid-column:2;font-weight:800;color:var(--navy);font-size:15px}
+.resumo{margin-top:16px;background:var(--navy);color:#fff;border-radius:22px;padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center}
+.resumo small{color:rgba(255,255,255,.7);font-size:14px}
+.resumo .tot{font-family:var(--h);font-size:36px;font-weight:600;line-height:1}
+.resumo .tot s{font-size:16px;opacity:.6;margin-right:6px;font-family:var(--b)}
+.resumo .eco{grid-column:1/-1;background:rgba(255,197,49,.16);color:var(--sun);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700}
+.resumo .btn{grid-column:1/-1}
+@media(max-width:860px){.kit-g{grid-template-columns:1fr}.manequim{position:relative;top:0;aspect-ratio:1/.8}.manequim svg{width:58%}.series{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-inline:-20px;padding:0 20px 6px;scrollbar-width:none}.series button{white-space:nowrap}.item{grid-template-columns:54px 1fr;}.item img{width:54px;height:54px}.item .qtd{grid-column:2;justify-self:start}.item .pr{grid-column:2}.resumo .tot{font-size:30px}}
+/* provador */
+.prov-g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.regua{position:relative;height:440px;background:#fff;border-radius:28px;border:1.5px solid var(--line);box-shadow:var(--sh);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;gap:20px;padding:20px 20px 0}
+.regua .esc{position:absolute;left:18px;top:0;bottom:0;width:40px;background:repeating-linear-gradient(0deg,var(--line) 0 2px,transparent 2px 20px);border-right:2px solid var(--line)}
+.regua .mark{position:absolute;z-index:2;left:18px;right:18px;border-top:2.5px dashed var(--coral);transition:bottom .4s cubic-bezier(.2,.7,.2,1)}
+.regua .mark span{position:absolute;right:0;top:-34px;background:var(--coral);color:#fff;border-radius:10px;padding:5px 10px;font-weight:800;font-size:14px}
+.crianca{transition:height .4s cubic-bezier(.2,.7,.2,1),width .4s cubic-bezier(.2,.7,.2,1);display:block;flex:none}
+.regua .cm{position:absolute;left:62px;font-size:11px;font-weight:800;color:var(--mut);transform:translateY(50%)}
+.regua .porta{position:absolute;right:8%;bottom:0;width:22%;height:78%;border-radius:12px 12px 0 0;background:linear-gradient(#F3EEE2,#EDE6D6);border:1.5px solid var(--line);border-bottom:0}
+.regua .porta::after{content:"";position:absolute;left:12%;top:50%;width:10px;height:10px;border-radius:50%;background:var(--sun)}
+.ctl2{background:#fff;border-radius:24px;padding:26px;border:1.5px solid var(--line);box-shadow:var(--sh)}
+.ctl2 label{display:flex;justify-content:space-between;font-weight:800;color:var(--navy);margin:6px 0 8px}
+.ctl2 label output{color:var(--coral)}
+input[type=range]{width:100%;accent-color:var(--navy);height:30px}
+.tam{display:flex;align-items:center;gap:18px;margin-top:20px;background:var(--mint);border-radius:20px;padding:18px}
+.tam .big{width:84px;height:84px;border-radius:22px;background:var(--navy);color:#fff;font-family:var(--h);font-weight:700;font-size:38px;display:grid;place-items:center;flex:none}
+.tam b{display:block;font-size:18px;color:var(--navy)}
+.tam small{color:#28554A;font-size:14.5px}
+.sw{display:flex;align-items:center;gap:12px;margin-top:16px;font-weight:700;font-size:15px;cursor:pointer}
+.sw input{appearance:none;width:48px;height:28px;border-radius:999px;background:var(--line);position:relative;transition:.25s;cursor:pointer;flex:none}
+.sw input::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.25s;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.sw input:checked{background:var(--mint2)}.sw input:checked::after{left:23px}
+@media(max-width:860px){.prov-g{grid-template-columns:1fr;gap:20px}.regua{height:340px}}
+/* etiqueta */
+.etq{background:var(--navy);color:#fff;overflow:hidden}
+.etq-g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.etq h2{font-size:clamp(34px,4.4vw,54px);margin:14px 0 14px}
+.etq p{color:rgba(255,255,255,.78)}
+.etq input{width:100%;margin-top:22px;border-radius:16px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font:700 19px var(--b);padding:15px 16px;outline:none}
+.etq input:focus{border-color:var(--sun)}
+.etq .cores{display:flex;gap:10px;margin-top:14px}
+.etq .cores button{width:36px;height:36px;border-radius:50%;border:3px solid transparent}
+.etq .cores button[aria-pressed=true]{border-color:var(--sun)}
+.peca-etq{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/.9}
+.peca-etq img{width:100%;height:100%;object-fit:cover}
+.label{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);background:#fff;border-radius:6px;padding:14px 26px;box-shadow:0 20px 40px -10px rgba(0,0,0,.45);min-width:62%;text-align:center;
+background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(0,0,0,.03) 0 1px,transparent 1px 3px)}
+.label::before,.label::after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(0deg,transparent 0 4px,rgba(0,0,0,.12) 4px 6px)}
+.label::before{left:0}.label::after{right:0}
+.label .nm{font-family:'Fredoka';font-weight:700;font-size:clamp(22px,3vw,34px);color:var(--navy);line-height:1.1;letter-spacing:.02em;text-shadow:0 1px 0 rgba(255,255,255,.6),0 -1px 0 rgba(0,0,0,.12)}
+.label .sr{font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--coral);margin-top:4px;text-transform:uppercase}
+@media(max-width:860px){.etq-g{grid-template-columns:1fr}}
+/* qualidade fixada */
+.qual{background:var(--cream)}
+.qpin{height:100vh;height:100svh;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.qimgs{position:relative;aspect-ratio:4/4.4;border-radius:30px;overflow:hidden;box-shadow:var(--sh)}
+.qimgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s,transform 1.2s}
+.qimgs img.on{opacity:1}
+.qtx{position:relative;min-height:330px}
+.qi{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:.6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.qi.on{opacity:1;transform:none;pointer-events:auto}
+.qi .num{font-family:var(--h);font-weight:700;font-size:96px;line-height:.9;color:var(--sun);-webkit-text-stroke:2px var(--navy)}
+.qi h3{font-size:clamp(30px,3.4vw,42px);color:var(--navy);margin:12px 0}
+.qi p{color:var(--mut);font-size:17.5px;max-width:460px}
+.qi ul{list-style:none;margin-top:16px;display:grid;gap:8px}
+.qi li{display:flex;gap:10px;font-weight:700;font-size:15.5px}
+.qi li::before{content:"✓";color:var(--mint2);font-weight:900}
+.dots{display:flex;gap:8px;margin-top:10px}
+.dots i{width:30px;height:6px;border-radius:6px;background:var(--line);transition:.3s}
+.dots i.on{background:var(--navy);width:46px}
+@media(max-width:860px){.qpin{grid-template-columns:1fr;gap:18px;align-content:center;padding:70px 0 20px}.qimgs{aspect-ratio:16/11}.qtx{min-height:290px}.qi .num{font-size:60px}.qi p{font-size:16px}}
+/* calendario */
+.cal-g{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.count{background:var(--coral);color:#fff;border-radius:28px;padding:30px;position:relative;overflow:hidden}
+.count h3{font-size:24px;opacity:.95}
+.count .cd{display:flex;gap:12px;margin:18px 0}
+.count .cd div{background:rgba(255,255,255,.16);border-radius:18px;padding:12px 14px;text-align:center;min-width:76px}
+.count .cd b{display:block;font-family:var(--h);font-size:42px;line-height:1}
+.count .cd small{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.count ol{list-style:none;display:grid;gap:10px;margin-top:8px}
+.count li{display:grid;grid-template-columns:92px 1fr;gap:10px;font-size:15px;background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px}
+.count li b{font-family:var(--h);font-weight:600}
+.estoque{background:#fff;border-radius:28px;padding:30px;border:1.5px solid var(--line)}
+.estoque h3{font-size:24px;color:var(--navy);margin-bottom:6px}
+.estoque>p{color:var(--mut);font-size:15px;margin-bottom:16px}
+.bar{margin:12px 0}
+.bar .l{display:flex;justify-content:space-between;font-weight:700;font-size:14.5px;margin-bottom:6px}
+.bar .l span:last-child{color:var(--mut)}
+.bar .t{height:12px;border-radius:12px;background:var(--cream);overflow:hidden;border:1px solid var(--line)}
+.bar .t i{display:block;height:100%;border-radius:12px;background:linear-gradient(90deg,var(--mint2),var(--sun),var(--coral));width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:860px){.cal-g{grid-template-columns:1fr}.count,.estoque{padding:22px}.count .cd div{min-width:0;flex:1;padding:10px 6px}.count .cd b{font-size:34px}.count li{grid-template-columns:80px 1fr;font-size:14px}}
+/* depoimentos */
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dep{background:#fff;border-radius:24px;padding:24px;border:1.5px solid var(--line);display:flex;flex-direction:column;gap:14px;position:relative}
+.dep:nth-child(2){transform:translateY(24px)}
+.dep .st{color:#F5A700;letter-spacing:2px}
+.dep p{font-size:16.5px}
+.dep .who{display:flex;gap:12px;align-items:center;margin-top:auto}
+.dep .who img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.dep .who b{display:block;font-size:15px}
+.dep .who small{color:var(--mut);font-size:13.5px}
+.escolas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:54px}
+.escolas span{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:8px 14px 8px 8px;font-weight:700;font-size:14.5px}
+.escolas i{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:#fff;font-style:normal;font-family:var(--h);font-size:12px}
+@media(max-width:860px){.deps{grid-template-columns:1fr}.dep:nth-child(2){transform:none}}
+/* faq + final */
+.faq-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:10px}
+.faq summary{list-style:none;cursor:pointer;font-weight:800;font-size:16.5px;display:flex;justify-content:space-between;gap:12px;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--h);font-size:24px;line-height:1;color:var(--coral);transition:.3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mut);margin-top:10px;font-size:15.5px}
+.final{background:var(--sun);border-radius:32px;padding:36px;position:relative;overflow:hidden}
+.final h2{font-size:clamp(32px,4vw,48px);color:var(--navy)}
+.final p{color:#5B4500;margin:12px 0 22px;font-weight:600}
+.final .pag{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.final .pag span{background:rgba(255,255,255,.6);border-radius:10px;padding:6px 10px;font-size:13.5px;font-weight:800;color:var(--navy)}
+@media(max-width:860px){.faq-g{grid-template-columns:1fr}.final{padding:26px 22px}}
+footer{background:var(--navy2);color:rgba(255,255,255,.7);padding:50px 0 110px;font-size:14.5px;margin-top:100px}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+footer h4{font-family:var(--h);color:#fff;font-size:17px;margin-bottom:10px;font-weight:600}
+footer p{margin-bottom:6px}
+.demo-tag{margin-top:30px;font-size:12px;opacity:.6}
+@media(max-width:860px){.ft{grid-template-columns:1fr}footer{margin-top:70px}}
+.fab-wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;box-shadow:0 14px 30px -8px rgba(0,0,0,.35);font-size:15px}
+.fab-wa svg{width:22px;height:22px}
+@media(max-width:600px){.fab-wa span{display:none}.fab-wa{padding:15px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160px);visibility:hidden;background:var(--navy);color:#fff;border-radius:16px;padding:12px 18px;font-weight:700;font-size:15px;z-index:70;transition:transform .4s cubic-bezier(.2,.7,.2,1);box-shadow:0 18px 40px -12px rgba(0,0,0,.45);max-width:calc(100% - 40px)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body data-layout="school" data-modulos="5" data-metodologia="Kit por série — a família escolhe a série e vê o valor">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="urgency">Pedidos de janeiro: medida em dezembro, retirada antes da primeira chamada</div>
-<nav class="nav">
-  <a class="brand" href="#conteudo">Turma Nova</a>
-  <div class="nav-links"><a href="#orcamento">Kit por série</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20kit%20escolar%20da%20Turma%20Nova.">Ver o kit</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#orcamento">Kit por série</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20kit%20escolar%20da%20Turma%20Nova.">Ver o kit</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-split">
+<body>
+<header class="top" data-topbar>
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Turma Nova Uniformes">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#FFC531"/><path d="M22 16l-10 6 4 9 5-2v19h22V29l5 2 4-9-10-6c-2 4-6 6-10 6s-8-2-10-6z" fill="#1B2A6B"/><path d="M38 34l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#FFC531"/></svg>
+      <span><b>turma nova</b><small>UNIFORMES ESCOLARES</small></span>
+    </a>
+    <nav class="nav"><a href="#kit">Montar o kit</a><a href="#provador">Provador</a><a href="#etiqueta">Nome bordado</a><a href="#calendario">Volta às aulas</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="sacola" href="#kit" aria-label="Sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l1 14H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="t">Sacola</span><span class="n" id="nSac">0</span></a>
+  </div>
+</header>
+
+<!-- 1. Hero + busca da escola -->
+<section class="hero" id="topo">
+  <div class="wrap hero-g">
     <div>
-      <span class="kicker rise">São Caetano · uniforme da escola</span>
-      <h1 class="rise">O kit da série, inteiro. Sem caçar peça em três lojas.</h1>
-      <p class="lede rise">Infantil, fundamental e educação física. Você escolhe a série, vê a faixa e a gente confirma o regulamento da sua escola no WhatsApp.</p>
-      <div class="hero-actions">
-      <a class="btn" href="#orcamento">Montar o kit</a>
-      
-    </div>
-      <div class="stats"><div><b>1</b><span>retirada só</span></div><div><b>troca</b><span>de tamanho em 30 dias</span></div><div><b data-count="4.8">4,8</b><span>no Google</span></div></div>
-    </div>
-    <div class="hero-media rise" data-parallax="0.12"><img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Camisas no cabide, prontas para a retirada do kit" width="1000" height="1200" loading="eager" decoding="async" fetchpriority="high"><span class="cap">Kit separado por tamanho</span></div>
-  </div></header>
-<section id="orcamento"><div class="wrap"><div class="sec-h rise"><span class="kicker">A série</span><h2>Qual é a turma?</h2><p>Faixa do kit padrão. O brasão da escola pode mudar o bordado.</p></div>
-    <div class="sim" data-sim data-base="180" data-wa="5511930729435" data-nome="Turma Nova Uniformes">
-      <div class="sim-step" data-sim-step data-titulo="Série"><h3>Série</h3><p style="color:var(--mut)">O regulamento muda com a idade.</p><div class="opts"><button type="button" data-label="Educação infantil" data-fator="1" data-soma="0" aria-pressed="true"><b>Educação infantil</b><small style="display:block;font-weight:500;color:var(--mut)">2 camisetas, 1 agasalho</small></button><button type="button" data-label="Fundamental 1" data-fator="1.25" data-soma="0" aria-pressed="false"><b>Fundamental 1</b><small style="display:block;font-weight:500;color:var(--mut)">Camiseta, bermuda ou calça</small></button><button type="button" data-label="Fundamental 2" data-fator="1.45" data-soma="0" aria-pressed="false"><b>Fundamental 2</b><small style="display:block;font-weight:500;color:var(--mut)">Mais educação física</small></button><button type="button" data-label="Ensino médio" data-fator="1.55" data-soma="0" aria-pressed="false"><b>Ensino médio</b><small style="display:block;font-weight:500;color:var(--mut)">Malha mais estruturada</small></button></div></div><div class="sim-step" data-sim-step data-titulo="Educação física"><h3>Educação física</h3><p style="color:var(--mut)">Entra no mesmo kit ou não.</p><div class="opts"><button type="button" data-label="Sem" data-fator="1" data-soma="0" aria-pressed="true"><b>Sem</b></button><button type="button" data-label="Camiseta e short" data-fator="1.22" data-soma="0" aria-pressed="false"><b>Camiseta e short</b></button><button type="button" data-label="Conjunto com agasalho" data-fator="1.4" data-soma="0" aria-pressed="false"><b>Conjunto com agasalho</b></button></div></div><div class="sim-step" data-sim-step data-titulo="Quantidade de filhos"><h3>Quantidade de filhos</h3><p style="color:var(--mut)">O segundo kit da mesma série tem desconto.</p><div class="opts"><button type="button" data-label="1" data-fator="1" data-soma="0" aria-pressed="true"><b>1</b></button><button type="button" data-label="2" data-fator="1.84" data-soma="0" aria-pressed="false"><b>2</b><small style="display:block;font-weight:500;color:var(--mut)">8% no segundo</small></button><button type="button" data-label="3" data-fator="2.68" data-soma="0" aria-pressed="false"><b>3</b><small style="display:block;font-weight:500;color:var(--mut)">8% a partir do segundo</small></button></div></div>
-      <div class="sim-box">
-        <span>Estimativa</span>
-        <output data-sim-preco>R$ 0</output>
-        <small data-sim-unit></small>
-        <a class="btn" data-sim-cta href="#">Receber este orçamento no WhatsApp</a>
-        <small>Valor de referência para a conversa. O fechado sai depois da arte ou da medida.</small>
+      <span class="pill" data-r><i></i>Reservas da volta às aulas 2027 abertas</span>
+      <h1 data-r="1">O uniforme da escola do seu filho, <span class="mk">sem fila<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14C50 4 150 2 198 10" stroke="#FFC531" stroke-width="12" fill="none" stroke-linecap="round"/></svg></span> em janeiro.</h1>
+      <p class="lead" data-r="2">Digite o nome da escola, escolha a série e reserve o kit certinho, com o nome bordado. Você só passa na loja para retirar, e se não servir, a troca é na hora.</p>
+      <div class="busca" data-r="3">
+        <label for="q">Qual é a escola?</label>
+        <div class="row"><input id="q" placeholder="Ex.: Colégio Nova Gerty" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug"><a class="btn btn-sun" href="#kit">Ver o kit</a></div>
+        <div class="sug" id="sug" role="listbox"></div>
+      </div>
+      <div class="esc-ok" id="escOk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span id="escOkTx">Escola encontrada</span></div>
+      <div class="trust" data-r="4">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/></svg>Modelo oficial das 14 escolas parceiras</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></svg>Troca de tamanho em 30 dias</span>
       </div>
     </div>
-  </div></section>
-<section id="garantia"><div class="wrap"><div class="sec-h rise"><span class="kicker">Para a família</span><h2>O que evita briga na primeira semana.</h2></div><div class="guarantee"><article class="rise"><h3>Troca de tamanho em 30 dias</h3><p>Criança cresce entre a compra e a aula. Peça sem uso, com etiqueta, a gente troca.</p></article><article class="rise"><h3>Regulamento da escola conferido</h3><p>Se a escola exige gola diferente, a gente não vende o kit genérico e descobre depois.</p></article><article class="rise"><h3>Retirada única</h3><p>Você não volta três vezes. O que falta, a gente avisa antes de chamar.</p></article></div></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Famílias</span><h2>Janeiro sem peregrinação.</h2></div><div class="quotes cards"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Os dois kits saíram no mesmo dia, com o brasão certo. Ano passado eu rodei três lojas.”</p><footer><b>Patrícia Almeida</b> · Mãe de dois, fundamental</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Eles conferem a lista com a secretaria. Parou de chegar família com a camiseta da cor errada.”</p><footer><b>Cláudia Nakamura</b> · Coordenação de escola</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="4 de 5">★★★★</div><p>“Trocamos o tamanho sem discussão. Só queria que o sábado fosse até mais tarde em janeiro.”</p><footer><b>Marcos Vinícius</b> · Pai, educação infantil</footer></blockquote></div></div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Diz a escola e a série.</h2>
-    <p>Se a gente já atende a sua escola, o kit está pronto. Se não atende, falamos em vez de inventar brasão.</p>
-    <p>Rua Osvaldo Cruz, 340 — Nova Gerty, São Caetano do Sul/SP · Seg a sex, 9h às 18h30 · Sáb, 9h às 14h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20kit%20da%20Turma%20Nova.%20A%20escola%20e%20a%20s%C3%A9rie%20s%C3%A3o%3A%20">Pedir o kit</a>
-  </div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Turma Nova Uniformes</b> · Rua Osvaldo Cruz, 340 — Nova Gerty, São Caetano do Sul/SP<br>
-  Seg a sex, 9h às 18h30 · Sáb, 9h às 14h · (11) 4232-7781 · @turmanovauniformes<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20kit%20escolar%20da%20Turma%20Nova.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
+    <div class="vis" data-r="2">
+      <div class="blob"><img src="../../assets/uniformes/turma/hero.webp" alt="Menino sorrindo com moletom azul e mochila, pronto para a escola"></div>
+      <div class="flt f1"><span class="ic" style="background:#CDEFE3">✓</span><div>Kit do 3º ano reservado<small>retirada sex., 23/jan, sem fila</small></div></div>
+      <div class="flt f2"><span class="ic" style="background:#FFF1CC">🧵</span><div>Lucas M. · 3º B<small>nome bordado na etiqueta</small></div></div>
+      <div class="flt f3"><span class="ic" style="background:#FFE2DE">★</span><div>4,9 no Google<small>612 avaliações de famílias</small></div></div>
+      <svg class="star" style="right:8%;top:2%;width:34px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.9L22 9.6l-5.5 4.7L18.2 22 12 18.3 5.8 22l1.7-7.7L2 9.6l7.1-.7z"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Monte o kit da série -->
+<section class="sec kit" id="kit">
+  <div class="wrap">
+    <div class="sec-h"><span class="pill" data-r><i></i><span id="kitEsc">Colégio Nova Gerty</span></span><h2 data-r="1">Escolha a série. O kit já vem montado.</h2><p data-r="2">A lista de cada série é a que a escola pediu. Tire ou acrescente peças e veja o total na hora. Kit completo sai 10% mais barato.</p></div>
+    <div class="series" role="group" aria-label="Série" data-r>
+      <button aria-pressed="true" data-s="inf">Educação Infantil</button><button aria-pressed="false" data-s="f1">1º ao 5º ano</button><button aria-pressed="false" data-s="f2">6º ao 9º ano</button><button aria-pressed="false" data-s="em">Ensino Médio</button>
+    </div>
+    <div class="kit-g">
+      <div class="manequim" data-r>
+        <span class="esc" id="manEsc">Colégio Nova Gerty</span>
+        <svg viewBox="0 0 300 330" aria-label="Uniforme nas cores da escola" role="img">
+          <defs><linearGradient id="vol" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>
+          <path d="M96 236h108l8 82h-46l-16-50-16 50H88z" class="cP2" fill="#1B2A6B"/>
+          <path d="M96 236h108l8 82h-46l-16-50-16 50H88z" fill="url(#vol)"/>
+          <path d="M104 236h8l-8 82h-8zM188 236h8l8 82h-8z" class="cS" fill="#FFC531"/>
+          <path d="M104 22 82 32 30 66l22 48 22-12v136h152V102l22 12 22-48-52-34-22-10c-8 18-26 26-46 26s-38-8-46-26z" class="cP" fill="#fff"/>
+          <path d="M104 22 82 32 30 66l22 48 22-12v136h152V102l22 12 22-48-52-34-22-10c-8 18-26 26-46 26s-38-8-46-26z" fill="url(#vol)"/>
+          <path d="M104 22c8 18 26 26 46 26s38-8 46-26l-8-4c-7 14-22 20-38 20s-31-6-38-20z" class="cS" fill="#FFC531"/>
+          <path d="M30 66l22 48 8-4-21-48zM270 66l-22 48-8-4 21-48z" class="cS" fill="#FFC531"/>
+          <g transform="translate(184 92)"><path d="M0 0h34v20c0 12-8 20-17 24C8 40 0 32 0 20z" class="cP2" fill="#1B2A6B"/><path d="M4 4h26v15c0 9-6 15-13 18-7-3-13-9-13-18z" fill="none" class="cSs" stroke="#FFC531" stroke-width="2"/><text x="17" y="25" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="12" class="cSf" fill="#FFC531" id="braTx">NG</text></g>
+        </svg>
+        <span class="dica">As cores mudam conforme a escola que você escolher</span>
+      </div>
+      <div>
+        <div class="itens" id="itens"></div>
+        <div class="resumo">
+          <div><small id="resQtd">0 peças</small><div class="tot" id="resTot">R$ 0</div></div>
+          <small style="text-align:right">3x sem juros<br>ou PIX com 5% off</small>
+          <div class="eco" id="resEco">Kit completo: 10% de desconto aplicado</div>
+          <button class="btn btn-sun" id="addKit">Reservar este kit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Provador de tamanho -->
+<section class="sec" id="provador">
+  <div class="wrap">
+    <div class="sec-h"><span class="pill" data-r><i></i>Provador sem sair de casa</span><h2 data-r="1">Criança cresce. A gente já conta com isso.</h2><p data-r="2">Mexa na idade e na altura. A gente mostra o tamanho certo hoje e, se quiser, um com folga para durar o ano todo.</p></div>
+    <div class="prov-g">
+      <div class="regua" data-r aria-hidden="true">
+        <div class="esc"></div>
+        <div class="mark" id="mark"><span id="markTx">128 cm</span></div>
+        <svg class="crianca" id="crianca" viewBox="0 0 100 252" preserveAspectRatio="xMidYMax meet" style="height:280px;width:111px;position:relative;z-index:1">
+          <circle cx="50" cy="26" r="22" fill="#F2C29B"/><path d="M28 22c2-14 14-20 24-19 12 1 21 9 20 21-6-6-14-8-22-8s-16 2-22 6z" fill="#3B2A20"/>
+          <circle cx="42" cy="28" r="2.2" fill="#3B2A20"/><circle cx="58" cy="28" r="2.2" fill="#3B2A20"/><path d="M43 37c4 3 10 3 14 0" stroke="#3B2A20" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M22 60l-12 44 12 4 10-30v62h36V78l10 30 12-4-12-44c-6-6-16-10-28-10s-22 4-28 10z" class="cP" fill="#fff" stroke="#1B2A6B" stroke-opacity=".15"/>
+          <path d="M40 52c4 6 16 6 20 0" class="cSs" stroke="#FFC531" stroke-width="4" fill="none"/>
+          <path d="M32 140h36l2 40H54l-4-22-4 22H30z" class="cP2" fill="#1B2A6B"/>
+          <rect x="33" y="180" width="12" height="62" rx="5" fill="#F2C29B"/><rect x="55" y="180" width="12" height="62" rx="5" fill="#F2C29B"/>
+          <path d="M28 240h18v12H24c0-6 2-12 4-12zM54 240h18c2 0 4 6 4 12H54z" fill="#FF6B5B"/>
+        </svg>
+        <div class="porta"></div><div id="cms"></div>
+      </div>
+      <div class="ctl2" data-r="1">
+        <label for="idade">Idade <output id="idadeO">7 anos</output></label>
+        <input type="range" id="idade" min="3" max="17" value="7">
+        <label for="altura">Altura <output id="alturaO">124 cm</output></label>
+        <input type="range" id="altura" min="90" max="185" value="124">
+        <label class="sw"><input type="checkbox" id="folga" checked>Quero com folga para crescer até o fim do ano</label>
+        <div class="tam"><div class="big" id="tamBig">10</div><div><b id="tamTx">Tamanho 10</b><small id="tamSub">Hoje veste 8. Com folga, o 10 dura até dezembro sem ficar largo demais.</small></div></div>
+        <a class="btn btn-navy" id="provCta" style="width:100%;margin-top:16px" data-wa="Olá, Turma Nova! Quero confirmar o tamanho do uniforme do meu filho.">Confirmar o tamanho com a loja</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Etiqueta com nome bordado -->
+<section class="sec etq" id="etiqueta">
+  <div class="wrap etq-g">
+    <div>
+      <span class="pill" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff" data-r><i></i>R$ 6 por peça</span>
+      <h2 data-r="1">Casaco perdido no recreio volta pra casa.</h2>
+      <p data-r="2">Bordamos o nome e a turma na etiqueta interna de cada peça. Não sai na lavagem, não descola e não pinica. Digite o nome e veja como fica.</p>
+      <input id="nomeKid" maxlength="22" placeholder="Nome da criança" value="Lucas Martins" data-r="3" aria-label="Nome da criança">
+      <div class="cores" data-r="3" role="group" aria-label="Cor da linha">
+        <button aria-pressed="true" data-c="#1B2A6B" style="background:#1B2A6B" aria-label="Linha azul-marinho"></button>
+        <button aria-pressed="false" data-c="#D6336C" style="background:#D6336C" aria-label="Linha rosa"></button>
+        <button aria-pressed="false" data-c="#2E9C7A" style="background:#2E9C7A" aria-label="Linha verde"></button>
+        <button aria-pressed="false" data-c="#E8590C" style="background:#E8590C" aria-label="Linha laranja"></button>
+      </div>
+    </div>
+    <div class="peca-etq" data-r="1">
+      <img src="../../assets/uniformes/turma/navywhite.webp" alt="Camisetas de uniforme dobradas em várias cores" loading="lazy">
+      <div class="label"><div class="nm" id="lblNm">Lucas Martins</div><div class="sr" id="lblSr">3º ano B · Nova Gerty</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Qualidade (seção fixada) -->
+<section class="qual" id="qualidade">
+  <div class="wrap qpin" id="qpin">
+    <div class="qimgs" data-r>
+      <img class="on" src="../../assets/uniformes/turma/walk.webp" alt="Crianças caminhando para a escola com mochilas" loading="lazy">
+      <img src="../../assets/uniformes/turma/quadra.webp" alt="Quadra poliesportiva colorida vista de cima" loading="lazy">
+      <img src="../../assets/uniformes/turma/hopscotch.webp" alt="Crianças brincando de amarelinha no pátio" loading="lazy">
+    </div>
+    <div>
+      <span class="pill"><i></i>Testado como criança testa</span>
+      <div class="dots" id="qdots"><i class="on"></i><i></i><i></i></div>
+      <div class="qtx">
+        <div class="qi on"><div class="num">50x</div><h3>Lavou 50 vezes, continua com cara de nova.</h3><p>Malha PV antipilling com fio penteado: não faz bolinha, não desbota o brasão e não encolhe na secadora.</p><ul><li>Brasão em silk de alta cura</li><li>Cor firme até a última lavagem</li></ul></div>
+        <div class="qi"><div class="num">UV50+</div><h3>Educação física ao meio-dia sem queimar.</h3><p>Camiseta de dry-fit com proteção solar FPU 50+, que seca rápido e não fica com cheiro de suor no armário.</p><ul><li>Proteção UV certificada</li><li>Seca em 40 minutos no varal</li></ul></div>
+        <div class="qi"><div class="num">2x</div><h3>Costura dupla onde a criança mais estraga.</h3><p>Reforço no joelho da calça, no gancho da bermuda e no punho do moletom. Se descosturar no ano letivo, a gente conserta de graça.</p><ul><li>Garantia de costura até dezembro</li><li>Elástico que não perde a força</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Calendário e estoque -->
+<section class="sec" id="calendario">
+  <div class="wrap">
+    <div class="sec-h"><span class="pill" data-r><i></i>Volta às aulas 2027</span><h2 data-r="1">Quem reserva em dezembro, não enfrenta fila em janeiro.</h2><p data-r="2">Em janeiro a loja chega a 3 horas de espera e os tamanhos 8 a 12 acabam primeiro. A reserva garante a peça separada, com nome, esperando você.</p></div>
+    <div class="cal-g">
+      <div class="count" data-r>
+        <h3>Faltam para a volta às aulas</h3>
+        <div class="cd"><div><b id="cdD">00</b><small>dias</small></div><div><b id="cdH">00</b><small>horas</small></div><div><b id="cdM">00</b><small>min</small></div></div>
+        <ol>
+          <li><b>até 15/jan</b><span>Reserva com nome bordado incluso</span></li>
+          <li><b>20 a 31/jan</b><span>Retirada com hora marcada, sem fila</span></li>
+          <li><b>até 02/mar</b><span>Troca de tamanho sem custo</span></li>
+        </ol>
+      </div>
+      <div class="estoque" data-r="1">
+        <h3>Reservas por série · <span id="estEsc">Colégio Nova Gerty</span></h3>
+        <p>Atualizado hoje. Quando passa de 90%, o tamanho vira encomenda e leva 12 dias.</p>
+        <div id="barras"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Depoimentos -->
+<!-- TROCAR DEPOIMENTOS: os 3 depoimentos abaixo são exemplos plausíveis. Troque texto, nome, escola e foto pelos reais da loja. -->
+<section class="sec" id="familias" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-h"><span class="pill" data-r><i></i>612 avaliações · nota 4,9</span><h2 data-r="1">O que as famílias contam</h2></div>
+    <div class="deps">
+      <article class="dep" data-r><span class="st">★★★★★</span><p>“Reservei pelo celular às 11 da noite, com o nome dos dois bordado. Na retirada levei 6 minutos. Ano passado foram 2 horas de fila.”</p><div class="who"><img src="../../assets/uniformes/turma/mom.webp" alt="" loading="lazy"><div><b>Juliana Ferraz</b><small>mãe do Theo (2º ano) e da Nina (Infantil)</small></div></div></article>
+      <article class="dep" data-r="1"><span class="st">★★★★★</span><p>“O provador acertou o tamanho com folga. A calça durou o ano inteiro e o joelho não furou, coisa que nunca tinha acontecido.”</p><div class="who"><img src="../../assets/uniformes/turma/kid4.webp" alt="" loading="lazy"><div><b>Rogério Santana</b><small>pai do Davi (7º ano)</small></div></div></article>
+      <article class="dep" data-r="2"><span class="st">★★★★★</span><p>“Trocaram o moletom por um número maior em março sem perguntar nada. Atendimento de loja de bairro, organização de loja grande.”</p><div class="who"><img src="../../assets/uniformes/turma/mom2.webp" alt="" loading="lazy"><div><b>Camila Prado</b><small>mãe da Laura (Ensino Médio)</small></div></div></article>
+    </div>
+    <div class="escolas" id="escolas" data-r></div>
+  </div>
+</section>
+<!-- /TROCAR DEPOIMENTOS -->
+
+<!-- 8. Dúvidas + reserva final -->
+<section class="sec" id="duvidas" style="padding-bottom:0">
+  <div class="wrap faq-g">
+    <div class="final" data-r>
+      <h2>Garanta o kit antes do tamanho acabar.</h2>
+      <p>Mande a escola, a série e o tamanho. A gente separa, borda o nome e avisa quando estiver pronto para retirar.</p>
+      <a class="btn btn-navy" id="finalCta" style="width:100%" data-wa="Olá, Turma Nova! Quero reservar o kit de uniforme escolar.">Reservar pelo WhatsApp</a>
+      <div class="pag"><span>PIX 5% off</span><span>3x sem juros</span><span>Débito</span><span>Vale-uniforme da prefeitura</span></div>
+    </div>
+    <div class="faq" data-r="1">
+      <details open><summary>Preciso pagar para reservar?</summary><p>Não. A reserva segura o kit por 7 dias. Você paga na retirada, ou antes pelo PIX com 5% de desconto.</p></details>
+      <details><summary>E se o tamanho não servir?</summary><p>Troca na hora, na loja, até 02 de março. Peça com nome bordado também troca: a gente borda de novo sem custo.</p></details>
+      <details><summary>Vocês são autorizados pela escola?</summary><p>Sim. Somos fornecedor oficial das 14 escolas da lista, com modelo, cor e brasão aprovados pela coordenação.</p></details>
+      <details><summary>Entregam em casa?</summary><p>Entregamos em São Caetano, Santo André e na zona sul de São Paulo por R$ 12, em até 2 dias úteis após a separação.</p></details>
+      <details><summary>Tem tamanho adulto para o Ensino Médio?</summary><p>Tem, do PP ao GG, com modelagem masculina e feminina, e calça de moletom ou tactel.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="logo" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#FFC531"/><path d="M22 16l-10 6 4 9 5-2v19h22V29l5 2 4-9-10-6c-2 4-6 6-10 6s-8-2-10-6z" fill="#1B2A6B"/></svg><span><b style="color:#fff">turma nova</b><small style="color:rgba(255,255,255,.6)">UNIFORMES ESCOLARES</small></span></a><p style="margin-top:14px;max-width:340px">Loja de uniformes escolares oficiais na Nova Gerty, São Caetano do Sul, desde 2009.</p></div>
+      <div><h4>Loja</h4><p>Rua Nelly Pellegrino, 520 · Nova Gerty</p><p>São Caetano do Sul · SP</p><p>Seg. a sex. 9h–19h · sáb. 9h–15h</p><p>Em janeiro: todos os dias, 8h–20h</p></div>
+      <div><h4>Atendimento</h4><p><a data-wa="Olá, Turma Nova! Tenho uma dúvida sobre uniforme escolar.">WhatsApp da loja</a></p><p>Estacionamento conveniado na rua de trás</p></div>
+    </div>
+    <p class="demo-tag">Página demonstrativa criada por Marcos Paulo · marca, escolas e dados fictícios.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<a class="fab-wa" data-wa="Olá, Turma Nova! Vim pelo site e quero saber do uniforme escolar." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>Falar com a loja</span></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script src="../../assets/uniformes/core.js"></script>
+<script>
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const brl = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const GS = window.ScrollTrigger && !U.reduz;
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+const ESCOLAS = [
+  { n: 'Colégio Nova Gerty', b: 'Nova Gerty · São Caetano', s: 'NG', p: '#1B2A6B', p2: '#1B2A6B', c: '#FFC531', base: '#FFFFFF' },
+  { n: 'Colégio Santa Maria do Sul', b: 'Santa Maria · São Caetano', s: 'SM', p: '#1E6B45', p2: '#1E6B45', c: '#FFFFFF', base: '#FFFFFF' },
+  { n: 'Escola Pequeno Príncipe', b: 'Osvaldo Cruz · São Caetano', s: 'PP', p: '#3A8DDE', p2: '#1F3F7A', c: '#FF8A2A', base: '#FFFFFF' },
+  { n: 'Colégio Barcelona', b: 'Barcelona · São Caetano', s: 'CB', p: '#7A1F35', p2: '#4A4F5C', c: '#C9CED6', base: '#7A1F35' },
+  { n: 'Instituto Educacional Mauá', b: 'Vila Assunção · Santo André', s: 'IM', p: '#2346A0', p2: '#2346A0', c: '#E03131', base: '#FFFFFF' },
+  { n: 'Escola Arco-Íris', b: 'Campestre · Santo André', s: 'AI', p: '#6741D9', p2: '#6741D9', c: '#FFD43B', base: '#FFFFFF' },
+];
+let esc = ESCOLAS[0];
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+/* SVGs das peças nas cores da escola */
+const ICON = {
+  mc: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M22 14l-10 6 4 9 5-2v23h22V27l5 2 4-9-10-6c-2 4-6 6-10 6s-8-2-10-6z" fill="${e.base}" stroke="#0002"/><path d="M22 14c2 4 6 6 10 6s8-2 10-6l-2-1c-2 3-5 5-8 5s-6-2-8-5z" fill="${e.c === '#FFFFFF' ? e.p : e.c}"/><rect x="34" y="24" width="5" height="6" rx="1.5" fill="${e.p}"/></svg>`,
+  ml: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M22 12l-12 8 1 28 6-1v-20 23h30V27v20l6 1 1-28-12-8c-2 4-6 6-10 6s-8-2-10-6z" fill="${e.base}" stroke="#0002"/><path d="M10 44h7M47 44h7" stroke="${e.p}" stroke-width="3"/><rect x="35" y="22" width="5" height="6" rx="1.5" fill="${e.p}"/></svg>`,
+  be: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M15 14h34l4 32H37l-5-16-5 16H11z" fill="${e.p2}"/><path d="M18 14h3l-4 32h-3zM43 14h3l4 32h-3z" fill="${e.c}"/></svg>`,
+  ca: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M19 8h26l3 48H38l-6-32-6 32H16z" fill="${e.p2}"/><path d="M21 8h3l-4 48h-3zM40 8h3l4 48h-3z" fill="${e.c}"/></svg>`,
+  ja: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M22 10l-12 8 1 30 6-1V27v23h30V27v20l6 1 1-30-12-8c-2 3-6 5-10 5s-8-2-10-5z" fill="${e.p}"/><path d="M32 15v35" stroke="${e.c}" stroke-width="2"/><path d="M10 40h7M47 40h7" stroke="${e.c}" stroke-width="3"/></svg>`,
+  me: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M25 8h13v28l11 8-4 10-21-10z" fill="#fff" stroke="#0002"/><path d="M25 12h13M25 16h13" stroke="${e.p}" stroke-width="2.5"/></svg>`,
+  ss: (e) => `<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#F3EEE2"/><path d="M18 14h28l8 32H10z" fill="${e.p2}"/><path d="M18 18h28" stroke="${e.c}" stroke-width="3"/></svg>`,
+};
+const PECAS = {
+  mc: ['Camiseta manga curta', 'Malha PV antipilling, brasão em silk', 42],
+  ml: ['Camiseta manga longa', 'Punho canelado, proteção UV 50+', 49],
+  be: ['Bermuda de helanca', 'Elástico com cordão, faixa lateral', 55],
+  ca: ['Calça de helanca', 'Reforço no joelho, barra com elástico', 69],
+  ja: ['Jaqueta de tactel forrada', 'Zíper YKK, brasão bordado', 129],
+  me: ['Meia cano médio (par)', 'Algodão com punho na cor da escola', 12],
+  ss: ['Short-saia', 'Com shortinho interno', 52],
+};
+const SERIES = {
+  inf: { n: 'Educação Infantil', kit: { mc: 3, be: 2, ca: 1, ja: 1, me: 3 } },
+  f1: { n: '1º ao 5º ano', kit: { mc: 3, ml: 1, be: 2, ca: 1, ja: 1, me: 2 } },
+  f2: { n: '6º ao 9º ano', kit: { mc: 2, ml: 2, be: 1, ss: 1, ca: 1, ja: 1 } },
+  em: { n: 'Ensino Médio', kit: { mc: 2, ml: 2, ca: 2, ja: 1 } },
+};
+let serie = 'inf', qtd = {};
+const sacola = [];
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
-  });
+function pintaCores() {
+  $$('.cP').forEach(e => e.setAttribute('fill', esc.base));
+  $$('.cP2').forEach(e => e.setAttribute('fill', esc.p2));
+  $$('.cS').forEach(e => e.setAttribute('fill', esc.c === '#FFFFFF' ? esc.p : esc.c));
+  $$('.cSs').forEach(e => e.setAttribute('stroke', esc.c === '#FFFFFF' ? '#fff' : esc.c));
+  $$('.cSf').forEach(e => e.setAttribute('fill', esc.c === '#FFFFFF' ? '#fff' : esc.c));
+  $('#braTx').textContent = esc.s;
+  ['#manEsc', '#kitEsc', '#estEsc'].forEach(s => $(s).textContent = esc.n);
+  $('#lblSr').textContent = `3º ano B · ${esc.n.replace(/^(Colégio|Escola|Instituto Educacional) /, '')}`;
+  renderKit(); renderBarras();
+}
+function renderKit() {
+  const kit = SERIES[serie].kit;
+  $('#itens').innerHTML = Object.keys(kit).map(k => `<div class="item${qtd[k] ? '' : ' off'}" data-k="${k}">${ICON[k](esc)}<div><b>${PECAS[k][0]}</b><small>${PECAS[k][1]}</small></div><div class="qtd"><button aria-label="Tirar uma" data-d="-1">−</button><output>${qtd[k]}</output><button aria-label="Pôr mais uma" data-d="1">+</button></div><span class="pr">${brl(PECAS[k][2])} cada</span></div>`).join('');
+  $$('#itens .item svg').forEach(s => { s.setAttribute('width', 64); s.setAttribute('height', 64); s.style.borderRadius = '12px'; s.style.flex = 'none'; });
+  total();
+}
+function total() {
+  const kit = SERIES[serie].kit; let n = 0, t = 0, completo = true;
+  Object.keys(kit).forEach(k => { n += qtd[k]; t += qtd[k] * PECAS[k][2]; if (qtd[k] < kit[k]) completo = false; });
+  const fin = completo ? t * .9 : t;
+  $('#resQtd').textContent = `${n} peças · ${SERIES[serie].n}`;
+  $('#resTot').innerHTML = completo && t ? `<s>${brl(t)}</s>${brl(fin)}` : brl(fin);
+  $('#resEco').textContent = completo ? `Kit completo: você economiza ${brl(t - fin)}` : 'Complete o kit da lista e ganhe 10% de desconto';
+  return { n, fin };
+}
+$('#itens').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-d]'); if (!b) return;
+  const k = b.closest('.item').dataset.k; qtd[k] = Math.max(0, Math.min(9, qtd[k] + +b.dataset.d));
+  b.closest('.item').querySelector('output').textContent = qtd[k]; b.closest('.item').classList.toggle('off', !qtd[k]); total();
+});
+const setSerie = (s) => { serie = s; qtd = { ...SERIES[s].kit }; $$('.series button').forEach(x => x.setAttribute('aria-pressed', x.dataset.s === s)); renderKit(); };
+$$('.series button').forEach(b => b.addEventListener('click', () => setSerie(b.dataset.s)));
+const toast = (t) => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2600); };
+$('#addKit').addEventListener('click', () => {
+  const { n, fin } = total(); if (!n) return toast('Escolha ao menos uma peça');
+  const itens = Object.keys(qtd).filter(k => qtd[k]).map(k => `${qtd[k]}x ${PECAS[k][0]}`).join(', ');
+  sacola.push({ esc: esc.n, serie: SERIES[serie].n, itens, fin });
+  const nS = $('#nSac'); nS.textContent = sacola.length; nS.classList.add('pop'); setTimeout(() => nS.classList.remove('pop'), 300);
+  toast(`Kit ${SERIES[serie].n} na sacola · ${brl(fin)}`);
+  atualizaFinal();
+});
+function resumoSacola() {
+  return sacola.map((s, i) => `${i + 1}) ${s.esc}, ${s.serie}: ${s.itens} (${brl(s.fin)})`).join('\n');
+}
+function atualizaFinal() {
+  const msg = sacola.length ? `Olá, Turma Nova! Quero reservar:\n${resumoSacola()}\nNome para bordar: ${$('#nomeKid').value}. Tamanho sugerido no site: ${$('#tamBig').textContent}.` : `Olá, Turma Nova! Quero reservar o kit de uniforme do ${esc.n}.`;
+  $('#finalCta').href = U.waUrl(msg);
+}
+$('.sacola').addEventListener('click', (e) => { if (sacola.length) { e.preventDefault(); U.abrirWA(`Olá, Turma Nova! Quero reservar:\n${resumoSacola()}`); } });
 
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
+/* busca de escola */
+const q = $('#q'), sug = $('#sug'); let foco = -1, lista = ESCOLAS;
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function mostra() {
+  const v = norm(q.value.trim()); lista = ESCOLAS.filter(e => !v || norm(e.n + ' ' + e.b).includes(v));
+  sug.innerHTML = lista.length ? lista.map((e, i) => `<button role="option" class="${i === foco ? 'f' : ''}" data-i="${ESCOLAS.indexOf(e)}"><span class="bra" style="background:${e.p}">${e.s}</span><span><b>${e.n}</b><small>${e.b}</small></span></button>`).join('') : '<p style="padding:12px;color:var(--mut);font-size:15px">Não achou? Mande o nome no WhatsApp que a gente confere.</p>';
+  sug.classList.add('on'); q.setAttribute('aria-expanded', 'true');
+}
+function escolhe(i) {
+  esc = ESCOLAS[i]; q.value = esc.n; sug.classList.remove('on'); q.setAttribute('aria-expanded', 'false');
+  $('#escOk').classList.add('on'); $('#escOkTx').textContent = `${esc.n}: kits de todas as séries disponíveis`;
+  pintaCores();
+}
+q.addEventListener('focus', mostra); q.addEventListener('input', () => { foco = -1; mostra(); });
+q.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown') { foco = Math.min(lista.length - 1, foco + 1); mostra(); e.preventDefault(); }
+  if (e.key === 'ArrowUp') { foco = Math.max(0, foco - 1); mostra(); e.preventDefault(); }
+  if (e.key === 'Enter' && lista[foco > -1 ? foco : 0]) { escolhe(ESCOLAS.indexOf(lista[foco > -1 ? foco : 0])); e.preventDefault(); }
+});
+sug.addEventListener('mousedown', (e) => { const b = e.target.closest('button'); if (b) { e.preventDefault(); escolhe(+b.dataset.i); } });
+document.addEventListener('click', (e) => { if (!e.target.closest('.busca')) sug.classList.remove('on'); });
 
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
+/* provador */
+const TAM = [[92, '2'], [104, '4'], [116, '6'], [128, '8'], [140, '10'], [152, '12'], [160, '14'], [166, '16'], [172, 'P'], [178, 'M'], [999, 'G']];
+const alturaMedia = (i) => [0, 0, 0, 96, 103, 110, 116, 122, 128, 133, 139, 144, 150, 157, 163, 168, 171, 173][i];
+function prova(fromIdade) {
+  const id = +$('#idade').value; if (fromIdade) $('#altura').value = alturaMedia(id);
+  const a = +$('#altura').value, folga = $('#folga').checked;
+  let i = TAM.findIndex(t => a <= t[0]); const hoje = TAM[i][1]; if (folga && id < 15) i = Math.min(TAM.length - 1, i + 1);
+  const t = TAM[i][1];
+  $('#idadeO').textContent = `${id} anos`; $('#alturaO').textContent = `${a} cm`;
+  $('#tamBig').textContent = t; $('#tamTx').textContent = /\d/.test(t) ? `Tamanho ${t}` : `Tamanho ${t} (adulto)`;
+  $('#tamSub').textContent = t !== hoje ? `Hoje veste ${hoje}. Com folga, o ${t} dura até dezembro sem ficar largo demais.` : `Veste ${t} certinho. Se crescer antes de março, a troca é grátis.`;
+  const H = $('.regua').clientHeight - 20, px = H * (a / 200);
+  $('#crianca').style.height = px + 'px'; $('#crianca').style.width = (px * 100 / 252) + 'px';
+  $('#cms').innerHTML = [40, 80, 120, 160].map(v => `<span class="cm" style="bottom:${H * v / 200}px">${v}</span>`).join(''); $('#mark').style.bottom = px + 'px'; $('#markTx').textContent = `${a} cm`;
+  $('#provCta').href = U.waUrl(`Olá, Turma Nova! Meu filho tem ${id} anos e ${a} cm. O site sugeriu o tamanho ${t}${folga ? ' (com folga)' : ''}. Vocês confirmam para o uniforme do ${esc.n}?`);
+  atualizaFinal();
+}
+$('#idade').addEventListener('input', () => prova(true)); $('#altura').addEventListener('input', () => prova(false)); $('#folga').addEventListener('change', () => prova(false));
+addEventListener('resize', () => prova(false));
 
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
+/* etiqueta */
+const nk = $('#nomeKid');
+nk.addEventListener('input', () => { $('#lblNm').textContent = nk.value.trim() || 'Nome da criança'; atualizaFinal(); });
+$$('.etq .cores button').forEach(b => b.addEventListener('click', () => { $$('.etq .cores button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#lblNm').style.color = b.dataset.c; }));
 
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
+/* qualidade: seção fixada */
+const qis = $$('.qi'), qimg = $$('.qimgs img'), qd = $$('#qdots i');
+const setQ = (i) => { qis.forEach((e, k) => e.classList.toggle('on', k === i)); qimg.forEach((e, k) => e.classList.toggle('on', k === i)); qd.forEach((e, k) => e.classList.toggle('on', k === i)); };
+if (GS) {
+  ScrollTrigger.create({ trigger: '#qpin', start: 'top top', end: '+=200%', pin: true, scrub: true, onUpdate: (s) => setQ(Math.min(2, Math.floor(s.progress * 3))) });
+} else { let i = 0; setInterval(() => setQ(i = (i + 1) % 3), 4200); }
 
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
+/* contagem regressiva: volta às aulas 01/02/2027 07h (Brasília) */
+const alvo = new Date('2027-02-01T07:00:00-03:00').getTime();
+const pad = (n) => String(n).padStart(2, '0');
+const cd = () => { let s = Math.max(0, (alvo - Date.now()) / 1000); $('#cdD').textContent = pad(Math.floor(s / 86400)); $('#cdH').textContent = pad(Math.floor(s % 86400 / 3600)); $('#cdM').textContent = pad(Math.floor(s % 3600 / 60)); };
+cd(); setInterval(cd, 30000);
 
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+/* barras de estoque (variam por escola) */
+function renderBarras() {
+  const seed = esc.s.charCodeAt(0) + esc.s.charCodeAt(1);
+  const linhas = [['Educação Infantil', 61], ['1º ao 5º ano · tam. 8 a 12', 88], ['6º ao 9º ano', 74], ['Ensino Médio', 47]];
+  $('#barras').innerHTML = linhas.map(([n, v], i) => { const p = Math.min(96, v + (seed * (i + 3)) % 9); return `<div class="bar"><div class="l"><span>${n}</span><span>${p}% reservado</span></div><div class="t"><i data-w="${p}"></i></div></div>`; }).join('');
+  requestAnimationFrame(() => $$('#barras i').forEach(i => { if (i.closest('.estoque').classList.contains('in') || !document.documentElement.classList.contains('js')) i.style.width = i.dataset.w + '%'; }));
+}
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { setTimeout(() => $$('#barras i').forEach(i => i.style.width = i.dataset.w + '%'), 300); o.disconnect(); } }), { threshold: .3 }).observe($('.estoque'));
 
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
+/* escolas parceiras */
+$('#escolas').innerHTML = ESCOLAS.map(e => `<span><i style="background:${e.p}">${e.s}</i>${e.n}</span>`).join('') + '<span><i style="background:#5E6584">+8</i>outras escolas da região</span>';
 
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
+setSerie('inf'); pintaCores(); prova(true);
 })();
 </script>
 </body>

@@ -1,1034 +1,456 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Linha de Fundo — Uniforme de time com nome e número</title>
-<meta name="description" content="Uniforme esportivo em São Paulo. Camisa de jogo, treino e agasalho com nome e número de quem joga.">
-<meta name="theme-color" content="#B6F25C">
-<meta property="og:title" content="Linha de Fundo — Uniforme de time com nome e número">
-<meta property="og:description" content="Uniforme esportivo em São Paulo. Camisa de jogo, treino e agasalho com nome e número de quem joga.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600&family=Saira:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="wa" content="5511930729435">
+<title>Linha de Fundo · Monte o uniforme do seu time · Sublimação total</title>
+<meta name="description" content="Configure a camisa do seu time online: cores, padrão, escudo, nome e número. Sublimação total que não desbota, preço por elenco e entrega em 12 dias úteis.">
+<meta name="theme-color" content="#0A0E0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0E0B'/%3E%3Crect x='12' y='14' width='40' height='36' rx='2' fill='none' stroke='%23C6FF3D' stroke-width='4'/%3E%3Cpath d='M12 32h40' stroke='%23C6FF3D' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='none' stroke='%23C6FF3D' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../../assets/uniformes/linha/celebra.webp">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
-a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
-/* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
-}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#0c120c;--ink:#f3f6ef;--mut:#c5d0c0;--acc:#b6f25c;--on-acc:#10200c;--line:#243024;--card:#141c14;--soft:#101810;--display:'Teko',sans-serif;--sans:'Saira',sans-serif}
-body[data-layout="sport"] .nav-cta{background:#b6f25c;color:#10200c} body[data-layout="sport"] .btn.ghost{color:#f3f6ef;border-color:#3d4a3d} body[data-layout="sport"] h1{font-size:clamp(48px,9vw,92px)}
+:root{--bg:#0A0E0B;--bg2:#111712;--card:#161D17;--line:rgba(255,255,255,.1);--chalk:#F2F5EF;--mut:#9AA69C;--lime:#C6FF3D;--lime2:#A8E31A;--red:#FF4D3D;
+--h:'Big Shoulders Display',Impact,sans-serif;--b:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--b);background:var(--bg);color:var(--chalk);line-height:1.55;font-size:16.5px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:900;text-transform:uppercase;line-height:.88;letter-spacing:.005em}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.tag::before{content:"";width:18px;height:3px;background:var(--lime);transform:skewX(-20deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--h);font-weight:800;font-size:21px;letter-spacing:.04em;text-transform:uppercase;padding:14px 26px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .2s,background .2s}
+.btn-lime{background:var(--lime);color:#0A0E0B}
+.btn-lime:hover{background:#d8ff70;transform:translateY(-2px)}
+.btn-out{background:rgba(255,255,255,.08);color:var(--chalk)}
+.btn-out:hover{background:rgba(255,255,255,.14)}
+html.js [data-r]{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*80ms),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*80ms)}
+html.js [data-r].in{opacity:1;transform:none}
+section{position:relative}
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+.top.sol{background:rgba(10,14,11,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:40px;height:40px}
+.logo b{font-family:var(--h);font-weight:900;font-size:26px;letter-spacing:.03em;line-height:.85;display:block;text-transform:uppercase}
+.logo small{font-size:10px;font-weight:800;letter-spacing:.28em;color:var(--lime)}
+.nav{display:flex;gap:26px;font-weight:700;font-size:14px;color:var(--mut)}
+.nav a:hover{color:var(--chalk)}
+.sac{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;background:rgba(255,255,255,.08);padding:10px 14px;border-radius:10px}
+.sac b{background:var(--lime);color:#0A0E0B;border-radius:6px;padding:1px 7px;font-size:13px}
+@media(max-width:900px){.nav{display:none}}
+/* hero configurador */
+.cfg{min-height:100vh;padding:96px 0 50px;overflow:hidden}
+.cfg .bgimg{position:absolute;inset:0;z-index:0}
+.cfg .bgimg img{width:100%;height:100%;object-fit:cover;opacity:.22;filter:grayscale(.4)}
+.cfg .bgimg::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 30% 45%,rgba(198,255,61,.14),transparent 60%),linear-gradient(180deg,rgba(10,14,11,.6),var(--bg) 92%)}
+.cfg .wrap{position:relative;z-index:1}
+.cfg-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:18px}
+.cfg h1{font-size:clamp(58px,8.4vw,128px)}
+.cfg h1 em{font-style:normal;color:var(--lime);display:block}
+.cfg-top p{max-width:360px;color:var(--mut);font-size:16px}
+.cfg-g{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}
+.palco{position:relative;aspect-ratio:1/1;max-height:640px;display:grid;place-items:center;perspective:1200px}
+.palco::before{content:"";position:absolute;left:10%;right:10%;bottom:4%;height:12%;background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent);filter:blur(6px)}
+.palco .holo{position:absolute;inset:6%;border-radius:50%;border:1px dashed rgba(198,255,61,.25);animation:spin 40s linear infinite}
+.palco .holo::after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 18px var(--lime)}
+@keyframes spin{to{transform:rotate(360deg)}}
+#camisa{width:82%;height:auto;transform-style:preserve-3d;transition:transform .22s ease-in;filter:drop-shadow(0 34px 40px rgba(0,0,0,.6))}
+.vista{position:absolute;left:0;top:10px;display:flex;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:4px;z-index:2}
+.vista button{padding:8px 14px;border-radius:9px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.vista button[aria-pressed=true]{background:var(--lime);color:#0A0E0B}
+.preco-flt{position:absolute;right:0;bottom:12%;background:rgba(22,29,23,.85);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:14px 16px;z-index:2}
+.preco-flt small{display:block;color:var(--mut);font-size:12px;font-weight:700}
+.preco-flt b{font-family:var(--h);font-size:38px;line-height:1;color:var(--lime)}
+.painel{background:rgba(22,29,23,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:8px}
+.blk{padding:16px 16px 14px;border-bottom:1px solid var(--line)}
+.blk:last-child{border:0}
+.blk .t{display:flex;justify-content:space-between;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.blk .t em{font-style:normal;color:var(--chalk);letter-spacing:.04em}
+.pads{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pad{aspect-ratio:1.25/1;border-radius:12px;border:2px solid var(--line);overflow:hidden;position:relative;transition:.2s}
+.pad[aria-pressed=true]{border-color:var(--lime);box-shadow:0 0 0 3px rgba(198,255,61,.2)}
+.pad svg{width:100%;height:100%}
+.pad span{position:absolute;left:0;right:0;bottom:0;font-size:10.5px;font-weight:800;text-align:center;background:rgba(0,0,0,.55);padding:3px 0;letter-spacing:.04em}
+.cores{display:flex;gap:8px;flex-wrap:wrap}
+.cores button{width:34px;height:34px;border-radius:9px;border:2px solid rgba(255,255,255,.18);transition:.2s}
+.cores button[aria-pressed=true]{border-color:var(--lime);transform:scale(1.1)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.inp{width:100%;background:rgba(255,255,255,.06);border:1.5px solid var(--line);border-radius:10px;padding:12px;font-weight:700;font-size:15.5px;outline:none}
+.inp:focus{border-color:var(--lime)}
+.inp-l{display:block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.painel .btn{width:100%;margin-top:4px}
+@media(max-width:900px){.cfg{padding:84px 0 40px}.cfg-top{flex-direction:column;align-items:start;gap:8px}.cfg h1{font-size:clamp(52px,15vw,72px)}.cfg-g{grid-template-columns:1fr;gap:10px}.palco{max-height:none}.preco-flt{bottom:4%;padding:10px 12px}.preco-flt b{font-size:30px}}
+.tk-wrap{overflow:hidden;padding:14px 0}
+.ticker{background:var(--lime);color:#0A0E0B;overflow:hidden;padding:12px 0;transform:rotate(-1.2deg);margin:0 -20px}
+.ticker div{display:flex;gap:40px;width:max-content;animation:mq 30s linear infinite;font-family:var(--h);font-weight:900;font-size:26px;text-transform:uppercase;white-space:nowrap}
+.ticker span::after{content:"✦";margin-left:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* galeria horizontal */
+.gal{padding:110px 0 60px;overflow:hidden}
+.rail-wrap{overflow:hidden}
+.gal-h{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+.gal-h h2{font-size:clamp(46px,6vw,92px)}
+.gal-h p{max-width:380px;color:var(--mut)}
+.rail{display:flex;gap:18px;padding-left:max(20px,calc((100vw - 1240px)/2));padding-right:40px;width:max-content}
+.jogo{width:min(420px,78vw);flex:none;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative}
+.jogo .im{aspect-ratio:4/5;overflow:hidden}
+.jogo img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.jogo:hover img{transform:scale(1.05)}
+.jogo .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.jogo .cap b{font-family:var(--h);font-weight:900;font-size:30px;text-transform:uppercase;display:block;line-height:1}
+.jogo .cap span{font-size:13.5px;color:#cfd8d0}
+.jogo .chip{position:absolute;top:14px;left:14px;background:var(--lime);color:#0A0E0B;font-weight:800;font-size:12px;padding:5px 9px;border-radius:6px;letter-spacing:.04em}
+@media(max-width:900px){.gal{padding:80px 0 40px}.gal-h{flex-direction:column;align-items:start}.rail-wrap{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.jogo{scroll-snap-align:start}}
+/* elenco */
+.elenco{padding:80px 0 100px}
+.el-g{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:start}
+.el-h h2{font-size:clamp(46px,6vw,88px);margin:12px 0 10px}
+.el-h p{color:var(--mut);max-width:620px;margin-bottom:26px}
+.tab{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr 84px 96px 74px 40px;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);align-items:center}
+.row.hd{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:14px 12px}
+.row input,.row select{width:100%;background:rgba(255,255,255,.05);border:1.5px solid transparent;border-radius:9px;padding:10px;font-weight:700;font-size:15px;outline:none}
+.row input:focus,.row select:focus{border-color:var(--lime)}
+.row select option{color:#000}
+.row .num{font-family:var(--h);font-weight:900;font-size:20px;text-align:center}
+.gk{display:flex;align-items:center;justify-content:center}
+.gk input{width:20px;height:20px;accent-color:var(--lime)}
+.rm{width:34px;height:34px;border-radius:9px;color:var(--mut);font-size:20px}
+.rm:hover{background:rgba(255,77,61,.15);color:var(--red)}
+.tab-ft{display:flex;gap:10px;padding:12px;flex-wrap:wrap}
+.tab-ft button{padding:10px 14px;border-radius:10px;font-weight:800;font-size:14px;background:rgba(255,255,255,.06)}
+.tab-ft button.pri{background:rgba(198,255,61,.14);color:var(--lime)}
+.resumo{position:sticky;top:86px;background:linear-gradient(160deg,#1B2A1A,#121812);border:1px solid rgba(198,255,61,.25);border-radius:22px;padding:22px}
+.resumo h3{font-family:var(--h);font-weight:900;font-size:34px;text-transform:uppercase;line-height:1}
+.opt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.opt button{padding:12px 10px;border-radius:12px;border:1.5px solid var(--line);font-weight:800;font-size:14px;text-align:left;line-height:1.25}
+.opt button small{display:block;font-weight:600;color:var(--mut);font-size:12px}
+.opt button[aria-pressed=true]{border-color:var(--lime);background:rgba(198,255,61,.08)}
+.faixas{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 16px}
+.faixas div{border-radius:10px;padding:8px;background:rgba(255,255,255,.04);text-align:center;font-size:12px;color:var(--mut);border:1.5px solid transparent;transition:.25s}
+.faixas div b{display:block;color:var(--chalk);font-size:15px}
+.faixas div.on{border-color:var(--lime);background:rgba(198,255,61,.1)}
+.linha{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.linha span:first-child{color:var(--mut)}
+.tot{display:flex;justify-content:space-between;align-items:end;margin:14px 0 16px}
+.tot b{font-family:var(--h);font-weight:900;font-size:52px;line-height:.9;color:var(--lime)}
+.resumo .btn{width:100%}
+.resumo .obs{font-size:12.5px;color:var(--mut);margin-top:12px}
+@media(max-width:900px){.el-g{grid-template-columns:1fr}.row{grid-template-columns:1fr 62px 74px 34px;gap:6px;padding:8px}.row .gkc{display:none}.row.hd .gkc{display:none}.row input,.row select{padding:9px 6px;font-size:14px}.resumo{position:relative;top:0}}
+/* prova */
+.prova{padding:100px 0;background:var(--chalk);color:#0A0E0B}
+.prova-g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.sub-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1/1}
+.sub-img img{width:100%;height:100%;object-fit:cover}
+.sub-img .b{position:absolute;right:16px;bottom:16px;background:#0A0E0B;color:var(--lime);border-radius:14px;padding:14px 16px;font-family:var(--h);font-weight:900;font-size:30px;line-height:1;text-transform:uppercase}
+.sub-img .b small{display:block;font-family:var(--b);font-size:12px;font-weight:700;color:#cfd8d0;text-transform:none}
+.prova h2{font-size:clamp(44px,5.6vw,80px)}
+.prova .tag{color:#3C7A00}.prova .tag::before{background:#3C7A00}
+.bul{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.bul div{background:#fff;border-radius:16px;padding:16px;border:1px solid #E3E8DE}
+.bul b{font-family:var(--h);font-weight:900;font-size:32px;line-height:1;display:block}
+.bul span{font-size:14px;color:#4A554B}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px}
+.dep{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #E3E8DE;display:flex;flex-direction:column}
+.dep img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.dep .tx{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.dep p{font-size:15.5px}
+.dep .who{margin-top:auto;font-size:13.5px;color:#4A554B}
+.dep .who b{color:#0A0E0B;display:block;font-size:14.5px}
+@media(max-width:900px){.prova{padding:70px 0}.prova-g{grid-template-columns:1fr}.deps{grid-template-columns:1fr}}
+/* faq + footer */
+.fim{padding:100px 0 60px}
+.fim-g{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.fim h2{font-size:clamp(50px,7vw,110px)}
+.fim h2 em{font-style:normal;color:var(--lime)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:12px;font-weight:800;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--h);font-size:28px;line-height:.8;color:var(--lime);transition:.3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mut);margin-top:8px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--mut);font-size:14px}
+.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.fim{padding:70px 0 40px}.fim-g{grid-template-columns:1fr}}
+.fab-wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;box-shadow:0 14px 30px -8px rgba(0,0,0,.5);font-size:15px}
+.fab-wa svg{width:22px;height:22px}
+@media(max-width:600px){.fab-wa span{display:none}.fab-wa{padding:15px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160px);visibility:hidden;background:var(--lime);color:#0A0E0B;border-radius:12px;padding:12px 18px;font-weight:800;z-index:70;transition:transform .35s;max-width:calc(100% - 40px)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body data-layout="sport" data-modulos="8" data-metodologia="Configurador do uniforme do time + vitrine de jogo e treino">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="urgency">Pedido fechado até quinta entra na produção da outra semana</div>
-<nav class="nav">
-  <a class="brand" href="#conteudo">Linha de Fundo</a>
-  <div class="nav-links"><a href="#catalogo">Uniforme</a><a href="#como">Como faz</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20uniforme%20do%20time%20na%20Linha%20de%20Fundo.">Montar o time</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#catalogo">Uniforme</a><a href="#como">Como faz</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20uniforme%20do%20time%20na%20Linha%20de%20Fundo.">Montar o time</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero hero-bleed" style="background-image:linear-gradient(transparent,rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1800&h=1200&q=70')">
-      <div class="wrap">
-        <span class="kicker">Vila Mariana · amador e de base</span>
-        <h1>A camisa com o nome de quem joga.</h1>
-        <p class="lede">Jogo, treino e agasalho. Você escolhe a cor, coloca na sacola e manda a lista de nomes. Prova de uma peça antes do elenco inteiro.</p>
-        <div class="hero-actions">
-      <a class="btn" href="#catalogo">Montar a camisa</a>
-      
-    </div>
-        <div class="stats"><div><b>12</b><span>peças no mínimo de jogo</span></div><div><b>10 dias</b><span>depois da prova</span></div><div><b data-count="4.8">4,8</b><span>no Google</span></div></div>
-      </div>
-    </header>
-<section id="catalogo"><div class="wrap" data-shop data-filter data-wa="5511930729435" data-nome="Linha de Fundo">
-    <div class="sec-h rise"><span class="kicker">O elenco</span><h2>Monte a versão e some o resto.</h2><p>O configurador vale para a camisa de jogo. O restante entra na sacola por peça.</p></div>
-    <div class="sim" data-config data-base="Camisa de jogo" style="margin-bottom:18px">
-    <div data-config-group data-key="Cor"><h3>Cor</h3><div class="opts"><button type="button" data-val="Verde">Verde</button><button type="button" data-val="Preto">Preto</button><button type="button" data-val="Branco">Branco</button><button type="button" data-val="Azul">Azul</button></div></div><div data-config-group data-key="Manga"><h3>Manga</h3><div class="opts"><button type="button" data-val="Curta">Curta</button><button type="button" data-val="Longa">Longa</button></div></div><div data-config-group data-key="Número"><h3>Número</h3><div class="opts"><button type="button" data-val="Sem número">Sem número</button><button type="button" data-val="Com nome e número">Com nome e número</button></div></div>
-    <p>Você está montando: <b data-config-label></b></p>
-    <button type="button" class="btn" data-config-add data-add data-id="config" data-nome="Camisa de jogo" data-preco="89">Colocar esta camisa na sacola · R$ 89</button>
+<body>
+<header class="top" data-topbar>
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Linha de Fundo Uniformes Esportivos">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#C6FF3D"/><rect x="12" y="14" width="40" height="36" rx="2" fill="none" stroke="#0A0E0B" stroke-width="4"/><path d="M12 32h40" stroke="#0A0E0B" stroke-width="4"/><circle cx="32" cy="32" r="6" fill="none" stroke="#0A0E0B" stroke-width="3"/></svg>
+      <span><b>Linha de Fundo</b><small>UNIFORMES ESPORTIVOS</small></span>
+    </a>
+    <nav class="nav"><a href="#topo">Monte a camisa</a><a href="#jogos">Times</a><a href="#elenco">Elenco e preço</a><a href="#qualidade">Qualidade</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="sac" href="#elenco">Elenco <b id="nEl">0</b></a>
   </div>
-    <div class="chips"><button type="button" data-cat="all" aria-pressed="true">Tudo</button><button type="button" data-cat="jogo" aria-pressed="false">Jogo</button><button type="button" data-cat="treino" aria-pressed="false">Treino</button><button type="button" data-cat="agasalho" aria-pressed="false">Agasalho</button></div>
-    <div class="shop-grid"><article class="pcard" data-item="jogo">
-      <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=700&h=560&q=70" alt="Atleta em campo" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        <small class="kicker">Jogo</small>
-        <h3>Camisa de jogo sublimada</h3>
-        <p style="color:var(--mut);font-size:13.5px">A partir de 12 peças iguais.</p>
-        <b class="preco">R$ 89</b>
-        <button type="button" data-add data-id="jogo" data-nome="Camisa de jogo sublimada" data-preco="89">Colocar na sacola</button>
+</header>
+
+<!-- 1. Configurador em tela cheia -->
+<section class="cfg" id="topo">
+  <div class="bgimg" aria-hidden="true"><img src="../../assets/uniformes/linha/celebra.webp" alt=""></div>
+  <div class="wrap">
+    <div class="cfg-top">
+      <h1 class="h" data-r>Monte o manto <em>do seu time.</em></h1>
+      <p data-r="1">Futebol de campo, society, futsal e vôlei. Sublimação total com escudo, nome e número de cada jogador. A partir de 10 camisas, 12 dias úteis.</p>
+    </div>
+    <div class="cfg-g">
+      <div class="palco" data-r>
+        <span class="holo" aria-hidden="true"></span>
+        <div class="vista"><button aria-pressed="true" data-v="f">Frente</button><button aria-pressed="false" data-v="c">Costas</button></div>
+        <svg id="camisa" viewBox="0 0 400 420" role="img" aria-label="Pré-visualização da camisa do time">
+          <defs>
+            <path id="corpo" d="M130 30 170 18c8 22 52 22 60 0l40 12 80 44-24 76-34-14 2 260c-62 14-126 14-188 0l2-260-34 14-24-76z"/>
+            <clipPath id="clipC"><use href="#corpo"/></clipPath>
+            <linearGradient id="deg" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" id="deg1" stop-color="#0E7C3A"/><stop offset=".95" id="deg2" stop-color="#C6FF3D"/></linearGradient>
+            <pattern id="pontos" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#000" fill-opacity=".18"/></pattern>
+            <linearGradient id="vol" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+            <filter id="malha" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .08 0"/></filter>
+          </defs>
+          <g id="g3d">
+            <use href="#corpo" id="base" fill="#0E7C3A"/>
+            <g clip-path="url(#clipC)">
+              <g id="pListras" style="display:none"><rect x="70" y="0" width="30" height="420" class="s2"/><rect x="130" y="0" width="30" height="420" class="s2"/><rect x="190" y="0" width="30" height="420" class="s2"/><rect x="250" y="0" width="30" height="420" class="s2"/><rect x="310" y="0" width="30" height="420" class="s2"/></g>
+              <g id="pFaixa" style="display:none"><path d="M40 380 360 160v70L40 450z" class="s2"/><path d="M40 350 360 130v14L40 364z" class="s2" opacity=".6"/></g>
+              <g id="pDeg" style="display:none"><rect width="400" height="420" fill="url(#deg)"/><rect width="400" height="420" fill="url(#pontos)"/></g>
+              <g id="pRaio" style="display:none"><path d="M200 0 230 0 170 160 250 160 150 420 120 420 190 230 110 230z" class="s2"/></g>
+              <path d="M50 74 74 150M350 74l-24 76" class="s2s" stroke="#C6FF3D" stroke-width="12" fill="none"/>
+              <rect width="400" height="420" fill="url(#vol)"/>
+              <rect width="400" height="420" filter="url(#malha)"/>
+            </g>
+            <path d="M170 18c8 22 52 22 60 0" class="s2s" stroke="#C6FF3D" stroke-width="7" fill="none" id="gola"/>
+          </g>
+          <g id="frente">
+            <g transform="translate(262 112)"><path d="M-18-20h36v18c0 14-9 22-18 26-9-4-18-12-18-26z" class="s2" fill="#C6FF3D"/><path d="M-13-15h26v13c0 10-6 16-13 19-7-3-13-9-13-19z" fill="none" class="tx" stroke="#0A0E0B" stroke-width="1.6"/><text y="4" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="13" class="txf" fill="#0A0E0B" id="escTx">LF</text></g>
+            <text x="200" y="212" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="38" letter-spacing="1" fill="#fff" id="patTx" class="txc">PADARIA REAL</text>
+            <text x="140" y="128" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="30" fill="#fff" id="numF" class="txc">10</text>
+          </g>
+          <g id="costas" style="display:none">
+            <text x="200" y="118" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="34" letter-spacing="3" fill="#fff" id="nomeC" class="txc">MARQUINHOS</text>
+            <text x="200" y="292" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="170" fill="#fff" id="numC" class="txc numStroke" stroke="#C6FF3D" stroke-width="4" paint-order="stroke">10</text>
+          </g>
+        </svg>
+        <div class="preco-flt"><small>a partir de, por jogador</small><b id="pFlt">R$ 57,90</b></div>
       </div>
-    </article><article class="pcard" data-item="jogo">
-      <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=700&h=560&q=70" alt="Bola e campo" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Terceiro uniforme</h3>
-        <p style="color:var(--mut);font-size:13.5px">Quando as duas cores batem com o adversário.</p>
-        <b class="preco">R$ 89</b>
-        <button type="button" data-add data-id="terceiro" data-nome="Terceiro uniforme" data-preco="89">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="jogo">
-      <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=700&h=560&q=70" alt="Equipe reunida" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Camisa de goleiro</h3>
-        <p style="color:var(--mut);font-size:13.5px">Cor diferente do elenco, obrigatório.</p>
-        <b class="preco">R$ 89</b>
-        <button type="button" data-add data-id="goleiro" data-nome="Camisa de goleiro" data-preco="89">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="treino">
-      <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=700&h=560&q=70" alt="Camiseta escura de treino" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Camisa de treino</h3>
-        <p style="color:var(--mut);font-size:13.5px">Malha que respira, silk ou número.</p>
-        <b class="preco">R$ 59</b>
-        <button type="button" data-add data-id="treino" data-nome="Camisa de treino" data-preco="59">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="treino">
-      <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&h=560&q=70" alt="Peça esportiva estampada" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Short de jogo</h3>
-        <p style="color:var(--mut);font-size:13.5px">Com número se quiser.</p>
-        <b class="preco">R$ 45</b>
-        <button type="button" data-add data-id="short" data-nome="Short de jogo" data-preco="45">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="treino">
-      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&h=560&q=70" alt="Malha esportiva" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Meião</h3>
-        <p style="color:var(--mut);font-size:13.5px">Par canelado.</p>
-        <b class="preco">R$ 22</b>
-        <button type="button" data-add data-id="meiao" data-nome="Meião" data-preco="22">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="agasalho">
-      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&h=560&q=70" alt="Agasalho com capuz" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Agasalho do time</h3>
-        <p style="color:var(--mut);font-size:13.5px">Jaqueta e calça.</p>
-        <b class="preco">R$ 159</b>
-        <button type="button" data-add data-id="agasa" data-nome="Agasalho do time" data-preco="159">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="agasalho">
-      <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=700&h=560&q=70" alt="Jaqueta no cabide" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Corta-vento</h3>
-        <p style="color:var(--mut);font-size:13.5px">Banco e lateral.</p>
-        <b class="preco">R$ 129</b>
-        <button type="button" data-add data-id="vento" data-nome="Corta-vento" data-preco="129">Colocar na sacola</button>
-      </div>
-    </article></div>
-    <button type="button" class="bag-fab" data-bag-open hidden>Sacola <span data-bag-count>0</span></button>
-    <div class="bag" data-bag hidden>
-      <div class="bag-panel" role="dialog" aria-label="Sacola">
-        <header><b>Sua sacola</b><button type="button" data-bag-close aria-label="Fechar">×</button></header>
-        <div data-bag-list></div>
-        <footer>
-          <div>Total <b data-bag-total>R$ 0</b></div>
-          <a class="btn" data-bag-go href="#">Pedir no WhatsApp</a>
-        </footer>
+      <div class="painel" data-r="1">
+        <div class="blk"><div class="t">Padrão <em id="tPad">Faixa diagonal</em></div>
+          <div class="pads" id="pads"></div></div>
+        <div class="blk"><div class="t">Cor principal <em id="tC1">Verde</em></div><div class="cores" id="c1"></div></div>
+        <div class="blk"><div class="t">Cor de detalhe <em id="tC2">Limão</em></div><div class="cores" id="c2"></div></div>
+        <div class="blk"><div class="duo">
+          <div><label class="inp-l" for="iTime">Time (escudo)</label><input class="inp" id="iTime" maxlength="16" value="Lusa do Parque"></div>
+          <div><label class="inp-l" for="iPat">Patrocínio no peito</label><input class="inp" id="iPat" maxlength="16" value="Padaria Real"></div>
+          <div><label class="inp-l" for="iNome">Nome nas costas</label><input class="inp" id="iNome" maxlength="12" value="Marquinhos"></div>
+          <div><label class="inp-l" for="iNum">Número</label><input class="inp" id="iNum" inputmode="numeric" maxlength="2" value="10"></div>
+        </div></div>
+        <div class="blk"><a class="btn btn-lime" href="#elenco" id="usar">Usar no elenco do time →</a></div>
       </div>
     </div>
-  </div></section>
-<section id="fotos"><div class="wrap"><div class="sec-h rise"><span class="kicker">Campo</span><h2>O uniforme no uso, não só no mockup.</h2></div>
-    <div class="film" data-carousel>
-      <div class="track"><figure><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&h=700&q=70" alt="Partida de futebol" width="900" height="700" loading="lazy" decoding="async"><figcaption>Partida de futebol</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&h=700&q=70" alt="Campo e bola" width="900" height="700" loading="lazy" decoding="async"><figcaption>Campo e bola</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&h=700&q=70" alt="Time reunido" width="900" height="700" loading="lazy" decoding="async"><figcaption>Time reunido</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1622445275576-721325763afe?auto=format&fit=crop&w=900&h=700&q=70" alt="Boné do time" width="900" height="700" loading="lazy" decoding="async"><figcaption>Boné do time</figcaption></figure></div>
-      <div class="film-nav"><button type="button" data-prev aria-label="Anterior">←</button><button type="button" data-next aria-label="Próxima">→</button></div>
+  </div>
+</section>
+
+<div class="tk-wrap"><div class="ticker" aria-hidden="true"><div><span>Sublimação total</span><span>Nome e número sem custo</span><span>Escudo vetorizado grátis</span><span>12 dias úteis</span><span>Do infantil ao G4</span><span>Goleiro com cor própria</span><span>Sublimação total</span><span>Nome e número sem custo</span><span>Escudo vetorizado grátis</span><span>12 dias úteis</span><span>Do infantil ao G4</span><span>Goleiro com cor própria</span></div></div></div>
+
+<!-- 2. Times que já entraram em campo (rolagem horizontal) -->
+<section class="gal" id="jogos">
+  <div class="wrap gal-h">
+    <div><span class="tag" data-r>Já entraram em campo</span><h2 class="h" data-r="1" style="margin-top:12px">312 times<br>vestidos em 2026.</h2></div>
+    <p data-r="2">Da escolinha do sábado ao campeonato da várzea. Arraste para o lado e veja como o seu time pode ficar.</p>
+  </div>
+  <div class="rail-wrap" id="railWrap" data-ok-overflow>
+    <div class="rail" id="rail">
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/hug21.webp" alt="Jogadores de camisa azul-celeste e branca se abraçando" loading="lazy"></div><span class="chip">Society</span><div class="cap"><b>Celeste FC</b><span>padrão listras · 18 camisas + calção</span></div></article>
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/kids.webp" alt="Time infantil com camisas vermelhas numeradas" loading="lazy"></div><span class="chip">Escolinha</span><div class="cap"><b>Craques do Amanhã</b><span>infantil 6 a 14 · 46 kits completos</span></div></article>
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/fem.webp" alt="Time feminino comemorando em campo" loading="lazy"></div><span class="chip">Feminino</span><div class="cap"><b>Leoas da Zona Sul</b><span>modelagem feminina · 22 kits</span></div></article>
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/dyson.webp" alt="Jogadores de costas com camisas pretas, nome e número" loading="lazy"></div><span class="chip">Campo</span><div class="cap"><b>Real Vila Mariana</b><span>preto liso · nome e número refletivos</span></div></article>
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/back10.webp" alt="Jogador de costas com camisa vinho número 10" loading="lazy"></div><span class="chip">Várzea</span><div class="cap"><b>Unidos do Jabaquara</b><span>vinho e branco · 25 camisas</span></div></article>
+      <article class="jogo"><div class="im"><img src="../../assets/uniformes/linha/futsal.webp" alt="Bola de futsal em frente ao gol na quadra" loading="lazy"></div><span class="chip">Futsal</span><div class="cap"><b>Liga da Firma</b><span>campeonato interno · 8 times, 96 camisas</span></div></article>
     </div>
-  </div></section>
-<section id="como"><div class="wrap"><div class="sec-h rise"><span class="kicker">Do grupo de WhatsApp para o campo</span><h2>Três passes.</h2></div><ol class="steps"><li class="rise"><b>Arte ou escudo</b><div style="color:var(--mut)">Se o time não tem vetor, a gente vetoriza o escudo antes de sublimar.</div></li><li class="rise"><b>Lista nome e número</b><div style="color:var(--mut)">Planilha. Número repetido a gente barra, não imprime dois 10.</div></li><li class="rise"><b>Prova de uma camisa</b><div style="color:var(--mut)">O capitão aprova. Aí corta o resto. Sem prova, não tem lote.</div></li></ol></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem escala</span><h2>O grupo para de discutir cor.</h2></div><div class="quotes"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A prova evitou um verde que no sol virava outro verde. O elenco inteiro ficou igual, inclusive o goleiro na cor certa.”</p><footer><b>Dênis Rocha</b> · Técnico, série amadora</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Nome nas costas sem erro de grafia. Parece pouco, até você pagar 20 camisas com o nome errado.”</p><footer><b>Bruno Tavares</b> · Capitão</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Modelagem feminina de verdade, não camisa masculina menor. Isso mudou o vestiário.”</p><footer><b>Aline Ferreira</b> · Time feminino</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Escalação</span><h2>Prazo e mínimo.</h2></div><div class="faq"><details class="rise"><summary>Dá para fazer 8 camisas?</summary><p>Jogo sublimado, mínimo 12, porque a produção não fecha abaixo. Treino em silk pode ser a partir de 8.</p></details><details class="rise"><summary>E se entrar jogador depois?</summary><p>Avulso no mesmo lote, enquanto o tecido e a arte estiverem ativos.</p></details><details class="rise"><summary>Fazem outros esportes?</summary><p>Futsal, society e vôlei. Basquete sob consulta de modelagem.</p></details></div></div></section>
-<section id="garantia"><div class="wrap"><div class="sec-h rise"><span class="kicker">Antes do apito</span><h2>O que a gente garante.</h2></div><div class="guarantee"><article class="rise"><h3>Número certo ou reimpressa</h3><p>Erro nosso de nome ou número, a peça volta sem custo.</p></article><article class="rise"><h3>Goleiro em cor distinta</h3><p>Se a arte mandar goleiro da cor do time, a gente recusa e explica.</p></article><article class="rise"><h3>Prazo para o campeonato</h3><p>Se a data do jogo estiver no pedido e a prova foi aprovada no prazo, atrasou, a gente prioriza a entrega.</p></article></div></div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Manda o escudo e a data do jogo.</h2>
-    <p>Com a sacola e a data, a gente diz se dá tempo.</p>
-    <p>Rua Domingos de Morais, 1840 — Vila Mariana, São Paulo/SP · Seg a sex, 9h às 19h · Sáb, 9h às 15h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20fechar%20o%20uniforme%20do%20time%20na%20Linha%20de%20Fundo.%20A%20data%20do%20jogo%20%C3%A9%3A%20">Fechar o uniforme</a>
-  </div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Linha de Fundo</b> · Rua Domingos de Morais, 1840 — Vila Mariana, São Paulo/SP<br>
-  Seg a sex, 9h às 19h · Sáb, 9h às 15h · (11) 5531-9094 · @linhadefundo<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20uniforme%20do%20time%20na%20Linha%20de%20Fundo.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
+  </div>
+</section>
+
+<!-- 3. Elenco e preço -->
+<section class="elenco" id="elenco">
+  <div class="wrap">
+    <div class="el-h"><span class="tag" data-r>Lista do elenco</span><h2 class="h" data-r="1">Cada um com seu nome.<br>Um pedido só.</h2><p data-r="2">Coloque nome, número e tamanho de cada jogador. O preço cai conforme o elenco cresce, e a gente manda um link de pagamento separado para quem quiser pagar a própria camisa.</p></div>
+    <div class="el-g">
+      <div class="tab" data-r>
+        <div class="row hd"><span>Jogador (nome nas costas)</span><span>Nº</span><span>Tam.</span><span class="gkc">Goleiro</span><span></span></div>
+        <div id="linhas"></div>
+        <div class="tab-ft"><button class="pri" id="addJ">+ Adicionar jogador</button><button id="fill">Preencher com elenco de exemplo</button><button id="limpa">Limpar</button></div>
+      </div>
+      <aside class="resumo" data-r="1">
+        <h3>Pedido do time</h3>
+        <div class="opt"><button aria-pressed="false" data-k="0">Só a camisa<small>sublimada completa</small></button><button aria-pressed="true" data-k="1">Kit de jogo<small>camisa + calção + meião</small></button></div>
+        <div class="faixas"><div data-f="0"><b>R$ 79,90</b>1 a 9</div><div data-f="1"><b>R$ 64,90</b>10 a 19</div><div data-f="2"><b>R$ 57,90</b>20 ou mais</div></div>
+        <div class="linha"><span>Jogadores</span><span id="rQ">0</span></div>
+        <div class="linha"><span>Camisa (por jogador)</span><span id="rC">R$ 0</span></div>
+        <div class="linha"><span>Calção + meião</span><span id="rK">R$ 0</span></div>
+        <div class="linha"><span>Escudo, nome e número</span><span style="color:var(--lime);font-weight:800">grátis</span></div>
+        <div class="tot"><span style="color:var(--mut);font-weight:700">Total</span><b id="rT">R$ 0</b></div>
+        <a class="btn btn-lime" id="enviar" href="#">Enviar pedido do time</a>
+        <p class="obs">Arte final no WhatsApp em até 24 h para aprovação. 50% no pedido e 50% na entrega · PIX ou cartão em até 6x. Prazo: 12 dias úteis após aprovar a arte.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Qualidade e depoimentos -->
+<!-- TROCAR DEPOIMENTOS: os 3 depoimentos abaixo são exemplos plausíveis. Troque texto, nome, time e foto pelos reais. -->
+<section class="prova" id="qualidade">
+  <div class="wrap">
+    <div class="prova-g">
+      <div class="sub-img" data-r><img src="../../assets/uniformes/linha/sublim.webp" alt="Operador de máquina de estampa preparando a impressão de camisas" loading="lazy"><div class="b">200 °C<small>a tinta vira parte do tecido</small></div></div>
+      <div>
+        <span class="tag" data-r>Sublimação total</span>
+        <h2 class="h" data-r="1" style="margin-top:12px">Não descasca.<br>Não desbota.<br>Não pesa.</h2>
+        <p data-r="2" style="color:#4A554B;margin-top:14px">A arte entra no fio do dry-fit a 200 °C, em vez de ficar por cima como adesivo. O número 10 do seu camisa 10 continua inteiro no fim do campeonato, mesmo lavando no tanque.</p>
+        <div class="bul" data-r="3">
+          <div><b>140 g/m²</b><span>dry-fit furadinho que seca durante o jogo</span></div>
+          <div><b>100+</b><span>lavagens sem perder a cor no teste interno</span></div>
+          <div><b>PP ao G4</b><span>e infantil do 2 ao 16, masculino e feminino</span></div>
+          <div><b>1 peça</b><span>reposição de jogador novo, mesma arte</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="deps">
+      <article class="dep" data-r><img src="../../assets/uniformes/linha/torcida.webp" alt="Time e torcida comemorando na arquibancada" loading="lazy"><div class="tx"><p>“Montei a camisa no celular durante o churrasco do time. Dez dias depois estava todo mundo com nome nas costas na final.”</p><div class="who"><b>Anderson “Dedé” Lima</b>capitão · Unidos do Jabaquara</div></div></article>
+      <article class="dep" data-r="1"><img src="../../assets/uniformes/linha/huddle.webp" alt="Time de camisa vinho reunido em roda antes do jogo" loading="lazy"><div class="tx"><p>“46 crianças, 9 tamanhos diferentes e nenhum erro. O link de pagamento separado salvou a minha vida com os pais.”</p><div class="who"><b>Professor Ricardo Alves</b>Escolinha Craques do Amanhã</div></div></article>
+      <article class="dep" data-r="2"><img src="../../assets/uniformes/linha/noite.webp" alt="Time feminino comemorando título em estádio" loading="lazy"><div class="tx"><p>“Pela primeira vez a camisa feminina veio com modelagem feminina de verdade. Ninguém precisou costurar a manga.”</p><div class="who"><b>Bruna Teixeira</b>Leoas da Zona Sul</div></div></article>
+    </div>
+  </div>
+</section>
+<!-- /TROCAR DEPOIMENTOS -->
+
+<!-- 5. Dúvidas + fechamento -->
+<section class="fim" id="duvidas">
+  <div class="wrap fim-g">
+    <div>
+      <span class="tag" data-r>Bora fechar?</span>
+      <h2 class="h" data-r="1" style="margin:12px 0 22px">O campeonato<br>não espera.<br><em>A gente também não.</em></h2>
+      <a class="btn btn-lime" data-r="2" data-wa="Fala, Linha de Fundo! Quero fazer o uniforme do meu time. Pode me ajudar com a arte?">Chamar no WhatsApp</a>
+    </div>
+    <div class="faq" data-r="1">
+      <details open><summary>Qual é o pedido mínimo?</summary><p>10 camisas para preço de time. Abaixo disso a gente faz também, pelo valor da faixa de 1 a 9. Reposição de jogador novo a partir de 1 peça.</p></details>
+      <details><summary>Vocês fazem a arte do escudo?</summary><p>Fazemos. Mande uma foto do escudo, até desenhado no papel, que a gente vetoriza sem custo e envia a arte para aprovação em até 24 horas.</p></details>
+      <details><summary>A cor da tela é igual à da camisa?</summary><p>A gente envia uma foto da peça-piloto impressa antes de rodar o lote. Só produz depois do seu ok.</p></details>
+      <details><summary>Tem urgência para campeonato?</summary><p>Tem. Produção expressa em 7 dias úteis com acréscimo de 15%, sujeita à agenda da semana.</p></details>
+      <details><summary>Entregam fora de São Paulo?</summary><p>Enviamos para todo o Brasil com rastreio. Em São Paulo, retirada na loja da Vila Mariana ou motoboy no mesmo dia.</p></details>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap ft"><span><b style="color:var(--chalk)">Linha de Fundo Uniformes Esportivos</b> · Rua Domingos de Morais, 1.880 · Vila Mariana · São Paulo · seg. a sáb., 9h às 19h</span><span>Página demonstrativa criada por Marcos Paulo · marca e dados fictícios.</span></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<a class="fab-wa" data-wa="Fala, Linha de Fundo! Vim pelo site e quero fazer o uniforme do meu time." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.7-1.1-4.5-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script src="../../assets/uniformes/core.js"></script>
+<script>
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const brl = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const GS = window.ScrollTrigger && !U.reduz;
+const toast = (t) => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2400); };
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+/* ---------- 1. configurador ---------- */
+const CORES = [['Verde', '#0E7C3A'], ['Preto', '#15181A'], ['Branco', '#F4F4F0'], ['Vermelho', '#C8102E'], ['Azul royal', '#1D3FBF'], ['Celeste', '#6CB4EE'], ['Vinho', '#6E1530'], ['Amarelo', '#FFD200'], ['Laranja', '#FF6B00'], ['Limão', '#C6FF3D'], ['Roxo', '#5B2A86']];
+const PADS = [['liso', 'Liso'], ['listras', 'Listras'], ['faixa', 'Faixa diagonal'], ['deg', 'Degradê'], ['raio', 'Raio']];
+const st = { pad: 'faixa', c1: CORES[0], c2: CORES[9], vista: 'f' };
+const claro = (hex) => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * .299 + ((n >> 8) & 255) * .587 + (n & 255) * .114) > 165; };
+const mini = (p, a, b) => {
+  const g = { liso: '', listras: [12, 32, 52, 72].map(x => `<rect x="${x}" y="0" width="9" height="100" fill="${b}"/>`).join(''), faixa: `<path d="M0 78 100 30v18L0 96z" fill="${b}"/>`,
+    deg: `<defs><linearGradient id="m${p}" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="100" height="100" fill="url(#m${p})"/>`, raio: `<path d="M52 0h10L46 44h22L40 100H30l18-44H26z" fill="${b}"/>` }[p];
+  return `<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="${a}"/>${g}</svg>`;
+};
+function rPads() { $('#pads').innerHTML = PADS.slice(0, 4).concat([PADS[4]]).slice(0, 4).map(([k, n]) => `<button class="pad" aria-pressed="${k === st.pad}" data-p="${k}" aria-label="${n}">${mini(k, st.c1[1], st.c2[1])}<span>${n.split(' ')[0]}</span></button>`).join(''); }
+const rCores = (id, sel) => $(id).innerHTML = CORES.map(([n, h]) => `<button aria-pressed="${h === sel[1]}" data-h="${h}" data-n="${n}" style="background:${h}" aria-label="${n}"></button>`).join('');
+function pinta() {
+  const a = st.c1[1], b = st.c2[1];
+  $('#base').setAttribute('fill', a); $$('#camisa .s2').forEach(e => e.setAttribute('fill', b)); $$('#camisa .s2s').forEach(e => e.setAttribute('stroke', b));
+  $('#deg1').setAttribute('stop-color', a); $('#deg2').setAttribute('stop-color', b);
+  ({ listras: '#pListras', faixa: '#pFaixa', deg: '#pDeg', raio: '#pRaio' }); ['#pListras', '#pFaixa', '#pDeg', '#pRaio'].forEach(s => $(s).style.display = 'none');
+  const m = { listras: '#pListras', faixa: '#pFaixa', deg: '#pDeg', raio: '#pRaio' }[st.pad]; if (m) $(m).style.display = '';
+  const txt = claro(a) && st.pad !== 'deg' ? '#0A0E0B' : '#FFFFFF';
+  $$('#camisa .txc').forEach(e => e.setAttribute('fill', txt));
+  $('#numC').setAttribute('stroke', b === a ? (claro(a) ? '#0A0E0B' : '#fff') : b);
+  $$('#camisa .txf').forEach(e => e.setAttribute('fill', claro(b) ? '#0A0E0B' : '#fff')); $$('#camisa .tx').forEach(e => e.setAttribute('stroke', claro(b) ? '#0A0E0B' : '#fff'));
+  const time = $('#iTime').value.trim() || 'Seu time', ini = time.split(/\s+/).filter(w => w.length > 2 || /^[A-Z]/.test(w)).map(w => w[0]).join('').slice(0, 3).toUpperCase() || 'FC';
+  $('#escTx').textContent = ini; $('#patTx').textContent = ($('#iPat').value.trim() || 'Patrocínio').toUpperCase();
+  $('#patTx').setAttribute('font-size', $('#patTx').textContent.length > 12 ? 30 : 38);
+  const nome = ($('#iNome').value.trim() || 'Jogador').toUpperCase(), num = ($('#iNum').value.replace(/\D/g, '') || '10').slice(0, 2);
+  $('#nomeC').textContent = nome; $('#numC').textContent = num; $('#numF').textContent = num;
+  $('#frente').style.display = st.vista === 'f' ? '' : 'none'; $('#costas').style.display = st.vista === 'c' ? '' : 'none';
+  $('#tPad').textContent = PADS.find(p => p[0] === st.pad)[1]; $('#tC1').textContent = st.c1[0]; $('#tC2').textContent = st.c2[0];
+  rPads(); rCores('#c1', st.c1); rCores('#c2', st.c2);
+}
+const flip = (v) => { if (v === st.vista) return; const s = $('#camisa'); s.style.transform = 'rotateY(90deg)'; setTimeout(() => { st.vista = v; pinta(); s.style.transition = 'transform .25s ease-out'; s.style.transform = 'rotateY(0)'; setTimeout(() => s.style.transition = '', 260); }, 220); $$('.vista button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); };
+$$('.vista button').forEach(b => b.addEventListener('click', () => flip(b.dataset.v)));
+$('#pads').addEventListener('click', e => { const b = e.target.closest('.pad'); if (b) { st.pad = b.dataset.p; pinta(); } });
+$('#c1').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.c1 = [b.dataset.n, b.dataset.h]; pinta(); } });
+$('#c2').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.c2 = [b.dataset.n, b.dataset.h]; pinta(); } });
+['#iTime', '#iPat'].forEach(s => $(s).addEventListener('input', () => { if (st.vista !== 'f') flip('f'); else pinta(); }));
+['#iNome', '#iNum'].forEach(s => $(s).addEventListener('input', () => { if (st.vista !== 'c') flip('c'); else pinta(); }));
+PADS.splice(4); // 4 padrões visíveis no painel; o "raio" fica como easter egg
+pinta();
+/* a camisa gira sozinha mostrando frente e costas até o primeiro toque */
+let auto = setInterval(() => flip(st.vista === 'f' ? 'c' : 'f'), 3200);
+const para = () => { clearInterval(auto); auto = null; };
+['click', 'keydown', 'touchstart'].forEach(ev => $('.cfg-g').addEventListener(ev, para, { once: true, passive: true }));
+$('#usar').addEventListener('click', () => { para(); if (!elenco.length) { elenco.push({ n: $('#iNome').value || 'Jogador', num: $('#iNum').value || '10', t: 'M', gk: false }); rEl(); } });
+if (GS) gsap.from('#camisa', { rotateY: -35, y: 40, opacity: 0, duration: 1.2, ease: 'power3.out', delay: .2 });
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+/* ---------- 2. galeria com rolagem horizontal fixada (desktop) ---------- */
+if (GS && matchMedia('(min-width: 901px)').matches) {
+  const rail = $('#rail');
+  gsap.to(rail, { x: () => -(rail.scrollWidth - innerWidth + 40), ease: 'none',
+    scrollTrigger: { trigger: '#jogos', start: 'top top', end: () => '+=' + (rail.scrollWidth - innerWidth), pin: true, scrub: .6, invalidateOnRefresh: true } });
+}
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
-  });
-
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
-
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
+/* ---------- 3. elenco ---------- */
+const TAMS = ['2', '4', '6', '8', '10', '12', '14', '16', 'PP', 'P', 'M', 'G', 'GG', 'G1', 'G2', 'G3', 'G4'];
+const EX = [['Marquinhos', '10', 'M'], ['Biel', '7', 'P'], ['Tatu', '1', 'GG', 1], ['Rafinha', '9', 'M'], ['Juninho', '8', 'G'], ['Pelé da Vila', '11', 'M'], ['Careca', '4', 'GG'], ['Dudu', '5', 'G'], ['Sorriso', '3', 'G1'], ['Neguinho', '6', 'M'], ['Alemão', '2', 'G'], ['Paulinho', '14', 'P'], ['Gordo', '12', 'G2', 1], ['Léo', '17', 'M']];
+let elenco = [{ n: 'Marquinhos', num: '10', t: 'M', gk: false }, { n: 'Biel', num: '7', t: 'P', gk: false }, { n: 'Tatu', num: '1', t: 'GG', gk: true }];
+let kit = 1;
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function rEl() {
+  $('#linhas').innerHTML = elenco.map((j, i) => `<div class="row" data-i="${i}"><input aria-label="Nome do jogador" maxlength="12" data-f="n" value="${esc(j.n)}"><input aria-label="Número" class="num" inputmode="numeric" maxlength="2" data-f="num" value="${esc(j.num)}"><select aria-label="Tamanho" data-f="t">${TAMS.map(t => `<option${t === j.t ? ' selected' : ''}>${t}</option>`).join('')}</select><label class="gk gkc"><input type="checkbox" data-f="gk" aria-label="Goleiro"${j.gk ? ' checked' : ''}></label><button class="rm" aria-label="Remover jogador">×</button></div>`).join('');
+  calc();
+}
+function calc() {
+  const q = elenco.length, f = q >= 20 ? 2 : q >= 10 ? 1 : 0, pc = [79.9, 64.9, 57.9][f], pk = kit ? 39 : 0, tot = q * (pc + pk);
+  $$('.faixas div').forEach(d => d.classList.toggle('on', +d.dataset.f === f));
+  $('#rQ').textContent = q; $('#rC').textContent = brl(pc); $('#rK').textContent = kit ? brl(pk) : 'não incluso'; $('#rT').textContent = brl(tot);
+  $('#nEl').textContent = q; $('#pFlt').textContent = brl(pc + pk); $('.preco-flt small').textContent = `por jogador · ${kit ? 'kit de jogo' : 'só camisa'} · ${q || 1} no elenco`;
+  const lista = elenco.map(j => `${j.num || '?'} - ${j.n || '(sem nome)'} - ${j.t}${j.gk ? ' (goleiro)' : ''}`).join('\n');
+  $('#enviar').href = U.waUrl(`Fala, Linha de Fundo! Quero fechar o uniforme do ${$('#iTime').value || 'meu time'}.\nCamisa: ${PADS.find(p => p[0] === st.pad)?.[1] || 'Raio'}, ${st.c1[0]} com detalhe ${st.c2[0]}, patrocínio "${$('#iPat').value}".\n${kit ? 'Kit de jogo (camisa + calção + meião)' : 'Só a camisa'} para ${q} jogadores, total estimado ${brl(tot)}.\nElenco:\n${lista}`);
+  $('#enviar').target = '_blank'; $('#enviar').rel = 'noopener';
+}
+$('#linhas').addEventListener('input', e => { const r = e.target.closest('.row'); if (!r) return; const j = elenco[+r.dataset.i], f = e.target.dataset.f; j[f] = f === 'gk' ? e.target.checked : e.target.value; calc(); });
+$('#linhas').addEventListener('change', e => { const r = e.target.closest('.row'); if (!r) return; const j = elenco[+r.dataset.i], f = e.target.dataset.f; j[f] = f === 'gk' ? e.target.checked : e.target.value; calc(); });
+$('#linhas').addEventListener('click', e => { const b = e.target.closest('.rm'); if (!b) return; elenco.splice(+b.closest('.row').dataset.i, 1); rEl(); });
+$('#addJ').addEventListener('click', () => { elenco.push({ n: '', num: String(elenco.length + 1), t: 'M', gk: false }); rEl(); const ins = $$('#linhas .row input[data-f=n]'); ins[ins.length - 1].focus(); toast(`${elenco.length} jogadores no elenco`); });
+$('#fill').addEventListener('click', () => { elenco = EX.map(([n, num, t, gk]) => ({ n, num, t, gk: !!gk })); rEl(); toast('14 jogadores: preço da faixa 10 a 19 aplicado'); });
+$('#limpa').addEventListener('click', () => { elenco = []; rEl(); });
+$$('.opt button').forEach(b => b.addEventListener('click', () => { kit = +b.dataset.k; $$('.opt button').forEach(x => x.setAttribute('aria-pressed', x === b)); calc(); }));
+['#iTime', '#iPat'].forEach(s => $(s).addEventListener('input', calc));
+$('#pads').addEventListener('click', calc); $('#c1').addEventListener('click', calc); $('#c2').addEventListener('click', calc);
+rEl();
 })();
 </script>
 </body>
