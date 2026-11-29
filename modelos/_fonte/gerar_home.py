@@ -2,16 +2,29 @@ import os
 D=os.path.dirname(os.path.abspath(__file__))
 # Gera modelos/index.html a partir de home.tpl.html. Uso: python3 modelos/_fonte/gerar_home.py && node build.mjs
 import json, urllib.parse
+from urllib.parse import urlparse
 WA='5511913221587'  # o build.mjs também força o número de templates/contato.mjs
 def wa(msg): return f"https://wa.me/{WA}?text="+urllib.parse.quote(msg)
 NICHOS=[
- ('salao','beleza','Salão & Estética','Para salão de cor, clínica de estética e studio de unhas/cílios. Três posicionamentos, três estruturas de funil diferentes.',[
+ ('salao','beleza','Salão & Estética','Para salão de cor, clínica de estética e studio de unhas/cílios. Dois modelos e sites reais de salão, clínica e tricologia no ar.',[
+  dict(n='giulina',nome='Giulina Beauty & Hair',tipo='Salão e esmalteria',local='Brascan Century Plaza · Alphaville',
+   url='https://www.giulina.com.br/', host='www.giulina.com.br', img='beleza-giulina.webp', badge='no ar',
+   funil=['Serviços','Reservar','WhatsApp'],
+   tech=['Alongamento, esmaltação em gel, blindagem e banho de gel','Agenda online pela Trinks','Salão no Brascan Century Plaza, em Alphaville'],
+   cor='#4A1F24'),
   dict(n='1',nome='Lumiê Atelier de Cor',tipo='Salão premium de loiros e cor',local='Moema · SP',mod=13,un='blocos',
    funil=['Medo','Método','Prova','Consultoria','Preço','Agenda'],tech=['Quiz do tom ideal','Antes/depois na mesma foto','Celular 3D com WhatsApp rodando','Cards que empilham no scroll'],
    apres='Salão que cobra caro por cor: abra o quiz e deixe ela ver o celular girando.',cor='#B98A4E'),
-  dict(n='2',nome='Sálvia Estética Avançada',tipo='Clínica de estética com biomédica',local='Cambuí · Campinas',mod=8,un='módulos',
-   funil=['Diagnóstico','Protocolo','Segurança','Agenda'],tech=['Pré-diagnóstico em 4 passos','Protocolos em trilho horizontal','Agenda de 14 dias'],
-   apres='Clínica que vende confiança: comece pelo pré-diagnóstico e termine na agenda.',cor='#6E8B6B'),
+  dict(n='lavie',nome='La Vie Clinic',tipo='Clínica de estética e bem-estar',local='Vila Galvão · Guarulhos',
+   url='https://lavieclinic.org/', host='lavieclinic.org', img='beleza-lavie.webp', badge='no ar',
+   funil=['Serviços','Resultados','Agendar'],
+   tech=['Micropigmentação, sobrancelhas, unhas e capilar','Agendamento pelo WhatsApp','Endereço e como chegar em Vila Galvão'],
+   cor='#9B5A4A'),
+  dict(n='queda',nome='Gislaine Lopes · Atelier',tipo='Tratamento de queda · Tricho Control',local='Presencial ou online',
+   url='https://ateliertricologista.site/tratamento-queda', host='ateliertricologista.site', img='beleza-queda.webp', badge='no ar',
+   funil=['Sinais','Avaliação','WhatsApp'],
+   tech=['Método Tricho Control','Antes e depois na página','Agendamento pelo WhatsApp','Atendimento presencial ou online'],
+   cor='#B08A4A'),
   dict(n='3',nome='Cereja Studio',tipo='Studio de unhas, sobrancelha e cílios',local='Jardim · Santo André',mod=5,un='módulos',
    funil=['Livres hoje','Monte e reserve'],tech=['Horários livres calculados pela hora','Cardápio com sacola','Clube com economia calculada'],
    apres='Studio de bairro: mostre o “livres hoje” e monte a sacola com ela.',cor='#C8102E'),
@@ -27,12 +40,27 @@ NICHOS=[
    funil=['Sinais','Garantia','Agenda'],tech=['Teste dos sinais com medidor','Cena da armação que dobra e volta','Agenda por idade e período'],
    apres='Ótica infantil: faça o teste dos sinais como se fosse a mãe.',cor='#0E9F94'),
  ]),
- ('conce','concessionaria','Concessionária','Para loja de seminovos e zero-km. Loja online completa, com busca, financiamento e compra segura. O painel interno para o dono cadastrar carros, preços e ofertas vem na versão completa.',[
+ ('conce','concessionaria','Concessionária','Para loja de seminovos e zero-km. A demo Pátio Oeste é uma loja online completa, com busca, financiamento e compra segura. Ao lado, sites reais de clientes no ar. O painel interno para o dono cadastrar carros, preços e ofertas vem na versão completa.',[
   dict(n='1',nome='Pátio Oeste Automóveis',tipo='Seminovos e zero-km com consultor',local='Alphaville · Barueri',mod=12,un='módulos',
    funil=['Estoque','Comparar','Simulador','Usado e test-drive','WhatsApp'],
    tech=['Busca, filtros e comparador de até 3 carros','Simulador de parcela com CET','Compra segura: CDC, LGPD e laudo','Prévia visual do painel do dono'],
    apres='Dono de loja de carro: busque um SUV, abra o simulador e mostre a mensagem pronta no WhatsApp. O painel interno aparece só como prévia — na versão completa ele cadastra os carros.',
    cor='#C4843A'),
+  dict(n='carville',nome='Car Ville',tipo='Seminovos, 0km e blindados',local='Av. Piracema · Barueri',
+   url='https://www.carville.com.br/', host='www.carville.com.br', img='concessionaria-carville.webp', badge='no ar',
+   funil=['Estoque','Serviços','Financiamento','Contato'],
+   tech=['Estoque de seminovos, 0km e blindados','Financiamento facilitado','Garantia de procedência'],
+   cor='#1E4FC7'),
+  dict(n='r10',nome='R10 Veículos',tipo='Novos, seminovos e blindados',local='Jardim Silveira · Barueri',
+   url='https://r10veiculos.com.br/', host='r10veiculos.com.br', img='concessionaria-r10.webp', badge='no ar',
+   funil=['Busca','Estoque','Financiamento','Venda seu veículo'],
+   tech=['Busca por marca, ano e valor','Novos, seminovos e blindados','Financiamento e avaliação do usado'],
+   cor='#C41E1E'),
+  dict(n='flavio',nome='Flávio Automóveis',tipo='Usados e seminovos',local='Fortaleza · CE',
+   url='https://flavioautomoveis.com/', host='flavioautomoveis.com', img='concessionaria-flavio.webp', badge='no ar',
+   funil=['Estoque','Venda seu carro','Financie','WhatsApp'],
+   tech=['Busca por marca e modelo','Duas lojas em Fortaleza','Avaliação online do usado'],
+   cor='#D01010'),
  ]),
  ('roupas','roupas','Loja de roupa','Para boutique e loja de giro. Loja online com filtros, página de produto, sacola e pedido no WhatsApp. Dois jeitos de vender: consulta no provador e giro de balcão.',[
   dict(n='1',nome='Bruma Atelier',tipo='Boutique feminina com consulta',local='Alphaville · Barueri',mod=10,un='módulos',
@@ -50,6 +78,22 @@ NICHOS=[
 import unicodedata
 def dom(n): return ''.join(c for c in unicodedata.normalize('NFD',n.lower()) if c.isalnum() and ord(c)<128)
 def esc(s): return s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('"','&quot;')
+def is_ext(d):
+  u=d.get('url') or ''
+  return u.startswith('http://') or u.startswith('https://')
+def card_url(d, slug):
+  if is_ext(d): return d['url']
+  return f'../{slug}/{d["n"]}/'
+def card_host(d):
+  if d.get('host'): return d['host']
+  if is_ext(d): return urlparse(d['url']).netloc
+  return dom(d['nome'])+'.com.br'
+def card_img(d, slug):
+  return d.get('img') or f'{slug}-{d["n"]}.webp'
+def card_mods(d):
+  if 'mod' in d:
+    return f'<span class="mods"><b>{d["mod"]}</b> {esc(d["un"])}</span>'
+  return f'<span class="mods">{esc(d.get("badge","no ar"))}</span>'
 tabs=''; panels=''
 for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
   sel='true' if i==0 else 'false'
@@ -58,16 +102,20 @@ for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
   tabs+=f'<button class="tab" role="tab" id="t-{key}" aria-controls="p-{key}" aria-selected="{sel}" data-k="{key}">{esc(label)}<small>{qtd}</small></button>'
   cards=''
   for j,d in enumerate(ds):
-    url=f'../{slug}/{d["n"]}/'
+    url=card_url(d, slug)
+    ext=is_ext(d)
+    blank=' target="_blank" rel="noopener"' if ext else ''
     funil=''.join(f'<li>{esc(f)}</li>' for f in d['funil'])
     tech=''.join(f'<li>{esc(t)}</li>' for t in d['tech'])
-    msg=f'Oi Marcos! Vi o modelo {d["nome"]} ({label}) e quero um site assim pro meu negócio.'
+    host=esc(card_host(d))
+    img=esc(card_img(d, slug))
+    href=esc(url)
     cards+=f'''
       <article class="demo rv" style="--c:{d['cor']};--d:{j*90}ms">
-        <a class="shot" href="{url}" aria-label="Abrir a demo {esc(d['nome'])}">
-          <span class="bar"><i></i><i></i><i></i><em>{dom(d['nome'])}.com.br</em></span>
-          <img src="img/{slug}-{d['n']}.webp" width="800" height="500" alt="Primeira tela da demo {esc(d['nome'])}" loading="lazy" decoding="async">
-          <span class="mods"><b>{d['mod']}</b> {d['un']}</span>
+        <a class="shot" href="{href}"{blank} aria-label="Abrir a demo {esc(d['nome'])}">
+          <span class="bar"><i></i><i></i><i></i><em>{host}</em></span>
+          <img src="img/{img}" width="800" height="500" alt="Primeira tela da demo {esc(d['nome'])}" loading="lazy" decoding="async">
+          {card_mods(d)}
         </a>
         <div class="dbody">
           <p class="tipo"><span class="dot"></span>{esc(d['tipo'])} · {esc(d['local'])}</p>
@@ -75,8 +123,8 @@ for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
           <ol class="funil" aria-label="Funil">{funil}</ol>
           <ul class="tech" aria-label="Tecnologia">{tech}</ul>
           <div class="acts">
-            <a class="btn-open" href="{url}">Abrir demo <span aria-hidden="true">↗</span></a>
-            <button type="button" class="btn-mini btn-qr" data-qr-path="{url}" data-qr-name="{esc(d['nome'])}" title="Mostrar o QR code desta demo para o lead">Mostrar QR</button>
+            <a class="btn-open" href="{href}"{blank}>Abrir demo <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="{href}" data-qr-name="{esc(d['nome'])}" title="Mostrar o QR code desta demo para o lead">Mostrar QR</button>
           </div>
         </div>
       </article>'''

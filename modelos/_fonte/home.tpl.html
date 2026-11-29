@@ -271,7 +271,7 @@ body.qr-on{overflow:hidden}
 <main id="topo">
   <section class="hero">
     <div class="wrap">
-      <span class="pill rv"><i></i>9 demos ao vivo · 4 nichos</span>
+      <span class="pill rv"><i></i>14 demos ao vivo · 4 nichos</span>
       <h1 class="rv" style="--d:80ms">Seu negócio com um site que <span class="gr">vende sozinho</span> no WhatsApp.</h1>
       <p class="sub rv" style="--d:160ms">Marca própria, fotos reais e uma página feita pro jeito que o seu cliente compra: agenda, orçamento ou pedido, tudo chegando pronto no seu WhatsApp.</p>
       <div class="ctas rv" style="--d:240ms">
@@ -293,7 +293,7 @@ body.qr-on{overflow:hidden}
         </div>
         <div class="base"></div>
       </div>
-      <div class="glass g1" data-px="-40"><b><i class="n" data-count="9">9</i></b><span>demos prontas pra mostrar</span></div>
+      <div class="glass g1" data-px="-40"><b><i class="n" data-count="14">14</i></b><span>demos prontas pra mostrar</span></div>
       <div class="glass g2" data-px="-90"><b><i class="n" data-count="4">4</i> nichos</b><span>estruturas diferentes em cada</span></div>
       <div class="glass g3" data-px="-60"><b><i class="n" data-count="100">100</i>%</b><span>pensado pro celular</span></div>
       <div class="glass g4" data-px="-120"><b>1 toque</b><span>e a mensagem chega pronta</span></div>
@@ -390,9 +390,9 @@ body.qr-on{overflow:hidden}
         <p class="lede">Páginas de negócios reais que eu criei. Abra e veja funcionando.</p>
       </div>
       <div class="cases">
-        <a class="case rv" href="https://marcos4213.github.io/la-vie-clinic/" target="_blank" rel="noopener">
+        <a class="case rv" href="https://lavieclinic.org/" target="_blank" rel="noopener">
           <img src="img/case-lavie.webp" width="800" height="500" alt="Site da La Vie Clinic" loading="lazy" decoding="async">
-          <div><span class="tag">Estética · Guarulhos</span><h3>La Vie Clinic</h3><p>Micropigmentação, sobrancelhas, unhas e capilar. Serviços, equipe, avaliações e como chegar.</p><span class="go">Ver site ↗</span></div>
+          <div><span class="tag">Estética · Vila Galvão, Guarulhos</span><h3>La Vie Clinic</h3><p>Micropigmentação, sobrancelhas, unhas e capilar no bairro Vila Galvão. Serviços, resultados reais e agendamento pelo WhatsApp.</p><span class="go">Ver site ↗</span></div>
         </a>
         <a class="case rv" style="--d:80ms" href="https://marcos4213.github.io/gislaine-lopes/" target="_blank" rel="noopener">
           <img src="img/case-gislaine.webp" width="800" height="500" alt="Página da Gislaine Lopes" loading="lazy" decoding="async">
@@ -552,7 +552,13 @@ body.qr-on{overflow:hidden}
 
   /* QR na hora: gera o código no navegador com a URL absoluta desta origem */
   function siteAbs(rel){
-    var u=new URL(rel||'./', location.href);
+    var raw=rel||'./';
+    if(/^https?:\/\//i.test(raw)){
+      var abs=new URL(raw);
+      abs.hash=''; abs.search='';
+      return abs.href;
+    }
+    var u=new URL(raw, location.href);
     u.hash=''; u.search='';
     var path=u.pathname;
     if(/\/index\.html$/i.test(path)) path=path.replace(/\/index\.html$/i,'/');
