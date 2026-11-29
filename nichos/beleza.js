@@ -11,6 +11,7 @@ export default {
     {
       slug: '1',
       posicionamento: 'premium',
+      arquetipo: 'servicos',
       nome: 'Casa Amora',
       nomeCurto: 'Amora',
       bairro: 'Vila Nova Conceição',
@@ -37,6 +38,46 @@ export default {
         { nome: 'Botox capilar', desc: 'Redução de volume e brilho de espelho, com resultado de 8 a 12 semanas.', preco: 'R$ 280', meta: '1h30' },
         { nome: 'Maquiagem + penteado', desc: 'Prova inclusa pra noiva e madrinha. Atendemos no salão ou no local.', preco: 'R$ 690', meta: '2h' },
       ],
+      servicosPagina: {
+        tabela: [
+          { nome: 'Corte feminino', desc: 'Lavagem, corte com visagismo e escova', preco: 'R$ 150', dur: '1h15' },
+          { nome: 'Escova modelada', desc: 'Lavagem, finalização com escova e prancha leve', preco: 'R$ 95', dur: '50min' },
+          { nome: 'Coloração de raiz', desc: 'Retoque de raiz até 3 cm, com matização', preco: 'R$ 320', dur: '2h' },
+          { nome: 'Mechas iluminadas', desc: 'Mechas abertas à mão, tonalizante e escova', preco: 'R$ 780', dur: '3h30' },
+          { nome: 'Mechas curtas / topo', desc: 'Iluminado só na moldura do rosto', preco: 'R$ 420', dur: '2h30' },
+          { nome: 'Hidratação profunda', desc: 'Máscara com calor e massagem no couro', preco: 'R$ 190', dur: '50min' },
+          { nome: 'Botox capilar', desc: 'Alinhamento e brilho por 8 a 12 semanas', preco: 'R$ 280', dur: '1h30' },
+          { nome: 'Maquiagem social', desc: 'Pele, olho e boca com produto de longa duração', preco: 'R$ 350', dur: '1h' },
+        ],
+        combos: [
+          {
+            nome: 'Loiro completo',
+            preco: 'R$ 980',
+            itens: ['Avaliação de fio', 'Mechas iluminadas', 'Matização', 'Hidratação de fechamento'],
+          },
+          {
+            nome: 'Dia da noiva',
+            preco: 'R$ 1.490',
+            itens: ['Corte', 'Coloração', 'Hidratação', 'Maquiagem', 'Penteado com prova'],
+          },
+          {
+            nome: 'Manhã de spa capilar',
+            preco: 'R$ 420',
+            itens: ['Escova', 'Hidratação profunda', 'Botox capilar leve', 'Café da manhã na casa'],
+          },
+        ],
+        equipe: [
+          { nome: 'Camila Ferraz', func: 'Cabeleireira e sócia', esp: 'Corte, visagismo e correção de cor', dias: 'Ter a sáb' },
+          { nome: 'Débora Lima', func: 'Colorista sênior', esp: 'Loiros, mechas e neutralização', dias: 'Ter a sáb' },
+          { nome: 'Renata Ito', func: 'Cabeleireira', esp: 'Cachos, ondas e corte a seco', dias: 'Qua a sáb' },
+          { nome: 'Paula Siqueira', func: 'Maquiadora', esp: 'Noivas, madrinhas e penteado', dias: 'Qui a sáb' },
+        ],
+        antesDepois: [
+          { titulo: 'Castanho escuro para loiro mel', antes: 'hair-before-dark-brown-long', depois: 'hair-after-honey-blonde-waves' },
+          { titulo: 'Raiz marcada corrigida', antes: 'hair-before-grown-out-roots', depois: 'hair-after-blended-balayage' },
+          { titulo: 'Fio elástico reconstruído', antes: 'hair-before-damaged-frizzy-ends', depois: 'hair-after-smooth-shiny-bob' },
+        ],
+      },
       equipe: [
         { nome: 'Camila Ferraz', funcao: 'Cabeleireira e sócia', especialidade: 'Corte, visagismo e correção de cor' },
         { nome: 'Débora Lima', funcao: 'Colorista sênior', especialidade: 'Loiros, mechas e neutralização' },
@@ -91,6 +132,7 @@ export default {
     {
       slug: '2',
       posicionamento: 'clássico',
+      arquetipo: 'agenda',
       nome: 'Barbearia Malta',
       nomeCurto: 'Malta',
       bairro: 'Tatuapé',
@@ -107,6 +149,32 @@ export default {
           { valor: '14', label: 'anos no Tatuapé' },
           { valor: '6', label: 'barbeiros fixos' },
           { valor: '4,8', label: 'no Google' },
+        ],
+      },
+      agenda: {
+        servicos: [
+          { nome: 'Corte tradicional', dur: '40min', preco: 'R$ 55' },
+          { nome: 'Barba completa', dur: '30min', preco: 'R$ 45' },
+          { nome: 'Corte + barba', dur: '1h10', preco: 'R$ 90' },
+          { nome: 'Sobrancelha na navalha', dur: '15min', preco: 'R$ 25' },
+          { nome: 'Pigmentação de barba', dur: '30min', preco: 'R$ 40' },
+          { nome: 'Corte infantil (até 10 anos)', dur: '30min', preco: 'R$ 45' },
+        ],
+        profissionais: [
+          { nome: 'Rogério', func: 'Barbeiro master', dias: 'Ter a sáb' },
+          { nome: 'Diego', func: 'Barbeiro', dias: 'Ter a sáb' },
+          { nome: 'Willian', func: 'Barbeiro', dias: 'Qua a sáb' },
+          { nome: 'Éder', func: 'Barbeiro', dias: 'Ter a sáb' },
+        ],
+        horarios: [
+          '09:00', '09:30', '10:00', '10:30', '11:00', '11:30',
+          '13:30', '14:00', '14:30', '15:00', '15:30',
+          '16:00', '16:30', '17:00', '17:30', '18:00', '18:30',
+        ],
+        politica: [
+          'Atraso acima de 15 min entra como encaixe e pode esperar até 40 min.',
+          'Cancelou com menos de 2h de antecedência? Cobramos metade na próxima visita.',
+          'Terça a sábado, das 9h às 19h. Domingo e segunda a navalha descansa.',
         ],
       },
       servicos: [
@@ -172,6 +240,7 @@ export default {
     {
       slug: '3',
       posicionamento: 'boutique',
+      arquetipo: 'servicos',
       nome: 'Studio Íris',
       nomeCurto: 'Íris',
       bairro: 'Moema',
@@ -188,6 +257,40 @@ export default {
           { valor: '1.200', label: 'clientes fixas' },
           { valor: '4,9', label: 'no Google' },
           { valor: '21', label: 'dias de retorno' },
+        ],
+      },
+      servicosPagina: {
+        tabela: [
+          { nome: 'Extensão fio a fio', desc: 'Um fio por cílio natural, mapa conforme o olho', preco: 'R$ 230', dur: '2h' },
+          { nome: 'Volume brasileiro', desc: 'Leques de 3 a 4 fios, mais cheio sem pesar', preco: 'R$ 290', dur: '2h30' },
+          { nome: 'Manutenção de cílios', desc: 'Retirada do crescimento e recolocação', preco: 'R$ 150', dur: '1h15' },
+          { nome: 'Lash lifting + tintura', desc: 'Curva e escurece o cílio natural', preco: 'R$ 140', dur: '1h15' },
+          { nome: 'Design de sobrancelha', desc: 'Mapeamento com visagismo, pinça e navalha', preco: 'R$ 80', dur: '40min' },
+          { nome: 'Design com henna', desc: 'Preenche falha e desenha o arco', preco: 'R$ 95', dur: '45min' },
+          { nome: 'Brow lamination', desc: 'Alinha os fios e deixa a sobrancelha cheia', preco: 'R$ 160', dur: '1h' },
+          { nome: 'Buço na linha', desc: 'Depilação com cera quente e calmante', preco: 'R$ 35', dur: '15min' },
+        ],
+        combos: [
+          {
+            nome: 'Combo olhar completo',
+            preco: 'R$ 270',
+            itens: ['Extensão fio a fio', 'Design de sobrancelha com henna', 'Mesmo dia e mesma maca'],
+          },
+          {
+            nome: 'Clube Íris',
+            preco: 'R$ 420',
+            itens: ['3 manutenções de cílios no trimestre', 'Valor fixo', 'Horário reservado'],
+          },
+        ],
+        equipe: [
+          { nome: 'Bianca Rocha', func: 'Lash designer e fundadora', esp: 'Fio a fio e correção de olho caído', dias: 'Ter a sáb' },
+          { nome: 'Tainá Moura', func: 'Lash designer', esp: 'Volume brasileiro e russo', dias: 'Qua a sáb' },
+          { nome: 'Sofia Kimura', func: 'Brow artist e lash designer', esp: 'Design, henna e lamination', dias: 'Ter a sáb' },
+        ],
+        antesDepois: [
+          { titulo: 'Olho caído com fio a fio', antes: 'eyelash-before-sparse-short-lashes', depois: 'eyelash-after-natural-cat-eye-extension' },
+          { titulo: 'Sobrancelha falhada com henna', antes: 'eyebrow-before-thin-patchy-shape', depois: 'eyebrow-after-henna-full-arch' },
+          { titulo: 'Fios alinhados na lamination', antes: 'eyebrow-before-unruly-cowlick-brows', depois: 'eyebrow-after-lamination-sleek-brows' },
         ],
       },
       servicos: [

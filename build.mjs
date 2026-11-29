@@ -9,6 +9,7 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fotosDe, fotoUrl } from './templates/fotos.js';
+import { heroArq, secoesArq, extrasArq } from './templates/arquetipos.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -166,12 +167,16 @@ function renderDemo(v, nicho, css, js) {
   const temItens = !!(v.servicos || v.produtos || v.catalogo);
   const cssKey = v.servicos ? 'servicos' : v.produtos ? 'produtos' : 'catalogo';
 
-  const navLinks = [
-    temItens ? `<a class="nl" href="#itens">${v.servicos ? 'Serviços' : 'Produtos'}</a>` : '',
-    v.galeria?.length ? '<a class="nl" href="#galeria">Fotos</a>' : '',
-    v.depoimentos?.length ? '<a class="nl" href="#depoimentos">Avaliações</a>' : '',
-    v.faq?.length ? '<a class="nl" href="#faq">Dúvidas</a>' : '',
-  ].join('');
+  const arq = v.arquetipo || 'servicos';
+  const navLinks = {
+    loja: [['#catalogo', 'Catálogo'], ['#galeria', 'Fotos'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
+    agenda: [['#agendar', 'Agendar'], ['#equipe', 'Equipe'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
+    orcamento: [['#orcamento', 'Orçamento'], ['#galeria', 'Fotos'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
+    servicos: [['#precos', 'Preços'], ['#equipe', 'Equipe'], ['#resultados', 'Resultados'], ['#faq', 'Dúvidas']],
+  }[arq]
+    .filter(([href]) => href !== '#galeria' || v.galeria?.length)
+    .map(([href, txt]) => `<a class="nl" href="${href}">${txt}</a>`)
+    .join('');
 
   const stats = (v.hero.stats || []).map((s, i) => {
     const numeric = /^[\d.,]+$/.test(s.valor);
@@ -222,28 +227,7 @@ ${css}
   </div>
 </nav>
 
-<header class="hero">
-  <span class="hero-blob b1 parallax" data-parallax="0.16" aria-hidden="true"></span>
-  <span class="hero-blob b2 parallax" data-parallax="-0.1" aria-hidden="true"></span>
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow reveal"><i></i>${esc(v.hero.eyebrow)}</span>
-      <h1 class="reveal" style="--d:60ms">${v.hero.titulo}</h1>
-      <p class="sub reveal" style="--d:120ms">${esc(v.hero.sub)}</p>
-      <div class="hero-ctas reveal" style="--d:160ms">
-        <a class="btn btn-p" href="${cta}" target="_blank" rel="noopener">${esc(v.hero.ctaPrimario)} <span class="arr">↗</span></a>
-        <a class="btn btn-g" href="#itens">${esc(v.hero.ctaSecundario)}</a>
-      </div>
-      <div class="hero-proof">${stats}</div>
-    </div>
-    <div class="hero-shot reveal" data-tilt style="--d:220ms">
-      <div class="core">
-        <img src="${pick(fotos, 0, 880, 680)}" alt="${esc(alt(fotos, 0, v.nome))}" fetchpriority="high" decoding="async">
-        <div class="cap"><span>${esc(v.bairro)} · ${esc(v.cidade)}</span><span class="live">● no ar</span></div>
-      </div>
-    </div>
-  </div>
-</header>
+${heroArq(v, fotos, nicho.slug)}
 
 <div class="strip" aria-hidden="true">
   <div class="marquee">
@@ -252,11 +236,9 @@ ${css}
 </div>
 
 <div class="light"><div class="wrap">
-${itemsSection(v, cssKey)}
+${secoesArq(v, fotos, nicho.slug)}
 ${galeriaSection(v, fotos)}
-${equipeSection(v)}
 ${depsSection(v)}
-${packsSection(v)}
 ${faqSection(v)}
 
   <section class="sec" id="contato">
@@ -281,12 +263,20 @@ ${faqSection(v)}
   WhatsApp
 </a>
 
+${extrasArq(v)}
 <script>${js}</script>
 </body>
 </html>`;
 }
 
 /* ---------- hub modelos/index.html ---------- */
+const ARQ_LABEL = {
+  loja: 'Loja virtual',
+  agenda: 'Agendamento',
+  orcamento: 'Orçamento',
+  servicos: 'Preços e serviços',
+};
+
 function renderHub(all) {
   const total = all.reduce((n, n2) => n + n2.variants.length, 0);
 
@@ -300,6 +290,7 @@ function renderHub(all) {
           <div class="thumb" style="background:linear-gradient(135deg,${v.tema.accent},${v.tema.accentDark})">
             <img src="${pick(fotos, 0, 640, 460)}" alt="${esc(alt(fotos, 0, v.nome))}" loading="lazy" decoding="async">
             <span class="pos">${esc(v.posicionamento)}</span>
+            <span class="arq">${esc(ARQ_LABEL[v.arquetipo] || 'Página')}</span>
           </div>
           <div class="vbody">
             <h3>${esc(v.nome)}</h3>
@@ -366,6 +357,7 @@ a{color:inherit;text-decoration:none}
 .thumb img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease);mix-blend-mode:luminosity;opacity:.92}
 .vcard:hover .thumb img{transform:scale(1.06)}
 .thumb .pos{position:absolute;top:12px;left:12px;background:rgba(6,10,22,.78);backdrop-filter:blur(8px);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+.thumb .arq{position:absolute;right:12px;bottom:12px;background:#FFD166;color:#0A0F1E;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 11px;box-shadow:0 6px 16px rgba(6,10,22,.3)}
 .vbody{padding:20px}
 .vbody h3{font-size:19px;color:#0B1230;margin-bottom:5px}
 .vbody p{font-size:13.5px;color:var(--mut);min-height:2.7em}
@@ -387,7 +379,7 @@ footer b{color:#0B1230}
 <header class="hero"><div class="wrap">
   <span class="eyebrow">${total} demos ao vivo · ${all.length} nichos</span>
   <h1>Escolha o seu ramo e veja <em>como fica o seu</em>.</h1>
-  <p>Não é mockup. É página real, abre no celular, tem WhatsApp no botão e está no ar agora. Toque no seu nicho.</p>
+  <p>Não é mockup. É página real, abre no celular, tem WhatsApp no botão e está no ar agora. Cada nicho tem três páginas diferentes: loja com sacola, agendamento com calendário, orçamento com simulador e tabela de preços.</p>
   <div class="pills">${navPills}</div>
 </div></header>
 
@@ -486,7 +478,9 @@ ${blocks}
 /* ---------- main ---------- */
 const files = (await readdir(NICHOS)).filter(f => f.endsWith('.js') && !f.startsWith('_'));
 const css = await readFile(join(TEMPLATES, 'demo.css'), 'utf8');
+const cssArq = await readFile(join(TEMPLATES, 'arquetipos.css'), 'utf8');
 const js = await readFile(join(TEMPLATES, 'motion.js'), 'utf8');
+const jsArq = await readFile(join(TEMPLATES, 'arquetipos.js'), 'utf8');
 
 const all = [];
 for (const f of files.sort()) {
@@ -504,7 +498,7 @@ for (const nicho of all) {
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
     await mkdir(outDir, { recursive: true });
-    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho, css, js), 'utf8');
+    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho, css + cssArq, js + jsArq), 'utf8');
     pages++;
     console.log(`  ✓ ${nicho.slug}/${v.slug}  ${v.nome}`);
   }

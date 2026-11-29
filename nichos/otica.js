@@ -8,6 +8,7 @@ export default {
     {
       slug: '1',
       posicionamento: 'boutique de grife',
+      arquetipo: 'loja',
       nome: 'Óptica Áurea',
       nomeCurto: 'Áurea',
       bairro: 'Jardins',
@@ -36,6 +37,45 @@ export default {
         { nome: 'Sol com grau', desc: 'Sua receita dentro da armação de sol que você escolher.', preco: 'R$ 690', meta: 'a partir de' },
         { nome: 'Ajuste vitalício', desc: 'Comprou aqui, a gente ajusta e polimenta de graça, sempre.', preco: 'Grátis', meta: 'clientes Áurea' },
       ],
+
+      loja: {
+        banner: {
+          selo: 'Coleção verão',
+          titulo: 'Lente pronta em 1 hora',
+          sub: 'Traga sua receita e saia com o óculos no rosto no mesmo dia.',
+          cta: 'Ver coleção',
+        },
+        beneficios: [
+          { icone: '🛠️', titulo: 'Ajuste à mão, pra sempre', desc: 'Comprou na Áurea, ajustamos e polimos de graça em qualquer visita.' },
+          { icone: '🧾', titulo: 'Nota e certificado', desc: 'Toda peça sai com nota, certificado do fabricante e 1 ano de garantia.' },
+          { icone: '💳', titulo: '10x sem juros', desc: 'E 5% de desconto no Pix, inclusive no multifocal digital.' },
+        ],
+        categorias: [
+          { id: 'grau', nome: 'Grau', icone: '👓', qtd: 64 },
+          { id: 'sol', nome: 'Sol', icone: '🕶️', qtd: 38 },
+          { id: 'infantil', nome: 'Infantil', icone: '🧒', qtd: 14 },
+          { id: 'esportivo', nome: 'Esportivo', icone: '🚴', qtd: 12 },
+          { id: 'lentes', nome: 'Lentes', icone: '🔍', qtd: 9 },
+        ],
+        produtos: [
+          { nome: 'Ray-Ban Wayfarer preta', cat: 'grau', preco: 'R$ 890', de: 'R$ 1.090', desc: 'Acetato preto original, com lente de demonstração e certificado.', badge: 'Mais vendido', imagem: 'ray-ban-wayfarer-black-acetate' },
+          { nome: 'Prada oval caramelo', cat: 'grau', preco: 'R$ 1.290', desc: 'Acetato importado cor mel, plaqueta dourada e haste fina.', badge: 'Novo', imagem: 'prada-oval-caramel-acetate' },
+          { nome: 'Ray-Ban Clubmaster', cat: 'grau', preco: 'R$ 990', desc: 'Metal com aro de acetato, o clássico que fica bem em todo mundo.', imagem: 'ray-ban-clubmaster-metal-browline' },
+          { nome: 'Ray-Ban Aviador dourado', cat: 'sol', preco: 'R$ 790', de: 'R$ 890', desc: 'Lente verde G-15 com proteção UV total e haste dourada.', badge: '-11%', imagem: 'ray-ban-aviator-gold-green-lens' },
+          { nome: 'Prada cat-eye preto', cat: 'sol', preco: 'R$ 890', desc: 'Bico levantado, lente marrom degradê e detalhe dourado na haste.', imagem: 'prada-cat-eye-black-sunglasses' },
+          { nome: 'Oakley Holbrook polarizado', cat: 'sol', preco: 'R$ 690', desc: 'Corta o reflexo do asfalto e da água, com haste que não escorrega.', imagem: 'oakley-holbrook-polarized-sunglasses' },
+          { nome: 'Ray-Ban Junior redondo', cat: 'infantil', preco: 'R$ 490', desc: 'Versão infantil do clássico, com haste flexível e plaqueta macia.', imagem: 'ray-ban-junior-round-kids-glasses' },
+          { nome: 'Oakley Jawbreaker', cat: 'esportivo', preco: 'R$ 1.190', desc: 'Ciclismo e corrida, lente polarizada e encaixe firme no rosto.', imagem: 'oakley-jawbreaker-cycling-sunglasses' },
+          { nome: 'Multifocal digital', cat: 'lentes', preco: 'R$ 690', desc: 'Medição ponto a ponto, sem faixa embaçada na transição.', imagem: 'progressive-lens-digital-closeup' },
+          { nome: 'Antirreflexo premium', cat: 'lentes', preco: 'R$ 320', desc: 'Tira o reflexo da tela e ajuda no fim do dia na frente do computador.', imagem: 'anti-reflective-lens-blue-coating' },
+        ],
+        colecao: {
+          titulo: 'Grau + sol no mesmo pedido',
+          sub: 'Escolhe a armação de grau e leva o sol da mesma marca com 20% off.',
+          cta: 'Montar meu par',
+          imagem: 'eyeglasses-sunglasses-pair-flatlay',
+        },
+      },
 
       galeria: [
         { seed: 'designer-eyewear-boutique-display', alt: 'Vitrine da boutique com armações de grife em exposição' },
@@ -85,6 +125,7 @@ export default {
     {
       slug: '2',
       posicionamento: 'popular com exame gratuito',
+      arquetipo: 'agenda',
       nome: 'Ótica Visão Certa',
       nomeCurto: 'Visão Certa',
       bairro: 'Vila Alpina',
@@ -113,6 +154,26 @@ export default {
         { nome: '2ª via de receita', desc: 'Perdeu o papel? Refazemos o exame e emitimos na hora.', preco: 'R$ 25', meta: 'junto com o exame' },
         { nome: 'Conserto de óculos', desc: 'Solda de haste, plaqueta nova e ajuste. Fica no mesmo dia.', preco: 'R$ 15', meta: 'a partir de' },
       ],
+
+      agenda: {
+        servicos: [
+          { nome: 'Exame de vista completo', dur: '30 min', preco: 'Grátis' },
+          { nome: 'Adaptação de lentes de grau', dur: '20 min', preco: 'Grátis' },
+          { nome: 'Ajuste de armação', dur: '15 min', preco: 'Grátis' },
+          { nome: 'Exame infantil (a partir de 3 anos)', dur: '40 min', preco: 'Grátis' },
+        ],
+        profissionais: [
+          { nome: 'Célia Nakamura', func: 'Optometrista', dias: 'Seg a sáb' },
+          { nome: 'Wagner Alves', func: 'Optometrista', dias: 'Seg a sex' },
+          { nome: 'Débora Fontes', func: 'Optometrista infantil', dias: 'Ter a sáb' },
+        ],
+        horarios: ['09:00', '09:30', '10:00', '10:30', '11:00', '11:30', '13:30', '14:00', '14:30', '15:00', '15:30', '16:00', '16:30', '17:00'],
+        politica: [
+          'Atraso acima de 15 min remarca para o próximo horário livre.',
+          'Sábado atendemos até as 13h — o último exame começa 12h30.',
+          'Exame é grátis e sem obrigação de compra; a receita é sua e vai com você.',
+        ],
+      },
 
       galeria: [
         { seed: 'neighborhood-optician-eye-exam-equipment', alt: 'Sala de exame de vista com aparelho de refração' },
@@ -162,6 +223,7 @@ export default {
     {
       slug: '3',
       posicionamento: 'infantil e esportivo',
+      arquetipo: 'loja',
       nome: 'Ótica Pique',
       nomeCurto: 'Pique',
       bairro: 'Campestre',
@@ -190,6 +252,45 @@ export default {
         { nome: 'Fotocromática esportiva', desc: 'Clareia na sombra e escurece no sol, sem trocar de óculos.', preco: 'R$ 320', meta: 'o par' },
         { nome: 'Armação de grau esportiva', desc: 'Haste emborrachada que não escorrega no suor do treino.', preco: 'R$ 279', meta: 'a partir de' },
       ],
+
+      loja: {
+        banner: {
+          selo: 'Volta às aulas',
+          titulo: 'Armação que aguenta o recreio',
+          sub: 'Infantil flexível com 1 ano de garantia contra quebra — e troca na hora.',
+          cta: 'Ver linha infantil',
+        },
+        beneficios: [
+          { icone: '💪', titulo: 'Quebrou? Troca', desc: 'Garantia de 1 ano cobre queda, bola e irmão mais novo, sem discussão.' },
+          { icone: '🧪', titulo: 'Teste na sua frente', desc: 'A gente torce, dobra e solta a armação no balcão antes de você levar.' },
+          { icone: '🚚', titulo: 'Motoboy no ABC', desc: 'Entrega no mesmo dia em Santo André, São Bernardo e São Caetano.' },
+        ],
+        categorias: [
+          { id: 'infantil', nome: 'Infantil', icone: '🧒', qtd: 26 },
+          { id: 'esportivo', nome: 'Esportivo', icone: '🚴', qtd: 18 },
+          { id: 'polarizado', nome: 'Polarizado', icone: '🕶️', qtd: 14 },
+          { id: 'grau', nome: 'Grau', icone: '👓', qtd: 22 },
+          { id: 'acessorios', nome: 'Acessórios', icone: '🎒', qtd: 15 },
+        ],
+        produtos: [
+          { nome: 'Infantil TR90 flexível', cat: 'infantil', preco: 'R$ 189', de: 'R$ 240', desc: 'Dobra, torce e volta ao lugar. Elástico atrás e plaqueta macia.', badge: 'Mais vendido', imagem: 'kids-flexible-tr90-glasses-blue' },
+          { nome: 'Infantil com elástico', cat: 'infantil', preco: 'R$ 229', desc: 'Faixa ajustável atrás da cabeça, pra não cair no recreio.', imagem: 'kids-glasses-elastic-strap-red' },
+          { nome: 'Sol infantil polarizado', cat: 'polarizado', preco: 'R$ 159', desc: 'Corta o reflexo da piscina e do asfalto, com UV400 e haste macia.', imagem: 'kids-polarized-sunglasses-pool' },
+          { nome: 'Sol esportivo polarizado', cat: 'esportivo', preco: 'R$ 249', desc: 'Encaixe firme pra corrida e pedal, lente polarizada e haste emborrachada.', badge: 'Novo', imagem: 'sport-sunglasses-polarized-running' },
+          { nome: 'Fotocromática esportiva', cat: 'esportivo', preco: 'R$ 320', desc: 'Clareia na sombra e escurece no sol, sem trocar de óculos no treino.', imagem: 'photochromic-sport-lens-cycling' },
+          { nome: 'Clipe de grau magnético', cat: 'acessorios', preco: 'R$ 189', desc: 'Encaixa por ímã no óculos de grau e vira sol em dois segundos.', imagem: 'magnetic-clip-on-sunglasses-lens' },
+          { nome: 'Cordinha ajustável', cat: 'acessorios', preco: 'R$ 29', desc: 'Silicone que não machuca a orelha, nas cores da escola e do time.', imagem: 'glasses-strap-silicone-kids-colors' },
+          { nome: 'Armação de grau esportiva', cat: 'grau', preco: 'R$ 279', desc: 'Haste emborrachada que segura no suor, serve pra lente de grau.', imagem: 'sport-prescription-frame-rubber-temple' },
+          { nome: 'Polarizada infantil (par)', cat: 'polarizado', preco: 'R$ 149', desc: 'A lente pra colocar na armação que a criança já tem, com UV400.', imagem: 'polarized-lens-pair-kids-blue' },
+          { nome: 'Sol polarizado adulto', cat: 'polarizado', preco: 'R$ 199', desc: 'Pra quem acompanha o filho no treino e quer o mesmo conforto.', imagem: 'adult-polarized-sunglasses-outdoor' },
+        ],
+        colecao: {
+          titulo: 'Kit volta às aulas',
+          sub: 'Armação infantil flexível + cordinha + 2ª via pela metade do preço.',
+          cta: 'Montar kit escolar',
+          imagem: 'kids-glasses-school-backpack-flatlay',
+        },
+      },
 
       galeria: [
         { seed: 'kids-flexible-glasses-playing-soccer', alt: 'Criança jogando bola com armação flexível' },

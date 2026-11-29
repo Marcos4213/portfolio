@@ -401,6 +401,388 @@ footer b{color:#3C4763}
   .hero-blob{display:none}
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+/* ============================================================
+   arquetipos.css — componentes dos 4 layouts de página
+   loja · agenda · orcamento · servicos
+   Depende das variáveis de tema injetadas pelo build.
+   ============================================================ */
+
+/* ============================================================
+   1) LOJA — banner, categorias, grid de produtos, sacola
+   ============================================================ */
+
+.hero-loja{min-height:auto;padding:118px 0 0}
+.hero-loja .wrap{padding-bottom:34px}
+.hero-loja h1{font-size:clamp(30px,4.6vw,56px);margin:16px 0 14px}
+.hero-loja .sub{font-size:16px;max-width:34rem}
+.hero-loja .hero-proof{margin-top:26px}
+.hero-loja .hl-grid{display:grid;gap:30px;align-items:center}
+.hero-loja .hl-shot{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.14);
+}
+.hero-loja .hl-shot img{width:100%;height:300px;object-fit:cover}
+.hero-loja .hl-tag{
+  position:absolute;left:16px;top:16px;background:var(--gold);color:#0A0F1E;
+  font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  border-radius:999px;padding:6px 13px;
+}
+.hero-loja .hl-badge{
+  position:absolute;right:14px;bottom:14px;background:rgba(8,12,24,.82);
+  backdrop-filter:blur(10px);color:#fff;border-radius:14px;padding:10px 14px;
+  font-size:12px;line-height:1.3;border:1px solid rgba(255,255,255,.16);
+}
+.hero-loja .hl-badge b{display:block;font-family:var(--font-display);font-size:15px}
+
+/* barra de categorias */
+.catbar{
+  background:rgba(255,255,255,.05);border-top:1px solid rgba(255,255,255,.1);
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.catbar .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:14px;scrollbar-width:none}
+.catbar .wrap::-webkit-scrollbar{display:none}
+.cat{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  color:#DDE5F5;border-radius:999px;padding:9px 15px;font-size:13px;font-weight:700;
+  cursor:pointer;transition:background .3s var(--ease),color .3s,border-color .3s,transform .3s;
+  font-family:inherit;
+}
+.cat:hover{transform:translateY(-1px);background:rgba(255,255,255,.13)}
+.cat[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#04160F}
+.cat small{opacity:.65;font-weight:600}
+
+/* grid */
+.shop-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.shop-count{font-size:13px;color:var(--mut);font-weight:700}
+.shop-grid{display:grid;gap:16px;margin-top:30px;grid-template-columns:repeat(2,1fr)}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .35s;
+  box-shadow:var(--shadow-sm);
+}
+.prod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prod.is-hidden{display:none}
+.prod .pimg{position:relative;aspect-ratio:1/1;background:#EEF1F7;overflow:hidden}
+.prod .pimg img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.prod:hover .pimg img{transform:scale(1.05)}
+.prod .pbadge{
+  position:absolute;top:10px;left:10px;background:#0B1230;color:#fff;
+  font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  border-radius:999px;padding:5px 10px;
+}
+.prod .pbadge.off{background:#E8452C}
+.prod .pbody{padding:14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.prod .pcat{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d)}
+.prod h3{font-size:14.5px;color:#0B1230;line-height:1.25}
+.prod p{font-size:12px;color:var(--mut);line-height:1.45;flex:1}
+.prod .prow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+.prod .price{display:flex;flex-direction:column;line-height:1.1}
+.prod .price s{font-size:11px;color:#9AA3B8}
+.prod .price b{font-family:var(--font-display);font-size:16px;color:#0B1230}
+.prod .add{
+  border:0;background:#0B1230;color:#fff;border-radius:999px;
+  padding:9px 13px;font-size:12px;font-weight:800;cursor:pointer;
+  transition:background .3s,transform .3s var(--ease);font-family:inherit;
+  white-space:nowrap;
+}
+.prod .add:hover{background:var(--accent);color:#04160F;transform:translateY(-1px)}
+.prod .add.done{background:var(--accent);color:#04160F}
+
+/* coleção */
+.colecao{
+  margin-top:56px;border-radius:24px;overflow:hidden;position:relative;
+  background:#0B1230;color:#fff;display:grid;
+}
+.colecao img{width:100%;height:230px;object-fit:cover;opacity:.85}
+.colecao .cc{position:absolute;inset:auto 0 0 0;padding:26px;background:linear-gradient(transparent,rgba(6,10,22,.92))}
+.colecao h3{font-size:clamp(20px,3vw,28px)}
+.colecao p{color:#B9C4DC;font-size:14px;margin-top:4px}
+.colecao .btn{margin-top:16px;padding:12px 20px;font-size:14px}
+
+/* benefícios */
+.benes{display:grid;gap:12px;margin-top:40px}
+.bene{
+  display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:16px;box-shadow:var(--shadow-sm);
+}
+.bene .bi{font-size:20px;line-height:1}
+.bene b{display:block;font-size:14px;color:#0B1230}
+.bene span{font-size:12.5px;color:var(--mut)}
+
+/* sacola */
+.cart-fab{
+  position:fixed;left:18px;bottom:18px;z-index:76;display:none;
+  align-items:center;gap:9px;background:#0B1230;color:#fff;border:0;
+  border-radius:999px;padding:14px 20px;font-weight:800;font-size:14px;
+  box-shadow:0 16px 38px rgba(0,0,0,.36);cursor:pointer;font-family:inherit;
+  transition:transform .35s var(--ease);
+}
+.cart-fab.show{display:inline-flex}
+.cart-fab:hover{transform:translateY(-2px)}
+.cart-fab .n{
+  background:var(--accent);color:#04160F;border-radius:999px;
+  min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;
+}
+.cart-panel{
+  position:fixed;inset:0 0 0 auto;width:min(420px,100%);z-index:90;
+  background:#fff;color:var(--txt);box-shadow:-30px 0 80px rgba(0,0,0,.35);
+  transform:translateX(102%);transition:transform .45s var(--ease);
+  display:flex;flex-direction:column;
+}
+.cart-panel.open{transform:none}
+.cart-panel .ch{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid var(--line)}
+.cart-panel .ch b{font-family:var(--font-display);font-size:18px;color:#0B1230}
+.cart-panel .x{border:0;background:#F1F3F9;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+.cart-items{flex:1;overflow-y:auto;padding:14px 20px;display:grid;gap:10px;align-content:start}
+.citem{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:10px}
+.citem b{font-size:13.5px;color:#0B1230;display:block;line-height:1.25}
+.citem span{font-size:12px;color:var(--mut)}
+.citem .q{display:flex;align-items:center;gap:6px;margin-left:auto}
+.citem .q button{border:1px solid var(--line);background:#fff;border-radius:8px;width:26px;height:26px;cursor:pointer;font-weight:800;color:#0B1230}
+.citem .q i{font-style:normal;font-size:13px;font-weight:800;min-width:16px;text-align:center}
+.cart-foot{padding:18px 20px 22px;border-top:1px solid var(--line);display:grid;gap:12px}
+.cart-foot .tot{display:flex;justify-content:space-between;align-items:baseline}
+.cart-foot .tot span{font-size:13px;color:var(--mut)}
+.cart-foot .tot b{font-family:var(--font-display);font-size:22px;color:#0B1230}
+.cart-foot .go{
+  background:var(--accent);color:#04160F;text-decoration:none;text-align:center;
+  border-radius:999px;padding:15px;font-weight:800;font-size:15px;
+}
+.cart-empty{font-size:13.5px;color:var(--mut);text-align:center;padding:30px 10px}
+
+/* ============================================================
+   2) AGENDA — calendário + horários + resumo
+   ============================================================ */
+
+.hero-agenda h1,.hero-orc h1{font-size:clamp(30px,5vw,62px)}
+.hero-agenda{padding-bottom:56px}
+.hero-orc{padding-bottom:56px}
+
+.hero-agenda .ag-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:24px;padding:22px;box-shadow:var(--shadow-lg);
+  backdrop-filter:blur(14px);
+}
+.hero-agenda .ag-card .top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.hero-agenda .ag-card .dot-live{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--glow)}
+.hero-agenda .ag-card .top b{font-size:13px;letter-spacing:.02em}
+.hero-agenda .next{
+  display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.hero-agenda .next b{font-family:var(--font-display);font-size:30px;letter-spacing:-.02em}
+.hero-agenda .next span{font-size:13px;color:#A9B4CE}
+.hero-agenda .mini{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:14px}
+.hero-agenda .mini div{
+  aspect-ratio:1;border-radius:9px;display:grid;place-items:center;
+  font-size:11px;font-weight:700;background:rgba(255,255,255,.07);color:#C9D2E6;
+}
+.hero-agenda .mini div.on{background:var(--accent);color:#04160F}
+.hero-agenda .mini div.full{opacity:.35;text-decoration:line-through}
+
+.agenda-wrap{display:grid;gap:20px;margin-top:34px}
+.ag-steps{min-width:0;display:grid;gap:14px}
+.ag-step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow-sm)}
+.ag-step > h3{
+  font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-d);
+  margin-bottom:14px;display:flex;align-items:center;gap:8px;
+}
+.ag-step > h3 i{
+  font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--accent);
+  color:#04160F;display:grid;place-items:center;font-size:11px;font-weight:800;
+}
+.svc-chips{display:grid;gap:8px}
+.svc{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:#fff;
+  cursor:pointer;text-align:left;font-family:inherit;
+  transition:border-color .3s,background .3s,transform .3s var(--ease);
+}
+.svc:hover{transform:translateY(-1px);border-color:#C9D2E6}
+.svc[aria-pressed="true"]{border-color:var(--accent);background:linear-gradient(90deg,var(--glow),transparent 70%)}
+.svc b{font-size:14px;color:#0B1230;display:block}
+.svc span{font-size:12px;color:var(--mut)}
+.svc .p{font-family:var(--font-display);font-weight:800;font-size:14px;color:#0B1230;white-space:nowrap}
+
+.dias{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;min-width:0}
+.dia{
+  flex:0 0 auto;width:66px;border:1px solid var(--line);background:#fff;border-radius:14px;
+  padding:10px 6px;text-align:center;cursor:pointer;font-family:inherit;
+  transition:border-color .3s,background .3s,transform .3s var(--ease);
+}
+.dia:hover{transform:translateY(-2px)}
+.dia span{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);font-weight:700}
+.dia b{display:block;font-family:var(--font-display);font-size:19px;color:#0B1230;line-height:1.2}
+.dia em{display:block;font-style:normal;font-size:10px;color:var(--accent-d);font-weight:700}
+.dia[aria-pressed="true"]{background:#0B1230;border-color:#0B1230}
+.dia[aria-pressed="true"] span,.dia[aria-pressed="true"] em{color:#A9B4CE}
+.dia[aria-pressed="true"] b{color:#fff}
+.dia.off{opacity:.35;pointer-events:none}
+
+.horas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.hora{
+  border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 4px;
+  font-size:13px;font-weight:700;color:#0B1230;cursor:pointer;font-family:inherit;
+  transition:background .25s,color .25s,border-color .25s,transform .25s;
+}
+.hora:hover{transform:translateY(-1px);border-color:#C9D2E6}
+.hora[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#04160F}
+.hora.off{opacity:.3;pointer-events:none;text-decoration:line-through}
+
+.ag-resumo{
+  background:#0B1230;color:#fff;border-radius:20px;padding:22px;
+  display:grid;gap:12px;align-content:start;position:sticky;top:90px;
+}
+.ag-resumo .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8FA0C4;font-weight:800}
+.ag-resumo p{font-size:14px;color:#DDE5F5;line-height:1.5}
+.ag-resumo .lines{display:grid;gap:8px;font-size:13.5px}
+.ag-resumo .lines div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed rgba(255,255,255,.14);padding-bottom:7px}
+.ag-resumo .lines span{color:#9FAAC7}
+.ag-resumo .lines b{color:#fff;font-weight:700;text-align:right}
+.ag-resumo .btn{justify-content:center;width:100%}
+.ag-resumo .btn.dis{opacity:.45;pointer-events:none}
+
+.politica{display:grid;gap:10px;margin-top:34px}
+.pol{
+  display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:15px 17px;font-size:13.5px;color:#2A3350;line-height:1.55;
+}
+.pol b{color:var(--accent-d)}
+
+/* ============================================================
+   3) ORÇAMENTO — configurador + gráfico
+   ============================================================ */
+
+.hero-orc .orc-mini{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:24px;padding:24px;box-shadow:var(--shadow-lg);backdrop-filter:blur(14px);
+}
+.hero-orc .orc-mini .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8FA0C4;font-weight:800}
+.hero-orc .orc-mini .v{font-family:var(--font-display);font-size:clamp(32px,5vw,44px);font-weight:800;letter-spacing:-.03em;margin:6px 0 2px}
+.hero-orc .orc-mini .v small{font-size:13px;color:#9FAAC7;font-weight:600;letter-spacing:0}
+.hero-orc .orc-mini .bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:18px}
+.hero-orc .orc-mini .bars i{
+  flex:1;background:linear-gradient(180deg,var(--accent),transparent);
+  border-radius:6px 6px 0 0;opacity:.55;
+}
+
+.orc-wrap{display:grid;gap:20px;margin-top:34px}
+.orc-steps{display:grid;gap:14px;min-width:0}
+.ostep{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow-sm)}
+.ostep h3{font-size:15px;color:#0B1230;display:flex;align-items:center;gap:9px}
+.ostep h3 i{
+  font-style:normal;width:24px;height:24px;border-radius:50%;background:#0B1230;color:#fff;
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;flex:0 0 auto;
+}
+.ostep h3.done i{background:var(--accent);color:#04160F}
+.ostep .help{font-size:12.5px;color:var(--mut);margin:6px 0 14px 33px}
+.opts{display:grid;gap:8px}
+.opt{
+  display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:13px;
+  padding:12px 14px;cursor:pointer;background:#fff;text-align:left;font-family:inherit;
+  transition:border-color .3s,background .3s,transform .3s var(--ease);
+}
+.opt:hover{transform:translateY(-1px);border-color:#C9D2E6}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:linear-gradient(90deg,var(--glow),transparent 75%)}
+.opt .radio{
+  width:18px;height:18px;border-radius:50%;border:2px solid #C9D2E6;flex:0 0 auto;
+  display:grid;place-items:center;
+}
+.opt[aria-pressed="true"] .radio{border-color:var(--accent)}
+.opt[aria-pressed="true"] .radio::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.opt b{display:block;font-size:13.5px;color:#0B1230}
+.opt span{display:block;font-size:12px;color:var(--mut)}
+
+.orc-panel{
+  background:#0B1230;color:#fff;border-radius:22px;padding:24px;
+  display:grid;gap:14px;align-content:start;position:sticky;top:90px;
+}
+.orc-panel .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8FA0C4;font-weight:800}
+.orc-price{font-family:var(--font-display);font-size:clamp(30px,4.4vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.orc-price small{font-size:13px;color:#9FAAC7;font-weight:600;letter-spacing:0;display:block;margin-top:4px}
+.orc-prazo{font-size:13px;color:#B9C4DC}
+.orc-bars{display:grid;gap:8px;margin:4px 0}
+.obar{display:grid;grid-template-columns:46px 1fr 64px;align-items:center;gap:8px;font-size:11px;color:#9FAAC7}
+.obar .track{height:9px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+.obar .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--gold));width:0;transition:width .7s var(--ease)}
+.obar.on .track{background:rgba(255,255,255,.18)}
+.obar b{text-align:right;color:#fff;font-size:11px;font-weight:700}
+.orc-panel .btn{justify-content:center;width:100%}
+.orc-panel small{font-size:11.5px;color:#8FA0C4;text-align:center}
+
+.portifolio{display:grid;gap:12px;margin-top:34px;grid-template-columns:repeat(2,1fr)}
+.pitem{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:#E9ECF5}
+.pitem img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.pitem:hover img{transform:scale(1.06)}
+.pitem .pc{position:absolute;inset:auto 0 0 0;padding:56px 14px 14px;background:linear-gradient(transparent,rgba(6,10,22,.5) 38%,rgba(6,10,22,.94))}
+.pitem b{display:block;color:#fff;font-size:13px}
+.pitem span{color:#C3CCE4;font-size:11.5px}
+
+/* ============================================================
+   4) SERVIÇOS — tabela de preços, combos, equipe, antes/depois
+   ============================================================ */
+
+.tabela{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm);margin-top:30px}
+.trow{display:grid;grid-template-columns:1fr 64px 84px;gap:10px;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line)}
+.trow:last-child{border-bottom:0}
+.trow.head{background:#F1F3F9;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:800}
+.trow .tn b{display:block;font-size:14.5px;color:#0B1230}
+.trow .tn span{font-size:12px;color:var(--mut)}
+.trow .td{font-size:12px;color:var(--mut);text-align:center}
+.trow .tp{font-family:var(--font-display);font-weight:800;font-size:15px;color:#0B1230;text-align:right}
+.trow:not(.head):hover{background:linear-gradient(90deg,var(--glow),transparent 70%)}
+
+.combos{display:grid;gap:14px;margin-top:34px}
+.combo{background:#0B1230;color:#fff;border-radius:20px;padding:24px;display:grid;gap:12px}
+.combo h3{font-size:17px}
+.combo .v{font-family:var(--font-display);font-size:30px;font-weight:800;letter-spacing:-.02em}
+.combo ul{list-style:none;display:grid;gap:7px;font-size:13.5px;color:#C6D0E4}
+.combo li::before{content:"✓";color:var(--accent);font-weight:800;margin-right:8px}
+.combo a{background:var(--accent);color:#04160F;text-decoration:none;text-align:center;border-radius:999px;padding:12px;font-weight:800;font-size:13.5px}
+
+.antesdepois{display:grid;gap:14px;margin-top:34px}
+.ad{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.ad .pair{display:grid;grid-template-columns:1fr 1fr}
+.ad .pair figure{position:relative;margin:0;aspect-ratio:1/1;overflow:hidden;background:#E9ECF5}
+.ad .pair img{width:100%;height:100%;object-fit:cover}
+.ad .pair figcaption{
+  position:absolute;top:10px;left:10px;background:rgba(8,12,24,.8);color:#fff;
+  font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  border-radius:999px;padding:4px 9px;
+}
+.ad .pair figure:last-child figcaption{background:var(--accent);color:#04160F}
+.ad .pair figure.before img{filter:grayscale(1) contrast(.9) brightness(.92)}
+.ad .pair figure.before::after{
+  content:"";position:absolute;inset:0;background:rgba(8,12,24,.18);
+  mix-blend-mode:multiply;pointer-events:none;
+}
+.ad .cap{padding:14px 16px;font-size:13.5px;color:#0B1230;font-weight:700}
+
+/* ---------- responsivo dos arquétipos ---------- */
+@media(min-width:640px){
+  .shop-grid{grid-template-columns:repeat(3,1fr)}
+  .benes{grid-template-columns:repeat(3,1fr)}
+  .combos{grid-template-columns:repeat(2,1fr)}
+  .antesdepois{grid-template-columns:repeat(2,1fr)}
+  .portifolio{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:900px){
+  .hero-loja .hl-grid{grid-template-columns:1.05fr .95fr;gap:40px}
+  .hero-loja .hl-shot img{height:380px}
+  .shop-grid{grid-template-columns:repeat(4,1fr)}
+  .agenda-wrap{grid-template-columns:minmax(0,1fr) 330px;align-items:start}
+  .orc-wrap{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+  .combos{grid-template-columns:repeat(3,1fr)}
+  .antesdepois{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:639px){
+  .trow{grid-template-columns:1fr 58px;padding:13px 14px}
+  .trow .td{display:none}
+  .horas{grid-template-columns:repeat(3,1fr)}
+  .ag-resumo,.orc-panel{position:static}
+  .colecao img{height:200px}
+}
 
 </style>
 </head>
@@ -410,33 +792,41 @@ footer b{color:#3C4763}
 <nav class="nav">
   <div class="nav-in">
     <span class="brand">Amigo <em>Fiel</em></span>
-    <a class="nl" href="#itens">Serviços</a><a class="nl" href="#galeria">Fotos</a><a class="nl" href="#depoimentos">Avaliações</a><a class="nl" href="#faq">Dúvidas</a>
+    <a class="nl" href="#catalogo">Catálogo</a><a class="nl" href="#galeria">Fotos</a><a class="nl" href="#depoimentos">Avaliações</a><a class="nl" href="#faq">Dúvidas</a>
     <a class="nav-cta" href="https://wa.me/5511995512884?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Amigo%20Fiel%20Pet%20Shop%20e%20quero%20agendar%20pelo%20whatsapp." target="_blank" rel="noopener">Agendar pelo WhatsApp ↗</a>
   </div>
 </nav>
 
-<header class="hero">
-  <span class="hero-blob b1 parallax" data-parallax="0.16" aria-hidden="true"></span>
-  <span class="hero-blob b2 parallax" data-parallax="-0.1" aria-hidden="true"></span>
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow reveal"><i></i>Vila Ré · Busca e entrega de ração grátis</span>
-      <h1 class="reveal" style="--d:60ms">Banho e tosa <em>sem susto</em> e sem estourar o orçamento.</h1>
-      <p class="sub reveal" style="--d:120ms">O Zeca já sabe qual cachorro late antes de abrir a porta. Banho a partir de R$ 55, tosa na máquina R$ 75, e a gente busca e devolve seu pet em casa no mesmo dia.</p>
-      <div class="hero-ctas reveal" style="--d:160ms">
-        <a class="btn btn-p" href="https://wa.me/5511995512884?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Amigo%20Fiel%20Pet%20Shop%20e%20quero%20agendar%20pelo%20whatsapp." target="_blank" rel="noopener">Agendar pelo WhatsApp <span class="arr">↗</span></a>
-        <a class="btn btn-g" href="#itens">Tabela de preços</a>
+
+<header class="hero hero-loja">
+  <span class="hero-blob b1 parallax" data-parallax="0.14" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="hl-grid">
+      <div>
+        <span class="eyebrow reveal"><i></i>Vila Ré · Busca e entrega de ração grátis</span>
+        <h1 class="reveal" style="--d:60ms">Banho e tosa <em>sem susto</em> e sem estourar o orçamento.</h1>
+        <p class="sub reveal" style="--d:120ms">O Zeca já sabe qual cachorro late antes de abrir a porta. Banho a partir de R$ 55, tosa na máquina R$ 75, e a gente busca e devolve seu pet em casa no mesmo dia.</p>
+        <div class="hero-ctas reveal" style="--d:160ms">
+          <a class="btn btn-p" href="#catalogo">Ver ofertas <span class="arr">↗</span></a>
+          <a class="btn btn-g" href="https://wa.me/5511995512884?text=Ol%C3%A1!%20Vi%20a%20loja%20da%20Amigo%20Fiel%20Pet%20Shop%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar com a loja</a>
+        </div>
+        <div class="hero-proof"><div class="hp reveal" style="--d:180ms"><b data-count="14">14</b><span>anos no bairro</span></div><div class="hp reveal" style="--d:270ms"><b data-count="2.800">2.800</b><span>pets atendidos</span></div><div class="hp reveal" style="--d:360ms"><b>R$ 55</b><span>banho a partir de</span></div></div>
       </div>
-      <div class="hero-proof"><div class="hp reveal" style="--d:180ms"><b data-count="14" data-label="14">14</b><span>anos no bairro</span></div><div class="hp reveal" style="--d:270ms"><b data-count="2.800" data-label="2.800">2.800</b><span>pets atendidos</span></div><div class="hp reveal" style="--d:360ms"><b>R$ 55</b><span>banho a partir de</span></div></div>
-    </div>
-    <div class="hero-shot reveal" data-tilt style="--d:220ms">
-      <div class="core">
-        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=880&h=680&fit=crop&q=72&auto=format" alt="Bulldog francês com bandana limpa depois do banho" fetchpriority="high" decoding="async">
-        <div class="cap"><span>Vila Ré · São Paulo</span><span class="live">● no ar</span></div>
+      <div class="hl-shot reveal" style="--d:220ms">
+        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=900&h=700&fit=crop&q=72&auto=format" alt="Bulldog francês com bandana limpa depois do banho" fetchpriority="high" decoding="async">
+        <span class="hl-tag">Semana do bairro</span>
+        <div class="hl-badge">
+          <b>Ração de 15 kg com R$ 40 de desconto</b>
+          <span>Golden, Premier e Quatree até domingo, ou enquanto durar o estoque da prateleira.</span>
+        </div>
       </div>
     </div>
   </div>
 </header>
+<div class="catbar"><div class="wrap">
+  <button class="cat" type="button" data-cat="all" aria-pressed="true">Tudo <small>10</small></button>
+  <button class="cat" type="button" data-cat="racoes" aria-pressed="false">🥣 Rações <small>3</small></button><button class="cat" type="button" data-cat="higiene" aria-pressed="false">🧴 Higiene <small>2</small></button><button class="cat" type="button" data-cat="brinquedos" aria-pressed="false">🎾 Brinquedos <small>2</small></button><button class="cat" type="button" data-cat="camas" aria-pressed="false">🛏️ Camas <small>1</small></button><button class="cat" type="button" data-cat="farmacia" aria-pressed="false">💊 Farmácia <small>2</small></button>
+</div></div>
 
 <div class="strip" aria-hidden="true">
   <div class="marquee">
@@ -446,59 +836,188 @@ footer b{color:#3C4763}
 
 <div class="light"><div class="wrap">
 
-  <section class="sec" id="itens">
-    <span class="kicker reveal">Serviços</span>
-    <h2 class="reveal">O que a gente faz por você</h2>
-    <p class="lede reveal">Preço claro, sem surpresa no balcão.</p>
-    <div class="cards" data-stagger="80">
-      <article class="card reveal">
-        <h3>Banho</h3>
-        <p>Shampoo neutro, secagem completa e perfume no final. Porte pequeno e médio.</p>
-        <div class="row">
-          <span class="preco">R$ 55</span>
-          <span class="meta">1h</span>
+  <section class="sec" id="catalogo">
+    <div class="shop-head">
+      <div>
+        <span class="kicker reveal">Catálogo</span>
+        <h2 class="reveal">Escolha, adicione e feche no WhatsApp.</h2>
+      </div>
+      <span class="shop-count" data-count-itens>10 itens</span>
+    </div>
+    <div class="shop-grid" data-shop data-wa="5511995512884" data-nome="Amigo Fiel Pet Shop">
+      <article class="prod reveal" data-cat="racoes" style="--d:0ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1714068691256-cd3d65f97795?w=620&h=620&fit=crop&q=72&auto=format" alt="Ração Golden Adulto Frango 15 kg" loading="lazy" decoding="async">
+          <span class="pbadge">Mais vendido</span>
+        </div>
+        <div class="pbody">
+          <span class="pcat">racoes</span>
+          <h3>Ração Golden Adulto Frango 15 kg</h3>
+          <p>A que mais sai aqui. Serve cão de 1 a 7 anos, porte médio.</p>
+          <div class="prow">
+            <div class="price"><s>R$ 259,90</s><b>R$ 219,90</b></div>
+            <button class="add" type="button" data-nome="Ração Golden Adulto Frango 15 kg" data-preco="219.9">Adicionar</button>
+          </div>
         </div>
       </article>
-      <article class="card reveal">
-        <h3>Banho e tosa máquina</h3>
-        <p>Tosa padrão na máquina, com acabamento nas patas e na carinha.</p>
-        <div class="row">
-          <span class="preco">R$ 75</span>
-          <span class="meta">1h30</span>
+      <article class="prod reveal" data-cat="racoes" style="--d:60ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?w=620&h=620&fit=crop&q=72&auto=format" alt="Ração Premier Filhotes Porte Pequeno 10,1 kg" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">racoes</span>
+          <h3>Ração Premier Filhotes Porte Pequeno 10,1 kg</h3>
+          <p>Grão pequeno pra filhote de até 10 kg, com cálcio pra osso em formação.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 289,90</b></div>
+            <button class="add" type="button" data-nome="Ração Premier Filhotes Porte Pequeno 10,1 kg" data-preco="289.9">Adicionar</button>
+          </div>
         </div>
       </article>
-      <article class="card reveal">
-        <h3>Tosa higiênica</h3>
-        <p>Só a região íntima, patinhas e focinho. Aquele reforço entre um banho e outro.</p>
-        <div class="row">
-          <span class="preco">R$ 45</span>
-          <span class="meta">40min</span>
+      <article class="prod reveal" data-cat="racoes" style="--d:120ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1647616350787-6428e907a7fa?w=620&h=620&fit=crop&q=72&auto=format" alt="Ração Quatree Life Gatos Castrados 10,1 kg" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">racoes</span>
+          <h3>Ração Quatree Life Gatos Castrados 10,1 kg</h3>
+          <p>Controle de peso e menos bola de pelo. Gato castrado come menos e vive mais.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 199,90</b></div>
+            <button class="add" type="button" data-nome="Ração Quatree Life Gatos Castrados 10,1 kg" data-preco="199.9">Adicionar</button>
+          </div>
         </div>
       </article>
-      <article class="card reveal">
-        <h3>Unha e ouvido</h3>
-        <p>Corte de unha e limpeza de ouvido com produto próprio, sem sedativo nenhum.</p>
-        <div class="row">
-          <span class="preco">R$ 25</span>
-          <span class="meta">20min</span>
+      <article class="prod reveal" data-cat="higiene" style="--d:180ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1647002380358-fc70ed2f04e0?w=620&h=620&fit=crop&q=72&auto=format" alt="Tapete higiênico Super Sec 30 unidades" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">higiene</span>
+          <h3>Tapete higiênico Super Sec 30 unidades</h3>
+          <p>60x60 cm, cinco camadas. Não vaza no piso nem deixa cheiro.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 44,90</b></div>
+            <button class="add" type="button" data-nome="Tapete higiênico Super Sec 30 unidades" data-preco="44.9">Adicionar</button>
+          </div>
         </div>
       </article>
-      <article class="card reveal">
-        <h3>Busca e entrega</h3>
-        <p>Passo na sua casa e devolvo o pet lavado. Agendou até 10h, volta no mesmo dia.</p>
-        <div class="row">
-          <span class="preco">R$ 20</span>
-          <span class="meta">por trecho</span>
+      <article class="prod reveal" data-cat="higiene" style="--d:0ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1669281392832-9181a2b484af?w=620&h=620&fit=crop&q=72&auto=format" alt="Shampoo Neutro Pet Clean 500 ml" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">higiene</span>
+          <h3>Shampoo Neutro Pet Clean 500 ml</h3>
+          <p>Serve cachorro e gato. Rende uns quatro banhos de porte médio.</p>
+          <div class="prow">
+            <div class="price"><s>R$ 39,90</s><b>R$ 32,90</b></div>
+            <button class="add" type="button" data-nome="Shampoo Neutro Pet Clean 500 ml" data-preco="32.9">Adicionar</button>
+          </div>
         </div>
       </article>
-      <article class="card reveal">
-        <h3>Ração a granel</h3>
-        <p>Golden, Premier e guabi por quilo. Traz o pote que a gente completa.</p>
-        <div class="row">
-          <span class="preco">a partir de R$ 14</span>
-          <span class="meta">o quilo</span>
+      <article class="prod reveal" data-cat="brinquedos" style="--d:60ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1757400118231-d1fd5cf83537?w=620&h=620&fit=crop&q=72&auto=format" alt="Mordedor de corda trançada" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">brinquedos</span>
+          <h3>Mordedor de corda trançada</h3>
+          <p>Algodão cru, 30 cm. Segura filhote em fase de morder móvel.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 24,90</b></div>
+            <button class="add" type="button" data-nome="Mordedor de corda trançada" data-preco="24.9">Adicionar</button>
+          </div>
         </div>
       </article>
+      <article class="prod reveal" data-cat="brinquedos" style="--d:120ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1774440865489-c7827c96aabc?w=620&h=620&fit=crop&q=72&auto=format" alt="Bola com guizo — pacote 3" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">brinquedos</span>
+          <h3>Bola com guizo — pacote 3</h3>
+          <p>Borracha atóxica, três tamanhos. Some embaixo do sofá em um dia.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 19,90</b></div>
+            <button class="add" type="button" data-nome="Bola com guizo — pacote 3" data-preco="19.9">Adicionar</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod reveal" data-cat="camas" style="--d:180ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1581888227599-779811939961?w=620&h=620&fit=crop&q=72&auto=format" alt="Cama redonda de pelúcia M" loading="lazy" decoding="async">
+          <span class="pbadge off">-25%</span>
+        </div>
+        <div class="pbody">
+          <span class="pcat">camas</span>
+          <h3>Cama redonda de pelúcia M</h3>
+          <p>60 cm de diâmetro, capa removível pra lavar na máquina.</p>
+          <div class="prow">
+            <div class="price"><s>R$ 189,90</s><b>R$ 139,90</b></div>
+            <button class="add" type="button" data-nome="Cama redonda de pelúcia M" data-preco="139.9">Adicionar</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod reveal" data-cat="farmacia" style="--d:0ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1632236542159-809925d85fc0?w=620&h=620&fit=crop&q=72&auto=format" alt="Bravecto comprimido 10 a 20 kg" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">farmacia</span>
+          <h3>Bravecto comprimido 10 a 20 kg</h3>
+          <p>Doze semanas de proteção contra pulga e carrapato. Uma dose só.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 189,90</b></div>
+            <button class="add" type="button" data-nome="Bravecto comprimido 10 a 20 kg" data-preco="189.9">Adicionar</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod reveal" data-cat="farmacia" style="--d:60ms">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1630438994394-3deff7a591bf?w=620&h=620&fit=crop&q=72&auto=format" alt="Coleira Seresto cães médios" loading="lazy" decoding="async">
+          
+        </div>
+        <div class="pbody">
+          <span class="pcat">farmacia</span>
+          <h3>Coleira Seresto cães médios</h3>
+          <p>Oito meses no pescoço, à prova de banho. Pra quem esquece de pingar.</p>
+          <div class="prow">
+            <div class="price"><b>R$ 249,90</b></div>
+            <button class="add" type="button" data-nome="Coleira Seresto cães médios" data-preco="249.9">Adicionar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    
+  <div class="colecao reveal">
+    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=1100&h=500&fit=crop&q=72&auto=format" alt="Tosa na tesoura feita com calma, sem sedativo" loading="lazy" decoding="async">
+    <div class="cc">
+      <h3>Kit filhote de primeira semana</h3>
+      <p>Ração 3 kg, tapete, mordedor e shampoo por R$ 179,90.</p>
+      <a class="btn btn-p" href="https://wa.me/5511995512884?text=Ol%C3%A1!%20Quero%20o%20Kit%20filhote%20de%20primeira%20semana%20da%20Amigo%20Fiel%20Pet%20Shop." target="_blank" rel="noopener">Montar meu kit <span class="arr">↗</span></a>
+    </div>
+  </div>
+    <div class="benes" data-stagger="80">
+      <div class="bene reveal">
+        <span class="bi">🛵</span>
+        <div><b>Entrega em 2h</b><span>Motoboy próprio até 3 km da loja, sem taxa acima de R$ 80.</span></div>
+      </div>
+      <div class="bene reveal">
+        <span class="bi">🐕</span>
+        <div><b>Busca e leva o pet</b><span>R$ 20 por trecho na Vila Ré e no Jardim Três Marias.</span></div>
+      </div>
+      <div class="bene reveal">
+        <span class="bi">💳</span>
+        <div><b>Pix e cartão</b><span>Acima de R$ 100 divide em duas vezes sem juros.</span></div>
+      </div>
     </div>
   </section>
 
@@ -530,7 +1049,6 @@ footer b{color:#3C4763}
     </div>
   </section>
 
-
   <section class="sec" id="depoimentos">
     <span class="kicker reveal">Quem já é cliente</span>
     <h2 class="reveal">A melhor propaganda é quem volta.</h2>
@@ -561,7 +1079,6 @@ footer b{color:#3C4763}
       </article>
     </div>
   </section>
-
 
   <section class="sec" id="faq">
     <span class="kicker reveal">Dúvidas</span>
@@ -608,6 +1125,18 @@ footer b{color:#3C4763}
   WhatsApp
 </a>
 
+
+<button class="cart-fab" type="button" aria-label="Abrir sacola">
+  Sacola <span class="n">0</span>
+</button>
+<aside class="cart-panel" aria-label="Sacola de compras">
+  <div class="ch"><b>Sua sacola</b><button class="x" type="button" aria-label="Fechar">✕</button></div>
+  <div class="cart-items"><p class="cart-empty">Sua sacola está vazia.<br>Toque em "Adicionar" em qualquer produto.</p></div>
+  <div class="cart-foot">
+    <div class="tot"><span>Total</span><b data-total>R$ 0</b></div>
+    <a class="go" href="https://wa.me/5511995512884?text=Ol%C3%A1!%20Quero%20fechar%20um%20pedido%20na%20Amigo%20Fiel%20Pet%20Shop." target="_blank" rel="noopener">Fechar pedido no WhatsApp</a>
+  </div>
+</aside>
 <script>/* ============================================================
    motion.js — revelação por scroll, parallax, contadores, tilt
    Progressive enhancement: sem JS a página continua legível.
@@ -760,6 +1289,328 @@ footer b{color:#3C4763}
         card.style.setProperty('--my', `${e.clientY - r.top}px`);
       });
     });
+  }
+})();
+/* ============================================================
+   arquetipos.js — interações dos 4 layouts
+   loja (sacola) · agenda (calendário) · orcamento (configurador)
+   Progressive enhancement: sem JS, o conteúdo continua legível
+   e os CTAs levam ao WhatsApp direto.
+   ============================================================ */
+(() => {
+  const brl = (n) =>
+    'R$ ' +
+    Number(n).toLocaleString('pt-BR', {
+      minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2,
+      maximumFractionDigits: 2,
+    });
+  const wa = (num, msg) => `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+
+  /* ==========================================================
+     1) LOJA — filtro por categoria + sacola
+     ========================================================== */
+  const shop = document.querySelector('[data-shop]');
+  if (shop) {
+    const prods = [...shop.querySelectorAll('.prod')];
+    const cats = [...document.querySelectorAll('.cat')];
+    const countEl = document.querySelector('[data-count-itens]');
+
+    const setCount = (n) => {
+      if (countEl) countEl.textContent = n + (n === 1 ? ' item' : ' itens');
+    };
+
+    cats.forEach((cat) => {
+      cat.addEventListener('click', () => {
+        cats.forEach((c) => c.setAttribute('aria-pressed', String(c === cat)));
+        const alvo = cat.dataset.cat;
+        let n = 0;
+        prods.forEach((p) => {
+          const mostra = alvo === 'all' || p.dataset.cat === alvo;
+          p.classList.toggle('is-hidden', !mostra);
+          if (mostra) n++;
+        });
+        setCount(n);
+      });
+    });
+
+    /* ---------- sacola ---------- */
+    const numero = shop.dataset.wa;
+    const lojaNome = shop.dataset.nome || '';
+    const fab = document.querySelector('.cart-fab');
+    const painel = document.querySelector('.cart-panel');
+    const itensBox = painel?.querySelector('.cart-items');
+    const totBox = painel?.querySelector('[data-total]');
+    const nBox = fab?.querySelector('.n');
+    const goBtn = painel?.querySelector('.go');
+    const cart = new Map();
+
+    const render = () => {
+      const qtd = [...cart.values()].reduce((a, i) => a + i.q, 0);
+      const total = [...cart.values()].reduce((a, i) => a + i.q * i.preco, 0);
+      if (nBox) nBox.textContent = qtd;
+      if (fab) fab.classList.toggle('show', qtd > 0);
+      if (totBox) totBox.textContent = brl(total);
+
+      if (!itensBox) return;
+      if (!cart.size) {
+        itensBox.innerHTML = '<p class="cart-empty">Sua sacola está vazia.<br>Toque em "Adicionar" em qualquer produto.</p>';
+      } else {
+        itensBox.innerHTML = [...cart.entries()]
+          .map(
+            ([nome, i]) => `
+          <div class="citem">
+            <div><b>${nome}</b><span>${brl(i.preco)} un.</span></div>
+            <div class="q">
+              <button data-menos="${nome}" aria-label="Remover um">−</button>
+              <i>${i.q}</i>
+              <button data-mais="${nome}" aria-label="Adicionar um">+</button>
+            </div>
+          </div>`
+          )
+          .join('');
+      }
+
+      if (goBtn) {
+        const linhas = [...cart.entries()]
+          .map(([nome, i]) => `• ${i.q}x ${nome} — ${brl(i.preco * i.q)}`)
+          .join('\n');
+        goBtn.href = cart.size
+          ? wa(
+              numero,
+              `Olá! Quero fechar este pedido na ${lojaNome}:\n${linhas}\n\nTotal: ${brl(total)}`
+            )
+          : wa(numero, `Olá! Queria ver os produtos da ${lojaNome}.`);
+      }
+    };
+
+    document.addEventListener('click', (e) => {
+      const add = e.target.closest('.add');
+      if (add) {
+        const card = add.closest('.prod');
+        const nome = add.dataset.nome || card?.querySelector('h3')?.textContent?.trim();
+        const preco = Number(add.dataset.preco) || 0;
+        if (!nome) return;
+        const atual = cart.get(nome) || { q: 0, preco };
+        atual.q++;
+        cart.set(nome, atual);
+        add.textContent = 'Na sacola ✓';
+        add.classList.add('done');
+        setTimeout(() => {
+          add.textContent = 'Adicionar';
+          add.classList.remove('done');
+        }, 1400);
+        render();
+        return;
+      }
+
+      const mais = e.target.closest('[data-mais]');
+      if (mais) {
+        const i = cart.get(mais.dataset.mais);
+        if (i) { i.q++; render(); }
+        return;
+      }
+      const menos = e.target.closest('[data-menos]');
+      if (menos) {
+        const k = menos.dataset.menos;
+        const i = cart.get(k);
+        if (i) { i.q--; if (i.q <= 0) cart.delete(k); render(); }
+      }
+    });
+
+    fab?.addEventListener('click', () => painel?.classList.add('open'));
+    painel?.querySelector('.x')?.addEventListener('click', () => painel.classList.remove('open'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') painel?.classList.remove('open');
+    });
+
+    render();
+    setCount(prods.length);
+  }
+
+  /* ==========================================================
+     2) AGENDA — 14 dias + horários + resumo
+     ========================================================== */
+  const ag = document.querySelector('[data-agenda]');
+  if (ag) {
+    const numero = ag.dataset.wa;
+    const nome = ag.dataset.nome || '';
+    const horarios = JSON.parse(ag.dataset.horarios || '[]');
+    const diasBox = ag.querySelector('[data-dias]');
+    const horasBox = ag.querySelector('[data-horas]');
+    const servicos = [...ag.querySelectorAll('.svc')];
+    const resumo = ag.querySelector('[data-resumo]');
+    const cta = ag.querySelector('[data-cta]');
+    const sel = { servico: null, dia: null, hora: null };
+
+    /* 14 dias a partir de hoje, pulando domingo */
+    const dias = [];
+    const hoje = new Date();
+    for (let i = 0; dias.length < 14 && i < 21; i++) {
+      const d = new Date(hoje);
+      d.setDate(hoje.getDate() + i);
+      if (d.getDay() === 0) continue;
+      dias.push(d);
+    }
+
+    if (diasBox) {
+      diasBox.innerHTML = dias
+        .map((d, idx) => {
+          const semana = d.toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '');
+          const dia = String(d.getDate()).padStart(2, '0');
+          const mes = d.toLocaleDateString('pt-BR', { month: 'short' }).replace('.', '');
+          const rotulo = idx === 0 ? 'hoje' : idx === 1 ? 'amanhã' : '';
+          return `<button class="dia" type="button" data-idx="${idx}" data-data="${d.toISOString()}" aria-pressed="false">
+            <span>${semana}</span><b>${dia}</b><em>${rotulo || mes}</em>
+          </button>`;
+        })
+        .join('');
+    }
+
+    if (horasBox) {
+      horasBox.innerHTML = horarios
+        .map(
+          (h, i) =>
+            `<button class="hora" type="button" data-hora="${h}" aria-pressed="false"${
+              i % 7 === 5 ? ' disabled' : ''
+            }>${h}</button>`
+        )
+        .join('');
+    }
+
+    const atualizar = () => {
+      const pronto = sel.servico && sel.dia && sel.hora;
+      if (resumo) {
+        resumo.innerHTML = pronto
+          ? `<div class="lines">
+               <div><span>Serviço</span><b>${sel.servico.nome}</b></div>
+               <div><span>Duração</span><b>${sel.servico.dur}</b></div>
+               <div><span>Data</span><b>${sel.dia.txt}</b></div>
+               <div><span>Horário</span><b>${sel.hora}</b></div>
+               <div><span>Valor</span><b>${sel.servico.preco}</b></div>
+             </div>`
+          : 'Escolha o serviço, o dia e o horário. Leva 20 segundos.';
+      }
+      if (cta) {
+        cta.classList.toggle('dis', !pronto);
+        cta.href = pronto
+          ? wa(
+              numero,
+              `Olá! Quero agendar na ${nome}:\nServiço: ${sel.servico.nome}\nData: ${sel.dia.txt}\nHorário: ${sel.hora}\nValor: ${sel.servico.preco}`
+            )
+          : wa(numero, `Olá! Queria agendar um horário na ${nome}.`);
+      }
+    };
+
+    ag.addEventListener('click', (e) => {
+      const s = e.target.closest('.svc');
+      if (s) {
+        servicos.forEach((x) => x.setAttribute('aria-pressed', String(x === s)));
+        sel.servico = {
+          nome: s.dataset.nome,
+          dur: s.dataset.dur,
+          preco: s.dataset.preco,
+        };
+        atualizar();
+        return;
+      }
+      const d = e.target.closest('.dia');
+      if (d) {
+        ag.querySelectorAll('.dia').forEach((x) => x.setAttribute('aria-pressed', String(x === d)));
+        const dt = new Date(d.dataset.data);
+        sel.dia = {
+          txt: dt.toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long' }),
+        };
+        sel.hora = null;
+        ag.querySelectorAll('.hora').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+        atualizar();
+        return;
+      }
+      const h = e.target.closest('.hora');
+      if (h && !h.disabled) {
+        ag.querySelectorAll('.hora').forEach((x) => x.setAttribute('aria-pressed', String(x === h)));
+        sel.hora = h.dataset.hora;
+        atualizar();
+      }
+    });
+
+    atualizar();
+  }
+
+  /* ==========================================================
+     3) ORÇAMENTO — configurador em 3 passos + gráfico
+     ========================================================== */
+  const orc = document.querySelector('[data-orc]');
+  if (orc) {
+    const numero = orc.dataset.wa;
+    const nome = orc.dataset.nome || '';
+    const base = Number(orc.dataset.base) || 280;
+    const passos = [...orc.querySelectorAll('[data-step]')];
+    const priceEl = orc.querySelector('[data-price]');
+    const prazoEl = orc.querySelector('[data-prazo]');
+    const cta = orc.querySelector('[data-cta]');
+    const escolhas = passos.map(() => null);
+
+    /* barras das faixas */
+    const barras = [...orc.querySelectorAll('.obar')];
+    const precos = barras.map((b) => Number(b.dataset.preco) || 0);
+    const max = Math.max(...precos, 1);
+    barras.forEach((b) => {
+      const fill = b.querySelector('.fill');
+      if (fill) fill.style.width = (Number(b.dataset.preco) / max) * 100 + '%';
+    });
+
+    const calcular = () => {
+      let v = base;
+      let prazo = '3 a 5 dias úteis';
+      escolhas.forEach((o) => {
+        if (!o) return;
+        v *= o.fator;
+        if (o.prazo) prazo = o.prazo;
+      });
+      v = Math.round(v / 10) * 10;
+
+      if (priceEl) {
+        priceEl.innerHTML = brl(v) + '<small>estimativa para a tiragem escolhida</small>';
+      }
+      if (prazoEl) prazoEl.textContent = 'Prazo médio: ' + prazo;
+
+      /* destaca a faixa mais próxima do valor calculado */
+      let melhor = 0;
+      let dist = Infinity;
+      precos.forEach((p, i) => {
+        const d = Math.abs(p - v);
+        if (d < dist) { dist = d; melhor = i; }
+      });
+      barras.forEach((b, i) => b.classList.toggle('on', i === melhor));
+
+      if (cta) {
+        const txt = escolhas
+          .map((o, i) => (o ? `${passos[i]?.dataset.titulo}: ${o.label}` : null))
+          .filter(Boolean)
+          .join('\n');
+        cta.href = wa(
+          numero,
+          `Olá! Quero um orçamento na ${nome}:\n${txt || 'Quero entender as opções.'}\n\nEstimativa pelo site: ${brl(v)}`
+        );
+      }
+    };
+
+    passos.forEach((passo, i) => {
+      passo.addEventListener('click', (e) => {
+        const opt = e.target.closest('.opt');
+        if (!opt) return;
+        passo.querySelectorAll('.opt').forEach((o) => o.setAttribute('aria-pressed', String(o === opt)));
+        passo.querySelector('h3')?.classList.add('done');
+        escolhas[i] = {
+          label: opt.dataset.label || opt.querySelector('b')?.textContent?.trim(),
+          fator: Number(opt.dataset.fator) || 1,
+          prazo: opt.dataset.prazo || null,
+        };
+        calcular();
+      });
+    });
+
+    calcular();
   }
 })();
 </script>

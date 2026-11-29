@@ -7,6 +7,7 @@ export default {
   variants: [
     {
       slug: '1',
+      arquetipo: 'agenda',
       posicionamento: 'premium — spa e hotel para cães e gatos de apartamento',
       nome: 'Casa Lume Pet Spa',
       nomeCurto: 'Casa Lume',
@@ -36,6 +37,29 @@ export default {
         { nome: 'Spa terapêutico', desc: 'Massagem relaxante e aromaterapia pra cão idoso ou com dor na coluna.', preco: 'R$ 160', meta: '50min' },
         { nome: 'Leva e traz', desc: 'Motorista próprio, caixa de transporte higienizada e cinto de segurança.', preco: 'R$ 40', meta: 'ida e volta' },
       ],
+
+      agenda: {
+        servicos: [
+          { nome: 'Banho spa com hidratação', dur: '1h30', preco: 'R$ 145' },
+          { nome: 'Tosa na tesoura', dur: '2h30', preco: 'R$ 190' },
+          { nome: 'Banho + tosa higiênica', dur: '2h', preco: 'R$ 175' },
+          { nome: 'Spa terapêutico (massagem)', dur: '50min', preco: 'R$ 160' },
+          { nome: 'Banho de gato (sala exclusiva)', dur: '1h30', preco: 'R$ 160' },
+          { nome: 'Tosa bebê para filhote', dur: '1h', preco: 'R$ 120' },
+        ],
+        profissionais: [
+          { nome: 'Cláudia Feres', func: 'Groomer sênior', dias: 'Seg a sáb' },
+          { nome: 'Wesley Prado', func: 'Tosador na tesoura', dias: 'Ter a sáb' },
+          { nome: 'Aline Sayuri', func: 'Especialista em gatos', dias: 'Seg, qua e sex' },
+          { nome: 'Diego Alencar', func: 'Motorista do leva e traz', dias: 'Seg a sáb' },
+        ],
+        horarios: ['08:00', '08:30', '09:00', '09:30', '10:00', '10:30', '11:00', '13:00', '13:30', '14:00', '14:30', '15:00', '15:30', '16:00', '16:30', '17:00'],
+        politica: [
+          'Atraso acima de 15 min vira encaixe no próximo horário livre do dia.',
+          'Cancelamento com menos de 4h de antecedência entra como falta e ocupa a vaga.',
+          'Cão com vacina atrasada é atendido só depois de mandar a carteirinha no WhatsApp.',
+        ],
+      },
 
       galeria: [
         { seed: 'golden-retriever-spa-bath-hydration', alt: 'Golden recebendo banho com hidratação na banheira do spa' },
@@ -85,6 +109,7 @@ export default {
 
     {
       slug: '2',
+      arquetipo: 'loja',
       posicionamento: 'popular de bairro — banho e tosa acessível, atendimento de confiança',
       nome: 'Amigo Fiel Pet Shop',
       nomeCurto: 'Amigo Fiel',
@@ -114,6 +139,110 @@ export default {
         { nome: 'Busca e entrega', desc: 'Passo na sua casa e devolvo o pet lavado. Agendou até 10h, volta no mesmo dia.', preco: 'R$ 20', meta: 'por trecho' },
         { nome: 'Ração a granel', desc: 'Golden, Premier e guabi por quilo. Traz o pote que a gente completa.', preco: 'a partir de R$ 14', meta: 'o quilo' },
       ],
+
+      loja: {
+        banner: {
+          selo: 'Semana do bairro',
+          titulo: 'Ração de 15 kg com R$ 40 de desconto',
+          sub: 'Golden, Premier e Quatree até domingo, ou enquanto durar o estoque da prateleira.',
+          cta: 'Ver ofertas',
+        },
+        beneficios: [
+          { icone: '🛵', titulo: 'Entrega em 2h', desc: 'Motoboy próprio até 3 km da loja, sem taxa acima de R$ 80.' },
+          { icone: '🐕', titulo: 'Busca e leva o pet', desc: 'R$ 20 por trecho na Vila Ré e no Jardim Três Marias.' },
+          { icone: '💳', titulo: 'Pix e cartão', desc: 'Acima de R$ 100 divide em duas vezes sem juros.' },
+        ],
+        categorias: [
+          { id: 'racoes', nome: 'Rações', icone: '🥣', qtd: 38 },
+          { id: 'higiene', nome: 'Higiene', icone: '🧴', qtd: 26 },
+          { id: 'brinquedos', nome: 'Brinquedos', icone: '🎾', qtd: 31 },
+          { id: 'camas', nome: 'Camas', icone: '🛏️', qtd: 14 },
+          { id: 'farmacia', nome: 'Farmácia', icone: '💊', qtd: 19 },
+        ],
+        produtos: [
+          {
+            nome: 'Ração Golden Adulto Frango 15 kg',
+            cat: 'racoes',
+            preco: 'R$ 219,90',
+            de: 'R$ 259,90',
+            desc: 'A que mais sai aqui. Serve cão de 1 a 7 anos, porte médio.',
+            badge: 'Mais vendido',
+            imagem: 'dog-food-bag-chicken-15kg',
+          },
+          {
+            nome: 'Ração Premier Filhotes Porte Pequeno 10,1 kg',
+            cat: 'racoes',
+            preco: 'R$ 289,90',
+            desc: 'Grão pequeno pra filhote de até 10 kg, com cálcio pra osso em formação.',
+            imagem: 'puppy-food-bag-small-breed',
+          },
+          {
+            nome: 'Ração Quatree Life Gatos Castrados 10,1 kg',
+            cat: 'racoes',
+            preco: 'R$ 199,90',
+            desc: 'Controle de peso e menos bola de pelo. Gato castrado come menos e vive mais.',
+            imagem: 'cat-food-bag-light-formula',
+          },
+          {
+            nome: 'Tapete higiênico Super Sec 30 unidades',
+            cat: 'higiene',
+            preco: 'R$ 44,90',
+            desc: '60x60 cm, cinco camadas. Não vaza no piso nem deixa cheiro.',
+            imagem: 'puppy-training-pads-stack',
+          },
+          {
+            nome: 'Shampoo Neutro Pet Clean 500 ml',
+            cat: 'higiene',
+            preco: 'R$ 32,90',
+            de: 'R$ 39,90',
+            desc: 'Serve cachorro e gato. Rende uns quatro banhos de porte médio.',
+            imagem: 'pet-shampoo-bottle-neutral',
+          },
+          {
+            nome: 'Mordedor de corda trançada',
+            cat: 'brinquedos',
+            preco: 'R$ 24,90',
+            desc: 'Algodão cru, 30 cm. Segura filhote em fase de morder móvel.',
+            imagem: 'braided-rope-dog-toy',
+          },
+          {
+            nome: 'Bola com guizo — pacote 3',
+            cat: 'brinquedos',
+            preco: 'R$ 19,90',
+            desc: 'Borracha atóxica, três tamanhos. Some embaixo do sofá em um dia.',
+            imagem: 'squeaky-balls-colorful-set',
+          },
+          {
+            nome: 'Cama redonda de pelúcia M',
+            cat: 'camas',
+            preco: 'R$ 139,90',
+            de: 'R$ 189,90',
+            desc: '60 cm de diâmetro, capa removível pra lavar na máquina.',
+            badge: '-25%',
+            imagem: 'round-plush-pet-bed-beige',
+          },
+          {
+            nome: 'Bravecto comprimido 10 a 20 kg',
+            cat: 'farmacia',
+            preco: 'R$ 189,90',
+            desc: 'Doze semanas de proteção contra pulga e carrapato. Uma dose só.',
+            imagem: 'flea-tick-chewable-tablet-box',
+          },
+          {
+            nome: 'Coleira Seresto cães médios',
+            cat: 'farmacia',
+            preco: 'R$ 249,90',
+            desc: 'Oito meses no pescoço, à prova de banho. Pra quem esquece de pingar.',
+            imagem: 'antiparasitic-dog-collar-green',
+          },
+        ],
+        colecao: {
+          titulo: 'Kit filhote de primeira semana',
+          sub: 'Ração 3 kg, tapete, mordedor e shampoo por R$ 179,90.',
+          cta: 'Montar meu kit',
+          imagem: 'puppy-starter-kit-flatlay',
+        },
+      },
 
       galeria: [
         { seed: 'small-pet-shop-neighborhood-counter', alt: 'Balcão do pet shop de bairro com ração e brinquedos' },
@@ -162,6 +291,7 @@ export default {
 
     {
       slug: '3',
+      arquetipo: 'servicos',
       posicionamento: 'creche e escola de comportamento — adestramento positivo',
       nome: 'Escola Matilha',
       nomeCurto: 'Matilha',
@@ -191,6 +321,42 @@ export default {
         { nome: 'Hospedagem com treino', desc: 'Fica internado e mantém a rotina de comandos. Diária com dois passeios guiados.', preco: 'R$ 190', meta: 'por diária' },
         { nome: 'Visita em casa', desc: 'Adestrador vai até você pra resolver latido, xixi fora do lugar e destruição de móvel.', preco: 'R$ 250', meta: '1h30' },
       ],
+
+      servicosPagina: {
+        tabela: [
+          { nome: 'Creche diária', desc: 'Dia inteiro, duas refeições e dois descansos guiados', preco: 'R$ 89', dur: '8h' },
+          { nome: 'Meia diária de creche', desc: 'Manhã ou tarde, pra cão que ainda está se adaptando', preco: 'R$ 55', dur: '4h' },
+          { nome: 'Adestramento individual', desc: 'Aula focada em um objetivo combinado antes', preco: 'R$ 160', dur: '1h' },
+          { nome: 'Turma de filhotes', desc: 'Socialização com cães e pessoas, grupo de até 6', preco: 'R$ 110', dur: '50min' },
+          { nome: 'Avaliação comportamental', desc: 'Teste de temperamento e plano escrito pra família', preco: 'R$ 180', dur: '1h30' },
+          { nome: 'Passeio guiado', desc: 'Uma hora de rua com adestrador, em dupla de cães', preco: 'R$ 45', dur: '40min' },
+          { nome: 'Hospedagem com treino', desc: 'Diária com dois passeios e rotina de comandos mantida', preco: 'R$ 190', dur: 'por diária' },
+          { nome: 'Visita em casa', desc: 'Adestrador na sua casa pra latido, xixi e destruição', preco: 'R$ 250', dur: '1h30' },
+        ],
+        combos: [
+          {
+            nome: 'Pacote mensal de creche',
+            preco: 'R$ 790',
+            itens: ['12 diárias no mês', 'Relatório diário com foto', 'Avaliação comportamental inclusa', 'Vale para até 2 cães da mesma casa'],
+          },
+          {
+            nome: 'Pacote filhote',
+            preco: 'R$ 690',
+            itens: ['4 aulas de socialização', 'Avaliação comportamental', 'Orientação de rotina em casa', 'Carteirinha de vacina conferida'],
+          },
+        ],
+        equipe: [
+          { nome: 'Amanda Rissi', func: 'Adestradora chefe', esp: 'Reatividade e ansiedade de separação', dias: 'Seg a sáb' },
+          { nome: 'Caio Bentivegna', func: 'Educador de creche', esp: 'Turmas de porte grande e energia alta', dias: 'Seg a sex' },
+          { nome: 'Juliana Okabe', func: 'Adestradora', esp: 'Filhotes e socialização inicial', dias: 'Ter a sáb' },
+          { nome: 'Rafa Domingues', func: 'Comportamentalista', esp: 'Visitas em casa e casos de medo', dias: 'Qua e sex' },
+        ],
+        antesDepois: [
+          { titulo: 'Passeio sem puxar', antes: 'dog-pulling-leash-strain', depois: 'dog-walking-loose-leash-calm' },
+          { titulo: 'Sofá destruído em casa', antes: 'torn-sofa-chewed-fabric', depois: 'dog-resting-own-bed-calm' },
+          { titulo: 'Latido pra visita', antes: 'dog-barking-at-door-stranger', depois: 'dog-greeting-guest-relaxed' },
+        ],
+      },
 
       galeria: [
         { seed: 'dog-daycare-playground-group-play', alt: 'Cães brincando no playground coberto da creche' },

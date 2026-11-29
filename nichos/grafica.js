@@ -7,6 +7,7 @@ export default {
   variants: [
     {
       slug: '1',
+      arquetipo: 'orcamento',
       posicionamento: 'offset corporativa',
       nome: 'Pilar Gráfica',
       nomeCurto: 'Pilar',
@@ -64,6 +65,58 @@ export default {
           meta: '500 un · 10 dias úteis',
         },
       ],
+      orcamento: {
+        etapas: [
+          {
+            titulo: 'O que você precisa',
+            ajuda: 'Escolha o item principal. Os outros entram como adicional depois.',
+            opcoes: [
+              { label: 'Cartão de visita', desc: 'Couché 300g, 4x4 cores', fator: 1 },
+              { label: 'Papelaria corporativa', desc: 'Timbrado, envelope e pasta', fator: 3.4 },
+              { label: 'Folder e catálogo', desc: 'Dobra em 3 partes ou wire-o', fator: 6.2 },
+              { label: 'Relatório anual', desc: 'Miolo 120g e capa laminada', fator: 18.2 },
+            ],
+          },
+          {
+            titulo: 'Quantidade',
+            ajuda: 'Quanto maior a tiragem, menor o custo por unidade.',
+            opcoes: [
+              { label: '1.000', desc: 'R$ 0,19/un no cartão', fator: 1 },
+              { label: '5.000', desc: 'R$ 0,13/un no cartão', fator: 3.4 },
+              { label: '10.000', desc: 'R$ 0,11/un no cartão', fator: 6.1 },
+            ],
+          },
+          {
+            titulo: 'Acabamento',
+            ajuda: 'Escolha um. Todos saem com prova de cor assinada.',
+            opcoes: [
+              { label: 'Fosco', desc: 'Padrão, sem brilho', fator: 1 },
+              { label: 'Verniz localizado', desc: 'Brilho só no logo', fator: 1.18 },
+              { label: 'Hot stamping dourado', desc: 'Película metálica quente', fator: 1.45 },
+              { label: 'Relevo seco', desc: 'Marca em alto relevo', fator: 1.6 },
+            ],
+          },
+        ],
+        base: 189,
+        faixas: [
+          { qtd: '500', preco: 129, prazo: '4 dias' },
+          { qtd: '1.000', preco: 189, prazo: '5 dias' },
+          { qtd: '5.000', preco: 640, prazo: '7 dias' },
+          { qtd: '10.000', preco: 1150, prazo: '8 dias' },
+        ],
+        diferenciais: [
+          'Prova de cor física assinada antes de entrar na máquina.',
+          'Mesma tinta e mesmo papel do primeiro ao último milheiro.',
+          'Entrega programada por filial, com nota separada por centro de custo.',
+          'Pré-impressão revisa seu PDF/X e ajusta a sangria sem cobrar à parte.',
+        ],
+        portifolio: [
+          { titulo: 'Cartão Pilar', desc: 'Hot stamping dourado sobre azul-marinho', imagem: 'gold-foil-business-card' },
+          { titulo: 'Papelaria Vertentes', desc: 'Timbrado, envelope e pasta na mesma cor', imagem: 'corporate-letterhead-stationery-set' },
+          { titulo: 'Relatório Sanvale', desc: 'Capa laminada fosca e costura canoa', imagem: 'annual-report-hardcover-linen' },
+          { titulo: 'Catálogo Sete Oito', desc: 'Wire-o e miolo offset 120g', imagem: 'wire-o-catalog-offset-spread' },
+        ],
+      },
       galeria: [
         { seed: 'embossed-business-card-navy-gold', alt: 'Cartão de visita em relevo seco azul-marinho com detalhe dourado' },
         { seed: 'corporate-letterhead-stationery-set', alt: 'Kit de papelaria corporativa com timbrado, envelope e pasta' },
@@ -135,6 +188,7 @@ export default {
 
     {
       slug: '2',
+      arquetipo: 'orcamento',
       posicionamento: 'expressa 24h',
       nome: 'Na Hora Gráfica',
       nomeCurto: 'Na Hora',
@@ -192,6 +246,59 @@ export default {
           meta: '500 un · mesmo dia',
         },
       ],
+      orcamento: {
+        etapas: [
+          {
+            titulo: 'O que precisa sair hoje',
+            ajuda: 'Escolha o item. Todos são impressos aqui, sem terceirizar.',
+            opcoes: [
+              { label: 'Cartão de visita', desc: '100 un, couché 300g', fator: 1 },
+              { label: 'Flyer A5', desc: '500 un, 4x4 cores', fator: 2.1 },
+              { label: 'Banner em lona', desc: 'Até 1,5m com bastão', fator: 1.4 },
+              { label: 'Adesivo vinil', desc: 'Recorte no formato', fator: 1.7 },
+            ],
+          },
+          {
+            titulo: 'Quantidade',
+            ajuda: 'Acima de 2.000 o prazo vira 24 horas e o unitário cai.',
+            opcoes: [
+              { label: '100', desc: 'Balcão, sem mínimo', fator: 1 },
+              { label: '500', desc: 'R$ 0,29/un no flyer', fator: 2.1 },
+              { label: '1.000', desc: 'R$ 0,26/un no flyer', fator: 3.4 },
+              { label: '2.000', desc: 'R$ 0,23/un no flyer', fator: 5.6 },
+            ],
+          },
+          {
+            titulo: 'Quando você precisa',
+            ajuda: 'Quanto mais apertado, maior a taxa. Ainda assim sai.',
+            opcoes: [
+              { label: 'Em 3 horas', desc: 'Motoboy sai na hora', fator: 1.35 },
+              { label: 'Hoje até 18h', desc: 'Padrão do balcão', fator: 1 },
+              { label: 'Amanhã até 8h', desc: 'Deixamos no seu endereço cedo', fator: 0.92 },
+              { label: 'Essa semana', desc: 'Sem taxa de urgência', fator: 0.8 },
+            ],
+          },
+        ],
+        base: 69,
+        faixas: [
+          { qtd: '100', preco: 69, prazo: '3 horas' },
+          { qtd: '500', preco: 145, prazo: '3 horas' },
+          { qtd: '1.000', preco: 260, prazo: '6 horas' },
+          { qtd: '2.000', preco: 470, prazo: '24 horas' },
+        ],
+        diferenciais: [
+          'Pedido fechado até 11h sai no mesmo dia, sem taxa escondida no fim.',
+          'Motoboy próprio no ABC e zona sul, com horário combinado no WhatsApp.',
+          'A arte abre na tela na sua frente: você aprova antes de rodar.',
+          'Se atrasar por nossa causa, o pedido sai de graça. Está escrito no balcão.',
+        ],
+        portifolio: [
+          { titulo: 'Cartão 24h', desc: '100 unidades saindo no mesmo dia', imagem: 'stack-of-fresh-printed-business-cards' },
+          { titulo: 'Flyer Fermento', desc: '500 A5 rodados em 3 horas', imagem: 'a5-flyers-stack-colorful' },
+          { titulo: 'Banner Pique', desc: 'Lona 440g montada no bastão', imagem: 'vinyl-banner-with-stand-outdoor' },
+          { titulo: 'Adesivo Linha', desc: 'Vinil recortado pra cenário de gravação', imagem: 'die-cut-sticker-sheet-vinyl' },
+        ],
+      },
       galeria: [
         { seed: 'stack-of-fresh-printed-business-cards', alt: 'Pilha de cartões de visita recém-impressos na bancada' },
         { seed: 'die-cut-sticker-sheet-vinyl', alt: 'Folha de adesivos em vinil com recorte no formato' },
@@ -263,6 +370,7 @@ export default {
 
     {
       slug: '3',
+      arquetipo: 'loja',
       posicionamento: 'brindes e personalizados',
       nome: 'Mimo Brindes',
       nomeCurto: 'Mimo',
@@ -320,6 +428,111 @@ export default {
           meta: '50 un · 7 dias',
         },
       ],
+      loja: {
+        banner: {
+          selo: 'Kit corporativo',
+          titulo: 'Caneca, camiseta e garrafa com a sua marca',
+          sub: 'Lote a partir de 20 peças, mockup em 4 dias e envio individual.',
+          cta: 'Ver brindes',
+        },
+        beneficios: [
+          { icone: '🎨', titulo: 'Mockup em 4 dias', desc: 'Você aprova a arte na tela antes de qualquer produção.' },
+          { icone: '📦', titulo: 'Envio individual', desc: 'Cada brinde embalado com o nome de quem recebe.' },
+          { icone: '🧾', titulo: 'Lote pequeno', desc: 'A partir de 20 peças, sem preço de indústria.' },
+        ],
+        categorias: [
+          { id: 'caneca', nome: 'Canecas', icone: '☕', qtd: 14 },
+          { id: 'vestuario', nome: 'Vestuário', icone: '👕', qtd: 22 },
+          { id: 'garrafa', nome: 'Garrafas', icone: '🥤', qtd: 9 },
+          { id: 'papelaria', nome: 'Papelaria e adesivo', icone: '🏷️', qtd: 18 },
+          { id: 'sacola', nome: 'Sacolas', icone: '🛍️', qtd: 7 },
+          { id: 'kit', nome: 'Kits', icone: '🎁', qtd: 5 },
+        ],
+        produtos: [
+          {
+            nome: 'Caneca cerâmica 325ml',
+            cat: 'caneca',
+            preco: 'R$ 34',
+            de: 'R$ 42',
+            desc: 'Sublimação em toda a volta, caixa individual.',
+            badge: 'Mais vendido',
+            imagem: 'custom-printed-ceramic-mug-magenta',
+          },
+          {
+            nome: 'Caneca de vidro chope 400ml',
+            cat: 'caneca',
+            preco: 'R$ 39',
+            desc: 'Vidro temperado com gravação a laser do logo.',
+            imagem: 'beer-glass-laser-engraved-logo',
+          },
+          {
+            nome: 'Camiseta DTF',
+            cat: 'vestuario',
+            preco: 'R$ 49',
+            de: 'R$ 65',
+            desc: 'Algodão penteado 30.1, estampa frente e costas.',
+            badge: 'Mais vendido',
+            imagem: 'screen-printed-t-shirt-flat-lay',
+          },
+          {
+            nome: 'Chinelo personalizado',
+            cat: 'vestuario',
+            preco: 'R$ 45',
+            desc: 'Tira estampada e palmilha com o nome da pessoa.',
+            imagem: 'custom-printed-flip-flops-pair',
+          },
+          {
+            nome: 'Garrafa inox 500ml gravada',
+            cat: 'garrafa',
+            preco: 'R$ 79',
+            desc: 'Gravura a laser, tampa esportiva e nome de cada um.',
+            badge: 'Novo',
+            imagem: 'laser-engraved-steel-bottle',
+          },
+          {
+            nome: 'Garrafa térmica 750ml',
+            cat: 'garrafa',
+            preco: 'R$ 89',
+            desc: 'Inox dupla parede, mantém gelado por 12 horas.',
+            imagem: 'insulated-thermal-bottle-engraved-logo',
+          },
+          {
+            nome: 'Adesivo recortado',
+            cat: 'papelaria',
+            preco: 'R$ 2,90',
+            desc: 'Vinil premium laminado, corte no contorno. Mínimo 100.',
+            imagem: 'die-cut-sticker-pack-branding',
+          },
+          {
+            nome: 'Mousepad personalizado',
+            cat: 'papelaria',
+            preco: 'R$ 29',
+            desc: 'Base antiderrapante 21x26cm com foto ou logo.',
+            imagem: 'custom-mousepad-desk-setup',
+          },
+          {
+            nome: 'Ecobag algodão cru',
+            cat: 'sacola',
+            preco: 'R$ 27',
+            desc: 'Algodão 140g, serigrafia em uma cor e alça reforçada.',
+            imagem: 'printed-cotton-tote-bag-studio',
+          },
+          {
+            nome: 'Kit onboarding',
+            cat: 'kit',
+            preco: 'R$ 129',
+            desc: 'Sacola, caderno, caneta e caneca na caixa da marca.',
+            badge: 'Novo',
+            imagem: 'corporate-onboarding-kit-box',
+          },
+        ],
+        colecao: {
+          titulo: 'Kit onboarding completo',
+          sub: 'Sacola, caderno, caneta e caneca com o nome de cada pessoa nova. A partir de 20 kits.',
+          cta: 'Montar meu kit',
+          imagem: 'corporate-onboarding-kit-box',
+        },
+      },
       galeria: [
         { seed: 'custom-printed-ceramic-mug-magenta', alt: 'Caneca de cerâmica personalizada com estampa magenta' },
         { seed: 'screen-printed-t-shirt-flat-lay', alt: 'Camiseta estampada dobrada sobre fundo colorido' },
