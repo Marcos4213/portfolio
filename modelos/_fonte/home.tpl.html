@@ -224,6 +224,30 @@ footer a{color:#C2CBE0}
 .fab{display:none}@media(min-width:760px){.fab{display:grid}}
 .fab svg{width:30px;height:30px}
 
+
+/* QR modal e botão da home no menu */
+.qr-nav{display:inline-flex;align-items:center;gap:6px;background:rgba(18,214,138,.16);color:var(--acc);font-weight:700;font-size:13.5px;border:1px solid rgba(18,214,138,.45);border-radius:999px;padding:9px 13px;white-space:nowrap;transition:background .3s,transform .3s var(--ease)}
+.qr-nav:hover{background:rgba(18,214,138,.28);transform:translateY(-1px)}
+.qr-nav svg{width:16px;height:16px;flex:0 0 auto}
+.qr-nav-full{display:none}
+@media(min-width:760px){.qr-nav-full{display:inline}}
+.qr-modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+.qr-modal[hidden]{display:none}
+.qr-backdrop{position:absolute;inset:0;background:rgba(4,7,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.qr-box{position:relative;width:min(520px,100%);background:#121A33;border:1px solid var(--line);border-radius:28px;padding:28px 22px 22px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.5);max-height:100%;overflow:auto}
+.qr-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;font-size:28px;line-height:1;color:#E9EEF9;display:grid;place-items:center}
+.qr-close:hover{background:rgba(255,255,255,.08)}
+.qr-kicker{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.qr-box h2{font-size:clamp(20px,4vw,28px);margin:0 0 16px}
+.qr-frame{margin:0 auto 14px;background:#fff;border-radius:20px;width:min(84vw,58dvh,420px);aspect-ratio:1;display:grid;place-items:center;padding:0;box-shadow:0 8px 30px rgba(0,0,0,.28)}
+.qr-frame svg,.qr-frame img{width:100%;height:100%;display:block;border-radius:20px}
+.qr-url{font-size:12.5px;color:#C2CBE0;word-break:break-all;margin:0 0 16px}
+.qr-acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.qr-acts .btn-open{flex:1 1 140px}
+.qr-acts .btn-mini{padding:12px 16px;min-height:44px}
+body.qr-on{overflow:hidden}
+@media(max-width:520px){.qr-box{padding:22px 14px 16px;border-radius:22px}}
+
 /* REVEAL (só com JS) */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}
 .js .rv.in{opacity:1;transform:none}
@@ -239,6 +263,7 @@ footer a{color:#C2CBE0}
     <a class="nl" href="#modelos">Modelos</a>
     <a class="nl" href="#tecnologia">Tecnologia</a>
     <a class="nl" href="#cases">Cases</a>
+    <button type="button" class="qr-nav btn-qr" data-qr-path="./" data-qr-name="Sites Express · Modelos" title="Mostrar o QR code desta página para o lead" id="qrHomeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 4h3v3h-3z" stroke="none" fill="currentColor"/></svg>QR <span class="qr-nav-full">desta página</span></button>
     <a class="nwa" href="{{WA:Oi Marcos! Vi os modelos de site e quero um pro meu negócio.}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Chamar</a>
   </nav>
 </header>
@@ -410,6 +435,25 @@ footer a{color:#C2CBE0}
 
 <a class="fab" href="{{WA:Oi Marcos! Vi os modelos de site e quero um pro meu negócio.}}" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg></a>
 
+
+
+<div id="qrModal" class="qr-modal" hidden role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+  <div class="qr-backdrop" data-qr-close></div>
+  <div class="qr-box">
+    <button type="button" class="qr-close" data-qr-close aria-label="Fechar">×</button>
+    <p class="qr-kicker">Aponte a câmera do celular</p>
+    <h2 id="qrModalTitle">Demo</h2>
+    <div class="qr-frame" id="qrFrame" aria-hidden="true"></div>
+    <p class="qr-url" id="qrModalUrl"></p>
+    <div class="qr-acts">
+      <a class="btn-open" id="qrOpen" href="#" target="_blank" rel="noopener">Abrir demo</a>
+      <button type="button" class="btn-mini" id="qrCopy">Copiar link</button>
+      <button type="button" class="btn-mini" id="qrShare">Compartilhar</button>
+    </div>
+  </div>
+</div>
+
+<script src="qrcode.js" defer></script>
 <script src="../assets/vendor/gsap.min.js" defer></script>
 <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/vendor/lenis.min.js" defer></script>
@@ -485,11 +529,70 @@ footer a{color:#C2CBE0}
   }
   requestAnimationFrame(draw);
 
+
+  /* QR na hora: gera o código no navegador com a URL absoluta desta origem */
+  function siteAbs(rel){
+    var u=new URL(rel||'./', location.href);
+    u.hash=''; u.search='';
+    var path=u.pathname;
+    if(/\/index\.html$/i.test(path)) path=path.replace(/\/index\.html$/i,'/');
+    else if(!path.endsWith('/') && !/\.[a-z0-9]+$/i.test(path.split('/').pop())) path+='/';
+    u.pathname=path;
+    return u.href;
+  }
+  var modal=$('#qrModal'), frame=$('#qrFrame'), titleEl=$('#qrModalTitle'), urlEl=$('#qrModalUrl'), openEl=$('#qrOpen'), copyEl=$('#qrCopy'), shareEl=$('#qrShare'), qrLast=null;
+  function qrStopScroll(on){
+    document.body.classList.toggle('qr-on', on);
+    try{ if(window.__lenis){ on?window.__lenis.stop():window.__lenis.start() } }catch(e){}
+  }
+  function closeQR(){
+    if(modal.hidden) return;
+    modal.hidden=true;
+    qrStopScroll(false);
+    if(qrLast){ try{ qrLast.focus() }catch(e){} }
+  }
+  function openQR(btn){
+    var name=btn.getAttribute('data-qr-name')||'Demo';
+    var url=siteAbs(btn.getAttribute('data-qr-path')||'./');
+    if(typeof qrcode!=='function'){ location.href=url; return }
+    var qr=qrcode(0,'M');
+    qr.addData(url); qr.make();
+    frame.innerHTML=qr.createSvgTag({cellSize:4, margin:16, scalable:true, alt:'QR code de '+name});
+    titleEl.textContent=name;
+    urlEl.textContent=url;
+    openEl.href=url;
+    openEl.textContent=btn.id==='qrHomeBtn'?'Abrir página':'Abrir demo';
+    copyEl.textContent='Copiar link';
+    shareEl.hidden=!navigator.share;
+    modal.hidden=false;
+    qrStopScroll(true);
+    qrLast=btn;
+    var cl=$('.qr-close', modal);
+    if(cl) cl.focus();
+  }
+  document.addEventListener('click', function(e){
+    var btn=e.target.closest && e.target.closest('.btn-qr');
+    if(btn){ e.preventDefault(); openQR(btn); return }
+    if(e.target.closest && e.target.closest('[data-qr-close]')){ e.preventDefault(); closeQR() }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeQR() });
+  copyEl.addEventListener('click', function(){
+    var url=urlEl.textContent;
+    function ok(){ copyEl.textContent='Link copiado'; setTimeout(function(){ copyEl.textContent='Copiar link' }, 1600) }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(ok).catch(fallback) }
+    else fallback();
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); ok() }catch(e){} document.body.removeChild(ta) }
+  });
+  shareEl.addEventListener('click', function(){
+    var url=urlEl.textContent, name=titleEl.textContent;
+    if(navigator.share) navigator.share({title:name, text:'Olha este site: '+url, url:url}).catch(function(){});
+  });
+
   /* Lenis + GSAP: notebook sobe e gira com a rolagem, cards de vidro em parallax */
   addEventListener('load',function(){
     if(reduce||!window.gsap||!window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
-    if(window.Lenis){ try{ var lenis=new Lenis({duration:1.1}); lenis.on('scroll',ScrollTrigger.update); gsap.ticker.add(function(t){lenis.raf(t*1000)}); gsap.ticker.lagSmoothing(0);
+    if(window.Lenis){ try{ var lenis=window.__lenis=new Lenis({duration:1.1}); lenis.on('scroll',ScrollTrigger.update); gsap.ticker.add(function(t){lenis.raf(t*1000)}); gsap.ticker.lagSmoothing(0);
       $$('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(e){ var id=a.getAttribute('href'); if(id.length>1&&document.querySelector(id)){ e.preventDefault(); lenis.scrollTo(id,{offset:-70}) } }) }) }catch(e){} }
     var big=innerWidth>=900;
     gsap.fromTo('#laptop',{y:big?120:60,rotateX:big?38:24,scale:big?.86:.92},{y:0,rotateX:0,scale:1,ease:'none',scrollTrigger:{trigger:'#palco',start:'top 95%',end:big?'center 55%':'center 60%',scrub:.6}});

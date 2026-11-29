@@ -62,7 +62,6 @@ for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
     funil=''.join(f'<li>{esc(f)}</li>' for f in d['funil'])
     tech=''.join(f'<li>{esc(t)}</li>' for t in d['tech'])
     msg=f'Oi Marcos! Vi o modelo {d["nome"]} ({label}) e quero um site assim pro meu negócio.'
-    share='https://wa.me/?text='+urllib.parse.quote(f'Olha como pode ficar o site do seu negócio: https://marcos4213.github.io/portfolio/{slug}/{d["n"]}/')
     cards+=f'''
       <article class="demo rv" style="--c:{d['cor']};--d:{j*90}ms">
         <a class="shot" href="{url}" aria-label="Abrir a demo {esc(d['nome'])}">
@@ -78,7 +77,7 @@ for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
           <p class="apres"><b>Como apresentar</b>{esc(d['apres'])}</p>
           <div class="acts">
             <a class="btn-open" href="{url}">Abrir demo <span aria-hidden="true">↗</span></a>
-            <a class="btn-mini" href="{share}" target="_blank" rel="noopener" title="Enviar o link desta demo para a cliente">Mandar link</a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="{url}" data-qr-name="{esc(d['nome'])}" title="Mostrar o QR code desta demo para o lead">Mostrar QR</button>
           </div>
         </div>
       </article>'''
