@@ -11,6 +11,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fotosDe, fotoUrl } from './templates/fotos.js';
 import { specDe } from './templates/pages.mjs';
 import { renderSpec } from './templates/render-page.mjs';
+import { WHATSAPP } from './templates/contato.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -266,7 +267,17 @@ for (const nicho of all) {
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
     await mkdir(outDir, { recursive: true });
-    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho), 'utf8');
+    const outFile = join(outDir, 'index.html');
+    /* Demo feita à mão (data-artesanal no <html>): não regera, só atualiza o
+       número do WhatsApp na <meta name="wa"> a partir de templates/contato.mjs. */
+    const atual = await readFile(outFile, 'utf8').catch(() => '');
+    if (/<html[^>]*data-artesanal/.test(atual)) {
+      await writeFile(outFile, atual.replace(/(<meta name="wa" content=")\d+(")/, `$1${WHATSAPP}$2`), 'utf8');
+      pages++;
+      console.log(`  • ${nicho.slug}/${v.slug}  ${v.nome} (artesanal, só número)`);
+      continue;
+    }
+    await writeFile(outFile, renderDemo(v, nicho), 'utf8');
     pages++;
     console.log(`  ✓ ${nicho.slug}/${v.slug}  ${v.nome}`);
   }

@@ -14,7 +14,7 @@ export default {
       bairro: 'Barra Funda',
       cidade: 'São Paulo',
       fundado: 1998,
-      tagline: 'Tiragem grande com a mesma cor do primeiro ao último milheiro',
+      tagline: 'A cor da sua marca, igual do primeiro ao último milheiro',
       hero: {
         eyebrow: 'Barra Funda · Offset desde 1998',
         titulo: 'Papelaria corporativa que <em>não muda de cor</em> entre lotes.',
@@ -195,7 +195,7 @@ export default {
       bairro: 'Vila Assunção',
       cidade: 'Santo André',
       fundado: 2016,
-      tagline: 'Pedido até 11h, na sua mão até as 18h',
+      tagline: 'Pediu até 11h, sai hoje. Arquivo conferido grátis',
       hero: {
         eyebrow: 'Vila Assunção · Pedido até 11h sai hoje',
         titulo: 'Amanhã é tarde. <em>Hoje</em> já está impresso.',
@@ -377,7 +377,7 @@ export default {
       bairro: 'Pinheiros',
       cidade: 'São Paulo',
       fundado: 2019,
-      tagline: 'Caneca, camiseta e adesivo que a equipe não joga na gaveta',
+      tagline: 'Brinde que a equipe usa, posta e agradece',
       hero: {
         eyebrow: 'Pinheiros · Personalização em lote pequeno',
         titulo: 'Brinde de campanha que <em>não vai pro fundo da gaveta</em>.',
