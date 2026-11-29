@@ -9,7 +9,7 @@
  * 2. NEGÓCIO FICTÍCIO mas verossímil: nome, bairro, endereço, telefone,
  *    horário, preços e equipe plausíveis pra São Paulo/ABC.
  * 3. WhatsApp fictício no formato "55119" + 7 dígitos (ex: 5511911000001).
- *    NUNCA usar 5511913221587 (é o do Marcos) nem 5511930729435.
+ *    NUNCA usar 5511913221587 (é o do Marcos) nem 5511913221587.
  * 4. Cada variant tem posicionamento e PALETA DIFERENTES — as 3 precisam
  *    parecer 3 negócios distintos, não 3 cores do mesmo.
  * 5. Nada de placeholder ("Lorem", "XXX", "TODO").

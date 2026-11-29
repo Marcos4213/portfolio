@@ -166,7 +166,7 @@ export default {
         politica: ['Atraso acima de 15 minutos reagenda.'],
       },
       contato: {
-        whatsapp: '5511930729435',
+        whatsapp: '5511913221587',
         telefone: '(11) 3090-4412',
         endereco: 'Rua dos Pinheiros, 498 — Pinheiros, São Paulo/SP',
         horario: 'Seg a sex, 9h às 20h · Sáb, 9h às 16h',

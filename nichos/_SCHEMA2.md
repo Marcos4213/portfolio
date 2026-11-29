@@ -14,7 +14,7 @@ Os 4 arquétipos são páginas realmente diferentes, não variações de cor.
 1. pt-BR, voz de dono de negócio (não agência).
 2. Negócio fictício verossímil (São Paulo/ABC), preços e prazos realistas.
 3. WhatsApp fictício `55119` + 8 dígitos (13 dígitos no total). Ex.: `5511987654321`.
-   NUNCA `5511913221587` nem `5511930729435`.
+   NUNCA `5511913221587` nem `5511913221587`.
 4. Paleta e posicionamento diferentes entre as 3 do mesmo nicho.
 5. Zero placeholder (Lorem, XXX, TODO).
 6. Preços `R$ 89,90` (vírgula).
