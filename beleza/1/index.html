@@ -1,1014 +1,655 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Casa Amora — Coloração e mechas na Vila Nova Conceição</title>
-<meta name="description" content="Salão de coloração em São Paulo. Avaliação de fio, teste de mecha e orçamento fechado antes de qualquer química.">
-<meta name="theme-color" content="#8E3D49">
-<meta property="og:title" content="Casa Amora — Coloração e mechas na Vila Nova Conceição">
-<meta property="og:description" content="Salão de coloração em São Paulo. Avaliação de fio, teste de mecha e orçamento fechado antes de qualquer química.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,640;1,9..144,520&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumiê Atelier de Cor · Loiros e coloração em Moema, SP</title>
+<meta name="description" content="Atelier especializado em loiros, morena iluminada e correção de cor em Moema. Avaliação de fio grátis, teste de mecha e orçamento fechado antes da química.">
+<meta name="theme-color" content="#2B201A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../_kit/fonts/CormorantGaramond-italic-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/Manrope-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" imagesizes="(min-width:900px) 46vw, 100vw">
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../_kit/kit.css">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
-a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
+:root{
+  --bg:#F6F0E7; --bg2:#EEE3D3; --paper:#FBF8F3; --ink:#2B201A; --ink2:#6A594B; --line:#DCCBB6;
+  --honey:#B5824F; --honey-d:#8C5F35; --cream:#FFF9F0; --espresso:#1E1612;
+  --f-display:'Cormorant Garamond',Georgia,serif; --f-body:'Manrope',system-ui,sans-serif;
+  --focus:#8C5F35; --gut:22px; --r:22px;
+}
+body{font-size:16px}
+.eyebrow{font:600 .72rem/1 var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--honey-d)}
+.display{font-family:var(--f-display);font-weight:500;letter-spacing:-.01em}
+.display em{font-style:italic;color:var(--honey-d)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;border:1px solid transparent;transition:background .3s,color .3s,transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .3s;will-change:transform}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-dark:hover{background:var(--honey-d);box-shadow:0 12px 30px -10px rgba(140,95,53,.6)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.btn svg{width:18px;height:18px}
+section{position:relative}
 
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.hd.is-scrolled{background:rgba(246,240,231,.82);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo b{font:italic 600 1.7rem/1 var(--f-display);letter-spacing:-.01em}
+.logo small{display:block;font:700 .55rem/1 var(--f-body);letter-spacing:.32em;color:var(--ink2);margin-top:3px}
+.nav{display:none;gap:30px;font-size:.88rem;font-weight:600}
+.nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1}
+.hd .btn{padding:.75em 1.15em;font-size:.85rem}
+@media(min-width:960px){.nav{display:flex}}
 
 /* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
+.hero{padding:104px 0 40px;min-height:100svh;display:flex;align-items:center}
+.hero .wrap{display:grid;gap:34px}
+.hero h1{font-size:clamp(2.9rem,8.6vw,6.3rem);line-height:.95}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.hero p.lead{font-size:1.08rem;color:var(--ink2);max-width:34em;margin:22px 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.promise{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:.84rem;font-weight:600;color:var(--ink2)}
+.promise li{display:flex;align-items:center;gap:8px}
+.promise svg{width:18px;height:18px;color:var(--honey)}
+.hero-fig{position:relative}
+.hero-media{position:relative;border-radius:240px 240px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;clip-path:inset(100% 0 0 0 round 240px 240px 22px 22px);animation:mask 1.4s .2s cubic-bezier(.7,0,.2,1) forwards;background:var(--bg2)}
+@keyframes mask{to{clip-path:inset(0 0 0 0 round 240px 240px 22px 22px)}}
+.hero-media img{width:100%;height:115%;object-fit:cover;object-position:50% 30%}
+.glass{position:absolute;background:rgba(255,250,243,.55);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.6);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(43,32,26,.45);opacity:0;animation:pop .9s 1.3s cubic-bezier(.2,.7,.2,1) forwards}
+.glass strong{display:block;font:600 1.9rem/1 var(--f-display)}
+.glass span{font-size:.74rem;font-weight:600;color:var(--ink2)}
+.glass.g1{left:-6px;bottom:22%}.glass.g2{right:-6px;bottom:6%;animation-delay:1.5s}
+.stars{color:var(--honey);letter-spacing:2px;font-size:.8rem}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.08fr .92fr;align-items:center;gap:64px}.glass.g1{left:-44px}.glass.g2{right:-30px}}
 
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
+/* faixa */
+.strip{background:var(--espresso);color:var(--cream);padding:20px 0;--mq-dur:46s}
+.strip span{font:italic 500 1.5rem/1 var(--f-display);white-space:nowrap;display:flex;align-items:center;gap:48px}
+.strip span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--honey)}
 
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
+/* medo */
+.fear{padding:clamp(90px,14vw,170px) 0}
+.fear .wrap{max-width:980px}
+.fear p.big{font:500 clamp(1.9rem,4.6vw,3.4rem)/1.12 var(--f-display);letter-spacing:-.01em}
+.fear .sign{margin-top:28px;display:flex;align-items:center;gap:14px;font-size:.9rem;color:var(--ink2)}
+.fear .sign img{width:52px;height:52px;border-radius:50%;object-fit:cover}
 
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+/* método empilhado */
+.method{padding:20px 0 120px}
+.sec-head{display:grid;gap:14px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(2.3rem,5.4vw,4rem)}
+.sec-head p{color:var(--ink2);max-width:36em}
+.stack{display:grid;gap:24px}
+.card-step{position:sticky;top:calc(88px + var(--i)*16px);background:var(--paper);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;box-shadow:0 30px 60px -40px rgba(43,32,26,.5);transform-origin:50% 0}
+.card-step figure{margin:0;aspect-ratio:16/10;overflow:hidden}
+.card-step img{width:100%;height:100%;object-fit:cover}
+.card-step .tx{padding:26px 24px 30px;display:grid;gap:12px;align-content:center}
+.card-step .num{font:italic 500 3.6rem/1 var(--f-display);color:var(--honey)}
+.card-step h3{font:600 1.9rem/1.05 var(--f-display)}
+.card-step p{color:var(--ink2)}
+.card-step .tag{justify-self:start;font-size:.75rem;font-weight:700;background:var(--bg2);border-radius:999px;padding:.45em .9em;color:var(--honey-d)}
+@media(min-width:900px){.card-step{grid-template-columns:1.1fr 1fr;min-height:440px}.card-step figure{aspect-ratio:auto}.card-step .tx{padding:48px}}
 
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
+/* antes/depois */
+.proof{padding:110px 0;background:var(--bg2)}
+.proof .wrap{display:grid;gap:40px;align-items:center}
+.ba{border-radius:26px;aspect-ratio:4/5;box-shadow:0 40px 70px -40px rgba(43,32,26,.6)}
+.ba .lbl{position:absolute;top:16px;z-index:2;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(30,22,18,.62);color:#fff;padding:.5em .9em;border-radius:999px;backdrop-filter:blur(6px)}
+.ba .lbl.l{left:16px}.ba .lbl.r{right:16px}
+.proof ul.facts{display:grid;gap:14px;margin-top:26px}
+.proof .facts li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.proof .facts b{font:600 1.5rem/1 var(--f-display);min-width:72px;color:var(--honey-d)}
+.ba-tone img.brassy{filter:sepia(.55) saturate(1.7) hue-rotate(-6deg) brightness(1.02)}
+.note{font-size:.75rem;color:var(--ink2);margin-top:12px}
+@media(min-width:900px){.proof .wrap{grid-template-columns:.9fr 1.1fr;gap:80px}}
 
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
+/* quiz */
+.quiz{padding:120px 0}
+.qbox{background:var(--espresso);color:var(--cream);border-radius:32px;padding:clamp(26px,5vw,60px);display:grid;gap:30px;position:relative;overflow:hidden}
+.qbox::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;background:radial-gradient(circle,rgba(181,130,79,.45),transparent 65%);pointer-events:none}
+.qbox h2{font-size:clamp(2.1rem,4.6vw,3.4rem)}
+.qbox .eyebrow{color:#E2B98C}
+.qprog{height:3px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#E2B98C,var(--honey));transition:width .5s}
+.qstep{display:none;gap:14px}
+.qstep.on{display:grid;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.qstep legend{font:500 1.6rem/1.15 var(--f-display);margin-bottom:6px;padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.opts{display:grid;gap:10px}
+@media(min-width:700px){.opts{grid-template-columns:repeat(3,1fr)}}
+.opt{display:flex;flex-direction:column;gap:4px;text-align:left;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px;transition:background .25s,border-color .25s,transform .25s}
+.opt:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.opt b{font-size:1rem}.opt small{opacity:.7;font-size:.82rem}
+.result{display:none;gap:18px}
+.result.on{display:grid;animation:fade .6s}
+.result h3{font:500 2.4rem/1 var(--f-display);color:#F1CFA5}
+.result .meta{display:flex;flex-wrap:wrap;gap:10px}
+.result .meta span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5em 1em;font-size:.85rem}
+.result .btn-dark{background:var(--cream);color:var(--ink)}
+.result .btn-dark:hover{background:#F1CFA5}
+.qreset{background:none;border:0;color:var(--cream);opacity:.7;text-decoration:underline;justify-self:start;padding:0}
 
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+/* cardápio */
+.menu{padding:30px 0 70px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:.7em 1.2em;font-weight:700;font-size:.88rem;transition:all .25s}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.plist{display:none}
+.plist.on{display:block;animation:fade .45s}
+.prow{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.prow h3{font:600 1.55rem/1.1 var(--f-display)}
+.prow .pr{font:600 1.5rem/1 var(--f-display);white-space:nowrap}
+.prow .pr small{font:600 .7rem var(--f-body);color:var(--ink2);display:block;text-align:right;letter-spacing:.06em}
+.prow p{grid-column:1/-1;color:var(--ink2);font-size:.93rem;max-width:44em}
+.prow .dur{font-size:.78rem;font-weight:700;color:var(--honey-d)}
+.pay{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pay span{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.7em 1em;font-size:.84rem;font-weight:600}
 
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
+/* celular 3D */
+.phone-sec{padding:120px 0;background:linear-gradient(180deg,var(--bg),var(--bg2));overflow:hidden}
+.phone-sec .wrap{display:grid;gap:56px;align-items:center}
+.stage{perspective:1400px;display:grid;place-items:center;position:relative;min-height:600px}
+.phone{width:290px;height:590px;border-radius:46px;background:#141010;padding:12px;box-shadow:0 60px 90px -40px rgba(30,22,18,.7),inset 0 0 0 2px #3a302a;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(14deg) rotateZ(4deg)}
+.screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#EFE6DA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23d9cbb8'/%3E%3C/svg%3E")}
+.notch{position:absolute;top:10px;left:50%;width:96px;height:26px;background:#141010;border-radius:20px;transform:translateX(-50%);z-index:3}
+.wa-top{background:#2B201A;color:#fff;padding:46px 14px 12px;display:flex;align-items:center;gap:10px}
+.wa-top .av{width:34px;height:34px;border-radius:50%;background:var(--cream);display:grid;place-items:center}
+.wa-top .av svg{width:22px;height:22px}
+.wa-top b{font-size:.86rem;display:block}.wa-top small{font-size:.68rem;opacity:.75}
+.chat{padding:14px 10px;display:flex;flex-direction:column;gap:8px}
+.bub{max-width:84%;padding:8px 11px 16px;border-radius:12px;font-size:.74rem;line-height:1.38;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.08);opacity:0;transform:translateY(12px) scale(.96)}
+.bub time{position:absolute;right:8px;bottom:3px;font-size:.58rem;opacity:.55}
+.bub.me{align-self:flex-end;background:#E1F2CF}
+.bub.them{align-self:flex-start;background:#fff}
+.bub.slot{display:grid;gap:6px}
+.bub.slot i{font-style:normal;display:block;background:var(--bg2);border-radius:8px;padding:5px 8px;font-weight:700;color:var(--honey-d)}
+.side-card{position:absolute;opacity:0;z-index:4}
+.side-card.c1{left:0;top:16%}.side-card.c2{right:0;bottom:14%}
+.side-card .glass{position:static;opacity:1;animation:none}
+.phone-copy ul{display:grid;gap:18px;margin-top:28px}
+.phone-copy li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.phone-copy li i{width:44px;height:44px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font:italic 600 1.3rem var(--f-display);color:var(--honey-d)}
+.phone-copy li b{display:block;margin-bottom:2px}
+.phone-copy li span{color:var(--ink2);font-size:.93rem}
+@media(min-width:900px){.phone-sec .wrap{grid-template-columns:1fr 1fr;gap:80px}.side-card.c1{left:2%}.side-card.c2{right:2%}}
+@media(max-width:899px){.side-card{display:none}.stage{min-height:620px}}
 
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
+/* equipe */
+.team{padding:120px 0}
+.tgrid{display:grid;gap:18px}
+@media(min-width:760px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+.tcard{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:var(--bg2)}
+.tcard img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s;filter:grayscale(1) sepia(.18) contrast(1.02)}
+.tcard:hover img{transform:scale(1.05);filter:none}
+.tcard .cap{position:absolute;inset:auto 0 0;padding:22px;color:#fff;background:linear-gradient(transparent,rgba(30,22,18,.85))}
+.tcard h3{font:600 1.7rem/1 var(--f-display)}
+.tcard p{font-size:.85rem;opacity:.88;margin-top:4px}
+.tcard .chip{display:inline-block;margin-top:10px;font-size:.72rem;font-weight:700;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:.4em .8em;border-radius:999px}
 
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
+/* ambiente */
+.place{padding:0 0 120px}
+.place .wrap{display:grid;gap:18px}
+@media(min-width:900px){.place .wrap{grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto}}
+.pimg{border-radius:24px;overflow:hidden;position:relative;min-height:280px}
+.pimg img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.pimg.big{min-height:420px}
+@media(min-width:900px){.pimg.big{grid-row:span 2;min-height:640px}}
+.ptext{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;gap:12px;align-content:center}
+.ptext h3{font:600 2rem/1.05 var(--f-display)}
+.ptext p{color:var(--ink2)}
 
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
+/* galeria */
+.gal{padding:110px 0;background:var(--espresso);color:var(--cream);overflow:hidden}
+.gal .sec-head p{color:#CDBBA6}
+.gal .sec-head .eyebrow{color:#E2B98C}
+.grow{display:flex;gap:16px;width:max-content}
+.grow figure{margin:0;width:clamp(220px,26vw,340px);aspect-ratio:3/4;border-radius:20px;overflow:hidden;position:relative;flex-shrink:0}
+.grow figure img{width:100%;height:100%;object-fit:cover}
+.grow figcaption{position:absolute;left:12px;bottom:12px;font-size:.74rem;font-weight:700;background:rgba(30,22,18,.6);backdrop-filter:blur(6px);padding:.45em .8em;border-radius:999px}
 
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
+/* depoimentos */
+.dep{padding:120px 0}
+.dgrid{display:grid;gap:18px}
+@media(min-width:900px){.dgrid{grid-template-columns:repeat(3,1fr)}}
+.dcard{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:16px;align-content:start}
+.dcard q{font:500 1.35rem/1.3 var(--f-display);quotes:none}
+.dcard footer{font-size:.85rem;color:var(--ink2)}
+.dcard footer b{color:var(--ink);display:block}
+.gscore{display:flex;align-items:center;gap:16px;margin-bottom:34px;flex-wrap:wrap}
+.gscore strong{font:600 3.2rem/1 var(--f-display)}
 
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
+/* faq */
+.faq{padding:0 0 120px}
+.faq .wrap{display:grid;gap:40px}
+@media(min-width:900px){.faq .wrap{grid-template-columns:.8fr 1.2fr}}
+.faq details{border-top:1px solid var(--line);padding:20px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:20px;font:600 1.35rem/1.2 var(--f-display)}
+.faq summary::after{content:"+";font:300 1.6rem/1 var(--f-body);transition:transform .3s;color:var(--honey-d)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink2);margin-top:10px;max-width:40em}
 
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
-}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#f3ece4;--ink:#2a1816;--mut:#6d564e;--acc:#8e3d49;--on-acc:#fffaf6;--line:#e3d5cb;--card:#fffaf6;--soft:#efe4da;--display:'Fraunces',serif;--sans:'Outfit',sans-serif;--shadow:none}
-
+/* final */
+.final{padding:0 0 40px}
+.fbox{position:relative;border-radius:36px;overflow:hidden;min-height:560px;display:grid;align-items:end;color:#fff}
+.fbox>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fbox::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,18,.15) 10%,rgba(30,22,18,.92) 75%)}
+.fbox .in{position:relative;z-index:2;padding:clamp(26px,5vw,60px);display:grid;gap:18px;max-width:760px}
+.fbox h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+.fbox h2 em{color:#F1CFA5}
+.fbox .btn-dark{background:var(--cream);color:var(--ink)}
+.fbox .btn-line{border-color:#fff;color:#fff}
+.fbox .btn-line:hover{background:#fff;color:var(--ink)}
+.scarce{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:.5em 1em;border-radius:999px;justify-self:start}
+.scarce i{width:8px;height:8px;border-radius:50%;background:#7BE08F;box-shadow:0 0 0 4px rgba(123,224,143,.25)}
+.ft{padding:50px 0 110px;font-size:.88rem;color:var(--ink2)}
+.ft .wrap{display:grid;gap:26px}
+@media(min-width:900px){.ft .wrap{grid-template-columns:1.2fr 1fr 1fr 1fr}}
+.ft h4{font:700 .72rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.ft a{text-decoration:none}
+.ft .demo{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:.78rem}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;background:#1E1612;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.88rem;box-shadow:0 18px 40px -14px rgba(30,22,18,.7);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.wa-float.on{transform:none}
+.wa-float svg{width:22px;height:22px;color:#6FD08C}
 </style>
 </head>
-<body data-layout="editorial" data-modulos="10" data-metodologia="Jornada consultiva de cor — scroll que empilha o diagnóstico">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+<body>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Lumiê Atelier de Cor, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A86F"/><stop offset="1" stop-color="#8C5F35"/></linearGradient></defs><circle cx="20" cy="20" r="18.5" fill="none" stroke="#2B201A" stroke-width="1.2"/><path d="M6 23h28" stroke="#2B201A" stroke-width="1.2"/><path d="M11 23a9 9 0 0 1 18 0z" fill="url(#lg)"/><path d="M20 7v4M10.5 10.8l2.6 2.6M29.5 10.8l-2.6 2.6" stroke="#B5824F" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span><b>Lumiê</b><small>ATELIER DE COR</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#metodo">Método</a><a href="#quiz">Seu loiro</a><a href="#precos">Preços</a><a href="#equipe">Coloristas</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-dark" data-magnetic data-wa="Oi, Lumiê! Vi o site e quero agendar uma avaliação de fio gratuita.">Agendar avaliação</a>
+  </div>
+</header>
 
-<nav class="nav">
-  <a class="brand" href="#conteudo">Casa Amora</a>
-  <div class="nav-links"><a href="#jornada">Como é</a><a href="#carta">Serviços</a><a href="#pacotes">Pacotes</a><a href="#onde">Onde</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Casa%20Amora%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fio.">Agendar avaliação</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#jornada">Como é</a><a href="#carta">Serviços</a><a href="#pacotes">Pacotes</a><a href="#onde">Onde</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Casa%20Amora%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fio.">Agendar avaliação</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-split">
-    <div>
-      <span class="kicker rise">Vila Nova Conceição · desde 2016</span>
-      <h1 class="rise">O loiro que você quer <em>sem</em> levar o cabelo junto.</h1>
-      <p class="lede rise">Coloração com avaliação de fio, teste de mecha e valor fechado antes de abrir qualquer tinta. Você senta, a gente olha o cabelo, e só então decide o que dá para fazer.</p>
-      <div class="hero-actions">
-      <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fio%20na%20Casa%20Amora.">Agendar avaliação</a>
-      <a class="btn ghost" href="#carta">Ver a carta</a>
+<main id="top">
+  <!-- 1 HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Moema · São Paulo · especialistas em loiro desde 2015</p>
+        <h1 class="display" style="margin-top:18px"><span class="ln"><span>O loiro que</span></span><span class="ln"><span>você sonha,</span></span><span class="ln"><span><em>sem perder o fio.</em></span></span></h1>
+        <p class="lead">A gente avalia seu cabelo, testa uma mecha e manda o valor fechado no seu WhatsApp <strong>antes</strong> de qualquer química. Sem elástico, sem amarelo, sem conta surpresa.</p>
+        <div class="ctas">
+          <a class="btn btn-dark" data-magnetic data-wa="Oi, Lumiê! Quero agendar minha avaliação de fio gratuita. Meu cabelo hoje está: ">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+            Agendar avaliação grátis</a>
+          <a class="btn btn-line" href="#quiz">Descobrir meu loiro</a>
+        </div>
+        <ul class="promise">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Teste de mecha incluso</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Valor fechado por escrito</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Ajuste de tom grátis em 15 dias</li>
+        </ul>
+      </div>
+      <div class="hero-fig">
+      <div class="hero-media" data-parallax>
+        <img src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="(min-width:900px) 46vw, 100vw" alt="Cliente de costas com cabelo loiro longo e iluminado" fetchpriority="high">
+      </div>
+        <div class="glass g1"><strong data-count="2300" data-prefix="+">0</strong><span>loiros feitos desde 2015</span></div>
+        <div class="glass g2"><strong data-count="4.9" data-dec="1">0</strong><span class="stars" aria-hidden="true">★★★★★</span><span style="display:block">612 avaliações no Google</span></div>
+      </div>
     </div>
-      <div class="stats"><div><b data-count="9">9</b><span>anos de casa</span></div><div><b data-count="4.9">4,9</b><span>no Google</span></div><div><b data-count="1800">1.800</b><span>loiros por ano</span></div></div>
+  </section>
+
+  <!-- 2 FAIXA -->
+  <div class="strip" aria-hidden="true">
+    <div class="marquee"><div><span>Morena iluminada</span><span>Balayage</span><span>Loiro platinado</span><span>Correção de cor</span><span>Tonalização</span><span>Reconstrução do fio</span><span>Corte com visagismo</span></div><div><span>Morena iluminada</span><span>Balayage</span><span>Loiro platinado</span><span>Correção de cor</span><span>Tonalização</span><span>Reconstrução do fio</span><span>Corte com visagismo</span></div></div>
+  </div>
+
+  <!-- 3 MEDO / MANIFESTO -->
+  <section class="fear">
+    <div class="wrap">
+      <p class="eyebrow" style="margin-bottom:24px">Por que a Lumiê existe</p>
+      <p class="big" data-words>Você já saiu de um salão com o cabelo elástico, amarelado e uma conta que ninguém tinha falado? Metade das nossas clientes chegou assim. Por isso aqui nenhuma química começa antes de olhar o seu fio, testar uma mecha e combinar o valor com você.</p>
+      <div class="sign"><img src="img/equipe1-800.webp" alt="" loading="lazy" width="52" height="52"><span><b style="color:var(--ink)">Bia Albuquerque</b> · fundadora e colorista</span></div>
     </div>
-    <div class="hero-media rise" data-parallax="0.12"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Salão com cadeiras, espelhos e luz de manhã" width="1000" height="1200" loading="eager" decoding="async" fetchpriority="high"><span class="cap">Casa na Vila Nova Conceição</span></div>
-  </div></header>
-<section class="stack" id="jornada"><div class="wrap"><div class="sec-h rise"><span class="kicker">O caminho</span><h2>Quatro passos. <em>Nenhum</em> é surpresa na conta.</h2><p>A maioria chega com medo de quebrar o fio ou de ouvir um preço diferente na hora de pagar. Aqui a ordem é sempre a mesma.</p></div><article class="stack-card" style="--i:0">
-      <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&h=700&q=70" alt="Lavatório e estação de coloração no salão" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">01</span><h3>Diagnóstico do fio</h3><p>Olhamos elasticidade, histórico de química e o quanto de loiro o seu cabelo aguenta hoje — não o que a foto pede.</p></div>
-    </article><article class="stack-card" style="--i:1">
-      <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&h=700&q=70" alt="Cabelo loiro iluminado, referência de cor" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">02</span><h3>Teste de mecha</h3><p>Se o fio está sensibilizado, testamos um fio antes de pintar a cabeça inteira. Se não passar, a gente recusa o serviço.</p></div>
-    </article><article class="stack-card" style="--i:2">
-      <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&h=700&q=70" alt="Bancada com pincéis e produtos de beleza" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">03</span><h3>Fórmula e valor fechado</h3><p>A colorista escreve a fórmula e o preço. Não muda no caixa. Mecha, raiz ou correção, cada uma tem número.</p></div>
-    </article><article class="stack-card" style="--i:3">
-      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&h=700&q=70" alt="Cabelo com movimento depois da escova" width="900" height="700" loading="lazy" decoding="async">
-      <div><span class="n">04</span><h3>Resultado e manutenção</h3><p>Você sai sabendo quando voltar e o que usar em casa. A mesma colorista te atende no retoque.</p></div>
-    </article></div></section>
-<section id="carta"><div class="wrap"><div class="sec-h rise"><span class="kicker">Carta</span><h2>Preço na mesa, antes da tinta.</h2><p>Valores de referência para cabelo médio. Comprimento muito longo ou correção de desastre entra na avaliação.</p></div><div class="menu-rows"><article class="rise">
-          <h3>Corte com visagismo</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 190</b>
-          <p>Lavagem, corte e escova. A tesoura segue o seu rosto, não a moda do mês. · 1h15</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Corte%20com%20visagismo%20na%20Casa%20Amora%20(R%24%20190).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Coloração de raiz</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 320</b>
-          <p>Até 3 cm, com matização. Cobertura de branco sem manchar a ponta. · 2h</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Colora%C3%A7%C3%A3o%20de%20raiz%20na%20Casa%20Amora%20(R%24%20320).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Mechas iluminadas</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 780</b>
-          <p>Abertas à mão, no tom da sua pele. Inclui tonalizante e escova. · 3h30</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Mechas%20iluminadas%20na%20Casa%20Amora%20(R%24%20780).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Mechas só na moldura</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 420</b>
-          <p>Ilumina o rosto sem pintar o comprimento inteiro. · 2h30</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Mechas%20s%C3%B3%20na%20moldura%20na%20Casa%20Amora%20(R%24%20420).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Reconstrução</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 240</b>
-          <p>Para fio elástico. Em geral são duas sessões, não um milagre em uma. · 1h</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Reconstru%C3%A7%C3%A3o%20na%20Casa%20Amora%20(R%24%20240).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Botox capilar</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 280</b>
-          <p>Reduz volume e dá brilho de 8 a 12 semanas. Não é progressiva. · 1h30</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Botox%20capilar%20na%20Casa%20Amora%20(R%24%20280).">Quero esse</a>
-        </article></div></div></section>
-<section id="resultado"><div class="wrap"><div class="sec-h rise"><span class="kicker">Referência</span><h2>Do castanho cansado ao mel com fio inteiro.</h2><p>Arraste para comparar o tipo de resultado que a casa busca.</p></div>
-    <div class="ba" data-ba>
-      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&h=900&q=70" alt="Cabelo claro com movimento, referência de depois" width="1400" height="900" loading="lazy" decoding="async">
-      <div class="ba-before"><img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?auto=format&fit=crop&w=1400&h=900&q=70" alt="Rosto com cabelo escuro, referência de antes" width="1400" height="900" loading="lazy" decoding="async"></div>
-      <span class="ba-tag ba-tag-a">Antes</span>
-      <span class="ba-tag ba-tag-d">Depois</span>
-      <input type="range" min="0" max="100" value="54" aria-label="Arraste para comparar antes e depois">
+  </section>
+
+  <!-- 4 MÉTODO (cards fixados que empilham) -->
+  <section class="method" id="metodo">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Método Lumiê · 4 etapas</p>
+        <h2 class="display">Do primeiro “oi” ao loiro <em>que dura</em>.</h2>
+        <p>Cada etapa existe para tirar um risco do caminho: quebra, tom errado, preço surpresa e loiro que desbota em um mês.</p>
+      </div>
+      <div class="stack">
+        <article class="card-step" style="--i:0">
+          <figure><img src="img/colorista-800.webp" srcset="img/colorista-800.webp 800w, img/colorista-1600.webp 1600w" sizes="(min-width:900px) 55vw, 100vw" alt="Colorista analisando mechas loiras da cliente" loading="lazy"></figure>
+          <div class="tx"><span class="num">01</span><h3>Diagnóstico do fio</h3><p>Medimos elasticidade e porosidade e perguntamos tudo o que já passou no seu cabelo: henna, progressiva, tinta de caixinha. É isso que define até onde dá pra clarear com segurança.</p><span class="tag">20 min · gratuito</span></div>
+        </article>
+        <article class="card-step" style="--i:1">
+          <figure><img src="img/pincel-800.webp" srcset="img/pincel-800.webp 800w, img/pincel-1600.webp 1600w" sizes="(min-width:900px) 55vw, 100vw" alt="Tigela e pincel com coloração preparada" loading="lazy"></figure>
+          <div class="tx"><span class="num">02</span><h3>Teste de mecha</h3><p>Aplicamos a fórmula numa mecha escondida, na nuca. Se o fio reagir mal, você descobre ali, e não com a cabeça inteira.</p><span class="tag">resultado na hora</span></div>
+        </article>
+        <article class="card-step" style="--i:2">
+          <figure><img src="img/lavatorio-800.webp" srcset="img/lavatorio-800.webp 800w, img/lavatorio-1600.webp 1600w" sizes="(min-width:900px) 55vw, 100vw" alt="Cliente no lavatório recebendo tratamento" loading="lazy"></figure>
+          <div class="tx"><span class="num">03</span><h3>Valor fechado no WhatsApp</h3><p>Você recebe por escrito a técnica, o número de sessões, o tempo e o preço final. Sem “depende”, sem adicional de comprimento no caixa.</p><span class="tag">combinado = cobrado</span></div>
+        </article>
+        <article class="card-step" style="--i:3">
+          <figure><img src="img/duas-loiras-800.webp" srcset="img/duas-loiras-800.webp 800w, img/duas-loiras-1600.webp 1600w" sizes="(min-width:900px) 55vw, 100vw" alt="Duas clientes de costas com loiros iluminados diferentes" loading="lazy"></figure>
+          <div class="tx"><span class="num">04</span><h3>Cor + reconstrução</h3><p>Clareamos com protetor de ligações no mesmo processo e finalizamos com tonalização. Em 15 dias você volta pra um ajuste de tom, se precisar, sem pagar nada.</p><span class="tag">ajuste grátis em 15 dias</span></div>
+        </article>
+      </div>
     </div>
-    <p class="ba-note">Fotos de referência de cor e textura. Não são o antes e depois de uma mesma cliente.</p>
-  </div></section>
-<section id="pacotes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Pacotes</span><h2>Quem repete, paga menos e não fica na fila.</h2></div><div class="packs"><article class="pack rise best">
-      <span class="tag">Mais pedido</span>
-      <h3>Loiro completo</h3>
-      <div class="valor">R$ 980</div>
-      <p>O caminho seguro para quem quer clarear sem pressa.</p>
-      <ul><li>Avaliação de fio</li><li>Mechas iluminadas</li><li>Matização</li><li>Hidratação de fechamento</li></ul>
-      <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20pacote%20Loiro%20completo%20da%20Casa%20Amora%20(R%24%20980).">Quero o loiro</a>
-    </article><article class="pack rise">
-      <span class="tag">Pacote</span>
-      <h3>Dia da noiva</h3>
-      <div class="valor">R$ 1.490</div>
-      <p>Prova inclusa, um mês antes. No dia, chega igual.</p>
-      <ul><li>Corte</li><li>Coloração</li><li>Hidratação</li><li>Maquiagem</li><li>Penteado</li></ul>
-      <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20pacote%20Dia%20da%20noiva%20da%20Casa%20Amora%20(R%24%201.490).">Quero esse</a>
-    </article><article class="pack rise">
-      <span class="tag">Pacote</span>
-      <h3>Manhã de spa</h3>
-      <div class="valor">R$ 420</div>
-      <p>Sem química. Brilho, escova e café na casa.</p>
-      <ul><li>Escova</li><li>Hidratação profunda</li><li>Massagem de couro</li><li>Café</li></ul>
-      <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20o%20pacote%20Manh%C3%A3%20de%20spa%20da%20Casa%20Amora%20(R%24%20420).">Quero esse</a>
-    </article></div></div></section>
-<section id="equipe"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem faz</span><h2>A mesma mão no retoque.</h2><p>Você marca com o nome. Não é roleta de profissional.</p></div><div class="team"><article class="member rise"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=300&h=300&q=70" alt="Profissional atendendo no salão" width="300" height="300" loading="lazy" decoding="async"><div><b>Camila Ferraz</b><span>Cabeleireira e sócia</span><span>Corte e correção de cor</span></div></article><article class="member rise"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=300&h=300&q=70" alt="Estação de coloração" width="300" height="300" loading="lazy" decoding="async"><div><b>Débora Lima</b><span>Colorista sênior</span><span>Loiros e mechas</span></div></article><article class="member rise"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=300&h=300&q=70" alt="Retrato de referência da equipe" width="300" height="300" loading="lazy" decoding="async"><div><b>Renata Ito</b><span>Cabeleireira</span><span>Cachos e corte a seco</span></div></article><article class="member rise"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=300&h=300&q=70" alt="Maquiagem sendo preparada" width="300" height="300" loading="lazy" decoding="async"><div><b>Paula Siqueira</b><span>Maquiagem e noivas</span><span>Prova e dia do evento</span></div></article></div></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem volta</span><h2>A conta não muda no caixa.</h2></div><div class="quotes"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Já tinha perdido comprimento em outro lugar. Aqui fizeram teste de mecha, disseram o que dava e o que não dava, e o loiro não quebrou.”</p><footer><b>Marina Toledo</b> · Cliente há 4 anos</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A prova do penteado foi um mês antes. No dia chegou igual, até o último grampo.”</p><footer><b>Beatriz Nogueira</b> · Noiva</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“O que me segura é o orçamento fechado. Olham o fio, falam o valor, e não inventam produto no final.”</p><footer><b>Sandra Kim</b> · Cliente desde a inauguração</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dúvidas</span><h2>Antes de você perguntar no direct.</h2></div><div class="faq"><details class="rise"><summary>Dá para platinar em um dia?</summary><p>Quase nunca, se o cabelo já tem química. A avaliação diz quantas sessões o fio aguenta. Preferimos um mel bonito hoje a um platinado elástico.</p></details><details class="rise"><summary>O preço da mesa é o preço final?</summary><p>Para o serviço combinado, sim. Se no teste a gente mudar o caminho, você aprova o novo valor antes de continuar.</p></details><details class="rise"><summary>Atendem homem?</summary><p>Corte e cor, sim. A casa é pensada para coloração, não para barba.</p></details><details class="rise"><summary>Tem estacionamento?</summary><p>Há vaga na rua e um convênio com o estacionamento da esquina. A gente avisa o caminho no WhatsApp.</p></details></div></div></section>
-<section id="onde"><div class="wrap loc">
-    <div class="rise"><div class="sec-h rise"><span class="kicker">A casa</span><h2>Perto do Parque Ibirapuera.</h2><p>Chegue 10 minutos antes. O café já está saindo.</p></div>
-      <p><b>Rua Domingos Fernandes, 412 — Vila Nova Conceição, São Paulo/SP</b></p>
-      <p>Ter a sex, 9h às 20h · Sáb, 8h às 18h</p>
-      <p style="margin-top:12px"><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20ir%20na%20Casa%20Amora.">Chamar no WhatsApp</a></p>
+  </section>
+
+  <!-- 5 SIMULADOR DE TONALIZAÇÃO (antes/depois na mesma foto) -->
+  <section class="proof">
+    <div class="wrap">
+      <div>
+        <div class="ba ba-tone" data-reveal>
+          <img class="brassy" src="img/res1-800.webp" alt="Antes: loiro amarelado" loading="lazy">
+          <div class="ba-after"><img src="img/res1-800.webp" alt="Depois: loiro bege perolado tonalizado" loading="lazy"></div>
+          <span class="lbl l">Amarelado</span><span class="lbl r">Tonalizado</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o loiro amarelado e o tonalizado">
+          <span class="ba-handle"></span>
+        </div>
+        <p class="note">Simulação digital do efeito da tonalização. <!-- TROCAR: quando houver, usar antes/depois real de cliente, com autorização --></p>
+      </div>
+      <div data-reveal>
+        <p class="eyebrow">Simulador de tonalização</p>
+        <h2 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem);margin:14px 0 16px">O amarelo que te incomoda, <em>neutralizado em 40 minutos.</em></h2>
+        <p style="color:var(--ink2)">Loiro amarela com sol, piscina e água dura. A tonalização com pigmentos violeta devolve o bege perolado sem descolorir de novo. Arraste a imagem e compare.</p>
+        <ul class="facts">
+          <li><b>40 min</b><span>de tonalização, com máscara ácida que sela a cutícula</span></li>
+          <li><b data-count="8" data-suffix=" sem">0</b><span>de duração média do tom, com o shampoo certo em casa</span></li>
+          <li><b>R$ 220</b><span>avulsa, ou já inclusa no retoque de raiz + tonalização</span></li>
+        </ul>
+      </div>
     </div>
-    <iframe title="Mapa de Casa Amora" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Domingos%20Fernandes%2C%20412%20%E2%80%94%20Vila%20Nova%20Concei%C3%A7%C3%A3o%2C%20S%C3%A3o%20Paulo%2FSP&z=16&output=embed"></iframe>
-  </div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Traga o fio. A gente diz se dá.</h2>
-    <p>Avaliação sem compromisso. Se a química não for segura, você sai sem gastar.</p>
-    <p>Rua Domingos Fernandes, 412 — Vila Nova Conceição, São Paulo/SP · Ter a sex, 9h às 20h · Sáb, 8h às 18h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fio%20na%20Casa%20Amora%2C%20na%20Vila%20Nova%20Concei%C3%A7%C3%A3o.">Agendar avaliação</a>
-  </div></div></section>
+  </section>
+
+  <!-- 6 QUIZ -->
+  <section class="quiz" id="quiz">
+    <div class="wrap">
+      <div class="qbox">
+        <div>
+          <p class="eyebrow">Consultoria em 30 segundos</p>
+          <h2 class="display" style="margin-top:12px">Qual loiro combina com você?</h2>
+        </div>
+        <div class="qprog" aria-hidden="true"><i></i></div>
+        <form id="qform" onsubmit="return false">
+          <fieldset class="qstep on" data-q="hoje">
+            <legend>Como está seu cabelo hoje?</legend>
+            <div class="opts">
+              <button type="button" class="opt" data-v="natural"><b>Natural</b><small>nunca pintei, ou faz mais de 1 ano</small></button>
+              <button type="button" class="opt" data-v="tinta"><b>Com tinta</b><small>coloração escura ou castanha</small></button>
+              <button type="button" class="opt" data-v="descolorido"><b>Já descolorido</b><small>tem mechas, luzes ou alisamento</small></button>
+            </div>
+          </fieldset>
+          <fieldset class="qstep" data-q="objetivo">
+            <legend>Que resultado você quer?</legend>
+            <div class="opts">
+              <button type="button" class="opt" data-v="iluminar"><b>Iluminar</b><small>morena iluminada, natural</small></button>
+              <button type="button" class="opt" data-v="claro"><b>Loiro claro</b><small>mel, bege, perolado</small></button>
+              <button type="button" class="opt" data-v="platinado"><b>Platinado</b><small>loiro gelo, bem claro</small></button>
+            </div>
+          </fieldset>
+          <fieldset class="qstep" data-q="manut">
+            <legend>De quanto em quanto tempo você quer voltar?</legend>
+            <div class="opts">
+              <button type="button" class="opt" data-v="2 meses"><b>A cada 2 meses</b><small>gosto da raiz sempre feita</small></button>
+              <button type="button" class="opt" data-v="4 meses"><b>A cada 4 meses</b><small>equilíbrio</small></button>
+              <button type="button" class="opt" data-v="6 meses"><b>6 meses ou mais</b><small>raiz esfumada, pouca manutenção</small></button>
+            </div>
+          </fieldset>
+        </form>
+        <div class="result" aria-live="polite">
+          <p class="eyebrow">Sua indicação</p>
+          <h3 id="rTitle"></h3>
+          <p id="rText" style="color:#E7D7C4;max-width:40em"></p>
+          <div class="meta" id="rMeta"></div>
+          <a class="btn btn-dark" id="rCta" target="_blank" rel="noopener" data-magnetic>Mandar meu resultado no WhatsApp</a>
+          <button class="qreset" type="button">Refazer</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 PREÇOS -->
+  <section class="menu" id="precos">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Preços sem mistério</p>
+        <h2 class="display">Valores de referência. <em>O final vem por escrito.</em></h2>
+        <p>Cabelo até o ombro. Para comprimentos maiores, o valor exato sai na avaliação e é ele que você paga.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Categorias de serviço">
+        <button role="tab" aria-selected="true" aria-controls="t-cor" id="b-cor">Cor e loiros</button>
+        <button role="tab" aria-selected="false" aria-controls="t-trat" id="b-trat">Tratamentos</button>
+        <button role="tab" aria-selected="false" aria-controls="t-corte" id="b-corte">Corte e finalização</button>
+      </div>
+      <div class="plist on" id="t-cor" role="tabpanel" aria-labelledby="b-cor">
+        <div class="prow"><h3>Morena iluminada</h3><span class="pr"><small>A PARTIR DE</small>R$ 690</span><p>Babylights finas que clareiam de 2 a 3 tons sem marcar a raiz. Para quem quer luz sem cara de “fiz luzes”.</p><span class="dur">3h30 · 1 sessão</span></div>
+        <div class="prow"><h3>Balayage</h3><span class="pr"><small>A PARTIR DE</small>R$ 790</span><p>Clareamento à mão livre, com degradê natural. Cresce bonito e pede retoque a cada 4 a 6 meses.</p><span class="dur">4h · 1 sessão</span></div>
+        <div class="prow"><h3>Loiro platinado em etapas</h3><span class="pr"><small>A PARTIR DE</small>R$ 1.190</span><p>Clareamento global com protetor de ligações, feito em 2 ou 3 sessões para preservar o fio. Inclui tonalização.</p><span class="dur">2 a 3 sessões</span></div>
+        <div class="prow"><h3>Correção de cor</h3><span class="pr"><small>POR SESSÃO</small>R$ 450</span><p>Para loiro alaranjado, manchado ou tinta escura sobre luzes. O número de sessões sai no diagnóstico.</p><span class="dur">3h · avaliação obrigatória</span></div>
+        <div class="prow"><h3>Retoque de raiz + tonalização</h3><span class="pr"><small>A PARTIR DE</small>R$ 380</span><p>Manutenção do seu loiro com a mesma fórmula registrada na sua ficha.</p><span class="dur">2h30</span></div>
+      </div>
+      <div class="plist" id="t-trat" role="tabpanel" aria-labelledby="b-trat">
+        <div class="prow"><h3>Protocolo de reconstrução (3 sessões)</h3><span class="pr"><small>PACOTE</small>R$ 540</span><p>Repõe massa e fecha a cutícula. Indicado antes de clarear fios com química.</p><span class="dur">1h por sessão</span></div>
+        <div class="prow"><h3>Tratamento antiamarelado</h3><span class="pr"><small>A PARTIR DE</small>R$ 220</span><p>Tonalização com pigmentos violeta e azul e máscara ácida. Deixa o loiro bege por mais tempo.</p><span class="dur">1h15</span></div>
+        <div class="prow"><h3>Cronograma em casa guiado</h3><span class="pr"><small>KIT</small>R$ 260</span><p>Shampoo, máscara e leave-in escolhidos para o seu fio, com o calendário de uso no WhatsApp.</p><span class="dur">entrega em 24h</span></div>
+      </div>
+      <div class="plist" id="t-corte" role="tabpanel" aria-labelledby="b-corte">
+        <div class="prow"><h3>Corte com visagismo</h3><span class="pr"><small>A PARTIR DE</small>R$ 210</span><p>Corte pensado para o formato do rosto e para valorizar o desenho do loiro.</p><span class="dur">1h</span></div>
+        <div class="prow"><h3>Escova modelada</h3><span class="pr"><small>A PARTIR DE</small>R$ 95</span><p>Lavagem com massagem e escova com movimento.</p><span class="dur">50 min</span></div>
+        <div class="prow"><h3>Penteado para evento</h3><span class="pr"><small>A PARTIR DE</small>R$ 280</span><p>Com prova prévia para noivas e madrinhas.</p><span class="dur">1h30</span></div>
+      </div>
+      <div class="pay"><span>Pix com 5% de desconto</span><span>Até 6x sem juros no cartão</span><span>Sinal de 20% para garantir horários longos</span></div>
+    </div>
+  </section>
+
+  <!-- 8 CELULAR 3D: agenda no WhatsApp -->
+  <section class="phone-sec" id="agendar">
+    <div class="wrap">
+      <div class="stage">
+        <div class="side-card c1"><div class="glass"><strong data-count="38">0</strong><span>avaliações agendadas esta semana</span></div></div>
+        <div class="side-card c2"><div class="glass"><strong>2 min</strong><span>tempo médio de resposta</span></div></div>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <span class="notch"></span>
+            <div class="wa-top"><span class="av"><svg viewBox="0 0 40 40"><path d="M6 23h28" stroke="#2B201A" stroke-width="2"/><path d="M11 23a9 9 0 0 1 18 0z" fill="#B5824F"/></svg></span><span><b>Lumiê Atelier de Cor</b><small>online</small></span></div>
+            <div class="chat">
+              <div class="bub me">Oi! Quero fazer morena iluminada. Meu cabelo tem progressiva 🙈<time>10:02</time></div>
+              <div class="bub them">Oi, Carol! Com progressiva a gente faz o teste de mecha antes, combinado? É grátis e leva 20 min.<time>10:03</time></div>
+              <div class="bub them slot">Tenho estes horários:<i>Qui 14h</i><i>Sex 10h30</i><i>Sáb 9h</i><time>10:03</time></div>
+              <div class="bub me">Sexta 10h30 ✨<time>10:04</time></div>
+              <div class="bub them">Confirmado! Sexta, 10h30, com a Bia. Mando o valor fechado depois do teste 💛<time>10:04</time></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="phone-copy" data-reveal>
+        <p class="eyebrow">Agendamento sem enrolação</p>
+        <h2 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem);margin-top:14px">Seu horário resolvido <em>em uma conversa.</em></h2>
+        <ul>
+          <li><i>1</i><div><b>Você toca em “agendar”</b><span>A mensagem já vai pronta, com o serviço que você escolheu aqui no site.</span></div></li>
+          <li><i>2</i><div><b>A gente responde com horários reais</b><span>Nada de “vou ver e te falo”. Em média, 2 minutos no horário comercial.</span></div></li>
+          <li><i>3</i><div><b>Lembrete no dia anterior</b><span>Com endereço, vaga do estacionamento conveniado e o que trazer.</span></div></li>
+        </ul>
+        <a class="btn btn-dark" style="margin-top:32px" data-magnetic data-wa="Oi, Lumiê! Quero ver os horários livres desta semana para avaliação.">Ver horários desta semana</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 EQUIPE + AMBIENTE -->
+  <section class="team" id="equipe">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Quem cuida do seu cabelo</p>
+        <h2 class="display">Coloristas, <em>não generalistas.</em></h2>
+        <p>Aqui ninguém faz unha, sobrancelha e loiro no mesmo dia. Cada uma estuda cor há pelo menos 8 anos.</p>
+      </div>
+      <div class="tgrid" data-stagger>
+        <article class="tcard" data-reveal><img src="img/equipe1-800.webp" alt="Bia Albuquerque, colorista fundadora" loading="lazy"><div class="cap"><h3>Bia Albuquerque</h3><p>Fundadora · 14 anos de cor</p><span class="chip">Correção de cor</span></div></article>
+        <article class="tcard" data-reveal><img src="img/equipe2-800.webp" alt="Marina Duarte, colorista" loading="lazy"><div class="cap"><h3>Marina Duarte</h3><p>Colorista sênior · 9 anos</p><span class="chip">Platinados</span></div></article>
+        <article class="tcard" data-reveal><img src="img/equipe3-800.webp" alt="Lia Moretti, colorista" loading="lazy"><div class="cap"><h3>Lia Moretti</h3><p>Colorista · 8 anos</p><span class="chip">Morena iluminada</span></div></article>
+      </div>
+    </div>
+  </section>
+  <section class="place">
+    <div class="wrap">
+      <div class="pimg big"><img src="img/salao-800.webp" srcset="img/salao-800.webp 800w, img/salao-1600.webp 1600w" sizes="(min-width:900px) 56vw, 100vw" alt="Ambiente do salão com poltronas e luz quente" loading="lazy" data-px></div>
+      <div class="ptext" data-reveal><p class="eyebrow">Um sábado inteiro aqui?</p><h3>Loiro leva tempo. A gente faz esse tempo valer.</h3><p>Café coado na hora, Wi-Fi que funciona, tomada em cada cadeira e lavatório com maca reclinável. Estacionamento conveniado na esquina.</p></div>
+      <div class="pimg"><img src="img/cafe-800.webp" alt="Café e secador sobre a bancada do salão" loading="lazy" data-px></div>
+    </div>
+  </section>
+
+  <!-- 10 GALERIA -->
+  <section class="gal">
+    <div class="wrap"><div class="sec-head" data-reveal><p class="eyebrow">Feitos aqui</p><h2 class="display">Loiros que <em>crescem bonitos.</em></h2><p>Fotos tiradas com luz natural, sem filtro. Arraste ou role para ver mais.</p></div></div>
+    <div class="grow" id="grow">
+      <figure><img src="img/res1-800.webp" alt="Loiro perolado longo" loading="lazy"><figcaption>Loiro perolado</figcaption></figure>
+      <figure><img src="img/res4-800.webp" alt="Morena iluminada com ondas" loading="lazy"><figcaption>Morena iluminada</figcaption></figure>
+      <figure><img src="img/res2-800.webp" alt="Loiro mel cacheado ao sol" loading="lazy"><figcaption>Loiro mel</figcaption></figure>
+      <figure><img src="img/res3-800.webp" alt="Balayage acobreado" loading="lazy"><figcaption>Balayage</figcaption></figure>
+      <figure><img src="img/res6-800.webp" alt="Loiro acinzentado com ondas" loading="lazy"><figcaption>Loiro cinza</figcaption></figure>
+      <figure><img src="img/res5-800.webp" alt="Loiro platinado ao vento" loading="lazy"><figcaption>Platinado</figcaption></figure>
+      <figure><img src="img/bobs-800.webp" alt="Finalização com bobes em cabelo loiro" loading="lazy"><figcaption>Finalização</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 11 DEPOIMENTOS -->
+  <section class="dep">
+    <div class="wrap">
+      <div class="gscore" data-reveal><strong>4,9</strong><div><span class="stars" style="font-size:1.1rem">★★★★★</span><p style="color:var(--ink2);font-size:.9rem">612 avaliações no Google</p></div></div>
+      <div class="dgrid" id="deps" data-stagger></div>
+    </div>
+  </section>
+
+  <!-- 12 FAQ -->
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <div class="sec-head" data-reveal><p class="eyebrow">Antes de agendar</p><h2 class="display">Perguntas que <em>toda cliente faz.</em></h2><p>Ficou outra dúvida? Manda no WhatsApp, quem responde é a própria colorista.</p></div>
+      <div>
+        <details><summary>Tenho progressiva. Posso clarear?</summary><p>Na maioria dos casos, sim, depois do teste de mecha. Progressivas com formol ou ácido glioxílico mudam a reação do fio, e o teste mostra até onde dá pra ir com segurança.</p></details>
+        <details><summary>Quanto tempo dura um balayage?</summary><p>Como a raiz é esfumada, o retoque costuma ser a cada 4 a 6 meses. A tonalização, para manter o tom bege, a cada 6 a 8 semanas.</p></details>
+        <details><summary>E se eu não gostar do tom?</summary><p>Você tem 15 dias para voltar e ajustar a tonalização sem custo. Está no combinado que você recebe por escrito.</p></details>
+        <details><summary>Posso fazer grávida ou amamentando?</summary><p>Fazemos técnicas sem contato com o couro cabeludo (como balayage e mechas) com liberação do seu obstetra. Coloração de raiz, não.</p></details>
+        <details><summary>Quanto tempo fico no salão?</summary><p>De 2h30 a 4h, conforme a técnica. Platinado é feito em sessões para não passar de 4h por dia.</p></details>
+        <details><summary>Como pago?</summary><p>Pix com 5% de desconto ou cartão em até 6x sem juros. Para horários acima de 3h, pedimos um sinal de 20%, que é descontado no dia.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <div class="fbox">
+        <img src="img/salao2-800.webp" srcset="img/salao2-800.webp 800w, img/salao2-1600.webp 1600w" sizes="100vw" alt="Salão Lumiê com cadeiras e espelhos" loading="lazy">
+        <div class="in">
+          <span class="scarce"><i></i>3 avaliações livres esta semana</span>
+          <h2 class="display">Comece pela avaliação. <em>É grátis e sem compromisso.</em></h2>
+          <p style="opacity:.88;max-width:34em">Al. dos Arapanés, 880 · Moema, São Paulo · Ter a sáb, das 9h às 20h</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn btn-dark" data-magnetic data-wa="Oi, Lumiê! Quero garantir uma das avaliações gratuitas desta semana.">Garantir minha avaliação</a>
+            <a class="btn btn-line" href="https://maps.google.com/?q=Moema,+Sao+Paulo" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="site"><div class="wrap">
-  <b>Casa Amora</b> · Rua Domingos Fernandes, 412 — Vila Nova Conceição, São Paulo/SP<br>
-  Ter a sex, 9h às 20h · Sáb, 8h às 18h · (11) 3045-2210 · @casaamora<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Casa%20Amora%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20fio.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+<footer class="ft">
+  <div class="wrap">
+    <div><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#2B201A" stroke-width="1.2"/><path d="M6 23h28" stroke="#2B201A" stroke-width="1.2"/><path d="M11 23a9 9 0 0 1 18 0z" fill="#B5824F"/></svg><span><b>Lumiê</b><small>ATELIER DE COR</small></span></a><p style="margin-top:14px;max-width:26em">Loiros, morena iluminada e correção de cor com avaliação de fio e valor fechado antes.</p></div>
+    <div><h4>Visite</h4><p>Al. dos Arapanés, 880<br>Moema · São Paulo, SP</p></div>
+    <div><h4>Horários</h4><p>Ter a sex · 9h às 20h<br>Sáb · 8h às 18h</p></div>
+    <div><h4>Contato</h4><p><a data-wa="Oi, Lumiê! Tenho uma dúvida.">WhatsApp</a><br>@lumie.atelier</p></div>
+    <p class="demo">© <span data-year></span> Lumiê Atelier de Cor · Demonstração criada por DevBrasil Sites. Marca e dados fictícios.</p>
+  </div>
+</footer>
+<a class="wa-float" id="waf" data-wa="Oi, Lumiê! Vim pelo site e quero agendar uma avaliação de fio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Falar com a colorista</a>
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module">
+import { boot, $, $$, wa, reduce, fine } from '../_kit/kit.js';
+import { DEPOIMENTOS } from '../depoimentos.js';
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
+// depoimentos (fonte única: beleza/depoimentos.js)
+$('#deps').innerHTML = DEPOIMENTOS.lumie.map(d => `<article class="dcard" data-reveal><span class="stars" aria-label="${d.nota} de 5">${'★'.repeat(d.nota)}</span><q>${d.texto}</q><footer><b>${d.nome}</b>${d.contexto}</footer></article>`).join('');
+
+boot();
+const { gsap } = window;
+const mm = gsap.matchMedia();
+
+// botão flutuante aparece depois do hero
+const waf = $('#waf');
+addEventListener('scroll', () => waf.classList.toggle('on', scrollY > innerHeight * .8), { passive: true });
+
+// tabs
+$$('.tabs button').forEach(b => b.addEventListener('click', () => {
+  $$('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+  $$('.plist').forEach(p => p.classList.toggle('on', p.id === b.getAttribute('aria-controls')));
+}));
+
+// quiz
+const ans = {}; const steps = $$('.qstep'); let cur = 0;
+const prog = $('.qprog i');
+const setProg = () => prog.style.width = `${(cur / steps.length) * 100}%`;
+$$('.opt').forEach(o => o.addEventListener('click', () => {
+  ans[o.closest('.qstep').dataset.q] = o.dataset.v;
+  steps[cur].classList.remove('on'); cur++; setProg();
+  if (cur < steps.length) steps[cur].classList.add('on'); else showResult();
+}));
+function showResult() {
+  const { hoje, objetivo, manut } = ans;
+  let t, txt, preco, sess;
+  if (objetivo === 'platinado') { t = 'Loiro platinado em etapas'; preco = 'R$ 1.190 a R$ 1.690'; sess = hoje === 'natural' ? '2 sessões' : '3 sessões'; txt = 'Clareamento global com protetor de ligações, em sessões espaçadas para o fio aguentar o tom gelo sem elasticidade.'; }
+  else if (objetivo === 'claro') { t = manut === '2 meses' ? 'Mechas finas + tonalização' : 'Balayage bege'; preco = 'R$ 790 a R$ 1.090'; sess = hoje === 'tinta' ? '2 sessões' : '1 sessão'; txt = 'Degradê natural do escuro para o claro: a raiz cresce sem marcar e o tom fica bege com tonalização.'; }
+  else { t = 'Morena iluminada'; preco = 'R$ 690 a R$ 890'; sess = '1 sessão'; txt = 'Babylights finas, que clareiam de 2 a 3 tons e dão luz ao rosto sem cara de luzes.'; }
+  if (hoje === 'descolorido') txt += ' Como seu cabelo já tem química, começamos com o teste de mecha e, se precisar, 1 sessão de reconstrução.';
+  if (hoje === 'tinta') txt += ' Tinta escura pede uma remoção suave antes, que já está no valor.';
+  $('#rTitle').textContent = t; $('#rText').textContent = txt;
+  $('#rMeta').innerHTML = `<span>${preco}</span><span>${sess}</span><span>Retoque a cada ${manut}</span>`;
+  const msg = `Oi, Lumiê! Fiz o teste do site:\n• Cabelo hoje: ${hoje}\n• Quero: ${objetivo}\n• Voltar a cada: ${manut}\nIndicação: ${t} (${preco}). Quero agendar a avaliação gratuita!`;
+  $('#rCta').href = wa(msg);
+  $('.result').classList.add('on'); prog.style.width = '100%';
+}
+$('.qreset').addEventListener('click', () => { cur = 0; Object.keys(ans).forEach(k => delete ans[k]); $('.result').classList.remove('on'); steps.forEach((s, i) => s.classList.toggle('on', i === 0)); setProg(); });
+
+if (!reduce) {
+  // hero parallax
+  gsap.to('.hero-media img', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  // cards empilhando: o anterior encolhe e escurece quando o próximo chega
+  $$('.card-step').forEach((c, i, all) => {
+    if (i === all.length - 1) return;
+    gsap.to(c, { scale: .94 - (all.length - i) * .01, filter: 'brightness(.86)', ease: 'none', scrollTrigger: { trigger: all[i + 1], start: 'top 85%', end: 'top 20%', scrub: true } });
   });
-
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
-
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
+  // celular 3D gira até ficar de frente e a conversa vai "rodando"
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '.phone-sec', start: 'top 75%', end: 'center 45%', scrub: .6 } });
+  tl.to('.phone', { rotateY: 0, rotateX: 0, rotateZ: 0, ease: 'power2.out', duration: 1 }, 0)
+    .to('.side-card.c1', { opacity: 1, y: -20, duration: .5 }, .3)
+    .to('.side-card.c2', { opacity: 1, y: 20, duration: .5 }, .5)
+    .to('.bub', { opacity: 1, y: 0, scale: 1, stagger: .18, duration: .3 }, .25);
+  // parallax do ambiente
+  $$('[data-px]').forEach(img => gsap.fromTo(img, { yPercent: -6 }, { yPercent: 6, ease: 'none', scrollTrigger: { trigger: img.parentElement, scrub: true } }));
+  // galeria horizontal: desktop fixa e anda de lado; mobile arrasta
+  mm.add('(min-width: 900px)', () => {
+    const row = $('#grow');
+    gsap.to(row, { x: () => -(row.scrollWidth - innerWidth + 80), ease: 'none', scrollTrigger: { trigger: '.gal', start: 'top top', end: () => '+=' + (row.scrollWidth - innerWidth), pin: true, scrub: .8, invalidateOnRefresh: true } });
   });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
-})();
+} else { $$('.bub').forEach(b => { b.style.opacity = 1; b.style.transform = 'none'; }); $$('.side-card').forEach(b => b.style.opacity = 1); }
+mm.add('(max-width: 899px)', () => { const r = $('#grow'); r.style.overflowX = 'auto'; r.style.width = '100%'; r.style.padding = '0 22px'; r.style.scrollSnapType = 'x mandatory'; });
 </script>
 </body>
 </html>

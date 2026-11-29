@@ -7,6 +7,7 @@
    ============================================================ */
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
+import { existsSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fotosDe, fotoUrl } from './templates/fotos.js';
 import { specDe } from './templates/pages.mjs';
@@ -61,7 +62,7 @@ function renderHub(all) {
       return `
         <a class="vcard reveal" href="../${n.slug}/${v.slug}/" style="--d:${i * 80}ms">
           <div class="thumb" style="background:linear-gradient(135deg,${v.tema.accent},${v.tema.accentDark})">
-            <img src="${pick(fotos, 0, 640, 460)}" alt="${esc(alt(fotos, 0, v.nome))}" loading="lazy" decoding="async">
+            <img src="${v.thumb ? `../${n.slug}/${v.slug}/${v.thumb}` : pick(fotos, 0, 640, 460)}" alt="${esc(v.thumb ? v.nome : alt(fotos, 0, v.nome))}" loading="lazy" decoding="async">
             <span class="pos">${esc(v.posicionamento)}</span>
             <span class="arq">${esc(ARQ_LABEL[v.arquetipo] || 'Página')}</span>
           </div>
@@ -265,6 +266,8 @@ let pages = 0;
 for (const nicho of all) {
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
+    // Demos feitas à mão (arquivo MANUAL na pasta) não são sobrescritas pelo gerador.
+    if (existsSync(join(outDir, 'MANUAL'))) { console.log(`  = ${nicho.slug}/${v.slug} (manual, mantido)`); continue; }
     await mkdir(outDir, { recursive: true });
     await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho), 'utf8');
     pages++;
