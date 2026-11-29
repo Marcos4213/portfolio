@@ -289,7 +289,9 @@ for (const nicho of all) {
 await mkdir(join(ROOT, 'modelos'), { recursive: true });
 const vis = all.filter(n => VISIVEIS.includes(n.slug));
 /* A home /modelos/ agora é feita à mão (arquivo modelos/MANUAL): o gerador antigo só roda se ele não existir. */
-if (!existsSync(join(ROOT, 'modelos', 'MANUAL'))) await writeFile(join(ROOT, 'modelos', 'index.html'), renderHub(vis), 'utf8');
+const hubFile = join(ROOT, 'modelos', 'index.html');
+if (!existsSync(join(ROOT, 'modelos', 'MANUAL'))) await writeFile(hubFile, renderHub(vis), 'utf8');
+else await writeFile(hubFile, (await readFile(hubFile, 'utf8')).replace(/wa\.me\/\d+/g, `wa.me/${WHATSAPP}`), 'utf8');
 await writeFile(join(ROOT, 'modelos', 'qr.html'), renderQR(vis), 'utf8');
 
 console.log(`\n  ${pages} demos geradas · hub em modelos/index.html · QR em modelos/qr.html\n`);
