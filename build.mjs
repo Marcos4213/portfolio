@@ -9,7 +9,8 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fotosDe, fotoUrl } from './templates/fotos.js';
-import { heroArq, secoesArq, extrasArq } from './templates/arquetipos.mjs';
+import { specDe } from './templates/pages.mjs';
+import { renderSpec } from './templates/render-page.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -33,241 +34,13 @@ const fontUrl = (fonte = 'Sora') => {
   return `https://fonts.googleapis.com/css2?family=${f}:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap`;
 };
 
-/* ---------- blocos ---------- */
-
-function itemsSection(v, css) {
-  const list = v.servicos || v.produtos || v.catalogo;
-  if (!list?.length) return '';
-  const labels = {
-    servicos: ['Serviços', 'O que a gente faz por você', 'Preço claro, sem surpresa no balcão.'],
-    produtos: ['Produtos', 'Escolha com calma, prove e leve', 'Curadoria de quem entende do assunto.'],
-    catalogo: ['Catálogo', 'Peças, tecidos e prazos', 'Monte seu pedido e receba a cotação no WhatsApp.'],
-  };
-  const [kicker, h2, lede] = labels[css] || labels.servicos;
-  const cards = list.map((it, i) => `
-      <article class="card reveal">
-        <h3>${esc(it.nome)}</h3>
-        <p>${esc(it.desc)}</p>
-        <div class="row">
-          <span class="preco">${esc(it.preco)}</span>
-          <span class="meta">${esc(it.meta)}</span>
-        </div>
-      </article>`).join('');
-  return `
-  <section class="sec" id="itens">
-    <span class="kicker reveal">${kicker}</span>
-    <h2 class="reveal">${h2}</h2>
-    <p class="lede reveal">${lede}</p>
-    <div class="cards" data-stagger="80">${cards}
-    </div>
-  </section>`;
-}
-
-function galeriaSection(v, fotos) {
-  if (!v.galeria?.length) return '';
-  const figs = v.galeria.map((g, i) => `
-      <figure class="reveal">
-        <img src="${pick(fotos, i + 1, 900, 900)}" alt="${esc(alt(fotos, i + 1, g.alt))}" loading="eager" decoding="async">
-        <figcaption>${esc(alt(fotos, i + 1, g.alt))}</figcaption>
-      </figure>`).join('');
-  return `
-  <section class="sec" id="galeria">
-    <span class="kicker reveal">Por dentro</span>
-    <h2 class="reveal">Dá uma olhada antes de vir.</h2>
-    <p class="lede reveal">Fotos reais do espaço, do trabalho e do resultado.</p>
-    <div class="gal" data-stagger="70">${figs}
-    </div>
-  </section>`;
-}
-
-function equipeSection(v) {
-  if (!v.equipe?.length) return '';
-  const people = v.equipe.map(p => `
-      <div class="member reveal">
-        <div class="avatar">${esc(p.nome.trim()[0] || '?')}</div>
-        <div><b>${esc(p.nome)}</b><span>${esc(p.funcao)} · ${esc(p.especialidade)}</span></div>
-      </div>`).join('');
-  return `
-  <section class="sec" id="equipe">
-    <span class="kicker reveal">Quem atende</span>
-    <h2 class="reveal">Gente que você conhece pelo nome.</h2>
-    <p class="lede reveal">Mesma equipe todo mês. Sem rotatividade, sem atendimento por robô.</p>
-    <div class="team" data-stagger="80">${people}
-    </div>
-  </section>`;
-}
-
-function depsSection(v) {
-  if (!v.depoimentos?.length) return '';
-  const cards = v.depoimentos.map(d => `
-      <article class="dep reveal">
-        <div class="stars">${'★'.repeat(d.nota || 5)}</div>
-        <p>“${esc(d.texto)}”</p>
-        <div class="who">
-          <div class="avatar">${esc(d.nome.trim()[0] || '?')}</div>
-          <div><b>${esc(d.nome)}</b><span>${esc(d.papel)}</span></div>
-        </div>
-      </article>`).join('');
-  return `
-  <section class="sec" id="depoimentos">
-    <span class="kicker reveal">Quem já é cliente</span>
-    <h2 class="reveal">A melhor propaganda é quem volta.</h2>
-    <div class="deps" data-stagger="90">${cards}
-    </div>
-  </section>`;
-}
-
-function packsSection(v) {
-  if (!v.pacotes?.length) return '';
-  const n = v.pacotes.length;
-  const cards = v.pacotes.map(p => {
-    const valor = p.valor || p.preco || '';
-    const itens = p.itens || (p.desc ? [p.desc] : []);
-    return `
-      <article class="pack reveal${p.destaque ? ' best' : ''}">
-        ${p.destaque ? '<span class="tag">Mais escolhido</span>' : ''}
-        <h3>${esc(p.nome)}</h3>
-        <div class="v">${esc(valor)}${p.meta ? ` <small>${esc(p.meta)}</small>` : ''}</div>
-        <ul>${itens.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
-        <a href="${wa(v.contato.whatsapp, `Olá! Quero saber do ${p.nome}.`)}" target="_blank" rel="noopener">Quero esse</a>
-      </article>`;
-  }).join('');
-  return `
-  <section class="sec" id="precos">
-    <span class="kicker reveal">Planos</span>
-    <h2 class="reveal">Pacote que cabe no seu mês.</h2>
-    <p class="lede reveal">Sem letra miúda. O que está escrito é o que você paga.</p>
-    <div class="packs packs-${n}" data-stagger="90">${cards}
-    </div>
-  </section>`;
-}
-
-function faqSection(v) {
-  if (!v.faq?.length) return '';
-  const items = v.faq.map(f => `
-      <details class="reveal">
-        <summary>${esc(f.q)}</summary>
-        <p>${esc(f.a)}</p>
-      </details>`).join('');
-  return `
-  <section class="sec" id="faq">
-    <span class="kicker reveal">Dúvidas</span>
-    <h2 class="reveal">Perguntas que todo mundo faz.</h2>
-    <div class="faq" data-stagger="60">${items}
-    </div>
-  </section>`;
-}
-
 /* ---------- página ---------- */
-function renderDemo(v, nicho, css, js) {
-  const c = v.contato;
-  const fotos = fotosDe(nicho.slug, String(v.slug));
-  const cta = wa(c.whatsapp, `Olá! Vi o site da ${v.nome} e quero ${(v.hero.ctaPrimario || 'agendar').toLowerCase()}.`);
-  const ctaSec = wa(c.whatsapp, `Olá! Gostaria de ver os ${(nicho.slug === 'moveis' || nicho.slug === 'otica' || nicho.slug === 'uniformes') ? 'produtos' : 'serviços'} e preços.`);
-  const temItens = !!(v.servicos || v.produtos || v.catalogo);
-  const cssKey = v.servicos ? 'servicos' : v.produtos ? 'produtos' : 'catalogo';
-
-  const arq = v.arquetipo || 'servicos';
-  const navLinks = {
-    loja: [['#catalogo', 'Catálogo'], ['#galeria', 'Fotos'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
-    agenda: [['#agendar', 'Agendar'], ['#equipe', 'Equipe'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
-    orcamento: [['#orcamento', 'Orçamento'], ['#galeria', 'Fotos'], ['#depoimentos', 'Avaliações'], ['#faq', 'Dúvidas']],
-    servicos: [['#precos', 'Preços'], ['#equipe', 'Equipe'], ['#resultados', 'Resultados'], ['#faq', 'Dúvidas']],
-  }[arq]
-    .filter(([href]) => href !== '#galeria' || v.galeria?.length)
-    .map(([href, txt]) => `<a class="nl" href="${href}">${txt}</a>`)
-    .join('');
-
-  const stats = (v.hero.stats || []).map((s, i) => {
-    const numeric = /^[\d.,]+$/.test(s.valor);
-    const val = numeric
-      ? `<b data-count="${s.valor.replace(',', '.')}" data-label="${esc(s.valor)}">${esc(s.valor)}</b>`
-      : `<b>${esc(s.valor)}</b>`;
-    return `<div class="hp reveal" style="--d:${180 + i * 90}ms">${val}<span>${esc(s.label)}</span></div>`;
-  }).join('');
-
-  const marqueeItems = (v.servicos || v.produtos || v.catalogo || []).map(i => i.nome).join(' · ');
-
-  return `<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<script>document.documentElement.classList.add('js')</script>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(v.seo.title)}</title>
-<meta name="description" content="${esc(v.seo.description)}">
-<meta name="theme-color" content="${esc(v.tema.accent)}">
-<meta property="og:title" content="${esc(v.seo.title)}">
-<meta property="og:description" content="${esc(v.seo.description)}">
-<meta property="og:image" content="${pick(fotos, 0, 1200, 630)}">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="${fontUrl(v.tema.fonte)}" rel="stylesheet">
-<style>
-:root{
-  --accent:${v.tema.accent};
-  --accent-d:${v.tema.accentDark};
-  --glow:${v.tema.glow};
-  --glow2:${v.tema.glow2};
-  --grad:${v.tema.grad};
-  --font-display:'${v.tema.fonte}',sans-serif;
+function renderDemo(v, nicho) {
+  const spec = specDe(nicho.slug, v.slug);
+  if (!spec) throw new Error(`Sem página para ${nicho.slug}/${v.slug}`);
+  return renderSpec(spec);
 }
-${css}
-</style>
-</head>
-<body>
-<div class="progress" aria-hidden="true"></div>
 
-<nav class="nav">
-  <div class="nav-in">
-    <span class="brand">${esc(v.nomeCurto || v.nome).replace(/(\S+)$/, '<em>$1</em>')}</span>
-    ${navLinks}
-    <a class="nav-cta" href="${cta}" target="_blank" rel="noopener">${esc(v.hero.ctaPrimario)} ↗</a>
-  </div>
-</nav>
-
-${heroArq(v, fotos, nicho.slug)}
-
-<div class="strip" aria-hidden="true">
-  <div class="marquee">
-    <span>${esc(marqueeItems)} · </span><span>${esc(marqueeItems)} · </span>
-  </div>
-</div>
-
-<div class="light"><div class="wrap">
-${secoesArq(v, fotos, nicho.slug)}
-${galeriaSection(v, fotos)}
-${depsSection(v)}
-${faqSection(v)}
-
-  <section class="sec" id="contato">
-    <div class="final reveal">
-      <h2>${esc(v.hero.ctaPrimario)} em 1 minuto.</h2>
-      <p>${esc(v.contato.horario)} · ${esc(v.contato.endereco)}</p>
-      <a class="btn btn-p" href="${cta}" target="_blank" rel="noopener">Chamar no WhatsApp <span class="arr">↗</span></a>
-    </div>
-  </section>
-</div></div>
-
-<footer>
-  <div class="wrap">
-    <b>${esc(v.nome)}</b> · ${esc(v.contato.endereco)}<br>
-    ${esc(v.contato.telefone)} · ${esc(v.contato.instagram)}<br><br>
-    Página demonstrativa · <a href="../../modelos/" style="color:inherit">ver outros modelos</a>
-  </div>
-</footer>
-
-<a class="wa-float" href="${ctaSec}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
-  WhatsApp
-</a>
-
-${extrasArq(v)}
-<script>${js}</script>
-</body>
-</html>`;
-}
 
 /* ---------- hub modelos/index.html ---------- */
 const ARQ_LABEL = {
@@ -321,7 +94,7 @@ function renderHub(all) {
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Modelos de página por nicho — ${total} demos ao vivo</title>
-<meta name="description" content="Páginas de vendas reais por nicho: pet shop, ótica, gráfica, móveis, uniformes, salão e barbearia. Abra no celular e veja como fica o seu.">
+<meta name="description" content="Páginas de vendas reais por nicho: pet shop, ótica, gráfica, móveis, uniformes, salão e estética. Abra no celular e veja como fica o seu.">
 <meta name="theme-color" content="#0E9F6E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -477,11 +250,6 @@ ${blocks}
 
 /* ---------- main ---------- */
 const files = (await readdir(NICHOS)).filter(f => f.endsWith('.js') && !f.startsWith('_'));
-const css = await readFile(join(TEMPLATES, 'demo.css'), 'utf8');
-const cssArq = await readFile(join(TEMPLATES, 'arquetipos.css'), 'utf8');
-const js = await readFile(join(TEMPLATES, 'motion.js'), 'utf8');
-const jsArq = await readFile(join(TEMPLATES, 'arquetipos.js'), 'utf8');
-
 const all = [];
 for (const f of files.sort()) {
   const mod = await import(pathToFileURL(join(NICHOS, f)).href);
@@ -498,7 +266,7 @@ for (const nicho of all) {
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
     await mkdir(outDir, { recursive: true });
-    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho, css + cssArq, js + jsArq), 'utf8');
+    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho), 'utf8');
     pages++;
     console.log(`  ✓ ${nicho.slug}/${v.slug}  ${v.nome}`);
   }

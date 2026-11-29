@@ -1,0 +1,88 @@
+/* Diferenças estruturais. Cores ficam no style de cada página. */
+
+body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
+body[data-layout="editorial"] h1{font-weight:500}
+body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
+body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
+body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
+body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
+
+body[data-layout="clinic"]{--r:18px;--r-lg:28px}
+body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
+body[data-layout="clinic"] .stack-card{min-height:auto}
+body[data-layout="clinic"] h1{font-weight:560}
+
+body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
+body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
+body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
+body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
+body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
+
+body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
+body[data-layout="press"] h1{font-weight:650}
+body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
+body[data-layout="press"] .sim-box{border-radius:0}
+
+body[data-layout="express"]{--r:4px;--r-lg:6px}
+body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
+body[data-layout="express"] .hero-split{padding-top:18px}
+body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+
+body[data-layout="shop"]{--r:16px;--r-lg:22px}
+body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
+body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
+body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
+body[data-layout="luxury"] .hero-bleed{min-height:100svh}
+body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
+body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
+body[data-layout="luxury"] .pcard img{height:120px}
+
+body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
+body[data-layout="showroom"] .stack-card .n{color:#fff}
+body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
+body[data-layout="showroom"] .stack-card h3,
+body[data-layout="showroom"] .stack-card p{padding-inline:18px}
+
+body[data-layout="night"]{--r:24px;--r-lg:32px}
+body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
+
+body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
+body[data-layout="oak"] h1{font-weight:520}
+
+body[data-layout="pop"] .hero{padding-bottom:0}
+body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
+
+body[data-layout="occasion"] .menu-snap img{height:300px}
+body[data-layout="occasion"] .menu-snap h3{font-size:32px}
+
+body[data-layout="spa"]{--r:28px;--r-lg:36px}
+body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
+
+body[data-layout="market"]{--r:10px;--r-lg:12px}
+body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
+body[data-layout="market"] .shop-grid{gap:8px}
+
+body[data-layout="field"]{--r:8px;--r-lg:14px}
+body[data-layout="field"] .steps li{background:transparent}
+
+body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
+body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
+body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
+
+body[data-layout="school"]{--r:18px;--r-lg:26px}
+body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
+
+body[data-layout="sport"]{--r:2px;--r-lg:2px}
+body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
+body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
+body[data-layout="sport"] .nav-links a{color:#c9d3c4}
+
+@media (min-width:880px){
+  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
+  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
+  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
+  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
+  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
+  body[data-layout="showroom"] .stack-card{min-height:78vh}
+  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
+}
