@@ -85,7 +85,9 @@ h2 em,h1 em{font-style:italic;color:var(--cyan)}
 .clients{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--paper)}
 .clients .lbl{text-align:center;margin-bottom:14px;color:var(--muted)}
 .mq{display:flex;gap:64px;width:max-content;animation:mq 40s linear infinite}
-.mq span{font-size:22px;white-space:nowrap;color:#3A4354;opacity:.8}
+.mq span{font-size:22px;white-space:nowrap;color:#2A3342;display:inline-flex;align-items:center;gap:10px}
+.mq span::before{content:"";width:18px;height:18px;flex:none;background:currentColor;opacity:.85}
+.mq .w1::before{border-radius:50%}.mq .w2::before{transform:rotate(45deg) scale(.8)}.mq .w3::before{clip-path:polygon(50% 0,100% 100%,0 100%)}.mq .w4::before{border-radius:4px 50% 4px 50%}
 .mq .w1{font-family:var(--serif);font-style:italic}.mq .w2{font-weight:700;letter-spacing:.2em;font-size:16px}.mq .w3{font-family:var(--mono);font-size:16px}.mq .w4{font-weight:800;letter-spacing:-.04em}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* CMYK */
@@ -362,7 +364,7 @@ details p{padding:0 0 22px;color:var(--muted);max-width:62ch}
       <p class="rv">Preços de referência para pedido padrão, com prova de cor inclusa. Grandes volumes e contratos anuais têm tabela própria.</p>
     </div>
     <div class="bento">
-      <article class="pcard big rv"><div class="ph"><img src="img/cartao.webp" alt="Mão segurando cartões de visita premium, um branco e um verde-petróleo com tipografia em relevo" loading="lazy" width="900" height="700"></div><div class="bd"><span class="mono" style="color:var(--cyan)">Mais pedido por diretoria</span><h3>Cartão de visita premium</h3><p>O primeiro impresso que o cliente toca. Papel 600g duplex, borda colorida, hot stamping ou relevo seco no logo.</p><div class="spec"><span>Supremo 600g</span><span>4×4 cores</span><span>soft touch</span><span>hot stamping</span></div><div class="ft"><div class="price"><small>a partir de · 1.000 un · 6 dias úteis</small><b>R$ 289</b></div><a class="go" href="#orcamento" data-prod="cartao">Orçar este <svg width="16" height="16"><use href="#i-ar"/></svg></a></div></div></article>
+      <article class="pcard big rv"><div class="ph"><img src="img/cartao.webp" alt="Mão segurando cartão de visita preto fosco, acabamento premium" loading="lazy" width="900" height="700"></div><div class="bd"><span class="mono" style="color:var(--cyan)">Mais pedido por diretoria</span><h3>Cartão de visita premium</h3><p>O primeiro impresso que o cliente toca. Papel 600g duplex, borda colorida, hot stamping ou relevo seco no logo.</p><div class="spec"><span>Supremo 600g</span><span>4×4 cores</span><span>soft touch</span><span>hot stamping</span></div><div class="ft"><div class="price"><small>a partir de · 1.000 un · 6 dias úteis</small><b>R$ 289</b></div><a class="go" href="#orcamento" data-prod="cartao">Orçar este <svg width="16" height="16"><use href="#i-ar"/></svg></a></div></div></article>
       <article class="pcard mid rv"><div class="ph"><img src="img/papelaria.webp" alt="Kit de papelaria corporativa com papel timbrado, envelope e cartões alinhados sobre mesa clara" loading="lazy" width="900" height="700"></div><div class="bd"><h3>Papelaria corporativa</h3><p>Timbrado, envelope, pasta e bloco no mesmo tom, para todas as unidades.</p><div class="spec"><span>Offset 120g</span><span>Pantone da marca</span></div><div class="ft"><div class="price"><small>500 jogos · 7 dias úteis</small><b>R$ 640</b></div><a class="go" href="#orcamento" data-prod="papelaria">Orçar <svg width="16" height="16"><use href="#i-ar"/></svg></a></div></div></article>
       <article class="pcard s4 rv"><div class="ph"><img src="img/folder.webp" alt="Folders corporativos verdes impressos, espalhados sobre fundo escuro" loading="lazy" width="900" height="700"></div><div class="bd"><h3>Folder e lâmina</h3><p>Para feira, visita comercial e recepção. Dobra em 2 ou 3, vinco sem rachar.</p><div class="ft"><div class="price"><small>2.000 un · 5 dias úteis</small><b>R$ 980</b></div><a class="go" href="#orcamento" data-prod="folder">Orçar <svg width="16" height="16"><use href="#i-ar"/></svg></a></div></div></article>
       <article class="pcard s4 rv"><div class="ph"><img src="img/lombada.webp" alt="Pilha de catálogos com lombada quadrada vista de perto" loading="lazy" width="900" height="700"></div><div class="bd"><h3>Catálogo com lombada</h3><p>Linha completa de produtos em brochura com lombada quadrada (hot melt PUR).</p><div class="ft"><div class="price"><small>1.000 un · 48 pág. · 10 dias</small><b>R$ 7.900</b></div><a class="go" href="#orcamento" data-prod="catalogo">Orçar <svg width="16" height="16"><use href="#i-ar"/></svg></a></div></div></article>
@@ -458,7 +460,7 @@ details p{padding:0 0 22px;color:var(--muted);max-width:62ch}
 <section class="sec dep" id="depoimentos">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow rv">Quem compra impresso há anos</span><h2 class="rv">Menos desculpa pro chefe, <em>mais tempo</em> pra campanha.</h2></div></div>
-    <div class="case rv"><div class="ph"><img src="img/papelaria.webp" alt="" aria-hidden="true" style="filter:grayscale(.2)"></div><div class="bd" id="case"></div></div>
+    <div class="case rv"><div class="ph"><img src="img/case.webp" alt="Catálogo impresso sendo folheado em reunião de marketing" loading="lazy"></div><div class="bd" id="case"></div></div>
     <div class="quotes" id="quotes"></div>
   </div>
 </section>
