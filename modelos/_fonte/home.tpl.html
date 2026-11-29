@@ -5,7 +5,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sites Express · Modelos ao vivo por nicho</title>
-<meta name="description" content="Veja ao vivo como fica o site do seu negócio: salão e estética e ótica. Agenda, orçamento e pedido direto no WhatsApp.">
+<meta name="description" content="Veja ao vivo como fica o site do seu negócio: salão e estética, ótica, concessionária e loja de roupa. Agenda, orçamento e pedido direto no WhatsApp.">
 <meta name="theme-color" content="#070B16">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070B16'/%3E%3Cpath d='M18 40l10-16 8 11 4-6 6 11z' fill='%2312D68A'/%3E%3C/svg%3E">
@@ -101,7 +101,9 @@ main,header,footer{position:relative;z-index:1}
 .pdesc{color:var(--mut);font-size:14.5px;margin:12px 0 22px}
 .demos{display:grid;gap:18px}
 @media(min-width:760px){.demos{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1080px){.demos{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1080px){.demos{grid-template-columns:repeat(3,1fr)}
+.demos:has(> :last-child:nth-child(-n+2)){grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),420px))}}
+@media(max-width:900px) and (min-width:560px){.tab{padding:11px 12px;font-size:13.5px}}
 .demo{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s}
 .demo:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .shot{position:relative;display:block;margin:10px 10px 0;border-radius:14px;overflow:hidden;background:#fff}
@@ -244,7 +246,7 @@ footer a{color:#C2CBE0}
 <main id="topo">
   <section class="hero">
     <div class="wrap">
-      <span class="pill rv"><i></i>6 demos ao vivo · Salão &amp; Estética e Ótica</span>
+      <span class="pill rv"><i></i>9 demos ao vivo · 4 nichos</span>
       <h1 class="rv" style="--d:80ms">Seu negócio com um site que <span class="gr">vende sozinho</span> no WhatsApp.</h1>
       <p class="sub rv" style="--d:160ms">Marca própria, fotos reais e uma página feita pro jeito que o seu cliente compra: agenda, orçamento ou pedido, tudo chegando pronto no seu WhatsApp.</p>
       <div class="ctas rv" style="--d:240ms">
@@ -266,8 +268,8 @@ footer a{color:#C2CBE0}
         </div>
         <div class="base"></div>
       </div>
-      <div class="glass g1" data-px="-40"><b><i class="n" data-count="6">6</i></b><span>demos prontas pra mostrar</span></div>
-      <div class="glass g2" data-px="-90"><b><i class="n" data-count="2">2</i> nichos</b><span>estruturas diferentes em cada</span></div>
+      <div class="glass g1" data-px="-40"><b><i class="n" data-count="9">9</i></b><span>demos prontas pra mostrar</span></div>
+      <div class="glass g2" data-px="-90"><b><i class="n" data-count="4">4</i> nichos</b><span>estruturas diferentes em cada</span></div>
       <div class="glass g3" data-px="-60"><b><i class="n" data-count="100">100</i>%</b><span>pensado pro celular</span></div>
       <div class="glass g4" data-px="-120"><b>1 toque</b><span>e a mensagem chega pronta</span></div>
     </div>
@@ -279,7 +281,7 @@ footer a{color:#C2CBE0}
       <div class="shead rv">
         <span class="kick">Modelos por nicho</span>
         <h2 class="h2">Escolha o ramo. Abra a demo. <em>Ela se imagina ali.</em></h2>
-        <p class="lede">Cada ramo tem três marcas fictícias com posicionamentos diferentes: do premium ao popular. Mude o nome, as fotos e os preços, e vira o site dela.</p>
+        <p class="lede">Salão e ótica com três marcas cada; concessionária e loja de roupa com loja online completa. Mude o nome, as fotos e os preços, e vira o site dela.</p>
       </div>
       <div class="tabs rv" role="tablist" aria-label="Nichos">{{TABS}}</div>
       {{PANELS}}
@@ -446,7 +448,7 @@ footer a{color:#C2CBE0}
   $('#screen').addEventListener('click',function(){ location.href=reels[ri].dataset.url });
   $('#screen').style.cursor='pointer';
 
-  /* abas de nicho (com #salao, #otica no endereço) */
+  /* abas de nicho (com #salao, #otica, #conce, #roupas no endereço) */
   var tabs=$$('.tab');
   function sel(k,focus){
     tabs.forEach(function(t){ var on=t.dataset.k===k; t.setAttribute('aria-selected',on); $('#p-'+t.dataset.k).hidden=!on; if(on&&focus)t.focus() });
