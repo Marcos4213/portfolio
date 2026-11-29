@@ -74,7 +74,6 @@ for i,(key,slug,label,desc,ds) in enumerate(NICHOS):
           <h3>{esc(d['nome'])}</h3>
           <ol class="funil" aria-label="Funil">{funil}</ol>
           <ul class="tech" aria-label="Tecnologia">{tech}</ul>
-          <p class="apres"><b>Como apresentar</b>{esc(d['apres'])}</p>
           <div class="acts">
             <a class="btn-open" href="{url}">Abrir demo <span aria-hidden="true">↗</span></a>
             <button type="button" class="btn-mini btn-qr" data-qr-path="{url}" data-qr-name="{esc(d['nome'])}" title="Mostrar o QR code desta demo para o lead">Mostrar QR</button>
