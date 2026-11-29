@@ -12,6 +12,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { fotosDe, fotoUrl } from './templates/fotos.js';
 import { specDe } from './templates/pages.mjs';
 import { renderSpec } from './templates/render-page.mjs';
+import { WHATSAPP } from './templates/contato.mjs';
+
+/* Nichos que aparecem no hub /modelos/ e no QR (os demais continuam no repo, ocultos). */
+const VISIVEIS = ['beleza', 'grafica', 'otica'];
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -210,7 +214,7 @@ function renderQR(all) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QR codes das 18 demos — para levar na visita</title>
+<title>QR codes das demos — para levar na visita</title>
 <meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -266,17 +270,26 @@ let pages = 0;
 for (const nicho of all) {
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
-    // Demos feitas à mão (arquivo MANUAL na pasta) não são sobrescritas pelo gerador.
-    if (existsSync(join(outDir, 'MANUAL'))) { console.log(`  = ${nicho.slug}/${v.slug} (manual, mantido)`); continue; }
     await mkdir(outDir, { recursive: true });
-    await writeFile(join(outDir, 'index.html'), renderDemo(v, nicho), 'utf8');
+    const outFile = join(outDir, 'index.html');
+    /* Demo feita à mão (arquivo MANUAL na pasta ou data-artesanal no <html>): não regera.
+       Só atualiza o número da <meta name="wa">, se houver, a partir de templates/contato.mjs. */
+    const atual = await readFile(outFile, 'utf8').catch(() => '');
+    if (existsSync(join(outDir, 'MANUAL')) || /<html[^>]*data-artesanal/.test(atual)) {
+      await writeFile(outFile, atual.replace(/(<meta name="wa" content=")\d+(")/, `$1${WHATSAPP}$2`), 'utf8');
+      console.log(`  = ${nicho.slug}/${v.slug}  ${v.nome} (feita à mão, mantida)`);
+      continue;
+    }
+    await writeFile(outFile, renderDemo(v, nicho), 'utf8');
     pages++;
     console.log(`  ✓ ${nicho.slug}/${v.slug}  ${v.nome}`);
   }
 }
 
 await mkdir(join(ROOT, 'modelos'), { recursive: true });
-await writeFile(join(ROOT, 'modelos', 'index.html'), renderHub(all), 'utf8');
-await writeFile(join(ROOT, 'modelos', 'qr.html'), renderQR(all), 'utf8');
+const vis = all.filter(n => VISIVEIS.includes(n.slug));
+/* A home /modelos/ agora é feita à mão (arquivo modelos/MANUAL): o gerador antigo só roda se ele não existir. */
+if (!existsSync(join(ROOT, 'modelos', 'MANUAL'))) await writeFile(join(ROOT, 'modelos', 'index.html'), renderHub(vis), 'utf8');
+await writeFile(join(ROOT, 'modelos', 'qr.html'), renderQR(vis), 'utf8');
 
 console.log(`\n  ${pages} demos geradas · hub em modelos/index.html · QR em modelos/qr.html\n`);
