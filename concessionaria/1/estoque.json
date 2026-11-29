@@ -1,0 +1,735 @@
+{
+  "atualizadoEm": "2026-11-29",
+  "aviso": "Estoque fictício de demonstração. Nenhum veículo está à venda de verdade.",
+  "carros": [
+    {
+      "id": "corolla-xei-2022",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "versao": "XEi 2.0",
+      "ano": 2022,
+      "modeloAno": "2022/2022",
+      "km": 32400,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "categoria": "Sedan",
+      "condicao": "Seminovo",
+      "preco": 139900,
+      "precoPromo": 134900,
+      "ofertaAte": "2026-12-20",
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "2.0 flex",
+      "opcionais": [
+        "Central multimídia",
+        "Câmera de ré",
+        "Ar digital",
+        "Couro sintético",
+        "Sensor de estacionamento",
+        "Paddle shift"
+      ],
+      "historico": "Único dono, revisões em concessionária Toyota, IPVA 2026 pago. Laudo cautelar disponível antes de fechar. Sem gravame no anúncio — conferimos no despachante com você.",
+      "descricao": "O sedan que a família pede quando o atual ficou apertado: silencioso, baixo de manutenção e fácil de viver em Alphaville e na Castelo. Vale o test-drive de frente para o Civic.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/corolla-1.webp",
+          "src800": "img/cars/corolla-1-800.webp"
+        },
+        {
+          "src": "img/cars/corolla-5.webp",
+          "src800": "img/cars/corolla-5-800.webp"
+        },
+        {
+          "src": "img/cars/corolla-2.webp",
+          "src800": "img/cars/corolla-2-800.webp"
+        },
+        {
+          "src": "img/cars/corolla-3.webp",
+          "src800": "img/cars/corolla-3-800.webp"
+        },
+        {
+          "src": "img/cars/corolla-6.webp",
+          "src800": "img/cars/corolla-6-800.webp"
+        }
+      ],
+      "alt": [
+        "Toyota Corolla branco, três quartos traseiro, em rua",
+        "Toyota Corolla branco, vista dianteira",
+        "Toyota Corolla branco, traseira em estacionamento",
+        "Toyota Corolla branco, lateral dianteira",
+        "Toyota Corolla branco, três quartos dianteiro"
+      ]
+    },
+    {
+      "id": "civic-touring-2022",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "versao": "Touring 1.5 Turbo",
+      "ano": 2022,
+      "modeloAno": "2022/2022",
+      "km": 41200,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Prata",
+      "categoria": "Sedan",
+      "condicao": "Seminovo",
+      "preco": 152900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.5 turbo flex",
+      "opcionais": [
+        "Teto solar",
+        "Bancos em couro",
+        "Honda Sensing",
+        "Ar digital dual zone",
+        "Rodas aro 18",
+        "Central com Android Auto e Apple CarPlay"
+      ],
+      "historico": "Seminovo selecionado, revisões com carimbo, IPVA 2026 pago. Laudo cautelar disponível. Este anúncio usa uma foto real do modelo e cor; no pátio você confere o carro em mãos.",
+      "descricao": "Touring para quem já dirigiu um Civic e não quer voltar atrás no acabamento e no motor. Bom de estrada, bom de cidade. Agende o test-drive e compare com o Corolla no mesmo dia, se quiser.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/civic-1.webp",
+          "src800": "img/cars/civic-1-800.webp"
+        }
+      ],
+      "alt": [
+        "Honda Civic Touring prata, três quartos dianteiro, geração 2022"
+      ]
+    },
+    {
+      "id": "compass-limited-2023",
+      "marca": "Jeep",
+      "modelo": "Compass",
+      "versao": "Limited 1.3 T",
+      "ano": 2023,
+      "modeloAno": "2023/2023",
+      "km": 24800,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 164900,
+      "precoPromo": 159900,
+      "ofertaAte": "2026-12-20",
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.3 turbo flex",
+      "opcionais": [
+        "Couro",
+        "Central Uconnect",
+        "Câmera de ré",
+        "Sensor 360",
+        "Faróis em LED",
+        "Ar dual zone",
+        "Modo de condução"
+      ],
+      "historico": "Único dono, baixa km para o ano, revisões em dia, IPVA 2026 pago. Laudo cautelar disponível antes de fechar.",
+      "descricao": "O SUV que a família reconhece de longe. Espaço no banco de trás, porta-malas que leva o fim de semana, e parcela que a gente monta com o seu usado na entrada. Vale sentar e andar.",
+      "persona": "suv-parcela",
+      "fotos": [
+        {
+          "src": "img/cars/compass-1.webp",
+          "src800": "img/cars/compass-1-800.webp"
+        },
+        {
+          "src": "img/cars/compass-2.webp",
+          "src800": "img/cars/compass-2-800.webp"
+        }
+      ],
+      "alt": [
+        "Jeep Compass Limited branco, vista dianteira",
+        "Jeep Compass Limited branco, três quartos traseiro"
+      ]
+    },
+    {
+      "id": "tcross-highline-2024",
+      "marca": "Volkswagen",
+      "modelo": "T-Cross",
+      "versao": "Highline 1.4 TSI",
+      "ano": 2024,
+      "modeloAno": "2024/2024",
+      "km": 18500,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Vermelho",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 139900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.4 TSI flex",
+      "opcionais": [
+        "Painel digital",
+        "Ar digital",
+        "Câmera de ré",
+        "Rodas aro 17",
+        "Front Assist",
+        "Sensor de chuva"
+      ],
+      "historico": "Seminovo jovem, km baixa, IPVA 2026 pago. Laudo cautelar disponível.",
+      "descricao": "SUV compacto para o dia a dia entre Osasco, Barueri e a Castelo. Alto o suficiente para a família, sem o preço do Compass. Bom candidato a primeiro SUV.",
+      "persona": "suv-parcela",
+      "fotos": [
+        {
+          "src": "img/cars/tcross-1.webp",
+          "src800": "img/cars/tcross-1-800.webp"
+        },
+        {
+          "src": "img/cars/tcross-2.webp",
+          "src800": "img/cars/tcross-2-800.webp"
+        }
+      ],
+      "alt": [
+        "Volkswagen T-Cross Highline vermelho, três quartos dianteiro",
+        "Volkswagen T-Cross Highline vermelho, traseira"
+      ]
+    },
+    {
+      "id": "creta-sel-2022",
+      "marca": "Hyundai",
+      "modelo": "Creta",
+      "versao": "SEL",
+      "ano": 2022,
+      "modeloAno": "2022/2023",
+      "km": 36200,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Vermelho",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 118900,
+      "precoPromo": 114900,
+      "ofertaAte": "2026-12-20",
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.0 turbo flex",
+      "opcionais": [
+        "Central multimídia",
+        "Câmera de ré",
+        "Ar digital",
+        "Rodas de liga",
+        "Comando no volante",
+        "Isofix"
+      ],
+      "historico": "Seminovo da geração atual, IPVA 2026 pago. Laudo cautelar disponível antes de fechar.",
+      "descricao": "Um dos SUVs que mais pedimos no pátio: espaço, garantia de marca conhecida e parcela que dá para desenhar com entrada mais o usado. Compare no test-drive com o T-Cross.",
+      "persona": "suv-parcela",
+      "fotos": [
+        {
+          "src": "img/cars/creta-2.webp",
+          "src800": "img/cars/creta-2-800.webp"
+        },
+        {
+          "src": "img/cars/creta-3.webp",
+          "src800": "img/cars/creta-3-800.webp"
+        }
+      ],
+      "alt": [
+        "Hyundai Creta SEL vermelho, vista dianteira em showroom",
+        "Hyundai Creta SEL vermelho, três quartos traseiro"
+      ]
+    },
+    {
+      "id": "pulse-audace-2024",
+      "marca": "Fiat",
+      "modelo": "Pulse",
+      "versao": "Audace 200",
+      "ano": 2024,
+      "modeloAno": "2024/2024",
+      "km": 14100,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 112900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.0 turbo 200 flex",
+      "opcionais": [
+        "Central 10\"",
+        "Câmera de ré",
+        "Ar digital",
+        "Rodas aro 17",
+        "Cruise control",
+        "Faróis em LED"
+      ],
+      "historico": "Km baixa, único dono, IPVA 2026 pago. Laudo cautelar disponível. A foto do interior é do mesmo modelo.",
+      "descricao": "SUV compacto para quem está no primeiro carro ou trocando um hatch. Alto, econômico e com cara de carro novo. A gente monta a parcela com calma no simulador.",
+      "persona": "primeiro",
+      "fotos": [
+        {
+          "src": "img/cars/pulse-2.webp",
+          "src800": "img/cars/pulse-2-800.webp"
+        },
+        {
+          "src": "img/cars/pulse-3.webp",
+          "src800": "img/cars/pulse-3-800.webp"
+        },
+        {
+          "src": "img/cars/pulse-4.webp",
+          "src800": "img/cars/pulse-4-800.webp"
+        },
+        {
+          "src": "img/cars/pulse-7.webp",
+          "src800": "img/cars/pulse-7-800.webp"
+        }
+      ],
+      "alt": [
+        "Fiat Pulse Audace branco, dianteira em loja",
+        "Fiat Pulse Audace branco, traseira em loja",
+        "Fiat Pulse Audace branco, três quartos dianteiro",
+        "Interior do Fiat Pulse, painel e multimídia"
+      ]
+    },
+    {
+      "id": "corolla-cross-xre-2023",
+      "marca": "Toyota",
+      "modelo": "Corolla Cross",
+      "versao": "XRE 2.0",
+      "ano": 2023,
+      "modeloAno": "2023/2023",
+      "km": 27600,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Prata",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 168900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "2.0 flex",
+      "opcionais": [
+        "Controle de estabilidade",
+        "Câmera de ré",
+        "Ar digital",
+        "Toyota Safety Sense",
+        "Couro sintético",
+        "Carregador por indução"
+      ],
+      "historico": "Revisões Toyota, IPVA 2026 pago, laudo cautelar disponível.",
+      "descricao": "Para a família que quer a rotina do Corolla, só que mais alta. Bom de viagem e de estacionar no condomínio. Leve no test-drive e a gente avalia o seu sedan na volta.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/cross-1.webp",
+          "src800": "img/cars/cross-1-800.webp"
+        },
+        {
+          "src": "img/cars/cross-2.webp",
+          "src800": "img/cars/cross-2-800.webp"
+        },
+        {
+          "src": "img/cars/cross-3.webp",
+          "src800": "img/cars/cross-3-800.webp"
+        }
+      ],
+      "alt": [
+        "Toyota Corolla Cross prata, três quartos dianteiro",
+        "Toyota Corolla Cross prata, dianteira",
+        "Toyota Corolla Cross prata, lateral dianteira"
+      ]
+    },
+    {
+      "id": "hrv-exl-2023",
+      "marca": "Honda",
+      "modelo": "HR-V",
+      "versao": "EXL",
+      "ano": 2023,
+      "modeloAno": "2023/2023",
+      "km": 29400,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Branco",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 151900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.5 flex",
+      "opcionais": [
+        "Bancos em couro",
+        "Central multimídia",
+        "Ar dual zone",
+        "Honda Sensing",
+        "Teto solar",
+        "Câmera de ré"
+      ],
+      "historico": "Seminovo da geração atual, IPVA 2026 pago, laudo cautelar disponível.",
+      "descricao": "HR-V para quem já olhou o Pulse e o Compass e quer o meio do caminho: acabamento Honda e porte de SUV de família. Agende o test-drive em Alphaville.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/hrv-3.webp",
+          "src800": "img/cars/hrv-3-800.webp"
+        },
+        {
+          "src": "img/cars/hrv-4.webp",
+          "src800": "img/cars/hrv-4-800.webp"
+        }
+      ],
+      "alt": [
+        "Honda HR-V EXL branco, três quartos dianteiro",
+        "Honda HR-V EXL branco, vista dianteira"
+      ]
+    },
+    {
+      "id": "strada-volcano-2023",
+      "marca": "Fiat",
+      "modelo": "Strada",
+      "versao": "Volcano CD 1.3",
+      "ano": 2023,
+      "modeloAno": "2023/2023",
+      "km": 22700,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Cinza",
+      "categoria": "Picape",
+      "condicao": "Seminovo",
+      "preco": 108900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.3 flex",
+      "opcionais": [
+        "Cabine dupla",
+        "Multimídia",
+        "Câmera de ré",
+        "Rodas de liga",
+        "Controle de tração",
+        "Protetor de caçamba"
+      ],
+      "historico": "Picape de trabalho e família, IPVA 2026 pago, laudo cautelar disponível.",
+      "descricao": "A picape compacta de quem precisa levar ferramenta na semana e gente no fim de semana. Conversa reta: a gente olha o seu usado e monta a parcela.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/strada-1.webp",
+          "src800": "img/cars/strada-1-800.webp"
+        },
+        {
+          "src": "img/cars/strada-2.webp",
+          "src800": "img/cars/strada-2-800.webp"
+        }
+      ],
+      "alt": [
+        "Fiat Strada Volcano cinza, cabine dupla, dianteira",
+        "Fiat Strada Volcano cinza, traseira e caçamba"
+      ]
+    },
+    {
+      "id": "hilux-conquest-2023",
+      "marca": "Toyota",
+      "modelo": "Hilux",
+      "versao": "Conquest 2.8 4x4",
+      "ano": 2023,
+      "modeloAno": "2023/2023",
+      "km": 48500,
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Branco",
+      "categoria": "Picape",
+      "condicao": "Seminovo",
+      "preco": 264900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "2.8 diesel",
+      "opcionais": [
+        "4x4",
+        "Multimídia",
+        "Câmera de ré",
+        "Controle de descida",
+        "Ar digital",
+        "Sensor de estacionamento"
+      ],
+      "historico": "Diesel 4x4, revisões em dia, IPVA 2026 pago, laudo cautelar disponível. Sem gravame no anúncio.",
+      "descricao": "Hilux para trabalho pesado e viagem longa. Não é o carro da parcela mínima: é o carro que o consultor vai sentar e montar com entrada, usado e prazo honesto.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/hilux-1.webp",
+          "src800": "img/cars/hilux-1-800.webp"
+        },
+        {
+          "src": "img/cars/hilux-2.webp",
+          "src800": "img/cars/hilux-2-800.webp"
+        }
+      ],
+      "alt": [
+        "Toyota Hilux Conquest branca, dianteira",
+        "Toyota Hilux Conquest branca, três quartos em pátio"
+      ]
+    },
+    {
+      "id": "bmw-320i-2021",
+      "marca": "BMW",
+      "modelo": "320i",
+      "versao": "Sport GP",
+      "ano": 2021,
+      "modeloAno": "2021/2021",
+      "km": 52300,
+      "cambio": "Automático",
+      "combustivel": "Gasolina",
+      "cor": "Preto",
+      "categoria": "Sedan",
+      "condicao": "Seminovo",
+      "preco": 198900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "2.0 turbo gasolina",
+      "opcionais": [
+        "Teto solar",
+        "Couro",
+        "Painel digital",
+        "Ar dual zone",
+        "Sensor 360",
+        "Rodas aro 18"
+      ],
+      "historico": "Seminovo premium, histórico de revisões, IPVA 2026 pago, laudo cautelar disponível. Importante: gasolina (não é flex).",
+      "descricao": "Para quem já olhou o Corolla e o Civic e quer o salto de condução. A conversa aqui é procedência e custo de manutenção, com a mesma clareza de taxa e CET.",
+      "persona": "seminovo-receio",
+      "fotos": [
+        {
+          "src": "img/cars/bmw320-1.webp",
+          "src800": "img/cars/bmw320-1-800.webp"
+        },
+        {
+          "src": "img/cars/bmw320-2.webp",
+          "src800": "img/cars/bmw320-2-800.webp"
+        },
+        {
+          "src": "img/cars/bmw320-3.webp",
+          "src800": "img/cars/bmw320-3-800.webp"
+        },
+        {
+          "src": "img/cars/bmw320-4.webp",
+          "src800": "img/cars/bmw320-4-800.webp"
+        }
+      ],
+      "alt": [
+        "BMW 320i Sport GP preta, dianteira",
+        "BMW 320i Sport GP preta, três quartos dianteiro",
+        "BMW 320i Sport GP preta, dianteira próxima",
+        "BMW 320i Sport GP preta, lateral"
+      ]
+    },
+    {
+      "id": "gla-200-2022",
+      "marca": "Mercedes-Benz",
+      "modelo": "GLA 200",
+      "versao": "Advance",
+      "ano": 2022,
+      "modeloAno": "2022/2022",
+      "km": 38100,
+      "cambio": "Automático",
+      "combustivel": "Gasolina",
+      "cor": "Cinza",
+      "categoria": "SUV",
+      "condicao": "Seminovo",
+      "preco": 224900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": false,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.3 turbo gasolina",
+      "opcionais": [
+        "Painel widescreen",
+        "Couro",
+        "Ar dual zone",
+        "Câmera de ré",
+        "Faróis em LED",
+        "Rodas de liga"
+      ],
+      "historico": "Seminovo premium, IPVA 2026 pago, laudo cautelar disponível. Interior do mesmo modelo e cor de carroceria.",
+      "descricao": "SUV compacto premium, do tamanho certo para Alphaville. A gente abre o histórico e monta a proposta com o seu usado. Sem pressa no test-drive.",
+      "persona": "seminovo-receio",
+      "fotos": [
+        {
+          "src": "img/cars/gla-1.webp",
+          "src800": "img/cars/gla-1-800.webp"
+        },
+        {
+          "src": "img/cars/gla-2.webp",
+          "src800": "img/cars/gla-2-800.webp"
+        },
+        {
+          "src": "img/cars/gla-3.webp",
+          "src800": "img/cars/gla-3-800.webp"
+        },
+        {
+          "src": "img/cars/gla-4.webp",
+          "src800": "img/cars/gla-4-800.webp"
+        },
+        {
+          "src": "img/cars/gla-5.webp",
+          "src800": "img/cars/gla-5-800.webp"
+        }
+      ],
+      "alt": [
+        "Mercedes-Benz GLA 200 cinza, dianteira em showroom",
+        "Mercedes-Benz GLA 200 cinza, traseira",
+        "Mercedes-Benz GLA 200 cinza, frente",
+        "Mercedes-Benz GLA 200 cinza, traseira três quartos",
+        "Interior do Mercedes-Benz GLA 200"
+      ]
+    },
+    {
+      "id": "hb20-comfort-2025",
+      "marca": "Hyundai",
+      "modelo": "HB20",
+      "versao": "Comfort Plus 1.6",
+      "ano": 2025,
+      "modeloAno": "2025/2025",
+      "km": 0,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "cor": "Cinza",
+      "categoria": "Hatch",
+      "condicao": "Zero km",
+      "preco": 94900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "1.6 flex",
+      "opcionais": [
+        "Central multimídia",
+        "Ar-condicionado",
+        "Direção elétrica",
+        "Rodas de liga",
+        "Comando no volante",
+        "Isofix"
+      ],
+      "historico": "Zero quilômetro, nota fiscal de demonstração (estoque fictício). Garantia de fábrica somada às regras do CDC. Ideal para quem compra o primeiro carro e quer entender a parcela antes de assinar.",
+      "descricao": "O primeiro carro com conversa de adulto: preço visível, simulador com CET e consultor no WhatsApp. Sem pressão de feirão. Veja no pátio e suba no test-drive.",
+      "persona": "primeiro",
+      "fotos": [
+        {
+          "src": "img/cars/hb20-5.webp",
+          "src800": "img/cars/hb20-5-800.webp"
+        },
+        {
+          "src": "img/cars/hb20-3.webp",
+          "src800": "img/cars/hb20-3-800.webp"
+        },
+        {
+          "src": "img/cars/hb20-1.webp",
+          "src800": "img/cars/hb20-1-800.webp"
+        },
+        {
+          "src": "img/cars/hb20-2.webp",
+          "src800": "img/cars/hb20-2-800.webp"
+        },
+        {
+          "src": "img/cars/hb20-6.webp",
+          "src800": "img/cars/hb20-6-800.webp"
+        },
+        {
+          "src": "img/cars/hb20-8.webp",
+          "src800": "img/cars/hb20-8-800.webp"
+        }
+      ],
+      "alt": [
+        "Hyundai HB20 Comfort cinza, lateral dianteira",
+        "Hyundai HB20 Comfort cinza, dianteira",
+        "Hyundai HB20 Comfort cinza, frente em rua",
+        "Hyundai HB20 Comfort cinza, traseira",
+        "Hyundai HB20 Comfort cinza, traseira em campo",
+        "Interior do Hyundai HB20"
+      ]
+    },
+    {
+      "id": "ranger-wildtrak-2024",
+      "marca": "Ford",
+      "modelo": "Ranger",
+      "versao": "Wildtrak 3.0",
+      "ano": 2024,
+      "modeloAno": "2024/2024",
+      "km": 21300,
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "cor": "Laranja",
+      "categoria": "Picape",
+      "condicao": "Seminovo",
+      "preco": 289900,
+      "precoPromo": null,
+      "ofertaAte": null,
+      "destaque": true,
+      "status": "disponivel",
+      "portas": 4,
+      "lugares": 5,
+      "motor": "3.0 diesel",
+      "opcionais": [
+        "4x4",
+        "Central grande",
+        "Câmera 360",
+        "Couro",
+        "Assistente de reboque",
+        "Caçamba com tampa"
+      ],
+      "historico": "Seminovo da geração atual, km baixa para o porte, IPVA 2026 pago, laudo cautelar disponível.",
+      "descricao": "A picape média para quem já pesou Hilux e quer o pacote Wildtrak. Test-drive combina com avaliação do seu carro atual: é assim que a entrada aparece de verdade.",
+      "persona": "familia",
+      "fotos": [
+        {
+          "src": "img/cars/ranger-1.webp",
+          "src800": "img/cars/ranger-1-800.webp"
+        },
+        {
+          "src": "img/cars/ranger-2.webp",
+          "src800": "img/cars/ranger-2-800.webp"
+        }
+      ],
+      "alt": [
+        "Ford Ranger Wildtrak laranja, três quartos dianteiro",
+        "Ford Ranger Wildtrak laranja, três quartos traseiro"
+      ]
+    }
+  ]
+}

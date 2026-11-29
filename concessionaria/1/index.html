@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pátio Oeste Automóveis · Seminovos e zero-km em Alphaville, Barueri</title>
+<meta name="description" content="Concessionária em Alphaville: estoque com busca e filtros, test-drive, avaliação do usado, simulador de parcela com CET e conversa com o consultor no WhatsApp. Demonstração — estoque fictício.">
+<meta name="theme-color" content="#10141A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../_kit/fonts/InstrumentSerif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/InterTight-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/cars/corolla-5-800.webp">
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="css/loja.css">
+</head>
+<body>
+<div class="demo-bar"><span class="demo-full">Demonstração de loja online para concessionária. <b>Estoque, preços e depoimentos são fictícios.</b> Nada aqui está à venda de verdade.</span><span class="demo-short">Demonstração · estoque e depoimentos fictícios</span></div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Pátio Oeste Automóveis">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect class="lg-bg" width="32" height="32" rx="7" fill="#10141A"/><rect x="6" y="10" width="20" height="14" rx="2" stroke="#C4843A" stroke-width="1.6"/><path d="M6 17h20" stroke="#C4843A" stroke-width="1.6"/><path d="M10 10V8.5a6 6 0 0 1 12 0V10" stroke="#C4843A" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span><b>Pátio Oeste</b><small>Automóveis</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#estoque">Estoque</a>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#como">Como a gente vende</a>
+      <a href="#simulador">Parcela e CET</a>
+      <a href="#seguro">Compra segura</a>
+      <a href="#visita">Visita</a>
+    </nav>
+    <div class="hd-actions">
+      <button class="icon-btn" type="button" id="fav-btn" aria-label="Ver favoritos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg><span class="fav-count">0</span></button>
+      <a class="btn btn-dark btn-cta" data-wa="Olá! Vim pelo site da Pátio Oeste e quero falar com o consultor. Ainda estou escolhendo o carro.">Falar com o consultor</a>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="nav-m" id="nav-m" aria-label="Menu móvel">
+  <a href="#estoque">Estoque</a>
+  <a href="#ofertas">Ofertas</a>
+  <a href="#como">Como a gente vende</a>
+  <a href="#simulador">Parcela e CET</a>
+  <a href="#usado">Avaliar meu usado</a>
+  <a href="#seguro">Compra segura</a>
+  <a href="#visita">Visita</a>
+  <a data-wa="Olá! Vim pelo site da Pátio Oeste e quero falar com o consultor. Ainda estou escolhendo o carro.">Falar com o consultor</a>
+</nav>
+
+<main id="topo">
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#E8C48A">Alphaville · Barueri</p>
+      <h1 class="display">
+        <span class="ln"><span>Trocar de carro</span></span>
+        <span class="ln"><span>sem levar susto</span></span>
+        <span class="ln"><span><em>no pátio.</em></span></span>
+      </h1>
+      <p class="lead">Estoque selecionado em Alphaville, com busca e filtro de verdade. O consultor agenda o test-drive, avalia o seu usado e monta a parcela com CET — no WhatsApp, já com o carro escolhido. Sem euforia de feirão.</p>
+      <form class="hero-search" id="hero-search" role="search" action="#estoque">
+        <input id="hero-q" type="search" name="q" placeholder="Buscar marca, modelo ou o que você precisa" aria-label="Buscar no estoque" autocomplete="off">
+        <button class="btn btn-copper" type="submit">Ver no estoque</button>
+      </form>
+      <div class="ctas">
+        <a class="btn btn-wa" href="#testdrive">Agendar test-drive</a>
+        <a class="btn btn-ghost" href="#usado">Avaliar meu usado</a>
+        <a class="btn btn-ghost" href="#simulador">Simular parcela</a>
+      </div>
+      <ul class="promises">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg> Laudo cautelar antes de fechar o seminovo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg> Simulação com taxa e CET, sem aprovação milagrosa</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg> Avaliação do usado com critério, para entrar na proposta</li>
+      </ul>
+    </div>
+    <div class="hero-fig">
+      <div class="hero-media" data-parallax>
+        <img src="img/cars/corolla-5.webp" srcset="img/cars/corolla-5-800.webp 800w, img/cars/corolla-5.webp 1400w" sizes="(min-width:900px) 42vw, 100vw" alt="Toyota Corolla XEi branco, vista dianteira — oferta da semana (demonstração)" fetchpriority="high" width="1400" height="787">
+      </div>
+      <a class="hero-card" href="#carro/corolla-xei-2022">
+        <small>Oferta até 20/12/2026</small>
+        <strong>Corolla XEi 2022</strong>
+        <span class="pr"><s>R$ 139.900</s> R$ 134.900</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Por que comprar aqui">
+  <ul class="wrap">
+    <li><b data-count="14">0</b><span>carros neste estoque de demonstração, com ficha e foto real do modelo</span></li>
+    <li><b>90</b><span>dias de garantia legal do CDC para bem durável usado, quando a loja vende</span></li>
+    <li><b>CET</b><span>aparece na simulação, junto com a parcela — não só o número “bonito”</span></li>
+    <li><b>7</b><span>dias de arrependimento em compra a distância, nos termos do art. 49 do CDC</span></li>
+  </ul>
+</section>
+
+<section class="sec ofertas" id="ofertas">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Ofertas de novembro e dezembro</p>
+      <h2 class="display">Três carros para sentar e conversar — não para apertar “compre já”.</h2>
+      <p class="sub">Validade até 20/12/2026, neste catálogo de demonstração. O consultor confirma o preço no WhatsApp e agenda o test-drive.</p>
+    </div>
+    <div class="oferta-grid" id="oferta-grid"></div>
+  </div>
+</section>
+
+<section class="sec estoque" id="estoque">
+  <div class="wrap">
+    <div class="estoque-top">
+      <div class="hd-sec" style="margin:0" data-reveal>
+        <p class="eyebrow">Estoque</p>
+        <h2 class="display">Busque, filtre e compare — <em>até três carros.</em></h2>
+        <p class="sub">Família que troca, primeiro carro, seminovo com laudo ou SUV com parcela que cabe: comece pela busca. Os dados deste pátio são fictícios.</p>
+      </div>
+    </div>
+    <form class="filtros" id="filtros">
+      <label class="span2">Busca<input id="f-q" type="search" placeholder="Ex.: SUV automático, HB20, diesel"></label>
+      <label>Marca<select id="f-marca"></select></label>
+      <label>Categoria<select id="f-categoria"></select></label>
+      <label>Faixa de preço<select id="f-preco"><option value="">Todas</option><option value="120">Até R$ 120 mil</option><option value="120-180">R$ 120 a 180 mil</option><option value="180">Acima de R$ 180 mil</option></select></label>
+      <label>Ano a partir de<select id="f-ano"><option value="">Qualquer</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option>2025</option></select></label>
+      <label>Km até<select id="f-km"><option value="">Qualquer</option><option value="20000">20.000 km</option><option value="40000">40.000 km</option><option value="60000">60.000 km</option></select></label>
+      <label>Câmbio<select id="f-cambio"></select></label>
+      <label>Combustível<select id="f-combustivel"></select></label>
+      <label>Cor<select id="f-cor"></select></label>
+      <label>Condição<select id="f-condicao"></select></label>
+      <label>Ordenar<select id="f-sort"><option value="destaque">Destaques e ofertas</option><option value="preco-asc">Menor preço</option><option value="preco-desc">Maior preço</option><option value="km">Menor km</option><option value="ano">Mais novo</option></select></label>
+      <div class="filtros-actions">
+        <button class="btn btn-line" type="button" id="f-clear">Limpar filtros</button>
+        <span class="n" id="count">0 carros</span>
+      </div>
+    </form>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec process" id="como">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Como a gente conduz a conversa</p>
+      <h2 class="display">O rito de uma concessionária — <em>não o de um feirão.</em></h2>
+      <p class="sub">O consultor escuta, mostra poucas opções, põe você para dirigir, avalia o usado e só então monta a proposta com CET.</p>
+    </div>
+    <ol class="steps">
+      <li class="step" data-reveal><i>01</i><h3>A gente escuta</h3><p>Família que troca, primeiro carro, medo de seminovo ou SUV com parcela que cabe. Orçamento é entrada + usado + parcela, não só o preço da tabela.</p></li>
+      <li class="step" data-reveal><i>02</i><h3>Duas ou três opções</h3><p>Do estoque que realmente serve. Sem desfilar quinze carros para cansar. A ficha, o histórico e o laudo entram nessa hora.</p></li>
+      <li class="step" data-reveal><i>03</i><h3>Test-drive sem pressa</h3><p>Você dirige. Se quiser, a família vai junto. O carro precisa ser andado — é isso que fecha ou descarta, não o anúncio.</p></li>
+      <li class="step" data-reveal><i>04</i><h3>Usado e proposta</h3><p>Avaliamos o seu carro com critério e montamos preço, entrada, prazo, taxa e CET. Você pode levar a simulação para casa.</p></li>
+      <li class="step" data-reveal><i>05</i><h3>Fechamento e depois</h3><p>Checklist de débitos, transferência, data de entrega. Depois, o WhatsApp do consultor continua aberto para documento e revisão.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="simulador">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Financiamento</p>
+      <h2 class="display">A parcela que cabe é a que mostra o <em>CET.</em></h2>
+      <p class="sub">Muita gente fecha olhando só a prestação da vitrine. Aqui você testa entrada, prazo e taxa, vê o total e um CET estimado. É simulação — a aprovação depende da análise de crédito, e a gente não promete o contrário.</p>
+      <div class="form-photo" style="margin-top:22px">
+        <img src="img/life/finance.webp" alt="Pessoa organizando documentos e calculadora para simular um financiamento" loading="lazy" width="1400" height="803">
+      </div>
+    </div>
+    <div class="sim-box" style="margin:0">
+      <h3>Simulador de parcela</h3>
+      <div class="sim-grid">
+        <label class="field"><span>Valor do carro (R$)</span><input id="ps-valor" type="number" value="134900" min="0"></label>
+        <label class="field"><span>Entrada (R$)</span><input id="ps-entrada" type="number" value="27000" min="0"></label>
+        <label class="field"><span>Parcelas</span>
+          <select id="ps-n"><option>12</option><option>24</option><option selected>36</option><option>48</option><option>60</option></select>
+        </label>
+        <label class="field"><span>Taxa a.m. (%)</span><input id="ps-taxa" type="number" step="0.01" value="1.79" min="0"></label>
+      </div>
+      <div class="sim-out" id="ps-out"></div>
+      <p class="sim-note">CET estimado inclui IOF ilustrativo de 0,38% sobre o valor financiado e custo de cadastro de R$ 890, só para esta demonstração. Sujeito à análise de crédito. O CET final, a taxa e o valor total da operação podem ser diferentes. Nenhuma aprovação é garantida.</p>
+      <a class="btn btn-wa" id="ps-wa" target="_blank" rel="noopener" style="margin-top:12px">Mandar esta simulação no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="usado" style="background:var(--paper2)">
+  <div class="wrap split">
+    <form class="card-form" id="form-usado">
+      <p class="eyebrow">Seu usado na entrada</p>
+      <h2 class="display">A gente avalia com critério — <em>não no susto.</em></h2>
+      <p>Conte o que você tem hoje. O consultor responde no WhatsApp, pede as fotos e explica o número. Serve como entrada na proposta do próximo carro.</p>
+      <label class="field"><span>Marca do seu carro</span><input name="marca" required placeholder="Ex.: Volkswagen"></label>
+      <label class="field"><span>Modelo</span><input name="modelo" required placeholder="Ex.: T-Cross"></label>
+      <div class="sim-grid">
+        <label class="field"><span>Ano</span><input name="ano" required inputmode="numeric" placeholder="2020"></label>
+        <label class="field"><span>Km</span><input name="km" required inputmode="numeric" placeholder="45000"></label>
+      </div>
+      <label class="field"><span>Placa (opcional)</span><input name="placa" placeholder="ABC1D23"></label>
+      <label class="field"><span>Carro do estoque que te interessa (opcional)</span><select name="interesse" id="td-car-usado"><option value="">Ainda estou olhando</option></select></label>
+      <label class="field"><span>Seu nome</span><input name="nome" required></label>
+      <label class="field"><span>WhatsApp</span><input name="tel" required inputmode="tel" placeholder="(11) 90000-0000"></label>
+      <button class="btn btn-wa" type="submit">Pedir avaliação no WhatsApp</button>
+    </form>
+    <form class="card-form" id="form-td">
+      <p class="eyebrow" id="testdrive">Test-drive</p>
+      <h2 class="display">O carro precisa ser <em>andado.</em></h2>
+      <p>Escolha o modelo, um dia e um período. O consultor confirma o horário em Alphaville. Se quiser, leve quem mais vai usar o carro.</p>
+      <div class="form-photo">
+        <img src="img/life/drive.webp" alt="Pessoa ao volante durante um test-drive" loading="lazy" width="1400" height="933">
+      </div>
+      <label class="field"><span>Qual carro você quer dirigir</span><select name="carro" id="td-car"></select></label>
+      <div class="sim-grid">
+        <label class="field"><span>Data preferida</span><input name="data" type="date" min="2026-11-29"></label>
+        <label class="field"><span>Período</span>
+          <select name="periodo"><option>Manhã</option><option>Tarde</option><option>Começo da noite</option></select>
+        </label>
+      </div>
+      <label class="field"><span>Seu nome</span><input name="nome" required></label>
+      <label class="field"><span>WhatsApp</span><input name="tel" required inputmode="tel"></label>
+      <button class="btn btn-dark" type="submit">Agendar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec legal" id="seguro">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Compra segura</p>
+      <h2 class="display">Direitos na mesa, <em>antes</em> de assinar.</h2>
+      <p class="sub">Quem tem medo de golpe, batida ou letra miúda merece papel claro. Abaixo está o que a lei realmente diz, com citação. Não é consultoria jurídica — é o mínimo que uma concessionária séria precisa respeitar e explicar.</p>
+    </div>
+    <div class="legal-grid">
+      <article class="lcard">
+        <h3>Preço e informação clara</h3>
+        <p>O Código de Defesa do Consumidor (Lei 8.078/1990) garante informação adequada e clara (art. 6º) e exige que a oferta indique características, quantidade e preço de forma correta e ostensiva (art. 31). Publicidade enganosa é vedada (art. 37). Neste pátio, preço, km, ano, câmbio e condição aparecem na ficha — e o estoque desta página é fictício, o que também está dito com clareza.</p>
+      </article>
+      <article class="lcard">
+        <h3>Garantia legal de 90 dias</h3>
+        <p>Para vício aparente ou de fácil constatação em bem durável, o prazo para reclamar é de 90 dias (CDC, art. 26). Carro é bem durável. Quando a loja é a fornecedora, essa garantia legal vale também para o seminovo. O prazo conta da entrega ou, no vício oculto, do momento em que ele se manifesta (art. 26, § 3º). Qualquer garantia contratual da casa vem além disso, nunca no lugar.</p>
+      </article>
+      <article class="lcard">
+        <h3>Arrependimento em 7 dias</h3>
+        <p>O art. 49 do CDC assegura 7 dias para desistir de compra feita fora do estabelecimento (telefone, internet, domicílio). Vale para a venda a distância. Quem fecha presencialmente no pátio, depois de test-drive e conversa, não se enquadra automaticamente nesse direito. O consultor explica o canal em que o negócio foi fechado.</p>
+      </article>
+      <article class="lcard">
+        <h3>Financiamento com CET</h3>
+        <p>A transparência do crédito pede taxa, prazo, valor total e CET — o Custo Efetivo Total da operação. O simulador desta página é uma estimativa, com custos ilustrativos, sujeita à análise de crédito. Não há “aprovação garantida”. A proposta final vem por escrito, para você comparar.</p>
+      </article>
+      <article class="lcard">
+        <h3>Laudo, débitos e gravame</h3>
+        <p>Antes de fechar um seminovo, recomendamos laudo cautelar ou vistoria independente, além da consulta de débitos, multas, IPVA, restrições e gravame (alienação fiduciária) e do histórico do veículo. A Pátio Oeste, nesta demo, deixa o laudo no rito da venda. O cliente pode escolher a empresa do laudo. Não feche no escuro.</p>
+      </article>
+      <article class="lcard">
+        <h3>Transferência no DETRAN</h3>
+        <p>O Código de Trânsito Brasileiro, art. 134, dá ao vendedor o prazo de 30 dias para comunicar a venda ao órgão de trânsito, sob pena de responder solidariamente por infrações posteriores até essa comunicação. Comprador e loja precisam cuidar da transferência do CRV/ATPV-e no prazo e conferir se o documento bate com o carro. É checklist de fechamento, não detalhe de cartório.</p>
+      </article>
+      <article class="lcard">
+        <h3>Seus dados (LGPD)</h3>
+        <p>Nome, telefone e dados do lead no WhatsApp são dados pessoais, tratados sob a Lei 13.709/2018 (LGPD). Usamos para responder sua conversa, agendar test-drive e montar proposta. Na versão real da loja, a política de privacidade da concessionária precisa estar visível e ser cumprida pelo dono do negócio.</p>
+      </article>
+      <article class="lcard">
+        <h3>O que esta página não é</h3>
+        <p>Conteúdo informativo, para ajudar a conversa. Não substitui orientação jurídica, despachante ou a análise de crédito de uma instituição financeira. As regras devem ser conferidas e adaptadas pelo dono da concessionária à operação real dele. Estoque, preços, histórico e depoimentos desta demo são fictícios.</p>
+      </article>
+    </div>
+    <p class="legal-note">Aviso: este bloco resume trechos do CDC (Lei 8.078/1990, arts. 6º, 26, 31, 37 e 49), da LGPD (Lei 13.709/2018) e do CTB (art. 134). Confira o texto oficial atualizado e, se precisar, consulte um advogado. Não é aconselhamento jurídico.</p>
+  </div>
+</section>
+
+<section class="sec painel" id="painel">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Para o dono da loja</p>
+      <h2 class="display">Painel do dono, <em>incluso na versão completa.</em></h2>
+      <p class="sub">Na operação real, o dono cadastra carros, preços, fotos e ofertas neste painel — e a loja que o cliente vê atualiza na hora. Nesta demonstração o estoque é um catálogo fixo; o desenho abaixo é só uma prévia visual, sem função de cadastro.</p>
+    </div>
+    <div class="mock-frame" aria-hidden="true">
+      <div class="mock-dots"><i></i><i></i><i></i></div>
+      <div class="mock">
+        <aside class="mock-side">
+          <b>Pátio Oeste</b>
+          <ul>
+            <li class="on">Estoque</li>
+            <li>Ofertas</li>
+            <li>Leads do dia</li>
+            <li>Relatórios</li>
+          </ul>
+        </aside>
+        <div class="mock-main">
+          <div class="kpis">
+            <div><strong>14</strong><span>carros no pátio</span></div>
+            <div><strong>R$ 2,1 mi</strong><span>valor de estoque</span></div>
+            <div><strong>7</strong><span>leads hoje</span></div>
+          </div>
+          <table>
+            <thead><tr><th>Carro</th><th>Preço</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Corolla XEi 2022</td><td>R$ 134.900</td><td>Oferta</td></tr>
+              <tr><td>Compass Limited 2023</td><td>R$ 159.900</td><td>Destaque</td></tr>
+              <tr><td>HB20 Comfort 2025</td><td>R$ 94.900</td><td>Zero km</td></tr>
+              <tr><td>Ranger Wildtrak 2024</td><td>R$ 289.900</td><td>Disponível</td></tr>
+            </tbody>
+          </table>
+          <span class="mock-cta">Adicionar carro</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="depoimentos">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Quem já sentou com a gente</p>
+      <h2 class="display">Depoimentos de exemplo — <em>para trocar.</em></h2>
+      <p class="sub">Textos e nomes abaixo são fictícios, só para mostrar o bloco. Marcos substitui por clientes reais depois.</p>
+    </div>
+    <div class="deps" id="deps">
+      <article class="dcard" data-reveal>
+        <span class="badge badge-trocar">TROCAR</span>
+        <span class="stars" aria-label="5 de 5">★★★★★</span>
+        <q>Troquei o hatch no Compass. O consultor avaliou o meu no mesmo dia e a parcela veio com o CET escrito. Foi isso que me fez fechar.</q>
+        <footer>
+          <img src="img/life/p2-800.webp" alt="" width="48" height="48" loading="lazy">
+          <div><b>Carla Menezes</b><span> · Barueri · TROCAR</span></div>
+        </footer>
+      </article>
+      <article class="dcard" data-reveal>
+        <span class="badge badge-trocar">TROCAR</span>
+        <span class="stars" aria-label="5 de 5">★★★★★</span>
+        <q>Primeiro carro. Eu tinha medo da financeira. Fizeram a simulação na minha frente e eu levei o papel para casa. Voltei no dia seguinte.</q>
+        <footer>
+          <img src="img/life/p1-800.webp" alt="" width="48" height="48" loading="lazy">
+          <div><b>Rafael Pinto</b><span> · Osasco · TROCAR</span></div>
+        </footer>
+      </article>
+      <article class="dcard" data-reveal>
+        <span class="badge badge-trocar">TROCAR</span>
+        <span class="stars" aria-label="5 de 5">★★★★★</span>
+        <q>Eu só comprava seminovo com laudo de fora. Aqui o laudo veio antes de assinar e a transferência foi acompanhada. É o que eu exigia.</q>
+        <footer>
+          <img src="img/life/p6-800.webp" alt="" width="48" height="48" loading="lazy">
+          <div><b>Helena Duarte</b><span> · Santana de Parnaíba · TROCAR</span></div>
+        </footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="background:var(--paper2)">
+  <div class="wrap">
+    <div class="hd-sec" data-reveal>
+      <p class="eyebrow">Dúvidas que travam a venda</p>
+      <h2 class="display">Objeções de verdade, <em>respondidas.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>E se o seminovo tiver batida, leilão ou km mentido?</summary>
+        <p>Procedência é a primeira conversa, não a última. Recomendamos laudo cautelar ou vistoria independente antes de fechar, além da consulta de débitos, multas, gravame e histórico. O anúncio traz o que sabemos; o laudo confirma o que o olho não vê. Se o laudo travar, a conversa muda — não empurramos o carro.</p>
+      </details>
+      <details>
+        <summary>O laudo cautelar é da própria loja?</summary>
+        <p>A recomendação é de laudo de empresa independente, e você pode escolher quem faz. Usar só o “olhar do pátio” não substitui vistoria. Na versão real, o dono define o parceiro e deixa isso por escrito na ficha.</p>
+      </details>
+      <details>
+        <summary>A parcela do anúncio é a que eu vou pagar?</summary>
+        <p>Não necessariamente. A prestação depende de entrada, prazo, taxa e do seu crédito. Por isso o simulador mostra parcela, total e um CET estimado, com o aviso de que é simulação sujeita à análise. Desconfie de quem esconde o CET ou promete “aprovação garantida”.</p>
+      </details>
+      <details>
+        <summary>Vocês vão namorar baixo o meu usado?</summary>
+        <p>A avaliação tem critério: ano, km, estado, mercado e documento. O consultor explica o número. O usado entra na proposta como entrada, e você pode recusar. Mande marca, modelo, ano, km e as fotos no WhatsApp para começarmos com dados, não com chute.</p>
+      </details>
+      <details>
+        <summary>Não tenho a entrada que vocês pedem.</summary>
+        <p>Teste outros valores no simulador e some o que vier do seu usado. Às vezes cabe um prazo maior ou um carro de faixa diferente. O consultor monta dois ou três cenários — não um único “aceita ou vai embora”.</p>
+      </details>
+      <details>
+        <summary>Na outra loja o preço está menor.</summary>
+        <p>Compare o pacote, não só a etiqueta: estado do carro, laudo, garantia legal, débitos, CET e o que acontece depois da entrega. Um preço menor com gravame ou sem vistoria pode sair mais caro. A gente abre a planilha com você.</p>
+      </details>
+      <details>
+        <summary>Vou herdar multa, IPVA ou gravame?</summary>
+        <p>Por isso a consulta de débitos e restrições entra no fechamento. Na transferência, o CTB (art. 134) dá 30 dias para o vendedor comunicar a venda ao DETRAN; comprador e loja precisam concluir o CRV/ATPV-e. É checklist, não detalhe.</p>
+      </details>
+      <details>
+        <summary>Seminovo tem garantia?</summary>
+        <p>Sim, quando quem vende é a loja (fornecedora). O CDC, art. 26, prevê 90 dias para reclamar de vício em bem durável, e o carro se enquadra. Garantia extra da concessionária, se houver, soma — não substitui a legal.</p>
+      </details>
+      <details>
+        <summary>Posso desistir em 7 dias?</summary>
+        <p>O art. 49 do CDC vale para compra fora do estabelecimento (internet, telefone, domicílio). No fechamento presencial, depois do test-drive no pátio, esse direito de arrependimento não se aplica automaticamente. O consultor deixa claro o canal do negócio.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visita">
+  <div class="wrap visita-grid">
+    <div>
+      <p class="eyebrow">Visite o pátio</p>
+      <h2 class="display">Alphaville, a um pulo de Osasco, Barueri e da Castelo.</h2>
+      <p class="sub">Alameda Rio Negro, 2.148, Alphaville, Barueri/SP. <strong>Endereço de demonstração, fictício.</strong> Segunda a sábado, 9h às 19h; domingo, 9h às 13h. O consultor atende no WhatsApp (11) 91322-1587.</p>
+      <div class="ctas" style="margin-top:22px">
+        <a class="btn btn-wa" data-wa="Olá! Quero visitar o pátio da Pátio Oeste em Alphaville e falar com o consultor. Ainda estou escolhendo o carro.">Chamar no WhatsApp</a>
+        <a class="btn btn-line" href="#testdrive">Agendar test-drive</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Mapa de Alphaville, Barueri — pin de demonstração" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.870%2C-23.505%2C-46.830%2C-23.482&amp;layer=mapnik&amp;marker=-23.493%2C-46.850"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="logo" style="margin-bottom:10px"><b style="color:#fff">Pátio Oeste</b></p>
+        <p>Seminovos e zero-km selecionados em Alphaville. Consultor no WhatsApp, test-drive, avaliação do usado e parcela com CET.</p>
+      </div>
+      <div>
+        <p><b style="color:#fff">Contato</b></p>
+        <p>WhatsApp (11) 91322-1587<br>Alameda Rio Negro, 2.148, Alphaville, Barueri/SP<br><span style="opacity:.8">Endereço fictício de demonstração</span></p>
+      </div>
+      <div>
+        <p><b style="color:#fff">Nesta página</b></p>
+        <p><a href="#estoque">Estoque</a><br><a href="#seguro">Compra segura</a><br><a href="#faq">Dúvidas</a><br><a href="#painel">Painel do dono</a></p>
+      </div>
+    </div>
+    <p class="demo">© <span data-year>2026</span> Pátio Oeste Automóveis · Demonstração. Marca, estoque, preços, histórico e depoimentos fictícios. Conteúdo jurídico informativo, não substitui orientação profissional. Fotos de acervo com crédito nas <a href="#creditos">origens</a>.</p>
+    <p class="credits" id="creditos">Fotos dos veículos: Wikimedia Commons (licenças CC BY, CC BY-SA e CC0), otimizadas em WebP — créditos completos em notas da demo. Fotos de apoio: Unsplash e Pexels. Marcas dos automóveis pertencem aos respectivos fabricantes e aparecem só para identificar o modelo.</p>
+  </div>
+</footer>
+
+<div class="compare-bar" id="compare-bar" role="region" aria-label="Comparador">
+  <div class="wrap">
+    <div id="compare-items" style="display:flex;gap:8px;flex:1"></div>
+    <button class="btn btn-copper" type="button" id="cmp-open">Comparar</button>
+    <button class="btn btn-ghost" type="button" id="cmp-clear">Limpar</button>
+  </div>
+</div>
+
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="d-title">
+  <div class="detail-top">
+    <div class="wrap">
+      <button class="btn btn-line" type="button" id="d-back">← Voltar ao estoque</button>
+      <span style="font-weight:650">Ficha do carro</span>
+    </div>
+  </div>
+  <div id="detail-body"></div>
+</div>
+<div id="cmp-modal"></div>
+
+<a class="wa-float" id="waf" aria-label="Falar com o consultor no WhatsApp" data-wa="Olá! Vim pelo site da Pátio Oeste e quero falar com o consultor. Ainda estou escolhendo o carro.">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+  Falar com o consultor
+</a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script src="js/estoque.js"></script>
+<script type="module">
+import { initLoja } from './js/loja.js';
+initLoja();
+// sync usado select with estoque after init
+const src = document.getElementById('td-car');
+const dst = document.getElementById('td-car-usado');
+if (src && dst) dst.innerHTML = `<option value="">Ainda estou olhando</option>` + [...src.options].slice(1).map(o=>`<option value="${o.value}">${o.textContent}</option>`).join('');
+</script>
+</body>
+</html>
