@@ -1,1025 +1,614 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Óptica Áurea — Armações e lentes na Vila Nova Conceição</title>
-<meta name="description" content="Ótica de armações selecionadas em São Paulo. Quiz de rosto, lentes e retirada combinada.">
-<meta name="theme-color" content="#C6A15B">
-<meta property="og:title" content="Óptica Áurea — Armações e lentes na Vila Nova Conceição">
-<meta property="og:description" content="Ótica de armações selecionadas em São Paulo. Quiz de rosto, lentes e retirada combinada.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,650;1,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Óptica Áurea · Atendimento privativo, grifes independentes e lentes Zeiss e Varilux na Vila Nova Conceição</title>
+<meta name="description" content="Óptica boutique na Vila Nova Conceição. Uma hora de atendimento só seu, visagismo, grifes como Lindberg, Mykita e Oliver Peoples, lentes Zeiss e Varilux com garantia de adaptação.">
+<meta name="theme-color" content="#0f1412">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1412'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c8a96a' stroke-width='2.5'/%3E%3Cpath d='M17 36a16 16 0 0 0 30 0' fill='none' stroke='%23c8a96a' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="../_kit/fonts/BodoniModa-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../_kit/img/aurea/hero.webp">
+<link rel="stylesheet" href="../_kit/fonts.css">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
+:root{--ink:#0f1412;--ink2:#18201c;--ivory:#f4efe6;--paper:#faf7f1;--gold:#c8a96a;--gold2:#9c7a3c;--stone:#8c867a;--line:rgba(15,20,18,.14);--serif:'Bodoni Moda',Didot,Georgia,serif;--sans:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.wrap>*{min-width:0}
+.eyebrow{font:600 11px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.6vw,76px)}
+h2 em,h1 em{font-style:italic;color:var(--gold2)}
+.dark h2 em,.dark h1 em{color:var(--gold)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#3c403b;max-width:56ch}
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .lead{color:#c9c4b8}
+/* botões: retângulo fino, sem raio, preenchimento sobe */
+.btn{--c:var(--ink);--t:var(--ivory);position:relative;display:inline-flex;align-items:center;gap:12px;padding:17px 26px;border:1px solid var(--c);color:var(--c);font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;overflow:hidden;isolation:isolate;transition:color .45s;cursor:pointer;background:none}
+.btn::before{content:"";position:absolute;inset:0;background:var(--c);transform:translateY(101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.btn:hover{color:var(--t)}.btn:hover::before{transform:none}
+.btn.solid{background:var(--c);color:var(--t)}.btn.solid::before{background:var(--gold)}.btn.solid:hover{color:var(--ink)}
+.btn.gold{--c:var(--gold);--t:var(--ink)}
+.btn svg{width:16px;height:16px}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,backdrop-filter .4s;color:var(--ivory)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.top.on{background:rgba(15,20,18,.82);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:36px;height:36px}
+.logo b{font:500 15px/1 var(--serif);letter-spacing:.32em}
+.logo small{display:block;font:500 9px/1 var(--sans);letter-spacing:.34em;color:var(--gold);margin-top:5px}
+.nav{display:flex;gap:30px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1;color:var(--gold)}
+.top .btn{--c:var(--gold);--t:var(--ink);padding:13px 18px;font-size:11px}
 /* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
+.hero{position:relative;height:100svh;min-height:640px;background:var(--ink);color:var(--ivory);overflow:hidden}
+.hero-img{position:absolute;inset:0;clip-path:inset(15% 5% 12% 52%);will-change:clip-path}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:translate(22%,0) scale(1.15)}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,18,.15),rgba(15,20,18,.55))}
+.hero-txt{position:absolute;left:4vw;top:50%;transform:translateY(-46%);width:min(620px,46vw);z-index:2}
+.hero-txt h1{font-size:clamp(48px,6.6vw,104px);margin:22px 0 26px}
+.hero-txt p{color:#cfc9bc;max-width:44ch;margin-bottom:34px}
+.hero-txt .acts{display:flex;gap:14px;flex-wrap:wrap}
+.hero-2{position:absolute;inset:auto 4vw 12vh;z-index:3;opacity:0;max-width:760px}
+.hero-2 p{font:400 clamp(30px,4vw,58px)/1.08 var(--serif)}
+.hero-2 p em{color:var(--gold)}
+.glass{position:absolute;z-index:3;padding:16px 20px;background:rgba(244,239,230,.1);border:1px solid rgba(244,239,230,.22);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--ivory)}
+.glass b{display:block;font:400 34px/1 var(--serif)}.glass span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d9d2c3}
+.g1{right:2vw;top:26%}.g2{right:8vw;bottom:9%}
+.scroll-hint{position:absolute;left:4vw;bottom:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#a9a394;z-index:2}
+/* marquee de grifes */
+.grifes{background:var(--ink);color:#d8d1c2;border-top:1px solid rgba(244,239,230,.1);padding:26px 0;overflow:hidden}
+.mq{display:flex;gap:64px;width:max-content;animation:mq 38s linear infinite}
+.mq span{font:italic 400 30px/1 var(--serif);white-space:nowrap}
+.mq i{color:var(--gold);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* intro */
+.intro{padding:140px 0 90px}
+.intro .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.intro h2{margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:70px}
+.stats div{padding:26px 0}.stats b{display:inline}.stats span{display:block}
+.stats b{font:400 clamp(40px,5vw,64px)/1 var(--serif)}.stats b+b{margin-left:2px}
+.stats span{display:block;font-size:14px;color:var(--stone);margin-top:6px}
+/* coleções horizontais */
+.col{background:var(--ivory);overflow:hidden}
+.col-pin{height:100svh;display:flex;flex-direction:column;justify-content:center;padding:90px 0 40px}
+.col-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.track{display:flex;gap:26px;padding-left:4vw;width:max-content;will-change:transform}
+.card{width:min(380px,78vw);flex:none;background:var(--paper);border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:#e9e3d7}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.card:hover .ph img{transform:scale(1.06)}
+.card .bd{padding:20px 22px 22px;display:grid;gap:4px}
+.card small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.card h3{font-size:27px}
+.card p{font-size:14px;color:#5a5c56}
+.card .pr{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.card .pr u{text-decoration:none;font-weight:600;letter-spacing:.1em;font-size:11px;text-transform:uppercase;color:var(--gold2)}
+.prog{height:1px;background:var(--line);margin:34px 4vw 0;position:relative}.prog i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+/* lente */
+.lens{position:relative;height:100svh;overflow:hidden;background:#000;color:#fff}
+.lens .l-img{position:absolute;inset:0}
+.lens .l-img img{width:100%;height:100%;object-fit:cover}
+.lens .blur img{filter:blur(16px) saturate(.8) brightness(.7);transform:scale(1.08)}
+.lens .sharp{clip-path:circle(13% at 50% 50%);will-change:clip-path}
+.lens .ring{position:absolute;left:50%;top:50%;width:26vmax;height:26vmax;border:1px solid rgba(200,169,106,.8);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 30px 80px rgba(0,0,0,.4)}
+.lens .l-txt{position:absolute;left:4vw;bottom:9vh;z-index:2;width:min(520px,92vw)}
+.lens .step{position:absolute;bottom:0;left:0;opacity:0;transform:translateY(20px);width:100%}
+.lens .step:first-child{opacity:1;transform:none}
+.lens .step h3{font-size:clamp(32px,3.8vw,54px);margin:12px 0}
+.lens .step p{color:#ddd6c8;font-size:16px}
+.lens .tag{position:absolute;right:4vw;top:16vh;z-index:2;text-align:right}
+.lens .tag b{display:block;font:400 clamp(44px,6vw,88px)/1 var(--serif);color:var(--gold)}
+.lens .tag span{font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+.lens .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 50%);pointer-events:none}
+/* visagismo */
+.vis{padding:130px 0}
+.vis .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.q-step{margin-top:34px}
+.q-step>span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--stone)}
+.faces{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.face,.sty{border:1px solid var(--line);background:none;padding:14px 6px 10px;cursor:pointer;font:500 13px var(--sans);color:var(--ink);display:grid;justify-items:center;gap:8px;transition:.3s}
+.face svg{width:42px;height:50px;stroke:currentColor;fill:none;stroke-width:1.5}
+.face[aria-pressed=true],.sty[aria-pressed=true]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.styles{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.sty{padding:13px 18px}
+.res{position:relative;background:var(--ink);color:var(--ivory);display:grid;grid-template-rows:1fr auto;min-height:560px;overflow:hidden}
+.res .r-img{position:absolute;inset:0}.res .r-img img{width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.res .r-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,20,18,.95) 0%,rgba(15,20,18,.4) 45%,transparent 70%)}
+.res .r-bd{position:relative;grid-row:2;padding:30px}
+.res h3{font-size:36px;margin:10px 0}
+.res p{color:#d5cfc2;font-size:15px;margin-bottom:22px}
+/* atendimento privativo: passos com imagem fixa */
+.priv{padding:120px 0}
+.priv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.priv .stick{position:sticky;top:12vh;height:76vh}
+.priv .stick figure{position:absolute;inset:0;opacity:0;transition:opacity .8s,transform 1.2s;transform:scale(1.04)}
+.priv .stick figure.on{opacity:1;transform:none}
+.priv .stick img{width:100%;height:100%;object-fit:cover}
+.priv .stick figcaption{position:absolute;left:18px;bottom:16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:rgba(15,20,18,.55);padding:7px 10px}
+.pstep{min-height:62vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid rgba(244,239,230,.15);opacity:.35;transition:opacity .5s}
+.pstep.on{opacity:1}
+.pstep i{font:italic 400 60px/1 var(--serif);color:var(--gold)}
+.pstep h3{font-size:clamp(30px,3vw,44px);margin:16px 0 12px}
+.pstep p{color:#c9c4b8;max-width:46ch}
+.pstep .mimg{display:none}
+/* atelier bento */
+.atelier{padding:130px 0 110px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:240px;gap:14px;margin-top:50px}
+.b{position:relative;overflow:hidden;background:var(--ivory);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;justify-content:flex-end}
+.b.img{color:#fff;border:0}.b.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.b.img::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,11,.92) 10%,rgba(10,12,11,.35) 65%,rgba(10,12,11,.1));z-index:1}
+.b>*{position:relative;z-index:2}.b.img>img{z-index:0}
+.b h3{font-size:28px;margin-bottom:6px}.b p{font-size:14px;opacity:.85}
+.b1{grid-column:span 3;grid-row:span 2}.b2{grid-column:span 3}.b3{grid-column:span 2}.b4{grid-column:span 1}
+.b5{grid-column:span 2}.b6{grid-column:span 4}
+.b4{justify-content:center;text-align:center;background:var(--ink);color:var(--ivory)}
+.b4 b{font:400 54px/1 var(--serif);color:var(--gold)}
+/* depoimentos */
+.dep{padding:120px 0;background:var(--ivory)}
+.dep-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:46px}
+.dep-c{background:var(--paper);padding:34px 30px;border:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.dep-c q{font:400 21px/1.38 var(--serif);quotes:none}
+.dep-c .st{color:var(--gold2);letter-spacing:.2em;font-size:13px}
+.dep-c b{font-size:15px}.dep-c span{display:block;font-size:13px;color:var(--stone)}
+.gnote{display:flex;align-items:center;gap:16px;margin-top:30px;font-size:14px;color:var(--stone)}
 /* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.agenda{padding:130px 0}
+.agenda .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:start}
+.ag-photo{position:relative;aspect-ratio:4/5;overflow:hidden}
+.ag-photo img{width:100%;height:120%;object-fit:cover}
+.ag-box{border:1px solid rgba(244,239,230,.2);padding:34px}
+.ag-box h3{font-size:30px;margin-bottom:6px}
+.lbl{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#a9a394;margin:24px 0 10px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.day,.hr,.mot{flex:none;border:1px solid rgba(244,239,230,.22);background:none;color:var(--ivory);cursor:pointer;font:500 14px var(--sans);transition:.25s}
+.day{width:66px;padding:12px 0;display:grid;gap:2px;text-align:center}
+.day small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#a9a394}.day b{font:400 26px/1 var(--serif)}
+.hrs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hr{padding:12px}.hr:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.mots{display:flex;flex-wrap:wrap;gap:8px}.mot{padding:10px 14px;font-size:13px}
+.day[aria-pressed=true],.hr[aria-pressed=true],.mot[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.day[aria-pressed=true] small{color:var(--ink)}
+.ag-box input{width:100%;background:none;border:0;border-bottom:1px solid rgba(244,239,230,.3);color:var(--ivory);font:400 18px var(--sans);padding:10px 0;outline:none}
+.ag-box input:focus{border-color:var(--gold)}
+.ag-resumo{margin:26px 0 18px;font-size:14px;color:#c9c4b8;min-height:22px}
+.ag-box .btn{width:100%;justify-content:center}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px;padding-top:40px;border-top:1px solid rgba(244,239,230,.14);font-size:15px;color:#c9c4b8}
+.info b{display:block;color:var(--ivory);font:400 22px var(--serif);margin-bottom:6px}
+/* faq */
+.faq{padding:120px 0}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{border-top:1px solid var(--line);padding:24px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font:400 22px/1.3 var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 28px/1 var(--sans);color:var(--gold2);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:14px;color:#4a4d47;max-width:62ch}
+/* cta final */
+.fim{position:relative;padding:150px 0;text-align:center;overflow:hidden}
+.fim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.fim .wrap{position:relative}
+.fim h2{font-size:clamp(44px,7vw,110px);margin:20px 0 34px}
+footer{background:#0a0d0c;color:#8f8a7e;padding:40px 0 90px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.wa-float svg{width:26px;height:26px;fill:var(--ink)}
+/* ---------- mobile ---------- */
+@media (max-width:820px){
+  body{font-size:16px}
+  .hide-m{display:none}
+  .logo small{letter-spacing:.22em}
+  .nav{display:none}
+  .top .wrap{height:64px}
+  .top .btn{padding:11px 13px;font-size:10px;letter-spacing:.12em}
+  .logo b{font-size:13px;letter-spacing:.26em}
+  .hero{min-height:700px}
+  .hero-img{clip-path:inset(56% 5% 4% 5%)}
+  .hero-img img{transform:translate(0,46%) scale(1.15)}
+  .hero-txt{left:5vw;right:5vw;width:auto;top:96px;transform:none}
+  .hero-txt h1{font-size:clamp(40px,11.5vw,56px);margin:16px 0 16px}
+  .hero-txt p{font-size:15px;margin-bottom:22px}
+  .hero-txt .acts .btn{padding:15px 18px;font-size:11px}
+  .hero-txt .acts .btn+.btn{display:none}
+  .g1{right:auto;left:9%;top:auto;bottom:6%;padding:10px 14px}.g1 b{font-size:26px}.g2{display:none}
+  .scroll-hint{display:none}
+  .hero-2{inset:auto 5vw 9vh}
+  .mq span{font-size:22px}.mq{gap:40px}
+  .intro{padding:90px 0 60px}.intro .wrap{grid-template-columns:1fr;gap:24px}
+  .stats{grid-template-columns:1fr 1fr 1fr;margin-top:40px}.stats b{font-size:34px}.stats span{font-size:12px}
+  .col-pin{height:auto;padding:80px 0 60px}
+  .col-head{flex-direction:column;align-items:flex-start;padding-inline:4vw;margin-bottom:24px}
+  .col .track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw 10px;scrollbar-width:none}
+  .card{scroll-snap-align:center}
+  .prog{display:none}
+  .lens .ring{width:62vw;height:62vw}
+  .lens .sharp{clip-path:circle(31vw at 50% 42%)}
+  .lens .ring{top:42%}
+  .lens .tag{top:12vh}
+  .vis{padding:90px 0}.vis .wrap{grid-template-columns:1fr;gap:40px}
+  .faces{grid-template-columns:repeat(5,1fr);gap:6px}.face{font-size:11px;padding:10px 2px 8px}.face svg{width:30px;height:38px}
+  .res{min-height:520px}
+  .priv{padding:90px 0}.priv .wrap{grid-template-columns:1fr;gap:0}
+  .priv .stick{display:none}
+  .pstep{min-height:auto;padding:36px 0;opacity:1}
+  .pstep .mimg{display:block;aspect-ratio:16/10;object-fit:cover;width:100%;margin-top:20px}
+  .atelier{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .b1{grid-column:span 2;grid-row:span 2}.b2,.b6{grid-column:span 2}.b3,.b5{grid-column:span 2}.b4{grid-column:span 2;grid-row:span 1}
+  .dep{padding:90px 0}.dep-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-4vw;padding:0 4vw 8px;scrollbar-width:none}.dep-c{flex:none;width:84vw;scroll-snap-align:center}
+  .agenda{padding:90px 0}.agenda .wrap{grid-template-columns:1fr;gap:30px}
+  .ag-photo{aspect-ratio:16/11}
+  .ag-box{padding:24px 18px}
+  .info{grid-template-columns:1fr;gap:22px;margin-top:40px}
+  .faq{padding:90px 0}.faq .wrap{grid-template-columns:1fr;gap:20px}
+  summary{font-size:19px}
+  .fim{padding:110px 0}
 }
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#0e0e0e;--ink:#f4efe6;--mut:#c9bfb0;--acc:#c6a15b;--on-acc:#1a1408;--line:#2a2620;--card:#161616;--soft:#141414;--display:'Playfair Display',serif;--sans:'Karla',sans-serif;--shadow:none}
-body[data-layout="luxury"] .nav-cta{background:#c6a15b;color:#1a1408} body[data-layout="luxury"] .btn.ghost{color:#f4efe6;border-color:#4a4338}
+@media (prefers-reduced-motion:reduce){.mq{animation:none}}
 </style>
 </head>
-<body data-layout="luxury" data-modulos="10" data-metodologia="Consultoria de rosto + vitrine de luxo com sacola">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+<body>
 
-<nav class="nav">
-  <a class="brand" href="#conteudo">Óptica Áurea</a>
-  <div class="nav-links"><a href="#rosto">Rosto</a><a href="#catalogo">Armações</a><a href="#onde">Loja</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20a%20%C3%93ptica%20%C3%81urea%20e%20quero%20provar%20uma%20arma%C3%A7%C3%A3o.">Marcar prova</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#rosto">Rosto</a><a href="#catalogo">Armações</a><a href="#onde">Loja</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20a%20%C3%93ptica%20%C3%81urea%20e%20quero%20provar%20uma%20arma%C3%A7%C3%A3o.">Marcar prova</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero hero-bleed" style="background-image:linear-gradient(transparent,rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1800&h=1200&q=70')">
-      <div class="wrap">
-        <span class="kicker">Vila Nova Conceição</span>
-        <h1>A armação certa some no rosto. A errada, não.</h1>
-        <p class="lede">Acetato e metal em poucas peças. Você responde três perguntas, prova na loja e leva a lente no prazo que a receita pede.</p>
-        <div class="hero-actions">
-      <a class="btn" href="#rosto">Qual armação combina</a>
-      
-    </div>
-        <div class="stats"><div><b>1h</b><span>lente pronta simples</span></div><div><b data-count="4.9">4,9</b><span>no Google</span></div><div><b>2</b><span>anos de ajuste grátis</span></div></div>
-      </div>
-    </header>
-<section id="rosto"><div class="wrap"><div class="sec-h rise"><span class="kicker">Três perguntas</span><h2>Antes de olhar 200 armações.</h2></div>
-    <div data-quiz data-wa="5511930729435" data-nome="Óptica Áurea">
-      <div class="quiz-step" data-quiz-step data-q="O que mais te incomoda no óculos atual?" >
-      <h3>O que mais te incomoda no óculos atual?</h3>
-      <button type="button" data-quiz-choice data-key="leve" data-label="Esmaga a têmpora">Esmaga a têmpora</button><button type="button" data-quiz-choice data-key="ponte" data-label="Escorrega no nariz">Escorrega no nariz</button><button type="button" data-quiz-choice data-key="aro" data-label="O grau fica com aro grosso">O grau fica com aro grosso</button>
-    </div><div class="quiz-step" data-quiz-step data-q="Como você usa o óculos?" hidden>
-      <h3>Como você usa o óculos?</h3>
-      <button type="button" data-quiz-choice data-key="leve" data-label="O dia inteiro, trabalho">O dia inteiro, trabalho</button><button type="button" data-quiz-choice data-key="aro" data-label="Só para dirigir e ler">Só para dirigir e ler</button><button type="button" data-quiz-choice data-key="sol" data-label="Quero um que também seja de sol">Quero um que também seja de sol</button>
-    </div>
-      <div class="quiz-result" data-quiz-result hidden></div>
-      <template data-result="leve"><h3>Metal fino ou acetato leve</h3><p>Menos peso na têmpora. A gente começa por titânio e acetato milanes.</p><a class="btn" data-quiz-go href="#">Quero provar os leves</a></template><template data-result="ponte"><h3>Ponte ajustável</h3><p>Escorregar é ponte e plaqueta, não “seu nariz”. Metal com plaquetas resolve mais que apertar a haste.</p><a class="btn" data-quiz-go href="#">Quero ajustar a ponte</a></template><template data-result="aro"><h3>Aro que esconde a borda da lente</h3><p>Grau alto pede aro com presença ou lente de alto índice. Os dois juntos, o aro pode ser menor.</p><a class="btn" data-quiz-go href="#">Quero ver aro para grau alto</a></template><template data-result="sol"><h3>Clip-on ou segundo par</h3><p>Um óculos fazendo tudo costuma fazer os dois pela metade. Mostramos clip-on de verdade e um segundo par.</p><a class="btn" data-quiz-go href="#">Quero ver sol + grau</a></template>
-    </div>
-  </div></section>
-<section id="catalogo"><div class="wrap" data-shop data-filter data-wa="5511930729435" data-nome="Óptica Áurea">
-    <div class="sec-h rise"><span class="kicker">A seleção</span><h2>Poucas armações. Todas para provar.</h2><p>Preço da armação. A lente entra conforme a receita.</p></div>
-    
-    <div class="chips"><button type="button" data-cat="all" aria-pressed="true">Tudo</button><button type="button" data-cat="grau" aria-pressed="false">Grau</button><button type="button" data-cat="sol" aria-pressed="false">Sol</button><button type="button" data-cat="leve" aria-pressed="false">Leves</button></div>
-    <div class="shop-grid"><article class="pcard" data-item="grau">
-      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos de metal redondo" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        <small class="kicker">Prova</small>
-        <h3>Aurora oval</h3>
-        <p style="color:var(--mut);font-size:13.5px">Acetato, haste flexível.</p>
-        <b class="preco">R$ 890</b>
-        <button type="button" data-add data-id="aurora" data-nome="Aurora oval" data-preco="890">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="leve">
-      <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=700&h=560&q=70" alt="Armação clara de acetato" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Linha titânio</h3>
-        <p style="color:var(--mut);font-size:13.5px">Aro fino, quase some.</p>
-        <b class="preco">R$ 1.280</b>
-        <button type="button" data-add data-id="linha" data-nome="Linha titânio" data-preco="1280">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="grau">
-      <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos sobre a mesa de atendimento" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Nilo quadrado</h3>
-        <p style="color:var(--mut);font-size:13.5px">Acetato espesso, para grau alto.</p>
-        <b class="preco">R$ 760</b>
-        <button type="button" data-add data-id="nilo" data-nome="Nilo quadrado" data-preco="760">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="sol">
-      <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos de sol preto" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Sol chapa</h3>
-        <p style="color:var(--mut);font-size:13.5px">Lente polarizada, sem grau.</p>
-        <b class="preco">R$ 640</b>
-        <button type="button" data-add data-id="sol-1" data-nome="Sol chapa" data-preco="640">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="sol">
-      <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos de sol com lente degradê" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Sol degradê</h3>
-        <p style="color:var(--mut);font-size:13.5px">Armação fina, lente marrom.</p>
-        <b class="preco">R$ 720</b>
-        <button type="button" data-add data-id="sol-2" data-nome="Sol degradê" data-preco="720">Colocar na sacola</button>
-      </div>
-    </article></div>
-    <button type="button" class="bag-fab" data-bag-open hidden>Sacola <span data-bag-count>0</span></button>
-    <div class="bag" data-bag hidden>
-      <div class="bag-panel" role="dialog" aria-label="Sacola">
-        <header><b>Sua sacola</b><button type="button" data-bag-close aria-label="Fechar">×</button></header>
-        <div data-bag-list></div>
-        <footer>
-          <div>Total <b data-bag-total>R$ 0</b></div>
-          <a class="btn" data-bag-go href="#">Pedir no WhatsApp</a>
-        </footer>
-      </div>
-    </div>
-  </div></section>
-<section id="como"><div class="wrap"><div class="sec-h rise"><span class="kicker">Da receita à retirada</span><h2>O grau não fica “para a semana que vem” sem data.</h2></div><ol class="steps"><li class="rise"><b>Receita ou exame aqui</b><div style="color:var(--mut)">Exame de refração com optometrista, se você não trouxe receita recente.</div></li><li class="rise"><b>Lente conforme o uso</b><div style="color:var(--mut)">Antirreflexo, filtro azul ou transição. A gente diz o que é marketing e o que muda o seu dia.</div></li><li class="rise"><b>Ajuste na retirada e de novo</b><div style="color:var(--mut)">Volta em 15 dias. Haste e ponte se acertam com o uso, não na primeira prova.</div></li></ol></div></section>
-<section id="fotos"><div class="wrap"><div class="sec-h rise"><span class="kicker">Loja</span><h2>A mesa de prova.</h2></div>
-    <div class="film" data-carousel>
-      <div class="track"><figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&h=700&q=70" alt="Cliente sorrindo com armação" width="900" height="700" loading="lazy" decoding="async"><figcaption>Cliente sorrindo com armação</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&h=700&q=70" alt="Armação no rosto, prova de estilo" width="900" height="700" loading="lazy" decoding="async"><figcaption>Armação no rosto, prova de estilo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=900&h=700&q=70" alt="Óculos de sol em luz de dia" width="900" height="700" loading="lazy" decoding="async"><figcaption>Óculos de sol em luz de dia</figcaption></figure></div>
-      <div class="film-nav"><button type="button" data-prev aria-label="Anterior">←</button><button type="button" data-next aria-label="Próxima">→</button></div>
-    </div>
-  </div></section>
-<section id="garantia"><div class="wrap"><div class="sec-h rise"><span class="kicker">Depois</span><h2>O que acompanha a armação.</h2></div><div class="guarantee"><article class="rise"><h3>Ajuste por 2 anos</h3><p>Sem taxa, na loja. Parafuso e plaqueta de reposição das marcas que vendemos.</p></article><article class="rise"><h3>Lente com garantia de fabricação</h3><p>Risco de uso não. Bolha e descascado de fábrica, sim.</p></article><article class="rise"><h3>Não empurramos transição</h3><p>Se você trabalha em sala, filtro azul pode ser dinheiro jogado. Falamos.</p></article></div></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem provou</span><h2>A prova dura mais que cinco minutos.</h2></div><div class="quotes"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Eu odiei óculos a vida inteira porque o aro era fino demais para a minha lente. Aqui o aro quadrado escondeu a borda. Parece outro rosto.”</p><footer><b>Helena Vasconcelos</b> · Grau alto</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A ponte parou de escorregar. Ninguém tinha mexido na plaqueta antes, só apertavam a haste até doer.”</p><footer><b>Miguel Arantes</b> · Troca a cada 3 anos</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dúvidas</span><h2>Lente e prazo.</h2></div><div class="faq"><details class="rise"><summary>Quanto custa a lente?</summary><p>Monofocal antirreflexo a partir de R$ 280 o par. Multifocal e alto índice sobem. O valor entra antes de mandar para o laboratório.</p></details><details class="rise"><summary>Fazem exame?</summary><p>Sim, com hora marcada. Não é “passa aí que a gente encaixa” na hora do almoço cheio.</p></details><details class="rise"><summary>Consertam óculos de outra loja?</summary><p>Ajuste simples, sim. Peça que não existe mais, não prometemos.</p></details></div></div></section>
-<section id="onde"><div class="wrap loc">
-    <div class="rise"><div class="sec-h rise"><span class="kicker">Prova</span><h2>Vila Nova Conceição. Traga a receita se tiver.</h2></div>
-      <p><b>Rua João Lourenço, 320 — Vila Nova Conceição, São Paulo/SP</b></p>
-      <p>Seg a sex, 10h às 19h · Sáb, 10h às 16h</p>
-      <p style="margin-top:12px"><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20ir%20na%20%C3%93ptica%20%C3%81urea.">Chamar no WhatsApp</a></p>
-    </div>
-    <iframe title="Mapa de Óptica Áurea" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Jo%C3%A3o%20Louren%C3%A7o%2C%20320%20%E2%80%94%20Vila%20Nova%20Concei%C3%A7%C3%A3o%2C%20S%C3%A3o%20Paulo%2FSP&z=16&output=embed"></iframe>
-  </div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Reserve a prova. A mesa fica só sua por 30 minutos.</h2>
-    <p>Diga o resultado do quiz ou só apareça com a receita.</p>
-    <p>Rua João Lourenço, 320 — Vila Nova Conceição, São Paulo/SP · Seg a sex, 10h às 19h · Sáb, 10h às 16h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20reservar%20uma%20prova%20de%20arma%C3%A7%C3%A3o%20na%20%C3%93ptica%20%C3%81urea.">Reservar prova</a>
-  </div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Óptica Áurea</b> · Rua João Lourenço, 320 — Vila Nova Conceição, São Paulo/SP<br>
-  Seg a sex, 10h às 19h · Sáb, 10h às 16h · (11) 3045-8801 · @opticaaurea<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Vi%20a%20%C3%93ptica%20%C3%81urea%20e%20quero%20provar%20uma%20arma%C3%A7%C3%A3o.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Óptica Áurea, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#c8a96a" stroke-width="1.2"/><circle cx="32" cy="32" r="21" fill="none" stroke="#f4efe6" stroke-width="1"/><path d="M14 37a18.5 18.5 0 0 0 36 0" fill="none" stroke="#c8a96a" stroke-width="4"/><text x="32" y="34" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-size="20" fill="#f4efe6">Á</text></svg>
+      <span><b>ÓPTICA ÁUREA</b><small>VILA NOVA CONCEIÇÃO</small></span>
+    </a>
+    <nav class="nav"><a href="#colecoes">Coleções</a><a href="#lentes">Lentes</a><a href="#visagismo">Visagismo</a><a href="#privativo">Atendimento</a><a href="#visita">Visita</a></nav>
+    <a class="btn" href="#visita">Reservar<span class="hide-m"> horário</span></a>
+  </div>
+</header>
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+<!-- 1 · HERO fixado: a foto abre até a tela inteira -->
+<section class="hero" id="hero">
+  <div class="hero-img"><img src="../_kit/img/aurea/hero.webp" alt="Cliente sentada na Óptica Áurea com óculos de grife, entre vitrines claras" fetchpriority="high"></div>
+  <div class="hero-txt">
+    <span class="eyebrow">Óptica boutique · desde 2009</span>
+    <h1>O óculos certo muda o <em>rosto</em> inteiro.</h1>
+    <p>Uma hora de atendimento só seu, com visagista e optometrista. Grifes independentes que você não encontra em shopping e lentes Zeiss e Varilux com adaptação garantida.</p>
+    <div class="acts">
+      <a class="btn gold" href="#visita">Reservar atendimento privativo</a>
+      <a class="btn" style="--c:#f4efe6;--t:#0f1412" href="#colecoes">Ver coleções</a>
+    </div>
+  </div>
+  <div class="glass g1"><b>4,9 ★</b><span>312 avaliações no Google</span></div>
+  <div class="glass g2"><b>60 min</b><span>de atendimento por cliente</span></div>
+  <div class="hero-2"><span class="eyebrow">Atendimento com hora marcada</span><p>Sem fila, sem vendedor apressado. <em>Só você, o espelho</em> e quem entende de rosto.</p></div>
+  <span class="scroll-hint">Role para entrar ↓</span>
+</section>
+
+<!-- 2 · Marquee de grifes -->
+<div class="grifes" aria-label="Grifes que trabalhamos">
+  <div class="mq"><span>Lindberg <i>·</i></span><span>Mykita <i>·</i></span><span>Oliver Peoples <i>·</i></span><span>Moscot <i>·</i></span><span>Cartier <i>·</i></span><span>Persol <i>·</i></span><span>Garrett Leight <i>·</i></span><span>Jacques Marie Mage <i>·</i></span><span>Tom Ford <i>·</i></span><span>Lindberg <i>·</i></span><span>Mykita <i>·</i></span><span>Oliver Peoples <i>·</i></span><span>Moscot <i>·</i></span><span>Cartier <i>·</i></span><span>Persol <i>·</i></span><span>Garrett Leight <i>·</i></span><span>Jacques Marie Mage <i>·</i></span><span>Tom Ford <i>·</i></span></div>
+</div>
+
+<!-- 3 · Manifesto + números -->
+<section class="intro">
+  <div class="wrap">
+    <div data-r>
+      <span class="eyebrow">Por que a Áurea</span>
+      <h2>Você não precisa de mais um óculos. Precisa do <em>seu</em>.</h2>
+    </div>
+    <p class="lead" data-r data-d=".1">A maioria das óticas vende a armação que está na vitrine. Aqui a gente começa pelo seu rosto, pela sua receita e pela sua rotina. Depois separa doze modelos que fazem sentido para você e deixa você provar com calma, com café e luz natural.</p>
+  </div>
+  <div class="wrap stats">
+    <div data-r><b data-count="2400">2.400</b><b>+</b><span>rostos atendidos com hora marcada</span></div>
+    <div data-r data-d=".1"><b data-count="14">14</b><span>grifes independentes na loja</span></div>
+    <div data-r data-d=".2"><b data-count="90">90</b><span>dias de garantia de adaptação</span></div>
+  </div>
+</section>
+
+<!-- 4 · Coleções em rolagem horizontal fixada -->
+<section class="col" id="colecoes">
+  <div class="col-pin">
+    <div class="wrap col-head">
+      <div><span class="eyebrow">Curadoria da estação</span><h2>Coleções que <em>chegam</em> antes</h2></div>
+      <p class="lead" style="max-width:38ch">Peças limitadas, muitas com uma unidade por modelo. Gostou? Toque e separamos para você provar na loja.</p>
+    </div>
+    <div class="track" id="track">
+      <a class="card" data-wa="Olá! Vi no site a armação de titânio Lindberg e quero separar para provar na Áurea."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p1.webp" alt="Armação de titânio fina, dourada com hastes marrons"></div><div class="bd"><small>Lindberg · Dinamarca</small><h3>Titânio Air</h3><p>1,9 grama, sem parafuso, sem solda. Some no rosto.</p><div class="pr"><span>a partir de R$ 4.900</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site a armação Moscot de acetato tartaruga e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p6.webp" alt="Armação de acetato tartaruga em fundo bege"></div><div class="bd"><small>Moscot · Nova York</small><h3>Tartaruga clássico</h3><p>Acetato italiano polido à mão. O óculos de quem não precisa provar nada.</p><div class="pr"><span>a partir de R$ 2.390</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site a armação Mykita dourada e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p2.webp" alt="Armação metálica dourada iluminada por luz quente"></div><div class="bd"><small>Mykita · Berlim</small><h3>Ouro escovado</h3><p>Aço cirúrgico com dobradiça patenteada. Feito à mão na Alemanha.</p><div class="pr"><span>a partir de R$ 3.590</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site a armação cristal Oliver Peoples e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p7.webp" alt="Armação redonda transparente sobre mesa clara"></div><div class="bd"><small>Oliver Peoples · Los Angeles</small><h3>Cristal redondo</h3><p>Leve, transparente, intelectual. Combina com qualquer tom de pele.</p><div class="pr"><span>a partir de R$ 2.890</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site a armação de gala com cristais e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p4.webp" alt="Armação preta com cristais sobre mesa com brilho dourado"></div><div class="bd"><small>Edição festas · Tom Ford</small><h3>Noite de gala</h3><p>Acetato preto profundo com detalhe em cristal. Para quem vai ser fotografada.</p><div class="pr"><span>a partir de R$ 2.190</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site o óculos de sol polarizado Persol e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p9.webp" alt="Óculos de sol com lente azul polarizada em fundo preto"></div><div class="bd"><small>Persol · Itália</small><h3>Sol polarizado</h3><p>Cristal azul que corta o reflexo do mar e do asfalto. Pode levar com grau.</p><div class="pr"><span>a partir de R$ 1.490</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Vi no site o aviador Garrett Leight e quero separar para provar."><div class="ph"><img loading="lazy" src="../_kit/img/aurea/p8.webp" alt="Armação aviador de metal fino sobre tecido"></div><div class="bd"><small>Garrett Leight · Califórnia</small><h3>Aviador fino</h3><p>Ponte dupla, metal de 1 mm. Leve o dia inteiro, elegante à noite.</p><div class="pr"><span>a partir de R$ 2.290</span><u>Separar →</u></div></div></a>
+      <a class="card" data-wa="Olá! Quero ver a coleção completa da Áurea. Podem me mandar mais modelos pelo WhatsApp?" style="background:var(--ink);color:var(--ivory);justify-content:center;padding:40px"><span class="eyebrow">+ 380 armações</span><h3 style="font-size:40px;margin:16px 0">Ver a coleção inteira pelo WhatsApp</h3><p style="color:#c9c4b8">Mande uma selfie de frente e receba uma seleção feita para o seu rosto.</p></a>
+    </div>
+    <div class="prog"><i id="progbar"></i></div>
+  </div>
+</section>
+
+<!-- 5 · Experiência da lente (rolagem tira o embaçado) -->
+<section class="lens" id="lentes">
+  <div class="l-img blur"><img loading="lazy" src="../_kit/img/aurea/parede.webp" alt=""></div>
+  <div class="l-img sharp" id="sharp"><img loading="lazy" src="../_kit/img/aurea/parede.webp" alt="Parede de armações em nichos iluminados vista com nitidez através da lente"></div>
+  <div class="ring" id="ring"></div>
+  <div class="shade"></div>
+  <div class="tag"><span>Lentes Zeiss e Varilux</span><b id="lenspct">0%</b><span>de nitidez</span></div>
+  <div class="l-txt">
+    <div style="position:relative;min-height:220px">
+      <div class="step"><span class="eyebrow">Role devagar</span><h3>É assim que você vê sem a lente certa.</h3><p>Grau desatualizado, lente genérica ou centro óptico fora do lugar. O cérebro compensa, e o preço é dor de cabeça no fim do dia.</p></div>
+      <div class="step"><span class="eyebrow">Visão simples Zeiss</span><h3>Foco de borda a borda.</h3><p>Medição digital do seu olho e da armação escolhida, com 0,1 mm de precisão. A lente é feita para aquele óculos, não tirada da prateleira.</p></div>
+      <div class="step"><span class="eyebrow">Multifocal Varilux XR</span><h3>Perto, meio e longe. Sem caçar o foco.</h3><p>Se em 90 dias você não se adaptar, refazemos a lente sem custo. Por isso quase ninguém desiste do multifocal aqui.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Visagismo (quiz) -->
+<section class="vis" id="visagismo">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-r>Visagismo em 20 segundos</span>
+      <h2 data-r>Qual armação <em>valoriza</em> o seu rosto?</h2>
+      <p class="lead" data-r style="margin-top:20px">É o mesmo raciocínio que a nossa visagista usa na loja. Escolha o formato do seu rosto e o seu estilo.</p>
+      <div class="q-step"><span>1 · Formato do rosto</span>
+        <div class="faces" id="faces">
+          <button class="face" data-f="oval" aria-pressed="true"><svg viewBox="0 0 40 50"><ellipse cx="20" cy="25" rx="15" ry="22"/></svg>Oval</button>
+          <button class="face" data-f="redondo" aria-pressed="false"><svg viewBox="0 0 40 50"><circle cx="20" cy="25" r="18"/></svg>Redondo</button>
+          <button class="face" data-f="quadrado" aria-pressed="false"><svg viewBox="0 0 40 50"><rect x="3" y="5" width="34" height="40" rx="7"/></svg>Quadrado</button>
+          <button class="face" data-f="coracao" aria-pressed="false"><svg viewBox="0 0 40 50"><path d="M3 10q17-10 34 0q2 18-17 37Q1 28 3 10Z"/></svg>Coração</button>
+          <button class="face" data-f="losango" aria-pressed="false"><svg viewBox="0 0 40 50"><path d="M20 2 37 24 20 48 3 24Z"/></svg>Losango</button>
+        </div>
+      </div>
+      <div class="q-step"><span>2 · Seu estilo</span>
+        <div class="styles" id="styles">
+          <button class="sty" data-s="discreto" aria-pressed="true">Discreto</button>
+          <button class="sty" data-s="classico" aria-pressed="false">Clássico</button>
+          <button class="sty" data-s="marcante" aria-pressed="false">Marcante</button>
+        </div>
+      </div>
+    </div>
+    <div class="res" data-r="zoom">
+      <div class="r-img"><img id="resimg" src="../_kit/img/aurea/p8.webp" alt="Armação recomendada" loading="lazy"></div>
+      <div class="r-bd">
+        <span class="eyebrow">Recomendação para você</span>
+        <h3 id="restit">Aviador fino de titânio</h3>
+        <p id="restxt">Rosto oval aceita quase tudo. Com estilo discreto, metal de 1 mm e ponte alta mantêm o equilíbrio natural do seu rosto.</p>
+        <a class="btn gold" id="resbtn" href="#">Quero provar essa sugestão</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Atendimento privativo (passos com imagem fixa) -->
+<section class="priv dark" id="privativo">
+  <div class="wrap">
+    <div class="stick" aria-hidden="true">
+      <figure class="on"><img loading="lazy" src="../_kit/img/aurea/vitrine.webp" alt=""><figcaption>A loja, Vila Nova Conceição</figcaption></figure>
+      <figure><img loading="lazy" src="../_kit/img/aurea/balcao.webp" alt=""><figcaption>Doze armações separadas</figcaption></figure>
+      <figure><img loading="lazy" src="../_kit/img/aurea/olhar.webp" alt=""><figcaption>Medição digital</figcaption></figure>
+      <figure><img loading="lazy" src="../_kit/img/aurea/lab.webp" alt=""><figcaption>Lente surfaçada para você</figcaption></figure>
+      <figure><img loading="lazy" src="../_kit/img/aurea/p3.webp" alt=""><figcaption>Entrega com ajuste</figcaption></figure>
+    </div>
+    <div>
+      <div style="padding-bottom:40px"><span class="eyebrow">Atendimento privativo</span><h2 style="margin-top:18px">Como é a sua <em>uma hora</em> na Áurea</h2></div>
+      <div class="pstep on"><i>01</i><h3>Você reserva o horário</h3><p>Pelo WhatsApp, em dois toques. Se quiser, mande a receita e uma selfie de frente: a gente já começa a pensar em você antes de você chegar.</p><img class="mimg" loading="lazy" src="../_kit/img/aurea/vitrine.webp" alt="Fachada da loja"></div>
+      <div class="pstep"><i>02</i><h3>Doze armações separadas</h3><p>A visagista escolhe modelos pelo formato do rosto, tom de pele e grau. Lente forte pede armação certa, e é aí que muita ótica erra.</p><img class="mimg" loading="lazy" src="../_kit/img/aurea/balcao.webp" alt="Armações separadas no balcão"></div>
+      <div class="pstep"><i>03</i><h3>Prova com calma e medição digital</h3><p>Café, espelho grande, luz natural. Depois medimos distância pupilar, altura e inclinação da armação no seu rosto, sem régua de plástico.</p><img class="mimg" loading="lazy" src="../_kit/img/aurea/olhar.webp" alt="Olho atrás de lente"></div>
+      <div class="pstep"><i>04</i><h3>Lente feita para aquele óculos</h3><p>Laboratório Zeiss e Essilor credenciado, com certificado de originalidade. Prazo de 5 a 7 dias úteis, com aviso no WhatsApp a cada etapa.</p><img class="mimg" loading="lazy" src="../_kit/img/aurea/lab.webp" alt="Máquina de surfaçagem de lentes"></div>
+      <div class="pstep"><i>05</i><h3>Entrega, ajuste e para sempre</h3><p>Ajuste no rosto na entrega e, depois, limpeza ultrassônica, troca de plaquetas e parafusos sem custo enquanto o óculos existir.</p><img class="mimg" loading="lazy" src="../_kit/img/aurea/p3.webp" alt="Óculos sobre bandeja de madeira"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Atelier (bento) -->
+<section class="atelier">
+  <div class="wrap">
+    <span class="eyebrow" data-r>O que está incluso</span>
+    <h2 data-r style="margin-top:18px;max-width:16ch">Detalhes que a gente <em>não</em> cobra à parte</h2>
+    <div class="bento">
+      <div class="b b1 img" data-r><img loading="lazy" src="../_kit/img/aurea/exame.webp" alt="Refrator usado no exame de vista"><span class="eyebrow">Exame e receita</span><h3>Optometrista na loja, com hora marcada</h3><p>Ou traga a receita do seu oftalmologista. Conferimos o grau antes de surfaçar.</p></div>
+      <div class="b b2 img" data-r data-d=".1"><img loading="lazy" src="../_kit/img/aurea/lente.webp" alt="Lente de óculos em close com reflexo"><span class="eyebrow">Lentes originais</span><h3>Zeiss, Varilux e Hoya com certificado</h3></div>
+      <div class="b b3" data-r data-d=".1"><span class="eyebrow">Entrega</span><h3>Levamos no seu escritório</h3><p>Em até 8 km da loja, com ajuste na hora.</p></div>
+      <div class="b b4" data-r data-d=".2"><b>10x</b><p>sem juros no cartão</p></div>
+      <div class="b b5 img" data-r><img loading="lazy" src="../_kit/img/aurea/lentes.webp" alt="Lentes oftálmicas empilhadas"><h3>Segunda lente com 30% off</h3><p>Sol com grau ou reserva para o carro.</p></div>
+      <div class="b b6 img" data-r data-d=".1"><img loading="lazy" src="../_kit/img/aurea/loja.webp" alt="Interior da ótica com móveis de madeira e luz baixa" style="object-position:50% 40%"><span class="eyebrow">Manutenção vitalícia</span><h3>Limpeza ultrassônica, plaquetas e parafusos para sempre</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Depoimentos (TROCAR em ../_kit/depoimentos.js) -->
+<section class="dep">
+  <div class="wrap">
+    <span class="eyebrow" data-r>Quem já passou pelo espelho</span>
+    <h2 data-r style="margin-top:18px">Clientes que <em>voltam</em> com a família</h2>
+    <div class="dep-g" data-depo="aurea"></div>
+    <div class="gnote"><span style="color:var(--gold2);font-size:20px">★★★★★</span> 4,9 de média em 312 avaliações no Google</div>
+  </div>
+</section>
+
+<!-- 10 · Agenda + visita -->
+<section class="agenda dark" id="visita">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Reserve sua hora</span>
+      <h2 style="margin:18px 0 30px">A cadeira é <em>sua</em> por 60 minutos.</h2>
+      <div class="ag-photo"><img id="agimg" loading="lazy" src="../_kit/img/aurea/rosto1.webp" alt="Cliente com óculos de acetato escuro"></div>
+    </div>
+    <div class="ag-box">
+      <h3>Atendimento privativo</h3>
+      <p style="color:#a9a394;font-size:14px">Sem custo e sem compromisso de compra.</p>
+      <span class="lbl">Dia</span><div class="days" id="days"></div>
+      <span class="lbl">Horário</span><div class="hrs" id="hrs"></div>
+      <span class="lbl">O que você procura</span>
+      <div class="mots" id="mots"><button class="mot" aria-pressed="true">Armação nova</button><button class="mot" aria-pressed="false">Multifocal</button><button class="mot" aria-pressed="false">Óculos de sol</button><button class="mot" aria-pressed="false">Presente</button></div>
+      <span class="lbl">Seu nome</span><input id="nome" placeholder="Como podemos te chamar?" autocomplete="given-name">
+      <div class="ag-resumo" id="resumo"></div>
+      <a class="btn gold" id="agbtn" href="#">Confirmar pelo WhatsApp</a>
+    </div>
+  </div>
+  <div class="wrap info">
+    <div><b>Endereço</b>Rua Domingos Leme, 440<br>Vila Nova Conceição, São Paulo</div>
+    <div><b>Horário</b>Seg a sex, 10h às 19h<br>Sábado, 10h às 16h</div>
+    <div><b>Chegada</b>Manobrista na porta<br><a href="https://www.google.com/maps/search/?api=1&query=Rua+Domingos+Leme+Vila+Nova+Concei%C3%A7%C3%A3o+S%C3%A3o+Paulo" target="_blank" rel="noopener" style="color:var(--gold)">Abrir no mapa →</a></div>
+  </div>
+</section>
+
+<!-- 11 · FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <div><span class="eyebrow">Perguntas francas</span><h2 style="margin-top:18px">Antes de você <em>vir</em></h2></div>
+    <div>
+      <details open><summary>Quanto custa um óculos completo aqui?</summary><p>Com armação de grife e lente de visão simples Zeiss, a maioria fica entre R$ 2.400 e R$ 4.500. Multifocal Varilux começa em R$ 2.900 só o par de lentes. Tudo em até 10x sem juros, e você recebe o valor fechado antes de decidir.</p></details>
+      <details><summary>E se eu não me adaptar ao multifocal?</summary><p>Você tem 90 dias. Se não se adaptar, refazemos a lente com outro desenho ou trocamos por visão simples, sem custo.</p></details>
+      <details><summary>As lentes são originais?</summary><p>Sim. Toda lente sai do laboratório credenciado com cartão de autenticidade Zeiss ou Essilor e número de série gravado a laser na própria lente.</p></details>
+      <details><summary>Posso usar a receita do meu oftalmologista?</summary><p>Claro. Pode mandar foto pelo WhatsApp antes. Se a receita tiver mais de um ano, sugerimos refazer o exame, que é gratuito na compra.</p></details>
+      <details><summary>Vocês ajustam óculos comprados em outro lugar?</summary><p>Ajustamos e limpamos sem custo, de qualquer marca. Conserto de solda e troca de peças têm orçamento na hora.</p></details>
+      <details><summary>Qual o prazo de entrega?</summary><p>Visão simples, de 5 a 7 dias úteis. Multifocal, de 7 a 10. Óculos de sol sem grau saem na hora.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · CTA final -->
+<section class="fim dark">
+  <img loading="lazy" src="../_kit/img/aurea/rosto2.webp" alt="">
+  <div class="wrap">
+    <span class="eyebrow">Óptica Áurea</span>
+    <h2>Venha se <em>ver</em> de novo.</h2>
+    <a class="btn gold" data-wa="Olá, Áurea! Quero reservar um atendimento privativo. Quais horários vocês têm esta semana?">Reservar pelo WhatsApp</a>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© Óptica Áurea · CNPJ 00.000.000/0001-00 · Responsável técnico: optometrista CRO-SP 0000</span><span>Rua Domingos Leme, 440 · São Paulo</span></div></footer>
+
+<a class="wa-float" aria-label="Falar no WhatsApp" data-wa="Olá, Áurea! Vim pelo site e quero ajuda para escolher um óculos."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.7 17.7L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.5z"/></svg></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module">
+import { iniciar, wa, depoimentos, seloDemo, reduce, isMobile } from '../_kit/kit.js';
+const { gsap, ST } = iniciar();
+seloDemo('#0f1412', '#c8a96a');
+
+depoimentos('aurea', (d) => `<figure class="dep-c" data-r><span class="st">${'★'.repeat(d.nota)}</span><q>${d.texto}</q><figcaption><b>${d.nome}</b><span>${d.detalhe}</span></figcaption></figure>`);
+
+const top = document.getElementById('top');
+addEventListener('scroll', () => top.classList.toggle('on', scrollY > 40), { passive: true });
+
+/* ---------- visagismo ---------- */
+const REC = {
+  oval: { img: 'p8', tit: 'Aviador fino de titânio', txt: 'Rosto oval aceita quase tudo. O segredo é não esconder a proporção natural: ponte alta e armação na largura exata das maçãs.' },
+  redondo: { img: 'p5', tit: 'Retangular em ouro', txt: 'Linhas retas criam ângulo e alongam o rosto redondo. Evite armações muito curvas ou pequenas demais.' },
+  quadrado: { img: 'p7', tit: 'Redondo cristal', txt: 'Curvas suavizam o maxilar marcado. Armação um pouco mais larga que o rosto deixa o conjunto leve.' },
+  coracao: { img: 'p2', tit: 'Oval com base marcada', txt: 'Testa larga e queixo fino pedem peso visual embaixo: base da armação mais definida e haste delicada.' },
+  losango: { img: 'p6', tit: 'Gatinho em acetato', txt: 'Maçãs altas ficam lindas com o canto levemente puxado para cima. Acetato tartaruga aquece o rosto.' },
+};
+const EST = { discreto: 'Para o seu estilo discreto: metal fino ou acetato translúcido.', classico: 'No clássico: tartaruga ou ouro escovado, que atravessam décadas.', marcante: 'Para marcar presença: acetato mais espesso e cor profunda.' };
+let face = 'oval', est = 'discreto';
+const resimg = document.getElementById('resimg');
+function render() {
+  const r = REC[face];
+  resimg.style.opacity = 0;
+  setTimeout(() => { resimg.src = `../_kit/img/aurea/${r.img}.webp`; resimg.style.opacity = 1; }, 250);
+  document.getElementById('restit').textContent = r.tit;
+  document.getElementById('restxt').textContent = `${r.txt} ${EST[est]}`;
+  document.getElementById('resbtn').href = wa(`Olá, Áurea! Fiz o teste de visagismo no site: rosto ${face}, estilo ${est}. A sugestão foi "${r.tit}". Quero provar na loja.`);
+  document.getElementById('resbtn').target = '_blank';
+}
+function grupo(id, attr, cb) {
+  document.querySelectorAll(`#${id} button`).forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute('aria-pressed', x === b));
+    cb(b.dataset[attr] ?? b.textContent);
+  }));
+}
+grupo('faces', 'f', (v) => { face = v; render(); });
+grupo('styles', 's', (v) => { est = v; render(); });
+render();
+
+/* ---------- agenda ---------- */
+const DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const HORAS = ['10:00', '11:15', '13:30', '14:45', '16:00', '17:15'];
+const ag = { dia: null, hora: null, mot: 'Armação nova' };
+const days = document.getElementById('days'), hrs = document.getElementById('hrs');
+const hoje = new Date();
+let n = 0;
+for (let i = 1; n < 10; i++) {
+  const d = new Date(hoje); d.setDate(hoje.getDate() + i);
+  if (d.getDay() === 0) continue; n++;
+  const b = document.createElement('button');
+  b.className = 'day'; b.setAttribute('aria-pressed', 'false');
+  b.innerHTML = `<small>${DIAS[d.getDay()]}</small><b>${d.getDate()}</b>`;
+  b.dataset.label = `${d.toLocaleDateString('pt-BR', { weekday: 'long' })}, ${d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })}`;
+  b.dataset.seed = d.getDate() + d.getDay();
+  b.onclick = () => { days.querySelectorAll('.day').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.dia = b.dataset.label; ag.hora = null; horas(+b.dataset.seed, d.getDay() === 6); upd(); };
+  days.appendChild(b);
+}
+function horas(seed, sab) {
+  hrs.innerHTML = '';
+  HORAS.forEach((h, i) => {
+    const b = document.createElement('button'); b.className = 'hr'; b.textContent = h; b.setAttribute('aria-pressed', 'false');
+    if ((seed + i * 3) % 4 === 0 || (sab && i > 3)) b.disabled = true;
+    b.onclick = () => { hrs.querySelectorAll('.hr').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.hora = h; upd(); };
+    hrs.appendChild(b);
+  });
+}
+document.querySelectorAll('#mots .mot').forEach((b) => b.onclick = () => { document.querySelectorAll('#mots .mot').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.mot = b.textContent; upd(); });
+const nome = document.getElementById('nome'); nome.oninput = upd;
+days.firstChild.click();
+function upd() {
+  const r = document.getElementById('resumo'), btn = document.getElementById('agbtn');
+  r.textContent = ag.hora ? `${ag.dia} às ${ag.hora} · ${ag.mot}` : 'Escolha um horário disponível.';
+  const quem = nome.value.trim() ? `Sou ${nome.value.trim()}. ` : '';
+  btn.href = wa(`Olá, Áurea! ${quem}Quero reservar um atendimento privativo ${ag.hora ? `para ${ag.dia}, às ${ag.hora}` : 'nesta semana'}. Procuro: ${ag.mot}.`);
+  btn.target = '_blank';
+}
+upd();
+
+/* ---------- movimento ---------- */
+if (gsap && !reduce) {
+  const mob = isMobile();
+  // hero: a foto abre até ocupar a tela, o texto dá lugar à segunda frase
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '#hero', start: 'top top', end: '+=120%', scrub: 1, pin: true } });
+  tl.to('.hero-img', { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none' }, 0)
+    .to('.hero-img img', { x: 0, y: 0, xPercent: 0, yPercent: 0, scale: 1, ease: 'none' }, 0)
+    .to('.hero-txt', { opacity: 0, y: -60, ease: 'none', duration: .45 }, 0)
+    .to('.g1', { y: -140, ease: 'none' }, 0).to('.g2', { y: -260, x: -40, ease: 'none' }, 0)
+    .to('.hero-2', { opacity: 1, y: -20, duration: .4 }, .55);
+
+  // coleções: rolagem horizontal fixada (desktop)
+  if (!mob) {
+    const track = document.getElementById('track');
+    const dist = () => track.scrollWidth - innerWidth + innerWidth * 0.04;
+    gsap.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: '#colecoes', start: 'top top', end: () => '+=' + dist(), pin: '.col-pin', scrub: 1, invalidateOnRefresh: true, onUpdate: (s) => gsap.set('#progbar', { scaleX: s.progress }) } });
   }
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
+  // lente: o círculo de nitidez cresce e os textos trocam
+  const steps = gsap.utils.toArray('.lens .step');
+  const pct = document.getElementById('lenspct');
+  const lt = gsap.timeline({ scrollTrigger: { trigger: '#lentes', start: 'top top', end: '+=220%', scrub: 1, pin: true, onUpdate: (s) => (pct.textContent = Math.round(18 + s.progress * 82) + '%') } });
+  lt.fromTo('#sharp', { clipPath: mob ? 'circle(31vw at 50% 42%)' : 'circle(13% at 50% 50%)' }, { clipPath: mob ? 'circle(31vw at 50% 42%)' : 'circle(13% at 50% 50%)', duration: .3 })
+    .to(steps[0], { opacity: 0, y: -20, duration: .15 }, .3).fromTo(steps[1], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .15 }, .38)
+    .to('#ring', { scale: mob ? 1.25 : 1.4, duration: .3 }, .3).to('#sharp', { clipPath: mob ? 'circle(40vw at 50% 42%)' : 'circle(19% at 50% 50%)', duration: .3 }, .3)
+    .to(steps[1], { opacity: 0, y: -20, duration: .15 }, .7).fromTo(steps[2], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .15 }, .78)
+    .to('#ring', { scale: 6, opacity: 0, duration: .3 }, .7).to('#sharp', { clipPath: 'circle(90% at 50% 50%)', duration: .3 }, .7);
+  if (!mob) {
+    // no desktop a lente segue o mouse
+    const sec = document.getElementById('lentes');
+    sec.addEventListener('mousemove', (e) => {
+      const r = sec.getBoundingClientRect();
+      const x = ((e.clientX - r.left) / r.width - .5) * 30, y = ((e.clientY - r.top) / r.height - .5) * 30;
+      gsap.to('#ring', { xPercent: -50 + x * 3, yPercent: -50 + y * 3, duration: .8 });
+    });
   }
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
-  });
-
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
+  // atendimento: imagem fixa troca conforme o passo
+  if (!mob) {
+    const figs = document.querySelectorAll('.priv .stick figure');
+    document.querySelectorAll('.pstep').forEach((s, i) => ST.create({ trigger: s, start: 'top 60%', end: 'bottom 60%', onToggle: (e) => { if (e.isActive) { figs.forEach((f, k) => f.classList.toggle('on', k === i)); document.querySelectorAll('.pstep').forEach((p, k) => p.classList.toggle('on', k === i)); } } }));
   }
-
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
-})();
+  // parallax leve
+  gsap.utils.toArray('.ag-photo img, .fim img').forEach((im) => gsap.fromTo(im, { yPercent: -10 }, { yPercent: 6, ease: 'none', scrollTrigger: { trigger: im.parentElement, scrub: true } }));
+}
 </script>
 </body>
 </html>

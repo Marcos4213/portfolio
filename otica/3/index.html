@@ -1,1009 +1,435 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ótica Pique — Sol, infantil e esporte com grau</title>
-<meta name="description" content="Ótica em São Paulo para sol, criança e esporte. Armação que aguenta e lente que combina com o uso.">
-<meta name="theme-color" content="#E25B2A">
-<meta property="og:title" content="Ótica Pique — Sol, infantil e esporte com grau">
-<meta property="og:description" content="Ótica em São Paulo para sol, criança e esporte. Armação que aguenta e lente que combina com o uso.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ótica Pique · Óculos infantis e esportivos que aguentam o recreio, com garantia contra quebra · Moema</title>
+<meta name="description" content="Ótica especializada em criança e esporte. Exame infantil com brincadeira, armações flexíveis, lentes de policarbonato e garantia contra quebra de 12 meses. Kit completo a partir de R$ 389.">
+<meta name="theme-color" content="#0e9f94">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23ffc53d'/%3E%3Ccircle cx='21' cy='34' r='11' fill='%23fff' stroke='%23ff6a4d' stroke-width='5'/%3E%3Ccircle cx='43' cy='34' r='11' fill='%23fff' stroke='%23ff6a4d' stroke-width='5'/%3E%3Cpath d='M29 30q3-4 6 0' stroke='%23ff6a4d' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../_kit/img/pique/hero.webp">
+<link rel="stylesheet" href="../_kit/fonts.css">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
-a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
+:root{--mar:#0e9f94;--mar2:#0a7f76;--coral:#ff6a4d;--coral2:#e04e31;--sol:#ffc53d;--uva:#6b5cf0;--tinta:#1c2740;--mute:#5d667c;--creme:#fff7ec;--line:#f0e3cf;--f:'Fredoka',system-ui,sans-serif;--b:'Nunito',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--b);color:var(--tinta);background:var(--creme);font-size:17px;line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}button{font-family:inherit}
+.wrap{width:min(1160px,92vw);margin-inline:auto}.wrap>*{min-width:0}
+h1,h2,h3{font-family:var(--f);font-weight:600;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,58px)}
+.hl{color:var(--coral)}.hl2{color:var(--mar)}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--tinta);border-radius:99px;padding:6px 14px;font:600 14px var(--f);box-shadow:3px 3px 0 var(--tinta)}
+.sub{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:56ch}
+/* botões: pílula com contorno grosso e sombra deslocada */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:99px;background:var(--coral);color:#fff;font:600 18px/1 var(--f);text-decoration:none;border:3px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta)}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--tinta)}
+.btn.w{background:#fff;color:var(--tinta)}.btn.m{background:var(--mar)}.btn.s{background:var(--sol);color:var(--tinta)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,247,236,.9);backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:52px;height:34px}
+.logo b{font:700 26px/1 var(--f);letter-spacing:-.02em}.logo b span{color:var(--coral)}
+.logo small{display:block;font:700 11px/1 var(--b);color:var(--mar2);letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+header .btn{padding:11px 18px;font-size:16px;box-shadow:3px 3px 0 var(--tinta)}
 /* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.hero{position:relative;padding:40px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(46px,6.4vw,88px);margin:20px 0 30px}
+.hero h1 .ul{position:relative;white-space:nowrap}
+.hero h1 .ul svg{position:absolute;left:0;bottom:-12px;width:100%;height:20px}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.selos{display:flex;gap:18px;margin-top:30px;flex-wrap:wrap}
+.selos div{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;line-height:1.2}
+.selos i{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-size:22px;border:2px solid var(--tinta)}
+.stage{position:relative;aspect-ratio:1/1.02}
+.blob{position:absolute;inset:4% 2% 0 6%;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;overflow:hidden;border:4px solid var(--tinta);box-shadow:10px 10px 0 var(--mar);animation:blob 12s ease-in-out infinite alternate}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:30% 40%}
+@keyframes blob{to{border-radius:56% 44% 52% 48%/44% 56% 44% 56%}}
+.stk{position:absolute;z-index:3;filter:drop-shadow(3px 3px 0 var(--tinta))}
+.k1{left:-2%;top:6%;width:84px}.k2{right:-1%;top:2%;width:92px}.k3{left:2%;bottom:12%;width:76px}.k4{right:2%;bottom:6%;width:150px}
+.bubble{position:absolute;z-index:4;left:52%;top:-2%;background:#fff;border:3px solid var(--tinta);border-radius:22px 22px 22px 4px;padding:10px 14px;font:600 16px var(--f);box-shadow:4px 4px 0 var(--tinta);transform:rotate(3deg)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;color:var(--mar)}
+/* teste dos sinais */
+.sinais{background:var(--mar);color:#fff;padding:90px 0 110px;position:relative}
+.sinais .tag{color:var(--tinta)}
+.sinais h2{margin:18px 0 12px}.sinais .sub{color:#d7f5f1}
+.sg{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;margin-top:40px;align-items:start}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{display:flex;gap:12px;align-items:center;text-align:left;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:14px 16px;font:700 16px/1.25 var(--b);cursor:pointer;transition:.2s}
+.chip i{flex:none;width:44px;height:44px;border-radius:14px;background:#fff;display:grid;place-items:center;font-style:normal;font-size:24px;transition:.25s}
+.chip:hover{background:rgba(255,255,255,.18)}
+.chip[aria-pressed=true]{background:#fff;color:var(--tinta);border-color:var(--tinta);box-shadow:4px 4px 0 var(--tinta);transform:translate(-2px,-2px)}
+.chip[aria-pressed=true] i{background:var(--sol);transform:rotate(-8deg) scale(1.08)}
+.meter{background:#fff;color:var(--tinta);border:3px solid var(--tinta);border-radius:30px;padding:26px;box-shadow:8px 8px 0 var(--tinta);position:sticky;top:100px;text-align:center}
+.meter svg{width:100%;max-width:260px;margin:0 auto}
+.meter .n{font:700 46px/1 var(--f);margin-top:-58px;position:relative}
+.meter .n small{display:block;font:700 13px var(--b);color:var(--mute)}
+.meter h3{font-size:24px;margin:20px 0 8px}
+.meter p{font-size:15px;color:var(--mute);margin-bottom:18px}
+.meter .btn{width:100%;font-size:17px}
+.meter .disc{font-size:12px;color:var(--mute);margin-top:12px;margin-bottom:0}
+/* aguenta tudo (cena fixada) */
+.forte{position:relative;height:100svh;min-height:600px;background:var(--creme);overflow:hidden}
+.forte .wrap{height:100%;display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:center}
+.ftxt{position:relative;height:300px}
+.fs{position:absolute;inset:0;opacity:0}
+.fs:first-child{opacity:1}
+.fs .tag{margin-bottom:16px}
+.fs h2{font-size:clamp(34px,4vw,54px);margin-bottom:12px}
+.fs p{color:var(--mute);max-width:42ch}
+.dots{position:absolute;left:0;bottom:-46px;display:flex;gap:8px}
+.dots i{width:12px;height:12px;border-radius:99px;background:var(--line);border:2px solid var(--tinta);transition:.3s}
+.dots i.on{width:34px;background:var(--coral)}
+.cena{position:relative;aspect-ratio:1.25;border-radius:40px;background:var(--sol);border:4px solid var(--tinta);box-shadow:12px 12px 0 var(--tinta);overflow:hidden}
+.cena::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.55),transparent 55%),repeating-linear-gradient(45deg,transparent 0 22px,rgba(255,255,255,.14) 22px 44px)}
+.gl{position:absolute;left:50%;top:50%;width:78%;transform:translate(-50%,-50%)}
+.gl svg{width:100%;overflow:visible}
+.ball{position:absolute;width:16%;right:-20%;top:34%}
+.strap{opacity:0}
+.shield{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%) scale(0);z-index:3}
+.polas{position:absolute;left:4%;bottom:6%;width:24%;aspect-ratio:4/5;z-index:2;transform:rotate(-7deg)}
+.polas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:7px solid #fff;border-bottom-width:22px;box-shadow:4px 4px 0 var(--tinta);opacity:0;transition:opacity .5s}
+.polas img.on{opacity:1}
+.flex-lbl{position:absolute;left:6%;top:7%;background:#fff;border:3px solid var(--tinta);border-radius:14px;padding:6px 12px;font:600 16px var(--f);opacity:0}
+/* linha */
+.linha{padding:110px 0 100px;background:#fff;border-top:4px solid var(--tinta);border-bottom:4px solid var(--tinta)}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 4vw 26px;margin:0 calc(50% - 50vw);scrollbar-width:none}
+.prod{flex:none;width:300px;scroll-snap-align:center;background:var(--creme);border:3px solid var(--tinta);border-radius:30px;overflow:hidden;box-shadow:6px 6px 0 var(--tinta);text-decoration:none;display:flex;flex-direction:column;transition:transform .25s}
+.prod:nth-child(odd){transform:rotate(-1.5deg)}.prod:nth-child(even){transform:rotate(1.2deg)}
+.prod:hover{transform:rotate(0) translateY(-6px)}
+.prod .ph{aspect-ratio:1;overflow:hidden;border-bottom:3px solid var(--tinta);position:relative}
+.prod .ph img{width:100%;height:100%;object-fit:cover}
+.prod .ph b{position:absolute;left:12px;top:12px;background:var(--sol);border:2px solid var(--tinta);border-radius:99px;padding:4px 10px;font:600 13px var(--f)}
+.prod .bd{padding:18px 20px 20px;display:grid;gap:6px;flex:1}
+.prod h3{font-size:24px}.prod p{font-size:14.5px;color:var(--mute)}
+.prod .pr{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font:600 18px var(--f)}
+.prod .pr span{font:700 13px var(--b);color:var(--coral2)}
+/* fechamento: kit + agenda + depoimentos + faq */
+.fecha{padding:110px 0 60px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px;align-items:start}
+.kit{background:var(--tinta);color:#fff;border-radius:34px;padding:30px;position:relative;overflow:hidden;border:4px solid var(--tinta)}
+.kit .pic{border-radius:22px;overflow:hidden;aspect-ratio:16/10;margin-bottom:20px;border:3px solid #fff}
+.kit .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.kit ul{list-style:none;display:grid;gap:9px;margin:16px 0 20px}
+.kit li{display:flex;gap:10px;font-weight:700}.kit li::before{content:"★";color:var(--sol)}
+.kit .p{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.kit .p b{font:700 54px/1 var(--f);color:var(--sol)}.kit .p span{opacity:.85}
+.form{background:#fff;border:3px solid var(--tinta);border-radius:34px;padding:30px;box-shadow:8px 8px 0 var(--coral)}
+.form h3{font-size:30px}
+.fimg{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 30%;border-radius:20px;border:3px solid var(--tinta);margin-bottom:18px}
+.lb{display:block;font:600 16px var(--f);margin:18px 0 8px}
+.form input{width:100%;border:3px solid var(--line);border-radius:16px;padding:14px 16px;font:700 16px var(--b);outline:none;background:var(--creme)}
+.form input:focus{border-color:var(--mar)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:3px solid var(--line);background:#fff;border-radius:99px;padding:10px 16px;font:700 15px var(--b);cursor:pointer;color:var(--tinta)}
+.opt[aria-pressed=true]{background:var(--mar);border-color:var(--tinta);color:#fff}
+.form .btn{width:100%;margin-top:24px}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+.dc{background:#fff;border:3px solid var(--tinta);border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.dc:nth-child(2){background:#e9fbf8}.dc:nth-child(3){background:#fff1e9}
+.dc .st{color:var(--coral);letter-spacing:2px}.dc p{font-size:15.5px}
+.dc b{font:600 17px var(--f)}.dc span{display:block;font-size:13px;color:var(--mute)}
+.mae{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;margin-top:80px}
+.mae .ph{border-radius:36px;overflow:hidden;border:4px solid var(--tinta);box-shadow:10px 10px 0 var(--sol);aspect-ratio:4/5}
+.mae .ph img{width:100%;height:100%;object-fit:cover}
+details{background:#fff;border:3px solid var(--tinta);border-radius:20px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;font:600 19px/1.3 var(--f);display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--sol);border:2px solid var(--tinta);display:grid;place-items:center;font-size:20px;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:10px;color:var(--mute);font-size:16px}
+footer{background:var(--tinta);color:#c3c9d8;padding:40px 0 96px;font-size:14px;margin-top:80px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer b{color:#fff;font:600 18px var(--f)}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;border:3px solid var(--tinta);box-shadow:3px 3px 0 var(--tinta);display:grid;place-items:center}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+@media (max-width:860px){
+  body{font-size:16px}
+  header .wrap{height:64px}.logo b{font-size:23px}.logo svg{width:44px}
+  header .btn{padding:10px 16px;font-size:15px}.hm{display:none}
+  .logo small{font-size:10px;letter-spacing:.02em;white-space:nowrap}
+  .hero{padding:18px 0 80px}
+  .hero .wrap{grid-template-columns:1fr;gap:10px}
+  .stage{order:-1;width:92%;margin:0 auto}
+  .k4{width:118px}.k1{width:62px}.k2{width:66px}.k3{width:58px}
+  .bubble{font-size:14px;left:44%}
+  .hero h1{font-size:46px;margin:14px 0 12px}
+  .hero .acts .btn{flex:1 1 100%}
+  .selos{gap:12px}.selos div{font-size:14px;flex:1 1 45%}
+  .sinais{padding:70px 0 90px}
+  .sg{grid-template-columns:1fr;gap:24px}
+  .chips{grid-template-columns:1fr;gap:10px}
+  .chip{padding:10px 12px;font-size:15px}.chip i{width:38px;height:38px;font-size:20px}
+  .meter{position:relative;top:0}
+  .forte{height:100svh}
+  .forte .wrap{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-content:center;gap:34px;padding-top:70px}
+  .cena{border-radius:28px;box-shadow:8px 8px 0 var(--tinta)}
+  .ftxt{height:210px}
+  .fs h2{font-size:30px}.fs p{font-size:15px}
+  .dots{bottom:-26px}
+  .linha{padding:80px 0 70px}
+  .prod{width:78vw}
+  .fecha{padding:80px 0 40px}
+  .fg{grid-template-columns:1fr}
+  .kit,.form{padding:22px;border-radius:28px}
+  .deps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-4vw;padding:4px 4vw 10px;scrollbar-width:none}
+  .dc{flex:none;width:82vw;scroll-snap-align:center}
+  .mae{grid-template-columns:1fr;gap:26px;margin-top:60px}
+  .mae .ph{aspect-ratio:4/3}
 }
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#fff7f2;--ink:#24160f;--mut:#6d5144;--acc:#e25b2a;--on-acc:#fff;--line:#f0ddd2;--card:#ffffff;--soft:#fff1e8;--display:'Bricolage Grotesque',sans-serif;--sans:'Schibsted Grotesk',sans-serif}
-
+@media (prefers-reduced-motion:reduce){.blob{animation:none}}
 </style>
 </head>
-<body data-layout="occasion" data-modulos="8" data-metodologia="Loja por ocasião — praia, escola e esporte em faixas horizontais">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+<body>
 
-<nav class="nav">
-  <a class="brand" href="#conteudo">Ótica Pique</a>
-  <div class="nav-links"><a href="#ocasioes">Ocasiões</a><a href="#catalogo">Loja</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20um%20%C3%B3culos%20na%20%C3%93tica%20Pique.">Montar o par</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#ocasioes">Ocasiões</a><a href="#catalogo">Loja</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20um%20%C3%B3culos%20na%20%C3%93tica%20Pique.">Montar o par</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-split">
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Ótica Pique">
+      <svg viewBox="0 0 80 52" aria-hidden="true"><circle cx="22" cy="28" r="17" fill="#fff" stroke="#1c2740" stroke-width="5"/><circle cx="58" cy="28" r="17" fill="#fff" stroke="#1c2740" stroke-width="5"/><path d="M37 24q3-5 6 0" stroke="#1c2740" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="22" cy="28" r="10" fill="#ff6a4d"/><circle cx="58" cy="28" r="10" fill="#0e9f94"/><circle cx="26" cy="24" r="3" fill="#fff"/><circle cx="62" cy="24" r="3" fill="#fff"/></svg>
+      <span><b>Ótica <span>Pique</span></b><small>criança · esporte · Moema</small></span>
+    </a>
+    <a class="btn s" href="#agendar">Agendar<span class="hm"> exame</span></a>
+  </div>
+</header>
+
+<!-- 1 · HERO -->
+<section class="hero">
+  <div class="wrap">
     <div>
-      <span class="kicker rise">Vila Mariana · sol, criança e esporte</span>
-      <h1 class="rise">Óculos para a vida que você <em>já tem</em>.</h1>
-      <p class="lede rise">Praia, escola e corrida pedem armações diferentes. Escolhe a ocasião, monta a sacola e a gente confirma lente e prazo.</p>
-      <div class="hero-actions">
-      <a class="btn" href="#ocasioes">Ver por ocasião</a>
-      
-    </div>
-      <div class="stats"><div><b>1 ano</b><span>de ajuste da armação infantil</span></div><div><b>R$ 189</b><span>sol polarizado</span></div><div><b data-count="4.7">4,7</b><span>no Google</span></div></div>
-    </div>
-    <div class="hero-media rise" data-parallax="0.12"><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Óculos de sol em dia claro" width="1000" height="1200" loading="eager" decoding="async" fetchpriority="high"><span class="cap">Sol com ou sem grau</span></div>
-  </div></header>
-<section id="ocasioes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Por ocasião</span><h2>Deslize. Cada vida pede um par.</h2></div><div class="menu-snap"><article class="rise"><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=800&h=600&q=70" alt="Óculos de sol na luz do dia" width="800" height="600" loading="lazy" decoding="async"><div class="pad"><h3>Praia</h3><p>Polarizado de verdade, não lente escura que só esconde.</p><b class="preco">a partir de R$ 189</b><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Praia%20na%20%C3%93tica%20Pique%20(a%20partir%20de%20R%24%20189).">Ver sol</a></div></article><article class="rise"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&h=600&q=70" alt="Sorriso com armação leve" width="800" height="600" loading="lazy" decoding="async"><div class="pad"><h3>Escola</h3><p>Haste flexível e ponte que não marca o nariz da criança.</p><b class="preco">a partir de R$ 199</b><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Escola%20na%20%C3%93tica%20Pique%20(a%20partir%20de%20R%24%20199).">Ver infantil</a></div></article><article class="rise"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&h=600&q=70" alt="Movimento ao ar livre, referência de uso esportivo" width="800" height="600" loading="lazy" decoding="async"><div class="pad"><h3>Esporte</h3><p>Armação que não sai no suor e lente que não embaça fácil.</p><b class="preco">a partir de R$ 269</b><a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Esporte%20na%20%C3%93tica%20Pique%20(a%20partir%20de%20R%24%20269).">Ver esporte</a></div></article></div></div></section>
-<section id="catalogo"><div class="wrap" data-shop data-filter data-wa="5511930729435" data-nome="Ótica Pique">
-    <div class="sec-h rise"><span class="kicker">Para levar</span><h2>Coloque o par na sacola.</h2></div>
-    
-    <div class="chips"><button type="button" data-cat="all" aria-pressed="true">Tudo</button><button type="button" data-cat="sol" aria-pressed="false">Sol</button><button type="button" data-cat="infantil" aria-pressed="false">Infantil</button><button type="button" data-cat="esporte" aria-pressed="false">Esporte</button></div>
-    <div class="shop-grid"><article class="pcard" data-item="sol">
-      <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos de sol preto" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Sol polarizado preto</h3>
-        <p style="color:var(--mut);font-size:13.5px">Sem grau. Com grau, a lente muda o valor.</p>
-        <b class="preco">R$ 189</b>
-        <button type="button" data-add data-id="sol-preto" data-nome="Sol polarizado preto" data-preco="189">Colocar na sacola</button>
+      <span class="tag" data-r>👋 Ótica só para criança e esporte</span>
+      <h1 data-r>Óculos que <span class="hl">aguentam</span> <span class="ul">o recreio.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14q70-14 146-4t146-6" stroke="#ffc53d" stroke-width="8" fill="none" stroke-linecap="round"/></svg></span></h1>
+      <p class="sub" data-r>Armação que dobra e volta, lente que não estilhaça e garantia contra quebra de 12 meses. Com um exame em que a criança brinca enquanto a gente mede.</p>
+      <div class="acts" data-r>
+        <a class="btn" href="#agendar">Agendar exame infantil</a>
+        <a class="btn w" href="#sinais">Fazer o teste dos sinais</a>
       </div>
-    </article><article class="pcard" data-item="sol">
-      <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=700&h=560&q=70" alt="Lente degradê" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Sol degradê</h3>
-        <p style="color:var(--mut);font-size:13.5px">Para dirigir e para a rua.</p>
-        <b class="preco">R$ 210</b>
-        <button type="button" data-add data-id="sol-deg" data-nome="Sol degradê" data-preco="210">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="infantil">
-      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&h=560&q=70" alt="Armação leve de metal" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        <small class="kicker">Escola</small>
-        <h3>Infantil flex</h3>
-        <p style="color:var(--mut);font-size:13.5px">Haste que dobra sem quebrar.</p>
-        <b class="preco">R$ 199</b>
-        <button type="button" data-add data-id="kids" data-nome="Infantil flex" data-preco="199">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="infantil">
-      <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=700&h=560&q=70" alt="Óculos sobre a mesa" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Infantil acetato</h3>
-        <p style="color:var(--mut);font-size:13.5px">Cores fortes, ponte baixa.</p>
-        <b class="preco">R$ 229</b>
-        <button type="button" data-add data-id="kids2" data-nome="Infantil acetato" data-preco="229">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="esporte">
-      <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=700&h=560&q=70" alt="Armação em uso" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Esporte leve</h3>
-        <p style="color:var(--mut);font-size:13.5px">Borracha na ponte e na haste.</p>
-        <b class="preco">R$ 269</b>
-        <button type="button" data-add data-id="run" data-nome="Esporte leve" data-preco="269">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="esporte">
-      <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=700&h=560&q=70" alt="Armação para adaptar grau" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Esporte com grau</h3>
-        <p style="color:var(--mut);font-size:13.5px">A receita entra na lente esportiva.</p>
-        <b class="preco">R$ 420</b>
-        <button type="button" data-add data-id="run2" data-nome="Esporte com grau" data-preco="420">Colocar na sacola</button>
-      </div>
-    </article></div>
-    <button type="button" class="bag-fab" data-bag-open hidden>Sacola <span data-bag-count>0</span></button>
-    <div class="bag" data-bag hidden>
-      <div class="bag-panel" role="dialog" aria-label="Sacola">
-        <header><b>Sua sacola</b><button type="button" data-bag-close aria-label="Fechar">×</button></header>
-        <div data-bag-list></div>
-        <footer>
-          <div>Total <b data-bag-total>R$ 0</b></div>
-          <a class="btn" data-bag-go href="#">Pedir no WhatsApp</a>
-        </footer>
+      <div class="selos" data-r>
+        <div><i style="background:#ffe3dc">🛡️</i>Garantia contra<br>quebra 12 meses</div>
+        <div><i style="background:#d9f6f2">🧸</i>Exame infantil<br>a partir de 1 ano</div>
       </div>
     </div>
-  </div></section>
-<section id="como"><div class="wrap"><div class="sec-h rise"><span class="kicker">Criança na cadeira</span><h2>Escola sem drama.</h2></div><ol class="steps"><li class="rise"><b>A criança escolhe duas</b><div style="color:var(--mut)">A gente reduz para as que servem no nariz, não para as que o adulto acha bonitas.</div></li><li class="rise"><b>Grau com receita</b><div style="color:var(--mut)">Receita de oftalmo infantil. Não “chutamos” grau de criança.</div></li><li class="rise"><b>Ajuste no meio do ano</b><div style="color:var(--mut)">Criança cresce. A haste se abre de graça durante um ano.</div></li></ol></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem comprou</span><h2>O óculos que volta inteiro.</h2></div><div class="quotes cards"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A haste dobrou na mochila e não quebrou. No ano passado a gente tinha comprado dois porque o primeiro partiu em um mês.”</p><footer><b>Patrícia Lemos</b> · Mãe do Theo, 8 anos</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“O de sol comum escorria de suor. Esse ficou. Polarizado de verdade, no asfalto dá para ver.”</p><footer><b>Caio Brenner</b> · Corre de manhã</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="4 de 5">★★★★</div><p>“Preço claro. Só queria mais horário de sábado, porque durante a semana é impossível tirar a criança da escola.”</p><footer><b>Renan Ortiz</b> · Pai de duas</footer></blockquote></div></div></section>
-<section id="garantia"><div class="wrap"><div class="sec-h rise"><span class="kicker">Uso real</span><h2>Quebrou no uso normal?</h2></div><div class="guarantee"><article class="rise"><h3>Infantil: haste e parafuso por 1 ano</h3><p>Queda de carteira entra. Criança sentar em cima, a gente avalia sem teatro.</p></article><article class="rise"><h3>Sol: polarização testada na loja</h3><p>Você olha para o reflexo do vidro antes de levar. Se não cortar o brilho, não é o nosso.</p></article><article class="rise"><h3>Esporte: troca de ponte de borracha</h3><p>A borracha gasta. A primeira troca é nossa.</p></article></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dúvidas</span><h2>Grau, sol e criança.</h2></div><div class="faq"><details class="rise"><summary>Sol com grau fica no mesmo preço?</summary><p>Não. A armação fica, a lente de sol com grau começa em R$ 180 o par, além da armação.</p></details><details class="rise"><summary>Fazem exame de criança?</summary><p>Não. Pedimos receita. Exame infantil é com oftalmologista.</p></details><details class="rise"><summary>Tem convênio?</summary><p>Não trabalhamos com convênio. O preço da vitrine é o preço.</p></details></div></div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Diz a ocasião. A gente separa três para provar.</h2>
-    <p>Praia, escola ou treino. Pode ser os três: cada um é um par.</p>
-    <p>Rua Domingos de Morais, 960 — Vila Mariana, São Paulo/SP · Seg a sáb, 10h às 19h</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20provar%20um%20%C3%B3culos%20na%20%C3%93tica%20Pique.%20A%20ocasi%C3%A3o%20%C3%A9%3A%20">Separar para prova</a>
-  </div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Ótica Pique</b> · Rua Domingos de Morais, 960 — Vila Mariana, São Paulo/SP<br>
-  Seg a sáb, 10h às 19h · (11) 5539-2218 · @oticapique<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20um%20%C3%B3culos%20na%20%C3%93tica%20Pique.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+    <div class="stage" id="stage">
+      <div class="blob"><img src="../_kit/img/pique/hero.webp" alt="Criança sorrindo com óculos de grau novos" fetchpriority="high"></div>
+      <div class="bubble">Escolhi a cor! 🎨</div>
+      <svg class="stk k1" data-depth="1.4" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6l12 28 30 3-23 20 7 30-26-16-26 16 7-30L8 37l30-3z" fill="#ffc53d" stroke="#1c2740" stroke-width="5" stroke-linejoin="round"/></svg>
+      <svg class="stk k2" data-depth="-1" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#fff" stroke="#1c2740" stroke-width="5"/><path d="M50 22l16 12-6 19H40l-6-19z" fill="#1c2740"/><path d="M50 8v14M84 38l-18-4M74 82l-14-29M26 82l14-29M16 38l18-4" stroke="#1c2740" stroke-width="4"/></svg>
+      <svg class="stk k3" data-depth="1.8" viewBox="0 0 100 100" aria-hidden="true"><path d="M58 4 18 56h26l-8 40 46-56H54z" fill="#6b5cf0" stroke="#1c2740" stroke-width="5" stroke-linejoin="round"/></svg>
+      <svg class="stk k4" data-depth="-1.6" viewBox="0 0 190 80" aria-hidden="true"><rect x="3" y="3" width="184" height="74" rx="37" fill="#ff6a4d" stroke="#1c2740" stroke-width="5"/><text x="95" y="38" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="600" font-size="26" fill="#fff">dobra e</text><text x="95" y="64" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="600" font-size="26" fill="#fff">volta!</text></svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40q120-40 240 0t240 0 240 0 240 0 240 0 240 0V70H0z" fill="currentColor"/></svg>
+</section>
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+<!-- 2 · TESTE DOS SINAIS -->
+<section class="sinais" id="sinais">
+  <div class="wrap">
+    <span class="tag">🔎 Teste rápido para pais</span>
+    <h2>Seu filho faz <span style="color:var(--sol)">alguma dessas</span>?</h2>
+    <p class="sub">Criança quase nunca reclama que não enxerga: ela acha que todo mundo vê assim. Toque no que você já reparou em casa ou na escola.</p>
+    <div class="sg">
+      <div class="chips" id="chips">
+        <button class="chip" aria-pressed="false" data-s="chega muito perto da TV ou do tablet"><i>📺</i>Chega muito perto da TV ou do tablet</button>
+        <button class="chip" aria-pressed="false" data-s="aperta os olhos para ver de longe"><i>😑</i>Aperta os olhos para ver de longe</button>
+        <button class="chip" aria-pressed="false" data-s="reclama de dor de cabeça depois da escola"><i>🤕</i>Reclama de dor de cabeça depois da aula</button>
+        <button class="chip" aria-pressed="false" data-s="pula linha ou se perde na leitura"><i>📖</i>Pula linha ou se perde na leitura</button>
+        <button class="chip" aria-pressed="false" data-s="a professora disse que não enxerga a lousa"><i>🧑‍🏫</i>A professora falou da lousa</button>
+        <button class="chip" aria-pressed="false" data-s="esfrega muito os olhos"><i>🫣</i>Esfrega muito os olhos</button>
+        <button class="chip" aria-pressed="false" data-s="inclina a cabeça para olhar"><i>🙃</i>Inclina a cabeça para olhar</button>
+        <button class="chip" aria-pressed="false" data-s="tropeça ou erra a bola com frequência"><i>⚽</i>Tropeça ou erra muito a bola</button>
+      </div>
+      <div class="meter" id="meter">
+        <svg viewBox="0 0 220 124" aria-hidden="true"><path d="M20 112a90 90 0 0 1 180 0" fill="none" stroke="#f0e3cf" stroke-width="22" stroke-linecap="round"/><path id="arc" d="M20 112a90 90 0 0 1 180 0" fill="none" stroke="#0e9f94" stroke-width="22" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" style="transition:stroke-dashoffset .6s cubic-bezier(.2,1.3,.4,1),stroke .4s"/></svg>
+        <div class="n"><span id="cnt">0</span><small>de 8 sinais</small></div>
+        <h3 id="mt">Toque nos sinais ao lado</h3>
+        <p id="mp">O resultado aparece aqui na hora, sem cadastro.</p>
+        <a class="btn" id="mbtn" href="#agendar">Agendar exame infantil</a>
+        <p class="disc">Este teste não substitui a consulta. A recomendação é examinar a visão antes da alfabetização, mesmo sem sinais.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+<!-- 3 · AGUENTA TUDO (cena fixada controlada pela rolagem) -->
+<section class="forte" id="forte">
+  <div class="wrap">
+    <div class="ftxt">
+      <div class="fs"><span class="tag">💪 Feito para criança</span><h2>Dobra, torce e <span class="hl">volta</span>.</h2><p>Armação de TR90 e silicone, sem parafuso aparente. Senta em cima, pisa, enfia na mochila: ela volta ao formato.</p></div>
+      <div class="fs"><span class="tag">⚡ Lente que não estilhaça</span><h2>Bolada? <span class="hl2">Tranquilo.</span></h2><p>Lente de policarbonato, a mesma usada em óculos de proteção: muito mais resistente a impacto que a resina comum, e com filtro UV.</p></div>
+      <div class="fs"><span class="tag">🏃 Não cai no pique-pega</span><h2>Elástico e <span class="hl">ponteira</span> de silicone.</h2><p>Ponteira que abraça a orelha e elástico removível para educação física, futebol e parquinho.</p></div>
+      <div class="fs"><span class="tag">🛡️ Garantia Pique</span><h2>Quebrou? A gente <span class="hl2">troca</span>.</h2><p>Durante 12 meses, se a armação quebrar, trocamos uma vez sem custo. Lente riscada no primeiro ano sai pela metade do preço.</p></div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="cena" id="cena">
+      <div class="polas" id="polas"><img class="on" loading="lazy" src="../_kit/img/pique/menino.webp" alt="Menino rindo de óculos"><img loading="lazy" src="../_kit/img/pique/bola.webp" alt="Menino segurando bola de futebol"><img loading="lazy" src="../_kit/img/pique/futebol.webp" alt="Menina jogando futebol"><img loading="lazy" src="../_kit/img/pique/menina2.webp" alt="Menina de óculos na biblioteca"></div>
+      <span class="flex-lbl" id="flexlbl">até 180° 🤸</span>
+      <div class="gl" id="gl">
+        <svg viewBox="0 0 400 200" aria-hidden="true">
+          <defs><linearGradient id="lz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbff"/><stop offset="1" stop-color="#b8e8f2"/></linearGradient></defs>
+          <path class="strap" id="strap" d="M14 92 C -30 150, 430 150, 386 92" fill="none" stroke="#6b5cf0" stroke-width="12" stroke-linecap="round"/>
+          <g id="lL"><path d="M14 92 L-8 84" stroke="#1c2740" stroke-width="12" stroke-linecap="round"/><rect x="14" y="40" width="156" height="120" rx="58" fill="url(#lz)" stroke="#ff6a4d" stroke-width="18"/><path d="M50 70q20-18 46-14" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/></g>
+          <g id="lR"><path d="M386 92 L408 84" stroke="#1c2740" stroke-width="12" stroke-linecap="round"/><rect x="230" y="40" width="156" height="120" rx="58" fill="url(#lz)" stroke="#ff6a4d" stroke-width="18"/><path d="M266 70q20-18 46-14" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/><circle id="ripple" cx="320" cy="100" r="10" fill="none" stroke="#fff" stroke-width="6" opacity="0"/></g>
+          <path d="M170 86 Q200 62 230 86" stroke="#ff6a4d" stroke-width="16" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <svg class="ball" id="ball" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#fff" stroke="#1c2740" stroke-width="6"/><path d="M50 24l18 13-7 21H39l-7-21z" fill="#1c2740"/><path d="M50 6v18M92 40l-24-3M78 88 61 58M22 88l17-30M8 40l24-3" stroke="#1c2740" stroke-width="5"/></svg>
+      <svg class="shield" id="shield" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 8 186 40v62c0 54-38 94-86 110C52 196 14 156 14 102V40z" fill="#0e9f94" stroke="#1c2740" stroke-width="10" stroke-linejoin="round"/><text x="100" y="112" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="64" fill="#fff">12</text><text x="100" y="150" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="600" font-size="26" fill="#fff">meses</text></svg>
+    </div>
+  </div>
+</section>
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
+<!-- 4 · LINHA PIQUE -->
+<section class="linha">
+  <div class="wrap lhead">
+    <div><span class="tag">🎒 Para cada rotina</span><h2 style="margin-top:16px">Um óculos para cada <span class="hl">pique</span></h2></div>
+    <p class="sub" style="max-width:40ch">Arraste para o lado. Todos com grau e com a garantia Pique de 12 meses.</p>
+  </div>
+  <div class="rail">
+    <a class="prod" data-wa="Oi, Pique! Quero saber do óculos Escola Flex para meu filho(a)."><div class="ph"><img loading="lazy" src="../_kit/img/pique/menina.webp" alt="Menina sorrindo com óculos rosa"><b>mais vendido</b></div><div class="bd"><h3>Escola Flex</h3><p>Leve, colorido, para o dia inteiro. 14 cores, de 1 a 12 anos.</p><div class="pr">R$ 389<span>kit completo →</span></div></div></a>
+    <a class="prod" data-wa="Oi, Pique! Quero o óculos esportivo com grau para futebol."><div class="ph"><img loading="lazy" src="../_kit/img/pique/futebol2.webp" alt="Menino chutando bola no campo de futebol" style="object-position:50% 35%"><b>futebol e quadra</b></div><div class="bd"><h3>Pique Gol</h3><p>Esportivo com grau, elástico e ventilação que não embaça.</p><div class="pr">R$ 459<span>com grau →</span></div></div></a>
+    <a class="prod" data-wa="Oi, Pique! Quero o óculos de sol com grau infantil."><div class="ph"><img loading="lazy" src="../_kit/img/pique/tenis.webp" alt="Menino com óculos de sol jogando tênis"><b>sol com grau</b></div><div class="bd"><h3>Sol Pique</h3><p>UV400 de verdade, polarizado, com ou sem grau. Para praia e clube.</p><div class="pr">R$ 299<span>UV400 →</span></div></div></a>
+    <a class="prod" data-wa="Oi, Pique! Quero o óculos para tela e leitura do meu filho(a)."><div class="ph"><img loading="lazy" src="../_kit/img/pique/leitura.webp" alt="Menino usando óculos no computador"><b>tela e leitura</b></div><div class="bd"><h3>Tela Calma</h3><p>Filtro de luz azul e antirreflexo para aula online e lição de casa.</p><div class="pr">R$ 429<span>com filtro →</span></div></div></a>
+    <a class="prod" data-wa="Oi, Pique! Meu bebê precisa de óculos, quero saber da linha Primeiros Passos."><div class="ph"><img loading="lazy" src="../_kit/img/pique/bebe.webp" alt="Criança pequena com óculos redondos" style="object-position:50% 30%"><b>1 a 3 anos</b></div><div class="bd"><h3>Primeiros Passos</h3><p>Silicone macio, sem dobradiça, faixa ajustável. Não machuca.</p><div class="pr">R$ 349<span>com faixa →</span></div></div></a>
+    <a class="prod" data-wa="Oi, Pique! Quero o óculos de proteção com grau para esporte radical (bike, skate)."><div class="ph"><img loading="lazy" src="../_kit/img/pique/oculos-esporte.webp" alt="Garoto com óculos esportivo espelhado"><b>bike e skate</b></div><div class="bd"><h3>Pique Radical</h3><p>Máscara envolvente com clip de grau interno. Para os mais velhos.</p><div class="pr">R$ 489<span>clip de grau →</span></div></div></a>
+  </div>
+</section>
+
+<!-- 5 · FECHAMENTO: kit + agenda + depoimentos + perguntas -->
+<section class="fecha" id="agendar">
+  <div class="wrap">
+    <span class="tag">📅 Agende em 1 minuto</span>
+    <h2 style="margin-top:16px">Marque o exame e saia com <span class="hl2">tudo resolvido</span></h2>
+    <div class="fg">
+      <div class="kit">
+        <div class="pic"><img loading="lazy" src="../_kit/img/pique/risada.webp" alt="Criança experimentando óculos com a ajuda da ótica"></div>
+        <span class="tag" style="color:var(--tinta)">Kit Pique completo</span>
+        <ul><li>Armação flexível na cor que ela escolher</li><li>Lentes de policarbonato com antirreflexo e UV</li><li>Cordinha, estojo de personagem e flanela</li><li>Garantia contra quebra de 12 meses</li><li>Ajustes grátis enquanto ela crescer</li></ul>
+        <div class="p"><b>R$ 389</b><span>ou 10x de R$ 38,90 sem juros<br>exame infantil grátis na compra</span></div>
+      </div>
+      <div class="form">
+        <img class="fimg" loading="lazy" src="../_kit/img/pique/exame.webp" alt="Criança fazendo exame de vista com armação de prova"><h3>Exame infantil</h3>
+        <p style="color:var(--mute);font-size:15px">Dura uns 20 minutos, com desenhos, luzes e brinquedos. Pode trazer o irmão.</p>
+        <span class="lb">Nome da criança</span><input id="crianca" placeholder="Ex.: Theo" autocomplete="off">
+        <span class="lb">Idade</span>
+        <div class="opts" id="idade"><button class="opt" aria-pressed="false">1 a 3</button><button class="opt" aria-pressed="true">4 a 6</button><button class="opt" aria-pressed="false">7 a 10</button><button class="opt" aria-pressed="false">11 a 14</button></div>
+        <span class="lb">Melhor horário</span>
+        <div class="opts" id="periodo"><button class="opt" aria-pressed="false">Manhã</button><button class="opt" aria-pressed="true">Depois da escola</button><button class="opt" aria-pressed="false">Sábado</button></div>
+        <a class="btn m" id="agbtn" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Agendar pelo WhatsApp</a>
+      </div>
+    </div>
+    <div class="deps" data-depo="pique"></div>
+    <div class="mae">
+      <div class="ph" data-r><img loading="lazy" src="../_kit/img/pique/mae.webp" alt="Mãe abraçando a filha de óculos"></div>
+      <div>
+        <span class="tag">💬 Perguntas de pais</span>
+        <h2 style="margin:16px 0 22px;font-size:clamp(30px,3.4vw,44px)">O que as mães perguntam no balcão</h2>
+        <details open><summary>Com que idade a criança pode fazer exame?</summary><p>A partir de 1 ano. Para os pequenos, usamos testes com figuras e luzes, sem precisar saber ler. Se houver estrabismo ou suspeita de algo além do grau, encaminhamos para oftalmopediatra parceiro.</p></details>
+        <details><summary>E se ela quebrar o óculos na primeira semana?</summary><p>Está coberto. Em 12 meses, uma troca de armação sem custo, por qualquer motivo. Depois disso, troca com 50% de desconto.</p></details>
+        <details><summary>O grau muda muito rápido. Vou ter que comprar tudo de novo?</summary><p>Não. Se o grau mudar em até 6 meses, trocamos só as lentes pela metade do preço e aproveitamos a armação.</p></details>
+        <details><summary>Aceitam receita do oftalmologista?</summary><p>Sim. Mande a foto pelo WhatsApp e já separamos armações no tamanho certo para o rosto da criança.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><div><b>Ótica Pique</b><br>Av. Ibirapuera, 2.120 · Moema, São Paulo<br>Seg a sex 10h às 20h · Sáb 9h às 18h</div><div>Estacionamento conveniado · Brinquedoteca na loja<br><a href="https://www.google.com/maps/search/?api=1&query=Av.+Ibirapuera+2120+Moema" target="_blank" rel="noopener" style="color:var(--sol)">Como chegar →</a></div></div></footer>
+
+<a class="wa-float" aria-label="Falar no WhatsApp" data-wa="Oi, Pique! Vim pelo site e queria tirar uma dúvida sobre óculos para meu filho(a)."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.7 17.7L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.5z"/></svg></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module">
+import { iniciar, wa, depoimentos, seloDemo, reduce, isMobile } from '../_kit/kit.js';
+depoimentos('pique', (d) => `<figure class="dc"><span class="st">${'★'.repeat(d.nota)}</span><p>${d.texto}</p><figcaption><b>${d.nome}</b><span>${d.detalhe}</span></figcaption></figure>`);
+const { gsap, ST } = iniciar();
+seloDemo();
+
+/* ---------- teste dos sinais ---------- */
+const chips = [...document.querySelectorAll('#chips .chip')];
+const R = [
+  ['Toque nos sinais ao lado', 'O resultado aparece aqui na hora, sem cadastro.', '#0e9f94'],
+  ['Vale um exame de rotina', 'Um sinal isolado pode ser cansaço, mas é o momento certo para conferir. Exame infantil é rápido e divertido.', '#0e9f94'],
+  ['Atenção: agende um exame', 'Esses sinais juntos são comuns em miopia e astigmatismo, que costumam aparecer na idade escolar. Quanto antes corrigir, melhor para a leitura.', '#ffb020'],
+  ['Agende o exame logo', 'Muitos sinais ao mesmo tempo. Não precisa se assustar: na maioria das vezes é grau, e o óculos certo resolve.', '#ff6a4d'],
+];
+function sinais() {
+  const sel = chips.filter((c) => c.getAttribute('aria-pressed') === 'true');
+  const n = sel.length, lvl = n === 0 ? 0 : n <= 1 ? 1 : n <= 3 ? 2 : 3;
+  document.getElementById('cnt').textContent = n;
+  const arc = document.getElementById('arc');
+  arc.style.strokeDashoffset = 100 - (n / 8) * 100; arc.style.stroke = R[lvl][2]; arc.style.opacity = n ? 1 : 0;
+  document.getElementById('mt').textContent = R[lvl][0];
+  document.getElementById('mp').textContent = R[lvl][1];
+  const b = document.getElementById('mbtn');
+  if (n) { b.href = wa(`Oi, Pique! Fiz o teste dos sinais no site e marquei ${n}: ${sel.map((c) => c.dataset.s).join('; ')}. Quero agendar um exame infantil.`); b.target = '_blank'; }
+  else { b.href = '#agendar'; b.removeAttribute('target'); }
+}
+chips.forEach((c) => c.addEventListener('click', () => {
+  c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') !== 'true'); sinais();
+  if (gsap && !reduce) gsap.fromTo('#meter', { rotate: -1.5 }, { rotate: 0, duration: .5, ease: 'elastic.out(1,.4)' });
+}));
+sinais();
+
+/* ---------- agenda ---------- */
+function opts(id) { const bs = [...document.querySelectorAll(`#${id} .opt`)]; bs.forEach((b) => b.onclick = () => { bs.forEach((x) => x.setAttribute('aria-pressed', x === b)); ag(); }); }
+opts('idade'); opts('periodo');
+const cr = document.getElementById('crianca'); cr.oninput = ag;
+function ag() {
+  const idade = document.querySelector('#idade [aria-pressed=true]').textContent, per = document.querySelector('#periodo [aria-pressed=true]').textContent;
+  const nome = cr.value.trim();
+  const a = document.getElementById('agbtn');
+  a.href = wa(`Oi, Pique! Quero agendar um exame infantil${nome ? ` para ${nome}` : ''} (${idade} anos). Melhor horário: ${per.toLowerCase()}. Também quero saber do Kit Pique completo.`); a.target = '_blank';
+}
+ag();
+
+/* ---------- movimento ---------- */
+if (gsap && !reduce) {
+  const mob = isMobile();
+  // adesivos com parallax (rolagem + mouse)
+  document.querySelectorAll('.stk').forEach((s) => {
+    const d = +s.dataset.depth;
+    gsap.to(s, { y: d * -60, rotate: d * 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.from(s, { scale: 0, rotate: -30, duration: .9, delay: .3 + Math.random() * .4, ease: 'back.out(2)' });
+  });
+  gsap.from('.bubble', { scale: 0, transformOrigin: '0% 100%', duration: .7, delay: 1, ease: 'back.out(2.2)' });
+  if (!mob) document.getElementById('stage').addEventListener('mousemove', (e) => {
+    const r = e.currentTarget.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    document.querySelectorAll('.stk').forEach((s) => gsap.to(s, { x: x * 30 * +s.dataset.depth, duration: .6 }));
+    gsap.to('.blob img', { x: x * -14, y: y * -14, scale: 1.05, duration: .8 });
   });
 
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
+  // cena fixada: dobra, bolada, elástico, garantia
+  const fs = gsap.utils.toArray('.fs'), dots = document.querySelectorAll('#dots i');
+  const polas = document.querySelectorAll('#polas img');
+  const setDot = (i) => { dots.forEach((d, k) => d.classList.toggle('on', k === i)); polas.forEach((p, k) => p.classList.toggle('on', k === i)); };
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '#forte', start: 'top top', end: '+=300%', pin: true, scrub: 1, onUpdate: (s) => setDot(Math.min(3, Math.floor(s.progress * 4))) } });
+  gsap.set(['#lL', '#lR'], { transformBox: 'fill-box' });
+  gsap.set('#lL', { transformOrigin: '100% 40%' }); gsap.set('#lR', { transformOrigin: '0% 40%' });
+  tl.to('#flexlbl', { opacity: 1, duration: .1 }, 0)
+    .to('#lL', { rotation: -28, y: 18, duration: .35, ease: 'sine.inOut' }, .05).to('#lR', { rotation: 28, y: 18, duration: .35, ease: 'sine.inOut' }, .05)
+    .to('#gl', { scaleX: .9, duration: .35 }, .05)
+    .to(['#lL', '#lR'], { rotation: 0, y: 0, duration: .4, ease: 'elastic.out(1,.35)' }, .42).to('#gl', { scaleX: 1, duration: .4, ease: 'elastic.out(1,.35)' }, .42)
+    .to('#flexlbl', { opacity: 0, duration: .1 }, .8)
+    .to(fs[0], { opacity: 0, y: -20, duration: .15 }, .85).fromTo(fs[1], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .15 }, .95)
+    // bolada
+    .fromTo('#ball', { right: '-20%', rotate: 0 }, { right: '30%', rotate: -220, duration: .35, ease: 'power2.in' }, 1)
+    .to('#gl', { x: -14, rotate: -4, duration: .06 }, 1.35).to('#ripple', { attr: { r: 60 }, opacity: 1, duration: .02 }, 1.35)
+    .to('#ripple', { opacity: 0, duration: .25 }, 1.4)
+    .to('#gl', { x: 0, rotate: 0, duration: .35, ease: 'elastic.out(1,.3)' }, 1.41)
+    .to('#ball', { right: '-30%', top: '-10%', rotate: -400, duration: .4, ease: 'power2.out' }, 1.41)
+    .to(fs[1], { opacity: 0, y: -20, duration: .15 }, 1.85).fromTo(fs[2], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .15 }, 1.95)
+    // elástico
+    .to('#strap', { opacity: 1, duration: .2 }, 2).fromTo('#strap', { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: .5 }, 2)
+    .to('#gl', { y: -12, duration: .2, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 2.2)
+    .to(fs[2], { opacity: 0, y: -20, duration: .15 }, 2.85).fromTo(fs[3], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .15 }, 2.95)
+    // garantia
+    .to('#gl', { scale: .7, opacity: .25, duration: .3 }, 3).to('#shield', { scale: 1, rotate: 360, duration: .5, ease: 'back.out(1.6)' }, 3.05)
+    .to({}, { duration: .4 });
 
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
-})();
+  gsap.utils.toArray('.prod').forEach((p, i) => gsap.from(p, { y: 60, opacity: 0, duration: .8, delay: i * .06, ease: 'back.out(1.4)', scrollTrigger: { trigger: '.rail', start: 'top 85%', once: true } }));
+}
 </script>
 </body>
 </html>

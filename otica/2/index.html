@@ -1,954 +1,554 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ótica Visão Certa — Exame de vista e óculos a partir de R$ 129</title>
-<meta name="description" content="Ótica de bairro em São Paulo. Exame grátis com hora marcada e armação com lente a partir de R$ 129.">
-<meta name="theme-color" content="#0F766E">
-<meta property="og:title" content="Ótica Visão Certa — Exame de vista e óculos a partir de R$ 129">
-<meta property="og:description" content="Ótica de bairro em São Paulo. Exame grátis com hora marcada e armação com lente a partir de R$ 129.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ótica Visão Certa · Exame de vista grátis e óculos completo a partir de R$ 199 em 10x, no Centro de Santo André</title>
+<meta name="description" content="Faça o exame de vista grátis na compra do óculos. Óculos completo com antirreflexo a partir de R$ 199 ou 10x de R$ 19,90, pronto em 3 dias úteis. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#1747e0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231747e0'/%3E%3Cpath d='M8 32q24-26 48 0-24 26-48 0Z' fill='%23fff'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%231747e0'/%3E%3Cpath d='m27 32 4 4 7-8' stroke='%23ffd426' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../_kit/img/visao/hero.webp">
+<link rel="stylesheet" href="../_kit/fonts.css">
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
+:root{--blue:#1747e0;--blue2:#0f36b8;--navy:#0a1f5c;--yellow:#ffd426;--yellow2:#e0b300;--sky:#eef3ff;--ink:#0d1530;--mute:#5b6483;--line:#dfe6fa;--green:#16a864;--h:'Archivo',system-ui,sans-serif;--b:'Nunito Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--b);color:var(--ink);background:#fff;font-size:17px;line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
-
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin-inline:auto}.wrap>*{min-width:0}
+h1,h2,h3{font-family:var(--h);font-weight:850;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:clamp(32px,4.4vw,56px)}
+h2 mark,h1 mark{background:linear-gradient(transparent 58%,var(--yellow) 58% 92%,transparent 92%);color:inherit;padding:0 .08em}
+.kick{display:inline-flex;align-items:center;gap:8px;font:800 13px/1 var(--h);letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+.kick::before{content:"";width:22px;height:4px;border-radius:4px;background:var(--yellow)}
+.sub{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:58ch}
+/* botões: amarelo gordinho com sombra sólida */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 26px;border-radius:14px;background:var(--yellow);color:var(--navy);font:800 17px/1 var(--h);text-decoration:none;border:0;cursor:pointer;box-shadow:0 5px 0 var(--yellow2),0 14px 30px rgba(224,179,0,.28);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--yellow2)}
+.btn.blue{background:var(--blue);color:#fff;box-shadow:0 5px 0 var(--navy),0 14px 30px rgba(23,71,224,.3)}
+.btn.ghost{background:#fff;color:var(--blue);box-shadow:0 0 0 2px var(--line) inset}
+.btn svg{width:20px;height:20px;fill:currentColor}
+/* ticker */
+.ticker{background:var(--navy);color:#fff;font:700 13px/1 var(--b);padding:11px 0;overflow:hidden;white-space:nowrap}
+.tk{display:inline-flex;gap:38px;animation:tk 30s linear infinite}
+.tk span::before{content:"●";color:var(--yellow);margin-right:10px;font-size:9px;vertical-align:2px}
+@keyframes tk{to{transform:translateX(-50%)}}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:42px;height:42px}
+.logo b{font:900 21px/1 var(--h);letter-spacing:-.03em;color:var(--navy)}.logo b span{color:var(--blue)}
+.logo small{display:block;font:700 11px/1 var(--b);color:var(--mute);margin-top:3px}
+nav{display:flex;gap:26px;font-weight:700;font-size:15px}nav a{text-decoration:none}nav a:hover{color:var(--blue)}
+header .btn{padding:13px 18px;font-size:15px}
 /* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
-
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
-
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
-
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
-
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
-
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
+.hero{background:radial-gradient(900px 500px at 85% 0%,#dfe8ff,transparent 70%),linear-gradient(#f6f8ff,#fff);padding:56px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(42px,5.2vw,68px);margin:16px 0 14px}
+.price{display:flex;align-items:flex-end;gap:18px;margin:26px 0 28px;flex-wrap:wrap}
+.price .big{background:var(--blue);color:#fff;border-radius:20px;padding:14px 22px 16px;transform:rotate(-2deg);box-shadow:0 18px 40px rgba(23,71,224,.3)}
+.price .big small{display:block;font:700 13px var(--b);opacity:.85}
+.price .big b{font:900 58px/1 var(--h);letter-spacing:-.04em}.price .big b sup{font-size:24px;vertical-align:28px;margin-right:4px}
+.price .ou{font:700 16px/1.35 var(--b);color:var(--mute)}.price .ou b{display:block;font:900 26px var(--h);color:var(--ink)}
+.checks{list-style:none;display:grid;gap:10px;margin-bottom:30px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-weight:700}
+.checks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat;margin-top:2px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero-pic{position:relative}
+.hero-pic .ph{border-radius:32px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px rgba(10,31,92,.22)}
+.hero-pic .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.chip{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px rgba(10,31,92,.18);font:800 15px/1.2 var(--h);display:flex;gap:10px;align-items:center}
+.chip small{display:block;font:700 12px var(--b);color:var(--mute)}
+.chip .dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(22,168,100,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 14px rgba(22,168,100,0)}}
+.c1{left:-34px;top:14%}.c2{right:-18px;bottom:16%}.c2 i{font:900 30px/1 var(--h);color:var(--blue);font-style:normal}
+/* números */
+.nums{background:var(--blue);color:#fff;padding:40px 0}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.nums b{font:900 clamp(34px,4vw,52px)/1 var(--h);letter-spacing:-.03em}
+.nums span{display:block;font-weight:700;opacity:.85;font-size:15px;margin-top:6px}
+/* montador */
+.mont{padding:110px 0;background:#fff}
+.mont-g{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;margin-top:44px;align-items:start}
+.passo{margin-bottom:34px}
+.passo h3{font-size:22px;display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.passo h3 i{font-style:normal;width:34px;height:34px;border-radius:10px;background:var(--navy);color:var(--yellow);display:grid;place-items:center;font-size:17px}
+.ops{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ops.l3{grid-template-columns:repeat(3,1fr)}
+.op{position:relative;text-align:left;border:2px solid var(--line);border-radius:18px;background:#fff;padding:12px;cursor:pointer;transition:.2s;display:flex;flex-direction:column;gap:4px;color:var(--ink)}
+.op:hover{border-color:#b9c8f7}
+.op img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:6px;background:var(--sky)}
+.op b{font:800 16px/1.15 var(--h)}.op span{font-size:13px;color:var(--mute);line-height:1.35}
+.op em{font:800 15px var(--h);font-style:normal;color:var(--blue);margin-top:auto;padding-top:6px}
+.op b{padding-right:26px}.op[aria-pressed=true]{border-color:var(--blue);background:var(--sky);box-shadow:0 0 0 3px rgba(23,71,224,.15)}
+.op[aria-pressed=true]::after{content:"✓";position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:900 13px var(--h)}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.resumo{position:sticky;top:96px;background:var(--navy);color:#fff;border-radius:26px;padding:22px;overflow:hidden}
+.resumo .rimg{border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#fff;margin-bottom:18px}
+.resumo .rimg img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.resumo dl{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:15px;padding-bottom:16px;border-bottom:1px dashed rgba(255,255,255,.25)}
+.resumo dt{opacity:.8}.resumo dd{font-weight:800;text-align:right}
+.tot{display:flex;justify-content:space-between;align-items:flex-end;margin:16px 0 4px}
+.tot b{font:900 44px/1 var(--h);letter-spacing:-.03em;color:var(--yellow)}
+.tot small{font-size:14px;opacity:.85}
+.pix{font-size:14px;opacity:.85;margin-bottom:18px}
+.resumo .btn{width:100%}
+.incl{font-size:13px;opacity:.75;margin-top:12px;text-align:center}
+/* antes/depois */
+.ad{background:var(--sky);padding:110px 0}
+.ad .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.cmp{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/2;user-select:none;touch-action:pan-y;box-shadow:0 30px 60px rgba(10,31,92,.2);cursor:ew-resize}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .blur{filter:blur(6px) saturate(.85);transform:scale(1.03)}
+.cmp .sharp{clip-path:inset(0 0 0 var(--p,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:4px;margin-left:-2px;background:#fff}
+.cmp .knob{position:absolute;top:50%;left:var(--p,50%);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.3);font:900 18px var(--h);color:var(--navy)}
+.cmp .tg{position:absolute;top:16px;padding:8px 12px;border-radius:10px;font:800 13px var(--h);background:rgba(10,31,92,.8);color:#fff}
+.cmp .tg.l{left:16px}.cmp .tg.r{right:16px;background:var(--yellow);color:var(--navy)}
+.cmp input{position:absolute;inset:0;opacity:0;cursor:ew-resize;width:100%;height:100%}
+.sinais{display:grid;gap:10px;margin-top:24px}
+.sinais div{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:12px 14px;font-weight:700;font-size:15px}
+.sinais i{font-style:normal;font-size:22px}
+/* como funciona */
+.como{padding:110px 0 120px}
+.como-g{display:grid;grid-template-columns:1fr 380px;gap:70px;margin-top:40px;align-items:start}
+.etapas{position:relative;padding-left:46px}
+.etapas .linha{position:absolute;left:16px;top:10px;bottom:10px;width:4px;background:var(--line);border-radius:4px}
+.etapas .linha i{position:absolute;inset:0;background:var(--blue);border-radius:4px;transform-origin:top;transform:scaleY(0)}
+.etp{position:relative;display:grid;grid-template-columns:1fr 180px;gap:24px;align-items:center;padding:30px 0;min-height:44vh}
+.etp::before{content:attr(data-n);position:absolute;left:-46px;top:34px;width:36px;height:36px;border-radius:50%;background:#fff;border:4px solid var(--line);display:grid;place-items:center;font:900 15px var(--h);color:var(--mute);transition:.3s}
+.etp.on::before{background:var(--blue);border-color:var(--blue);color:#fff}
+.etp h3{font-size:28px;margin-bottom:8px}.etp p{color:var(--mute)}
+.etp img{border-radius:20px;aspect-ratio:1;object-fit:cover}
+.etp .tm{display:inline-block;margin-top:10px;background:var(--sky);color:var(--blue);font:800 13px var(--h);padding:6px 10px;border-radius:8px}
+.phone{position:sticky;top:110px;width:340px;height:640px;margin-inline:auto;border-radius:50px;background:#0b0f1c;padding:12px;box-shadow:0 40px 80px rgba(10,31,92,.3),0 0 0 2px #2a3150 inset}
+.scr{width:100%;height:100%;border-radius:40px;overflow:hidden;background:#e9e1d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='1.2' fill='%23d6cbbb'/%3E%3C/svg%3E");display:flex;flex-direction:column}
+.wtop{background:#075e54;color:#fff;padding:40px 16px 12px;display:flex;gap:10px;align-items:center}
+.wtop .av{width:38px;height:38px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.wtop .av svg{width:26px;height:26px}
+.wtop b{font:800 15px var(--b)}.wtop small{display:block;font-size:12px;opacity:.8}
+.msgs{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end;overflow:hidden}
+.m{max-width:82%;padding:8px 11px 6px;border-radius:12px;font-size:14px;line-height:1.35;box-shadow:0 1px 1px rgba(0,0,0,.12);opacity:0;transform:translateY(16px) scale(.96);transition:opacity .4s,transform .4s cubic-bezier(.2,1.4,.4,1)}
+.m.show{opacity:1;transform:none}
+.m.eu{align-self:flex-end;background:#dcf8c6;border-top-right-radius:2px}
+.m.ot{align-self:flex-start;background:#fff;border-top-left-radius:2px}
+.m small{display:block;text-align:right;font-size:10px;color:#7a8a80;margin-top:2px}
+.m .rx{font-family:ui-monospace,monospace;font-size:12.5px;background:#f1f4ff;border-radius:6px;padding:6px;margin-top:4px}
 /* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.ag{padding:110px 0;background:linear-gradient(180deg,#fff,var(--sky))}
+.ag-card{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(10,31,92,.14);margin-top:40px}
+.ag-card>*{min-width:0}.ag-card .pic{position:relative;min-height:100%}
+.ag-card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ag-card .pic .tag{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(10,31,92,.88);color:#fff;border-radius:18px;padding:16px 18px;font-weight:700;font-size:15px}
+.ag-card .pic .tag b{display:block;font:900 22px var(--h);color:var(--yellow)}
+.ag-form{padding:34px}
+.lb{display:block;font:800 14px var(--h);margin:18px 0 10px;color:var(--navy)}
+.dias{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.dia,.hora,.quem{border:2px solid var(--line);background:#fff;border-radius:14px;cursor:pointer;color:var(--ink);transition:.15s}
+.dia{flex:none;width:68px;padding:10px 0;text-align:center}
+.dia small{display:block;font:800 11px var(--h);text-transform:uppercase;color:var(--mute)}.dia b{font:900 24px var(--h)}
+.horas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.hora{padding:12px 0;font:800 15px var(--h)}
+.hora:disabled{background:#f3f4f8;color:#b8bdcc;border-color:#f3f4f8;cursor:not-allowed;text-decoration:line-through}
+.quems{display:flex;gap:8px;flex-wrap:wrap}.quem{padding:11px 16px;font:700 15px var(--b)}
+.dia[aria-pressed=true],.hora[aria-pressed=true],.quem[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.dia[aria-pressed=true] small{color:#cdd8ff}
+.ag-form input{width:100%;border:2px solid var(--line);border-radius:14px;padding:14px 16px;font:600 16px var(--b);outline:none}
+.ag-form input:focus{border-color:var(--blue)}
+.ag-form .btn{width:100%;margin-top:22px}
+.livres{display:inline-flex;align-items:center;gap:8px;font:800 14px var(--h);color:var(--green);margin-top:12px}
+/* depoimentos */
+.dep{padding:110px 0}
+.dep-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.dep-c{border:2px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.dep-c .who{display:flex;gap:12px;align-items:center}
+.dep-c .who img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.dep-c b{font:800 16px var(--h)}.dep-c span{display:block;font-size:13px;color:var(--mute)}
+.dep-c .st{color:#f5b301;letter-spacing:2px}
+.dep-c p{font-size:16px}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.fotos img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%}
+.goo{display:flex;align-items:center;gap:14px;margin-top:26px;font-weight:700;color:var(--mute)}
+.goo b{font:900 34px var(--h);color:var(--ink)}
+/* faq + loja */
+.faq{padding:110px 0;background:var(--navy);color:#fff}
+.faq .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.faq h2{color:#fff}.faq .kick{color:var(--yellow)}
+details{background:rgba(255,255,255,.06);border-radius:16px;margin-bottom:10px;padding:18px 20px}
+summary{cursor:pointer;list-style:none;font:800 18px/1.3 var(--h);display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--yellow);font-size:24px;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:10px;color:#c8d2f0;font-size:16px}
+.loja{border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);margin-top:26px}
+.loja img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.loja div{padding:20px 22px;display:grid;gap:6px;font-size:15px}
+.loja b{font:900 20px var(--h)}
+footer{background:#061238;color:#93a0c8;font-size:13px;padding:28px 0 96px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:99px;padding:14px 18px;font:800 15px var(--h);text-decoration:none;box-shadow:0 12px 30px rgba(22,168,100,.4)}
+.wa-float svg{width:22px;height:22px;fill:#fff}
+.mbar{display:none}
+/* ---------- mobile ---------- */
+@media (max-width:860px){
+  body{font-size:16px}
+  nav{display:none}
+  header .wrap{height:62px}.logo svg{width:36px;height:36px}.logo b{font-size:18px}
+  header .btn{padding:11px 13px;font-size:14px}
+  .hero{padding:26px 0 50px}
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .hero h1{font-size:40px;margin:12px 0}
+  .price{margin:18px 0;flex-wrap:nowrap;gap:12px;align-items:center}.price .big{padding:12px 16px 14px}.price .big small{font-size:11.5px}.price .big b{font-size:46px}.price .ou{font-size:14px}.price .ou b{font-size:20px}
+  .hero-pic{order:-1;margin:0 2vw}
+  .hero-pic .ph{aspect-ratio:5/4;border-radius:24px}
+  .c1{left:-6px;top:auto;bottom:-18px}.c2{right:-6px;bottom:auto;top:14px}
+  .acts .btn{flex:1 1 100%}
+  .nums .wrap{grid-template-columns:1fr 1fr;gap:26px 10px}
+  .mont{padding:80px 0}
+  .mont-g{grid-template-columns:1fr;gap:10px}
+  .ops{grid-template-columns:1fr 1fr}.ops.l3{grid-template-columns:1fr}
+  .ops.l3 .op{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}.ops.l3 .op span{flex-basis:100%}
+  .extras{grid-template-columns:1fr}
+  .resumo{position:relative;top:0}
+  .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;background:var(--navy);color:#fff;border-radius:18px;padding:10px 10px 10px 16px;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 14px 30px rgba(0,0,0,.3);transform:translateY(140%);transition:transform .35s}
+  .mbar.on{transform:none}
+  .mbar b{font:900 22px var(--h);color:var(--yellow)}.mbar small{display:block;font-size:12px;opacity:.85}
+  .mbar .btn{padding:13px 14px;font-size:14px}
+  .ad{padding:80px 0}.ad .wrap{grid-template-columns:1fr;gap:26px}
+  .cmp{aspect-ratio:4/5;border-radius:22px}
+  .como{padding:80px 0}
+  .como-g{grid-template-columns:1fr;gap:30px}
+  .etapas{padding-left:40px}
+  .etp{grid-template-columns:1fr;min-height:auto;gap:14px;padding:22px 0}
+  .etp::before{left:-40px;top:24px}
+  .etp img{aspect-ratio:16/10}
+  .phone{position:relative;top:0;width:min(320px,86vw);height:560px}
+  .ag{padding:80px 0}.ag-card{grid-template-columns:1fr;border-radius:24px}
+  .ag-card .pic{min-height:260px}
+  .ag-form{padding:22px 18px}
+  .horas{grid-template-columns:repeat(3,1fr)}
+  .dep{padding:80px 0}
+  .dep-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-4vw;padding:0 4vw 6px;scrollbar-width:none}
+  .dep-c{flex:none;width:84vw;scroll-snap-align:center}
+  .fotos{grid-template-columns:1fr 1fr}
+  .faq{padding:80px 0}.faq .wrap{grid-template-columns:1fr;gap:20px}
+  .wa-float span{display:none}.wa-float{padding:15px}
 }
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#f3fbfa;--ink:#102826;--mut:#3f5f5b;--acc:#0f766e;--on-acc:#f4fffc;--line:#d3ebe6;--card:#ffffff;--soft:#e5f5f1;--display:'Lexend',sans-serif;--sans:'Atkinson Hyperlegible',sans-serif}
-
+@media (prefers-reduced-motion:reduce){.tk{animation:none}.chip .dot{animation:none}}
 </style>
 </head>
-<body data-layout="pop" data-modulos="5" data-metodologia="Exame grátis direto no calendário — página curta de conversão">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="urgency">Exame de vista sem custo · leve a receita antiga se tiver</div>
-<nav class="nav">
-  <a class="brand" href="#conteudo">Visão Certa</a>
-  <div class="nav-links"><a href="#agendar">Agenda</a><a href="#precos">Preços</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20agendar%20o%20exame%20de%20vista%20gr%C3%A1tis%20na%20%C3%93tica%20Vis%C3%A3o%20Certa.">Agendar exame</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#agendar">Agenda</a><a href="#precos">Preços</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20agendar%20o%20exame%20de%20vista%20gr%C3%A1tis%20na%20%C3%93tica%20Vis%C3%A3o%20Certa.">Agendar exame</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-panel">
-      <div>
-        <span class="kicker">Ipiranga · exame com hora marcada</span>
-        <h1>Exame grátis. Óculos completo a partir de <em>R$ 129</em>.</h1>
-        <p class="lede">Você marca o horário, faz o exame e sai sabendo o valor do óculos inteiro — armação e lente. Sem “a lente a gente vê depois”.</p>
-        <div class="hero-actions">
-      <a class="btn" href="#agendar">Escolher horário</a>
-      
-    </div>
-        <div class="stats"><div><b>R$ 0</b><span>o exame</span></div><div><b>R$ 129</b><span>completo mais em conta</span></div><div><b>40 min</b><span>na cadeira</span></div></div>
+<body>
+
+<div class="ticker" aria-hidden="true"><div class="tk"><span>Exame de vista grátis na compra do óculos</span><span>10x sem juros no cartão</span><span>5% de desconto no Pix</span><span>Óculos pronto em 3 dias úteis</span><span>Aceitamos receita do seu médico</span><span>Ajuste e limpeza grátis para sempre</span><span>Exame de vista grátis na compra do óculos</span><span>10x sem juros no cartão</span><span>5% de desconto no Pix</span><span>Óculos pronto em 3 dias úteis</span><span>Aceitamos receita do seu médico</span><span>Ajuste e limpeza grátis para sempre</span></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Ótica Visão Certa">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1747e0"/><path d="M8 32q24-26 48 0-24 26-48 0Z" fill="#fff"/><circle cx="32" cy="32" r="10" fill="#1747e0"/><path d="m27 32 4 4 7-8" stroke="#ffd426" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Visão<span>Certa</span></b><small>Ótica · Centro de Santo André</small></span>
+    </a>
+    <nav><a href="#montar">Monte seu óculos</a><a href="#como">Como funciona</a><a href="#agenda">Exame grátis</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="btn" href="#agenda">Agendar exame</a>
+  </div>
+</header>
+
+<!-- 1 · HERO oferta-âncora -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kick" data-r>Há 26 anos no Centro de Santo André</span>
+      <h1 data-r>Óculos completo com <mark>exame de vista grátis</mark></h1>
+      <div class="price" data-r>
+        <div class="big"><small>armação + lentes com antirreflexo</small><b><sup>R$</sup>199</b></div>
+        <div class="ou">ou<b>10x de R$ 19,90</b>sem juros no cartão</div>
       </div>
-      <aside class="panel">
-        <span class="kicker">O que entra nos R$ 129</span><p>Armação da linha de entrada + lente monofocal antirreflexo, grau até 4. Acima disso, a gente fala o adicional antes de fechar.</p>
-        <div class="hero-media" style="margin-top:12px"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&h=700&q=70" alt="Armação de grau simples, pronta para prova" width="900" height="700" loading="eager" decoding="async" fetchpriority="high"></div>
-      </aside>
-    </div></header>
-<section id="agendar"><div class="wrap"><div class="sec-h rise"><span class="kicker">Agenda da semana</span><h2>Escolha o dia do exame.</h2><p>A confirmação vai no WhatsApp com dia e hora. Chegue 5 minutos antes.</p></div>
-    <div class="agenda" data-agenda data-wa="5511930729435" data-nome="Ótica Visão Certa" data-horarios="[&quot;09:00&quot;,&quot;09:30&quot;,&quot;10:00&quot;,&quot;10:30&quot;,&quot;11:00&quot;,&quot;11:30&quot;,&quot;14:00&quot;,&quot;14:30&quot;,&quot;15:00&quot;,&quot;15:30&quot;,&quot;16:00&quot;,&quot;16:30&quot;,&quot;17:00&quot;]" data-fechado="0">
-      <div class="ag-serv"><button type="button" data-ag-servico data-nome="Exame de vista" data-preco="R$ 0" data-dur="30 min" aria-pressed="true">Exame de vista<small style="display:block;font-weight:500;opacity:.75">R$ 0 · 30 min</small></button><button type="button" data-ag-servico data-nome="Exame + escolha da armação" data-preco="R$ 0" data-dur="50 min" aria-pressed="false">Exame + escolha da armação<small style="display:block;font-weight:500;opacity:.75">R$ 0 · 50 min</small></button><button type="button" data-ag-servico data-nome="Retirada e ajuste" data-preco="incluso" data-dur="15 min" aria-pressed="false">Retirada e ajuste<small style="display:block;font-weight:500;opacity:.75">incluso · 15 min</small></button><button type="button" data-ag-servico data-nome="Óculos de sol com grau" data-preco="a partir de R$ 249" data-dur="40 min" aria-pressed="false">Óculos de sol com grau<small style="display:block;font-weight:500;opacity:.75">a partir de R$ 249 · 40 min</small></button></div>
-      <div class="ag-dias" data-ag-dias aria-label="Dias"></div>
-      <div class="ag-horas" data-ag-horas aria-label="Horários"></div>
-      <p class="ag-resumo" data-ag-resumo>Escolha o serviço, o dia e o horário.</p>
-      <a class="btn is-off" data-ag-cta href="#" aria-disabled="true">Confirmar no WhatsApp</a>
-      <ul class="guarantee" style="margin-top:8px"><li>Menor de idade vem com responsável.</li><li>Traga o óculos atual: ele conta a história do grau.</li><li>Se o exame indicar algo fora da ótica, encaminhamos e não vendemos lente por vender.</li></ul>
+      <ul class="checks" data-r>
+        <li>Exame com optometrista em 15 minutos, sem pedido médico</li>
+        <li>Pronto em 3 dias úteis, com aviso no seu WhatsApp</li>
+        <li>Quebrou ou entortou? Ajuste e conserto de parafuso grátis</li>
+      </ul>
+      <div class="acts" data-r>
+        <a class="btn" href="#agenda"><svg viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm-2 8h14v10H5V10Z"/></svg>Agendar meu exame grátis</a>
+        <a class="btn ghost" href="#montar">Montar meu óculos</a>
+      </div>
     </div>
-  </div></section>
-<section id="precos"><div class="wrap"><div class="sec-h rise"><span class="kicker">Completo</span><h2>Armação e lente, um preço.</h2></div><div class="menu-rows"><article class="rise">
-          <h3>Linha de entrada</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 129</b>
-          <p>Monofocal até 4 graus, antirreflexo. · pronto em até 5 dias úteis</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Linha%20de%20entrada%20na%20%C3%93tica%20Vis%C3%A3o%20Certa%20(R%24%20129).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Linha do meio</h3><span class="dots" aria-hidden="true"></span><b class="preco">R$ 249</b>
-          <p>Acetato melhor, lente até 6 graus. · até 7 dias úteis</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Linha%20do%20meio%20na%20%C3%93tica%20Vis%C3%A3o%20Certa%20(R%24%20249).">Quero esse</a>
-        </article><article class="rise">
-          <h3>Multifocal</h3><span class="dots" aria-hidden="true"></span><b class="preco">a partir de R$ 690</b>
-          <p>Para quem já não quer tirar o óculos para ler. · até 10 dias úteis</p>
-          <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20Multifocal%20na%20%C3%93tica%20Vis%C3%A3o%20Certa%20(a%20partir%20de%20R%24%20690).">Quero esse</a>
-        </article></div></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem fez o exame</span><h2>O preço foi o que estava na plaquinha.</h2></div><div class="quotes cards"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Marquei pelo celular, fui no horário e saí com o valor fechado. Paguei os 129 e não apareceu lente escondida.”</p><footer><b>Dona Irene</b> · Aposentada, Ipiranga</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Explicaram que multifocal não é 129 e por quê. Fechei o de 690 sabendo. A adaptação levou uma semana, como avisaram.”</p><footer><b>Fábio Teles</b> · Primeiro multifocal</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dúvidas</span><h2>Antes de sentar.</h2></div><div class="faq"><details class="rise"><summary>O exame é de verdade ou isca?</summary><p>É refração para óculos. Não substitui consulta com oftalmologista se você tem doença de olho. Se aparecer sinal disso, a gente para e orienta.</p></details><details class="rise"><summary>Posso levar a receita de fora?</summary><p>Pode, se tiver menos de um ano. Aí você pula o exame e vai para a armação.</p></details><details class="rise"><summary>Criança faz?</summary><p>A partir de 7 anos, com responsável. Abaixo disso, oftalmologista infantil.</p></details></div></div></section>
-</main>
-<footer class="site"><div class="wrap">
-  <b>Ótica Visão Certa</b> · Rua Silva Bueno, 1544 — Ipiranga, São Paulo/SP<br>
-  Seg a sex, 9h às 18h · Sáb, 9h às 14h · (11) 2272-6609 · @visaocerta<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20agendar%20o%20exame%20de%20vista%20gr%C3%A1tis%20na%20%C3%93tica%20Vis%C3%A3o%20Certa.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+    <div class="hero-pic" data-r="zoom">
+      <div class="ph"><img src="../_kit/img/visao/hero.webp" alt="Cliente sorrindo com óculos novos na frente do mostruário da ótica" fetchpriority="high"></div>
+      <div class="chip c1"><span class="dot"></span><span>Hoje ainda tem <span id="livresHoje">5</span> horários<small>para exame de vista</small></span></div>
+      <div class="chip c2"><i>3</i><span>dias úteis<small>e seu óculos fica pronto</small></span></div>
+    </div>
+  </div>
+</section>
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+<!-- 2 · Números -->
+<section class="nums">
+  <div class="wrap">
+    <div><b data-count="18000">18.000</b><b>+</b><span>exames de vista feitos</span></div>
+    <div><b data-count="26">26</b><span>anos no mesmo endereço</span></div>
+    <div><b data-count="4.8">4,8</b><b>★</b><span>nota no Google (1.240 avaliações)</span></div>
+    <div><b data-count="900">900</b><b>+</b><span>armações para provar na loja</span></div>
+  </div>
+</section>
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+<!-- 3 · Montador de óculos com preço ao vivo -->
+<section class="mont" id="montar">
+  <div class="wrap">
+    <span class="kick" data-r>Sem surpresa no caixa</span>
+    <h2 data-r>Monte seu óculos e veja o <mark>preço final</mark> agora</h2>
+    <p class="sub" data-r style="margin-top:14px">É o mesmo valor que você paga na loja. Escolha, mande pelo WhatsApp e a gente já separa a armação para o dia do seu exame.</p>
+    <div class="mont-g">
+      <div>
+        <div class="passo"><h3><i>1</i>Escolha o estilo da armação</h3>
+          <div class="ops" id="arm">
+            <button class="op" data-v="99" data-n="Essencial acetato preto" data-img="arm1" aria-pressed="true"><img loading="lazy" src="../_kit/img/visao/arm1.webp" alt="Armação de acetato preta"><b>Essencial</b><span>Acetato preto, resistente e leve</span><em>R$ 99</em></button>
+            <button class="op" data-v="149" data-n="Metal leve dourado" data-img="arm4" aria-pressed="false"><img loading="lazy" src="../_kit/img/visao/arm4.webp" alt="Armações de metal dourada e prateada"><b>Metal leve</b><span>Dourado ou prata, com plaqueta de silicone</span><em>R$ 149</em></button>
+            <button class="op" data-v="199" data-n="Acetato premium" data-img="arm2" aria-pressed="false"><img loading="lazy" src="../_kit/img/visao/arm2.webp" alt="Armação redonda de acetato preta"><b>Acetato premium</b><span>Redondo ou quadrado, cores da moda</span><em>R$ 199</em></button>
+            <button class="op" data-v="459" data-n="Grife (Ray-Ban, Vogue, Arnette)" data-img="arm3" aria-pressed="false"><img loading="lazy" src="../_kit/img/visao/arm3.webp" alt="Armação de grife fina sobre caderno"><b>Grife</b><span>Ray-Ban, Vogue, Arnette originais</span><em>R$ 459</em></button>
+          </div>
+        </div>
+        <div class="passo"><h3><i>2</i>Para que você precisa?</h3>
+          <div class="ops l3" id="len">
+            <button class="op" data-v="100" data-n="Visão simples com antirreflexo" aria-pressed="true"><b>Para longe OU para perto</b><span>Visão simples com antirreflexo incluso</span><em>R$ 100</em></button>
+            <button class="op" data-v="490" data-n="Multifocal (perto e longe)" aria-pressed="false"><b>Perto e longe no mesmo óculos</b><span>Multifocal com antirreflexo, para quem tem 40+</span><em>R$ 490</em></button>
+            <button class="op" data-v="260" data-n="Ocupacional (computador)" aria-pressed="false"><b>Computador e celular</b><span>Ocupacional: tela e leitura sem dor no pescoço</span><em>R$ 260</em></button>
+          </div>
+        </div>
+        <div class="passo"><h3><i>3</i>Turbine a lente <span style="font:700 14px var(--b);color:var(--mute)">(opcional)</span></h3>
+          <div class="extras" id="ext">
+            <button class="op" data-v="60" data-n="Filtro de luz azul" aria-pressed="false"><b>Filtro de luz azul</b><span>Menos cansaço no celular e no computador</span><em>+ R$ 60</em></button>
+            <button class="op" data-v="190" data-n="Escurece no sol" aria-pressed="false"><b>Escurece no sol</b><span>Fotossensível: óculos de grau e de sol em um</span><em>+ R$ 190</em></button>
+            <button class="op" data-v="140" data-n="Lente mais fina" aria-pressed="false"><b>Lente mais fina</b><span>Para grau acima de 4: mais leve e bonita</span><em>+ R$ 140</em></button>
+          </div>
+        </div>
+      </div>
+      <aside class="resumo" id="resumo">
+        <div class="rimg"><img id="rimg" src="../_kit/img/visao/arm1.webp" alt="Armação escolhida"></div>
+        <dl id="rlist"></dl>
+        <div class="tot"><div><small>Total do óculos</small><br><b id="rtot">R$ 199</b></div><small id="rparc">10x de R$ 19,90</small></div>
+        <div class="pix" id="rpix">ou R$ 189,05 no Pix</div>
+        <a class="btn" id="rbtn" href="#">Quero esse, agendar exame</a>
+        <div class="incl">Exame de vista grátis incluso na compra</div>
+      </aside>
+    </div>
+  </div>
+</section>
+<div class="mbar" id="mbar"><div><small>Seu óculos</small><b id="mtot">R$ 199</b></div><a class="btn" id="mbtn" href="#">Agendar</a></div>
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
+<!-- 4 · Antes e depois da visão -->
+<section class="ad">
+  <div class="wrap">
+    <div>
+      <span class="kick" data-r>Arraste e compare</span>
+      <h2 data-r>Você pode estar vendo <mark>assim</mark> e nem saber</h2>
+      <p class="sub" data-r style="margin-top:14px">O grau sobe devagar e o olho se acostuma. Por isso tanta gente só percebe quando coloca o óculos novo.</p>
+      <div class="sinais">
+        <div data-r><i>🚌</i>Só lê o número do ônibus quando ele já está perto</div>
+        <div data-r><i>📱</i>Afasta o celular para ler a mensagem</div>
+        <div data-r><i>🤕</i>Dor de cabeça no fim do dia ou ao dirigir à noite</div>
+      </div>
+    </div>
+    <div class="cmp" id="cmp" data-r="zoom">
+      <img class="blur" loading="lazy" src="../_kit/img/visao/onibus.webp" alt="">
+      <img class="sharp" loading="lazy" src="../_kit/img/visao/onibus.webp" alt="Ônibus chegando no ponto, com o número nítido">
+      <span class="tg l">Sem óculos</span><span class="tg r">Com Visão Certa</span>
+      <div class="bar"></div><div class="knob">⇆</div>
+      <input type="range" min="0" max="100" value="50" aria-label="Comparar visão sem e com óculos" id="cmpr">
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Como funciona (linha de progresso + WhatsApp no celular) -->
+<section class="como" id="como">
+  <div class="wrap">
+    <span class="kick" data-r>Do exame ao óculos na mão</span>
+    <h2 data-r>Simples assim, em <mark>4 passos</mark></h2>
+    <div class="como-g">
+      <div class="etapas">
+        <div class="linha"><i id="linha"></i></div>
+        <div class="etp on" data-n="1" data-m="0"><div><h3>Você agenda pelo WhatsApp</h3><p>Escolhe o dia e o horário aqui no site. A mensagem já vai pronta, é só enviar. Sábado também tem.</p><span class="tm">⏱ 1 minuto</span></div><img loading="lazy" src="../_kit/img/visao/provando.webp" alt="Cliente experimentando armação no mostruário"></div>
+        <div class="etp" data-n="2" data-m="1"><div><h3>Exame computadorizado e com optometrista</h3><p>Primeiro o autorrefrator mede o seu grau, depois o optometrista confirma letra por letra. Você sai com a receita na mão.</p><span class="tm">⏱ 15 minutos</span></div><img loading="lazy" src="../_kit/img/visao/autorref.webp" alt="Exame no autorrefrator computadorizado"></div>
+        <div class="etp" data-n="3" data-m="2"><div><h3>Escolhe com ajuda e paga como quiser</h3><p>Mais de 900 armações. A atendente ajuda a escolher a que combina com o seu rosto e o seu grau. 10x sem juros ou 5% off no Pix.</p><span class="tm">💳 10x sem juros</span></div><img loading="lazy" src="../_kit/img/visao/prateleira.webp" alt="Mostruário com dezenas de armações"></div>
+        <div class="etp" data-n="4" data-m="3"><div><h3>Pronto em 3 dias úteis</h3><p>Avisamos no WhatsApp quando chegar do laboratório. Na retirada a gente ajusta no seu rosto e limpa sempre que você passar.</p><span class="tm">📦 3 dias úteis</span></div><img loading="lazy" src="../_kit/img/visao/exame.webp" alt="Optometrista ajustando equipamento de exame"></div>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="scr">
+          <div class="wtop"><span class="av"><svg viewBox="0 0 64 64"><path d="M8 32q24-26 48 0-24 26-48 0Z" fill="#fff"/><circle cx="32" cy="32" r="9" fill="#1747e0"/></svg></span><span><b>Ótica Visão Certa</b><small>online</small></span></div>
+          <div class="msgs" id="msgs">
+            <div class="m eu" data-g="0">Oi! Quero agendar o exame grátis 👋 Sábado de manhã dá?<small>09:12 ✓✓</small></div>
+            <div class="m ot" data-g="0">Oi, Dona Cida! Sábado 9h30 está livre. Posso confirmar? 😊<small>09:13</small></div>
+            <div class="m ot" data-g="1">Exame feito ✅ Sua receita:<div class="rx">OD −1,25 · OE −1,00<br>Adição +2,00</div><small>10:01</small></div>
+            <div class="m eu" data-g="2">Fechei a armação dourada com a lente que escurece 😍 10x no cartão<small>10:24 ✓✓</small></div>
+            <div class="m ot" data-g="3">Seu óculos chegou do laboratório! 🎉 Pode retirar a partir das 9h. Ajustamos na hora.<small>Qua 15:40</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Agenda do exame -->
+<section class="ag" id="agenda">
+  <div class="wrap">
+    <span class="kick" data-r>Exame de vista grátis na compra</span>
+    <h2 data-r>Escolha o seu <mark>horário</mark></h2>
+    <div class="ag-card" data-r>
+      <div class="pic"><img loading="lazy" src="../_kit/img/visao/exame2.webp" alt="Optometrista examinando a visão de uma cliente" style="object-position:60% 50%"><div class="tag"><b>15 minutos</b>Exame com autorrefrator e optometrista, sem pedido médico.</div></div>
+      <div class="ag-form">
+        <span class="lb">1. Qual dia?</span><div class="dias" id="dias"></div>
+        <span class="lb">2. Qual horário?</span><div class="horas" id="horas"></div>
+        <span class="livres" id="livres"></span>
+        <span class="lb">3. O exame é para quem?</span>
+        <div class="quems" id="quems"><button class="quem" aria-pressed="true">Para mim</button><button class="quem" aria-pressed="false">Meu filho(a)</button><button class="quem" aria-pressed="false">Meu pai ou mãe</button><button class="quem" aria-pressed="false">Família toda</button></div>
+        <span class="lb">4. Seu nome</span><input id="nome" placeholder="Digite seu nome" autocomplete="given-name">
+        <a class="btn blue" id="agbtn" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Confirmar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Prova social do bairro (TROCAR em ../_kit/depoimentos.js) -->
+<section class="dep">
+  <div class="wrap">
+    <span class="kick" data-r>Gente daqui do bairro</span>
+    <h2 data-r>Quem fez o exame <mark>volta e indica</mark></h2>
+    <div class="dep-g" data-depo="visao"></div>
+    <div class="fotos">
+      <img data-r loading="lazy" src="../_kit/img/visao/seu.webp" alt="Senhor sorrindo com óculos novo">
+      <img data-r data-d=".05" loading="lazy" src="../_kit/img/visao/familia.webp" alt="Família na loja">
+      <img data-r data-d=".1" loading="lazy" src="../_kit/img/visao/jovem.webp" alt="Jovem com óculos de armação transparente">
+      <img data-r data-d=".15" loading="lazy" src="../_kit/img/visao/casal.webp" alt="Casal com óculos">
+    </div>
+    <div class="goo"><b>4,8</b><span style="color:#f5b301;font-size:22px">★★★★★</span><span>1.240 avaliações no Google</span></div>
+  </div>
+</section>
+
+<!-- 8 · Dúvidas + loja -->
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div>
+      <span class="kick">Pode perguntar</span>
+      <h2 style="margin-top:12px">Dúvidas de quem vai fazer o primeiro óculos</h2>
+      <div class="loja"><img loading="lazy" src="../_kit/img/visao/loja.webp" alt="Mostruário de armações da loja" style="object-position:50% 60%"><div><b>Ótica Visão Certa</b><span>Rua Coronel Oliveira Lima, 210 · Centro, Santo André</span><span>Seg a sex 9h às 19h · Sáb 9h às 17h</span><a href="https://www.google.com/maps/search/?api=1&query=Rua+Coronel+Oliveira+Lima+Santo+Andr%C3%A9" target="_blank" rel="noopener" style="color:var(--blue);font-weight:800">Como chegar →</a></div></div>
+    </div>
+    <div>
+      <details open><summary>O exame é grátis mesmo?</summary><p>É grátis para quem faz o óculos com a gente. Se quiser só o exame, custa R$ 50, e esse valor vira desconto se você fechar o óculos em até 30 dias.</p></details>
+      <details><summary>Quem faz o exame?</summary><p>Optometrista formado e registrado, com equipamento computadorizado. Se você tiver diabetes, pressão alta, glaucoma na família ou dor no olho, a gente indica um oftalmologista parceiro.</p></details>
+      <details><summary>Tenho receita do médico. Posso usar?</summary><p>Pode e deve. Traga ou mande foto pelo WhatsApp que a gente já faz o orçamento certinho com o seu grau.</p></details>
+      <details><summary>O preço de R$ 199 é para qualquer grau?</summary><p>Vale para visão simples até 4 graus de miopia ou hipermetropia e 2 de astigmatismo, que é a maioria dos casos. Acima disso a lente mais fina sai por R$ 140 a mais, e você vê isso no montador aqui em cima.</p></details>
+      <details><summary>Nunca usei multifocal. E se eu não acostumar?</summary><p>Você tem 30 dias de garantia de adaptação. Se não acostumar, trocamos a lente sem custo.</p></details>
+      <details><summary>Fazem conserto de óculos de outra ótica?</summary><p>Fazemos. Ajuste, limpeza e troca de plaqueta são grátis. Solda e troca de haste têm orçamento na hora.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© Ótica Visão Certa · CNPJ 00.000.000/0001-00</span><span>Optometrista responsável: registro CBOO 0000</span></div></footer>
+
+<a class="wa-float" id="wafl" data-wa="Olá, Visão Certa! Vim pelo site e quero agendar meu exame de vista grátis."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.7 17.7L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.5z"/></svg><span>Falar no WhatsApp</span></a>
+
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module">
+import { iniciar, wa, depoimentos, seloDemo, reduce, isMobile } from '../_kit/kit.js';
+const FOTOS = ['dona', 'seu', 'cliente2'];
+depoimentos('visao', (d, i) => `<figure class="dep-c"><div class="who"><img loading="lazy" src="../_kit/img/visao/${FOTOS[i % 3]}.webp" alt=""><div><b>${d.nome}</b><span>${d.detalhe}</span></div></div><span class="st">${'★'.repeat(d.nota)}</span><p>${d.texto}</p></figure>`);
+const { gsap, ST } = iniciar();
+seloDemo();
+const brl = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+/* ---------- montador ---------- */
+const st = { arm: null, len: null, ext: new Set() };
+function single(id, key) {
+  const bs = [...document.querySelectorAll(`#${id} .op`)];
+  bs.forEach((b) => b.addEventListener('click', () => { bs.forEach((x) => x.setAttribute('aria-pressed', x === b)); st[key] = b; calc(); }));
+  st[key] = bs.find((b) => b.getAttribute('aria-pressed') === 'true');
+}
+single('arm', 'arm'); single('len', 'len');
+document.querySelectorAll('#ext .op').forEach((b) => b.addEventListener('click', () => {
+  const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on);
+  on ? st.ext.add(b) : st.ext.delete(b); calc();
+}));
+let shown = 199;
+function calc() {
+  const itens = [[st.arm.dataset.n, +st.arm.dataset.v], [st.len.dataset.n, +st.len.dataset.v], ...[...st.ext].map((b) => [b.dataset.n, +b.dataset.v])];
+  const tot = itens.reduce((s, i) => s + i[1], 0);
+  document.getElementById('rlist').innerHTML = itens.map(([n, v]) => `<dt>${n}</dt><dd>${brl(v)}</dd>`).join('') + '<dt>Exame de vista</dt><dd style="color:#ffd426">grátis</dd>';
+  const img = document.getElementById('rimg'), src = `../_kit/img/visao/${st.arm.dataset.img}.webp`;
+  if (!img.src.endsWith(st.arm.dataset.img + '.webp')) { img.style.opacity = 0; setTimeout(() => { img.src = src; img.style.opacity = 1; }, 200); }
+  const o = { v: shown };
+  const put = (v) => { document.getElementById('rtot').textContent = brl(Math.round(v)); document.getElementById('mtot').textContent = brl(Math.round(v)); };
+  if (gsap && !reduce) gsap.to(o, { v: tot, duration: .6, ease: 'power2.out', onUpdate: () => put(o.v) }); else put(tot);
+  shown = tot;
+  document.getElementById('rparc').textContent = `10x de ${brl(tot / 10)}`;
+  document.getElementById('rpix').textContent = `ou ${brl(tot * 0.95)} no Pix`;
+  const msg = `Olá, Visão Certa! Montei meu óculos no site:\n• Armação: ${st.arm.dataset.n}\n• Lente: ${st.len.dataset.n}${st.ext.size ? '\n• Extras: ' + [...st.ext].map((b) => b.dataset.n).join(', ') : ''}\nTotal: ${brl(tot)} (10x de ${brl(tot / 10)}).\nQuero agendar o exame de vista grátis.`;
+  ['rbtn', 'mbtn'].forEach((id) => { const a = document.getElementById(id); a.href = wa(msg); a.target = '_blank'; });
+}
+calc();
+
+/* ---------- antes/depois ---------- */
+const cmp = document.getElementById('cmp'), rng = document.getElementById('cmpr');
+const setP = (v) => cmp.style.setProperty('--p', v + '%');
+rng.addEventListener('input', () => setP(rng.value));
+
+/* ---------- agenda ---------- */
+const NOMES = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const H = ['09:00', '09:30', '10:30', '11:00', '13:30', '14:30', '15:30', '16:00', '17:00', '18:00', '18:30', '19:00'];
+const ag = { dia: '', hora: '', quem: 'Para mim' };
+const dias = document.getElementById('dias'), horas = document.getElementById('horas');
+const hoje = new Date();
+for (let i = 0, n = 0; n < 8; i++) {
+  const d = new Date(hoje); d.setDate(hoje.getDate() + i);
+  if (d.getDay() === 0) continue; n++;
+  const b = document.createElement('button'); b.className = 'dia'; b.setAttribute('aria-pressed', 'false');
+  b.innerHTML = `<small>${i === 0 ? 'hoje' : i === 1 ? 'amanhã' : NOMES[d.getDay()]}</small><b>${d.getDate()}</b>`;
+  const label = i === 0 ? 'hoje' : i === 1 ? 'amanhã' : `na ${d.toLocaleDateString('pt-BR', { weekday: 'long' })}, ${d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })},`;
+  b.onclick = () => { dias.querySelectorAll('.dia').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.dia = label; ag.hora = ''; gerarHoras(d, i === 0); upd(); };
+  dias.appendChild(b);
+}
+function gerarHoras(d, isHoje) {
+  horas.innerHTML = ''; let livres = 0;
+  const sab = d.getDay() === 6, agora = new Date().getHours();
+  H.forEach((h, k) => {
+    const b = document.createElement('button'); b.className = 'hora'; b.textContent = h; b.setAttribute('aria-pressed', 'false');
+    const hh = +h.slice(0, 2);
+    const ocupado = (d.getDate() * 7 + k * 5) % 3 === 0 || (sab && hh >= 17) || (isHoje && hh <= agora);
+    b.disabled = ocupado; if (!ocupado) livres++;
+    b.onclick = () => { horas.querySelectorAll('.hora').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.hora = h; upd(); };
+    horas.appendChild(b);
   });
+  document.getElementById('livres').textContent = livres ? `● ${livres} horários livres nesse dia` : 'Dia lotado, escolha outro';
+  if (isHoje) document.getElementById('livresHoje').textContent = Math.max(livres, 2);
+}
+document.querySelectorAll('#quems .quem').forEach((b) => b.onclick = () => { document.querySelectorAll('#quems .quem').forEach((x) => x.setAttribute('aria-pressed', x === b)); ag.quem = b.textContent; upd(); });
+const nome = document.getElementById('nome'); nome.oninput = upd;
+function upd() {
+  const n = nome.value.trim();
+  const para = { 'Para mim': '', 'Meu filho(a)': ' para meu filho(a)', 'Meu pai ou mãe': ' para meu pai/minha mãe', 'Família toda': ' para a família toda' }[ag.quem];
+  const msg = `Olá, Visão Certa! ${n ? `Meu nome é ${n}. ` : ''}Quero agendar o exame de vista grátis${para} ${ag.dia ? ag.dia : ''}${ag.hora ? ' às ' + ag.hora : ''}. Pode confirmar?`;
+  const a = document.getElementById('agbtn'); a.href = wa(msg.replace(/,?\s+\./, '.')); a.target = '_blank';
+}
+dias.children[0].click();
 
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
-
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
-})();
+/* ---------- movimento ---------- */
+const msgs = [...document.querySelectorAll('#msgs .m')];
+const showMsgs = (g) => msgs.forEach((m) => m.classList.toggle('show', +m.dataset.g <= g));
+if (gsap && !reduce) {
+  const mob = isMobile();
+  // linha de progresso preenchendo + passos acendendo + conversa no celular
+  gsap.to('#linha', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.etapas', start: 'top 60%', end: 'bottom 70%', scrub: true } });
+  document.querySelectorAll('.etp').forEach((e) => ST.create({ trigger: e, start: 'top 62%', onEnter: () => { e.classList.add('on'); if (!mob) showMsgs(+e.dataset.m); }, onLeaveBack: () => { e.classList.remove('on'); if (!mob) showMsgs(+e.dataset.m - 1); } }));
+  if (mob) ST.create({ trigger: '.phone', start: 'top 70%', once: true, onEnter: () => msgs.forEach((m, i) => setTimeout(() => m.classList.add('show'), i * 700)) });
+  // slider antes/depois: dica de movimento quando aparece
+  ST.create({ trigger: cmp, start: 'top 70%', once: true, onEnter: () => { const o = { p: 50 }; gsap.timeline().to(o, { p: 22, duration: .9, ease: 'power2.inOut', onUpdate: () => setP(o.p) }).to(o, { p: 72, duration: 1.1, ease: 'power2.inOut', onUpdate: () => setP(o.p) }).to(o, { p: 50, duration: .8, ease: 'power2.inOut', onUpdate: () => { setP(o.p); rng.value = o.p; } }); } });
+  // barra fixa de preço no celular enquanto o montador está na tela
+  if (mob) ST.create({ trigger: '#montar', start: 'top 40%', end: 'bottom 60%', onToggle: (s) => { document.getElementById('mbar').classList.toggle('on', s.isActive); document.getElementById('wafl').style.opacity = s.isActive ? 0 : 1; } });
+  gsap.to('.hero-pic .ph img', { yPercent: 8, scale: 1.06, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.from('.c1', { x: -40, opacity: 0, duration: 1, delay: .6, ease: 'back.out(1.6)' });
+  gsap.from('.c2', { x: 40, opacity: 0, duration: 1, delay: .8, ease: 'back.out(1.6)' });
+} else { showMsgs(9); }
 </script>
 </body>
 </html>
