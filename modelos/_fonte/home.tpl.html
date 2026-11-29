@@ -5,7 +5,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sites Express · Modelos ao vivo por nicho</title>
-<meta name="description" content="Veja ao vivo como fica o site do seu negócio: salão e estética, gráfica e ótica. Agenda, orçamento e pedido direto no WhatsApp.">
+<meta name="description" content="Veja ao vivo como fica o site do seu negócio: salão e estética e ótica. Agenda, orçamento e pedido direto no WhatsApp.">
 <meta name="theme-color" content="#070B16">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070B16'/%3E%3Cpath d='M18 40l10-16 8 11 4-6 6 11z' fill='%2312D68A'/%3E%3C/svg%3E">
@@ -244,7 +244,7 @@ footer a{color:#C2CBE0}
 <main id="topo">
   <section class="hero">
     <div class="wrap">
-      <span class="pill rv"><i></i>9 demos ao vivo · Salão &amp; Estética, Gráfica e Ótica</span>
+      <span class="pill rv"><i></i>6 demos ao vivo · Salão &amp; Estética e Ótica</span>
       <h1 class="rv" style="--d:80ms">Seu negócio com um site que <span class="gr">vende sozinho</span> no WhatsApp.</h1>
       <p class="sub rv" style="--d:160ms">Marca própria, fotos reais e uma página feita pro jeito que o seu cliente compra: agenda, orçamento ou pedido, tudo chegando pronto no seu WhatsApp.</p>
       <div class="ctas rv" style="--d:240ms">
@@ -260,14 +260,14 @@ footer a{color:#C2CBE0}
         <div class="lid" id="lid">
           <div class="screen" id="screen">
             <div class="reel on" data-nome="Lumiê Atelier de Cor" data-url="../beleza/1/"><img src="img/tela-beleza-1.webp" width="1024" height="3200" alt="Demo Lumiê Atelier de Cor rolando"></div>
-            <div class="reel" data-nome="Na Hora Gráfica" data-url="../grafica/2/"><img src="img/tela-grafica-2.webp" width="1024" height="3200" alt="Demo Na Hora Gráfica rolando" loading="lazy"></div>
+            <div class="reel" data-nome="Sálvia Estética Avançada" data-url="../beleza/2/"><img src="img/tela-beleza-2.webp" width="1024" height="3200" alt="Demo Sálvia Estética Avançada rolando" loading="lazy"></div>
             <div class="reel" data-nome="Ótica Visão Certa" data-url="../otica/2/"><img src="img/tela-otica-2.webp" width="1024" height="3200" alt="Demo Ótica Visão Certa rolando" loading="lazy"></div>
           </div>
         </div>
         <div class="base"></div>
       </div>
-      <div class="glass g1" data-px="-40"><b><i class="n" data-count="9">9</i></b><span>demos prontas pra mostrar</span></div>
-      <div class="glass g2" data-px="-90"><b><i class="n" data-count="3">3</i> nichos</b><span>estruturas diferentes em cada</span></div>
+      <div class="glass g1" data-px="-40"><b><i class="n" data-count="6">6</i></b><span>demos prontas pra mostrar</span></div>
+      <div class="glass g2" data-px="-90"><b><i class="n" data-count="2">2</i> nichos</b><span>estruturas diferentes em cada</span></div>
       <div class="glass g3" data-px="-60"><b><i class="n" data-count="100">100</i>%</b><span>pensado pro celular</span></div>
       <div class="glass g4" data-px="-120"><b>1 toque</b><span>e a mensagem chega pronta</span></div>
     </div>
@@ -446,7 +446,7 @@ footer a{color:#C2CBE0}
   $('#screen').addEventListener('click',function(){ location.href=reels[ri].dataset.url });
   $('#screen').style.cursor='pointer';
 
-  /* abas de nicho (com #salao, #grafica, #otica no endereço) */
+  /* abas de nicho (com #salao, #otica no endereço) */
   var tabs=$$('.tab');
   function sel(k,focus){
     tabs.forEach(function(t){ var on=t.dataset.k===k; t.setAttribute('aria-selected',on); $('#p-'+t.dataset.k).hidden=!on; if(on&&focus)t.focus() });

@@ -15,7 +15,7 @@ import { renderSpec } from './templates/render-page.mjs';
 import { WHATSAPP } from './templates/contato.mjs';
 
 /* Nichos que aparecem no hub /modelos/ e no QR (os demais continuam no repo, ocultos). */
-const VISIVEIS = ['beleza', 'grafica', 'otica'];
+const VISIVEIS = ['beleza', 'otica'];
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -268,6 +268,7 @@ for (const f of files.sort()) {
 
 let pages = 0;
 for (const nicho of all) {
+  if (!VISIVEIS.includes(nicho.slug)) continue;
   for (const v of nicho.variants) {
     const outDir = join(ROOT, nicho.slug, String(v.slug));
     await mkdir(outDir, { recursive: true });

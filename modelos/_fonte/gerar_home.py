@@ -16,17 +16,6 @@ NICHOS=[
    funil=['Livres hoje','Monte e reserve'],tech=['Horários livres calculados pela hora','Cardápio com sacola','Clube com economia calculada'],
    apres='Studio de bairro: mostre o “livres hoje” e monte a sacola com ela.',cor='#C8102E'),
  ]),
- ('grafica','grafica','Gráfica','Para gráfica offset, gráfica rápida de balcão e loja de brindes.',[
-  dict(n='1',nome='Pilar Gráfica',tipo='Offset corporativa',local='Barra Funda · SP',mod=11,un='módulos',
-   funil=['Promessa','Prova de cor','Produtos','Processo','Orçamento'],tech=['Chapas CMYK entrando em registro','Trilho de acabamentos','Ordem de serviço ao vivo'],
-   apres='Gráfica que atende empresa: role até as chapas de cor se encaixarem.',cor='#00A0E3'),
-  dict(n='2',nome='Na Hora Gráfica',tipo='Gráfica rápida de balcão',local='Vila Assunção · Santo André',mod=8,un='módulos',
-   funil=['Urgência','Preço na vitrine','Pedido no WhatsApp','Entrega'],tech=['Relógio real até o corte das 11h','Conversa de WhatsApp montando no scroll','Slider de arquivo antes/depois'],
-   apres='Gráfica de balcão: aponte o relógio do corte e o preço já na vitrine.',cor='#E0B800'),
-  dict(n='3',nome='Mimo Brindes',tipo='Brindes e kits para empresas',local='Pinheiros · SP',mod=5,un='módulos',
-   funil=['Ocasião','Monte o kit','Pedido'],tech=['Itens voando para a caixa','Prévia do nome na ecobag','Preço por pessoa com desconto'],
-   apres='Brindes: deixe ela digitar o nome da empresa e ver a ecobag mudar.',cor='#FF6F59'),
- ]),
  ('otica','otica','Ótica','Para ótica boutique, ótica popular e ótica infantil/esportiva.',[
   dict(n='1',nome='Óptica Áurea',tipo='Boutique de grife',local='Vila Nova Conceição · SP',mod=10,un='módulos',
    funil=['Desejo','Coleções','Visagismo','Atendimento','Agenda'],tech=['Lente que desembaça com o scroll','Quiz de rosto e estilo','Coleções em trilho horizontal'],
