@@ -1,1026 +1,431 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="js">
+<html lang="pt-BR" data-artesanal="grafica-3">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mimo Brindes — Caneca, camiseta e kit que a equipe usa</title>
-<meta name="description" content="Brindes personalizados em São Paulo. Monte o kit, veja o valor e feche pelo WhatsApp.">
-<meta name="theme-color" content="#C2185B">
-<meta property="og:title" content="Mimo Brindes — Caneca, camiseta e kit que a equipe usa">
-<meta property="og:description" content="Brindes personalizados em São Paulo. Monte o kit, veja o valor e feche pelo WhatsApp.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&h=630&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mimo Brindes · Kits personalizados para equipe e clientes · Pinheiros, SP</title>
+<meta name="description" content="Canecas, ecobags, cadernos e garrafas com a sua marca. Mockup grátis em 24h, amostra física e kit embalado por pessoa. Pinheiros, São Paulo.">
+<meta name="theme-color" content="#FF5C39">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23FF5C39'/%3E%3Cpath d='M18 44V22l14 14 14-14v22' fill='none' stroke='%23FFF4E8' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,100;1,9..144,400..700,100&family=DM+Sans:opsz,wght@9..40,400..800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-/* Base das 18 demos. O visual de cada página vem de [data-layout] + variáveis. */
-:root{--r:14px;--r-lg:22px;--shadow:0 12px 32px rgba(20,16,12,.07);--soft:#f4f0ea}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans),system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-button,input{font:inherit;color:inherit}
+:root{--creme:#FFF4E8;--creme2:#FBE7D3;--coral:#FF5C39;--coral2:#E8482A;--cacau:#2A1A12;--cacau2:#4A3528;--salvia:#A7BFA3;--blush:#FFD8C9;--linha:#EBD6C1;
+  --disp:'Fraunces',Georgia,serif;--f:'DM Sans',system-ui,sans-serif;--max:1200px;--r:26px}
+*{margin:0;padding:0;box-sizing:border-box}
+.grid>*{min-width:0}
+body{font-family:var(--f);background:var(--creme);color:var(--cacau);line-height:1.55;font-size:16.5px;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3,h4{font-family:var(--display),Georgia,serif;font-weight:560;letter-spacing:-.03em;line-height:1.02;margin:0}
-p{margin:0}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:100}
-.skip:focus{left:8px}
-.wrap{width:min(1140px,calc(100% - 32px));margin-inline:auto}
-.progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:80}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--disp);font-variation-settings:'SOFT' 100;font-weight:600;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:clamp(34px,5.4vw,62px)}
+h2 i,h1 i{font-style:italic;color:var(--coral)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:.04em;color:var(--coral2);background:#fff;border:1px solid var(--linha);padding:7px 12px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;font:700 16px/1 var(--f);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-c{background:var(--coral);color:#fff;box-shadow:0 14px 30px -12px rgba(255,92,57,.75)}
+.btn-c:hover{background:var(--coral2)}
+.btn-k{background:var(--cacau);color:var(--creme)}
+.btn-o{background:#fff;color:var(--cacau);box-shadow:inset 0 0 0 1.5px var(--cacau)}
+.wa-ico{width:20px;height:20px;flex:0 0 auto}
 
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--display),serif;font-weight:620;font-size:18px;text-decoration:none;letter-spacing:-.03em}
-.nav-links{display:none;gap:18px}
-.nav-links a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;border-radius:var(--r);padding:12px 16px;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.is-off{opacity:.45;pointer-events:none}
-.nav-burger{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px}
-.nav-panel{position:absolute;left:12px;right:12px;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;gap:8px;box-shadow:var(--shadow);z-index:50}
-.nav-panel[hidden]{display:none !important}
-.nav-panel a{text-decoration:none;padding:10px 8px;border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:50;background:rgba(255,244,232,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.logo b{font-family:var(--disp);font-size:26px;font-weight:700;letter-spacing:-.03em;font-variation-settings:'SOFT' 100}
+.logo small{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cacau2);margin-left:2px}
+.top nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none}
+.top .btn{padding:12px 18px;font-size:14.5px}
+@media(min-width:900px){.top nav{display:flex}}
 
-/* hero */
-.hero{position:relative}
-.hero h1{font-size:clamp(40px,8vw,78px);margin:12px 0 14px}
-.hero h1 em{font-style:italic;font-weight:500;color:var(--acc)}
-.lede{color:var(--mut);font-size:17.5px;max-width:38rem}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.hero-media{position:relative;overflow:hidden;border-radius:var(--r-lg)}
-.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.cap{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-radius:999px;padding:6px 10px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px;margin-top:26px}
-.stats b{display:block;font-family:var(--display),serif;font-size:clamp(22px,4vw,28px);letter-spacing:-.03em}
-.stats span{color:var(--mut);font-size:13px}
+/* 1 HERO-ESTÚDIO */
+.hero .wrap{display:grid;gap:34px;padding-top:24px;padding-bottom:70px;align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,84px);margin:18px 0 18px}
+.hero .lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--cacau2);max-width:30em}
+.hero .provas{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-weight:600;font-size:14.5px}
+.hero .provas span::before{content:"✿ ";color:var(--coral)}
+.estudio{background:#fff;border-radius:34px;padding:14px;box-shadow:0 40px 80px -40px rgba(42,26,18,.35);border:1px solid var(--linha)}
+.palco{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;container-type:inline-size;background:#ddd}
+.palco .cena{position:absolute;inset:0;opacity:0;transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1);transform:scale(1.04)}
+.palco .cena.on{opacity:1;transform:none}
+.palco .cena img{width:100%;height:100%;object-fit:cover}
+.marca{position:absolute;left:var(--x);top:var(--y);width:var(--w);transform:translate(-50%,-50%) rotate(var(--rot,0deg));text-align:center;color:var(--cor);mix-blend-mode:multiply;pointer-events:none;line-height:1;word-break:break-word}
+.marca .nm{display:block;font-size:var(--fs,7cqw);font-weight:800;letter-spacing:-.02em;transition:transform .35s}
+.marca .sb{display:block;font-size:2.1cqw;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin-top:1.4cqw;opacity:.85}
+.marca.laser{mix-blend-mode:screen;color:rgba(255,255,255,.82)}
+.marca.pop .nm{animation:carimba .45s cubic-bezier(.2,.8,.3,1.4)}
+@keyframes carimba{0%{transform:scale(1.35);opacity:.2}100%{transform:none;opacity:1}}
+.st-moderna .nm{font-family:var(--f)}
+.st-classica .nm{font-family:var(--disp);font-style:italic;font-weight:600}
+.st-manuscrita .nm{font-family:'Caveat',cursive;font-weight:600;font-size:calc(var(--fs,7cqw)*1.35)}
+.selo-live{position:absolute;top:14px;left:14px;background:rgba(42,26,18,.82);color:#fff;font-size:12.5px;font-weight:700;padding:7px 11px;border-radius:999px;display:flex;gap:7px;align-items:center;backdrop-filter:blur(6px)}
+.selo-live i{width:7px;height:7px;border-radius:50%;background:#7CE38B}
+.prods{position:absolute;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px;border-radius:18px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:5}
+.prods button{border:2px solid transparent;border-radius:13px;overflow:hidden;cursor:pointer;background:none;padding:0;position:relative;aspect-ratio:1.25}
+.prods button img{width:100%;height:100%;object-fit:cover}
+.prods button span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(42,26,18,.75));color:#fff;font-size:11.5px;font-weight:700;padding:12px 2px 4px}
+.prods button[aria-pressed=true]{border-color:var(--coral)}
+.ctrl{display:grid;gap:12px;margin-top:14px}
+.ctrl label.t{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cacau2)}
+.ctrl input[type=text]{width:100%;font:600 17px var(--f);padding:14px 16px;border-radius:14px;border:1.5px solid var(--linha);background:var(--creme)}
+.ctrl input[type=text]:focus{outline:none;border-color:var(--coral)}
+.linha2{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.cores{display:flex;gap:8px}
+.cores button{width:32px;height:32px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--linha);cursor:pointer}
+.cores button[aria-pressed=true]{box-shadow:0 0 0 2.5px var(--cacau)}
+.estilos{display:flex;gap:6px;background:var(--creme);padding:4px;border-radius:999px}
+.estilos button{border:0;background:none;padding:8px 12px;border-radius:999px;font:700 13.5px var(--f);cursor:pointer;color:var(--cacau2)}
+.estilos button[aria-pressed=true]{background:var(--cacau);color:#fff}
+.estudio .btn{width:100%;margin-top:14px}
+@media(min-width:980px){.hero .wrap{grid-template-columns:1fr 450px;padding-top:30px;align-items:start}.hero .wrap>div:first-child{padding-top:60px}}
 
-.hero-split{display:grid;gap:28px;padding:28px 0 48px;align-items:center}
-.hero-bleed{min-height:92svh;display:grid;align-items:end;color:#fff;background:#111 center/cover no-repeat}
-.hero-bleed .wrap{padding:28px 0 96px;background:linear-gradient(transparent,rgba(0,0,0,.72));width:100%;max-width:none;padding-inline:max(16px,calc((100% - 1140px)/2))}
-.hero-bleed h1 em{color:#fff}
-.hero-bleed .lede{color:rgba(255,255,255,.86)}
-.hero-panel{display:grid;gap:18px;padding:22px 0 36px}
-.hero-panel .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;box-shadow:var(--shadow)}
+/* 2 OCASIÕES */
+.ocas{padding:70px 0 80px;background:var(--creme2)}
+.ocas .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.carrossel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 20px 20px;scroll-padding:20px;scrollbar-width:none;cursor:grab}
+.carrossel::-webkit-scrollbar{display:none}
+.oc{flex:0 0 min(80vw,340px);scroll-snap-align:start;background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 40px -28px rgba(42,26,18,.4);transition:transform .3s}
+.oc:hover{transform:translateY(-4px) rotate(-.4deg)}
+.oc figure{aspect-ratio:5/4;overflow:hidden}
+.oc figure img{width:100%;height:100%;object-fit:cover}
+.oc .tx{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.oc h3{font-size:26px}
+.oc .kitd{font-size:14.5px;color:var(--cacau2)}
+.oc .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px dashed var(--linha);font-size:13.5px}
+.oc .meta b{font-family:var(--disp);font-size:22px}
+.oc .antec{display:inline-block;font-size:12px;font-weight:700;color:#3F6B3A;background:#E5EFE3;padding:5px 9px;border-radius:999px;align-self:flex-start}
+.oc button{margin-top:12px;border:0;background:var(--cacau);color:#fff;font:700 14px var(--f);padding:12px;border-radius:999px;cursor:pointer}
+@media(min-width:1240px){.carrossel{padding-left:calc((100vw - var(--max))/2 + 20px)}}
+.dica{font-size:13px;color:var(--cacau2);display:flex;align-items:center;gap:8px}
 
-/* sections */
-section{padding:64px 0}
-.sec-h{margin-bottom:22px;max-width:40rem}
-.sec-h h2{font-size:clamp(30px,5vw,52px);margin:8px 0}
-.sec-h p{color:var(--mut)}
+/* 3 MONTE O KIT */
+.kit{padding:90px 0}
+.kit .grid{display:grid;gap:26px;margin-top:34px;align-items:start}
+.itens{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.it{background:#fff;border-radius:20px;overflow:hidden;border:2px solid transparent;transition:.2s;display:flex;flex-direction:column}
+.it.on{border-color:var(--coral);box-shadow:0 14px 30px -18px rgba(255,92,57,.8)}
+.it figure{aspect-ratio:1;overflow:hidden;background:#eee}
+.it figure img{width:100%;height:100%;object-fit:cover}
+.it .tx{padding:12px 12px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.it b{font-size:15px}
+.it small{font-size:12.5px;color:var(--cacau2);line-height:1.3}
+.it .pr{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px}
+.it .pr span{font-family:var(--disp);font-weight:700;font-size:19px}
+.it button{width:34px;height:34px;border-radius:50%;border:0;background:var(--cacau);color:#fff;font-size:20px;line-height:1;cursor:pointer;transition:.2s}
+.it.on button{background:var(--coral);transform:rotate(45deg)}
+@media(min-width:700px){.itens{grid-template-columns:repeat(4,1fr)}}
+.caixa{background:var(--cacau);color:var(--creme);border-radius:30px;padding:24px 22px;position:relative}
+.caixa h3{font-size:26px;color:#fff}
+.box{position:relative;height:190px;margin:18px 0 8px;display:grid;place-items:end center}
+.box .fundo{position:absolute;bottom:0;left:8%;right:8%;height:120px;background:linear-gradient(#C99A6B,#B07F51);border-radius:6px 6px 14px 14px;box-shadow:inset 0 10px 0 rgba(0,0,0,.12)}
+.box .frente{position:absolute;bottom:0;left:8%;right:8%;height:76px;background:linear-gradient(#D7A877,#C08D5C);border-radius:4px 4px 14px 14px;z-index:3;display:grid;place-items:center;font-family:var(--disp);font-weight:700;color:var(--cacau);font-size:19px;letter-spacing:-.01em}
+.box .tampa{position:absolute;bottom:118px;left:2%;width:46%;height:20px;background:#D7A877;border-radius:4px;transform-origin:0 100%;transform:rotate(-24deg);z-index:1}
+.box .tampa.d{left:auto;right:2%;transform-origin:100% 100%;transform:rotate(24deg)}
+.dentro{position:absolute;bottom:58px;left:12%;right:12%;display:flex;justify-content:center;align-items:flex-end;gap:4px;z-index:2;height:120px}
+.dentro img{width:58px;height:58px;border-radius:14px;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.3);animation:cai .55s cubic-bezier(.3,1.4,.5,1) both}
+.dentro img:nth-child(odd){transform:rotate(-6deg)}.dentro img:nth-child(even){transform:rotate(5deg) translateY(-10px)}
+@keyframes cai{from{opacity:0;translate:0 -110px}to{opacity:1;translate:0 0}}
+.vazio{position:absolute;bottom:92px;left:0;right:0;text-align:center;font-size:14px;color:#E6CBB3;z-index:4}
+.qtd{margin-top:14px}
+.qtd .l{display:flex;justify-content:space-between;font-weight:700;font-size:14.5px}
+.qtd input{width:100%;accent-color:var(--coral);margin-top:10px}
+.faixas{display:flex;justify-content:space-between;font-size:11.5px;color:#D4BBA6;margin-top:4px}
+.linhas{margin-top:16px;border-top:1px dashed #5E4636;padding-top:14px;display:grid;gap:8px;font-size:14.5px}
+.linhas div{display:flex;justify-content:space-between;gap:10px}
+.linhas span:first-child{color:#D9C2AE}
+.tot{font-family:var(--disp);font-size:40px;font-weight:700;color:#fff;line-height:1}
+.op-emb{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;cursor:pointer}
+.op-emb input{accent-color:var(--coral);width:18px;height:18px}
+.caixa .btn{width:100%;margin-top:16px}
+@media(min-width:1000px){.kit .grid{grid-template-columns:1.45fr 1fr}.caixa{position:sticky;top:90px}}
 
-/* menu styles */
-.menu-rows{display:grid}
-.menu-rows article{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line);align-items:end}
-.menu-rows article p{grid-column:1/-1;color:var(--mut);font-size:14.5px}
-.menu-rows article a{grid-column:1/-1;justify-self:start}
-.menu-rows .preco{font-family:var(--display),serif;font-size:22px}
-.dots{height:1px;align-self:end;margin-bottom:8px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
-.menu-cards{display:grid;gap:12px}
-.menu-cards article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.menu-cards img{width:100%;height:180px;object-fit:cover}
-.menu-cards .pad{padding:14px}
-.menu-cards h3{font-size:22px}
-.menu-snap{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.menu-snap article{scroll-snap-align:start;background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.menu-snap img{height:220px;width:100%;object-fit:cover}
-.menu-snap .pad{padding:14px}
-.menu-table{width:100%;border-collapse:collapse}
-.menu-table th,.menu-table td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.menu-table th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+/* 4 DO MOCKUP À MESA (sticky) */
+.jornada{padding:90px 0;background:#fff}
+.jornada .grid{display:grid;gap:30px;margin-top:40px}
+.vitrine{display:none}
+.vitrine .fr{position:relative;aspect-ratio:4/5;border-radius:30px;overflow:hidden}
+.vitrine img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s,transform 1.2s;transform:scale(1.06)}
+.vitrine img.on{opacity:1;transform:none}
+.vitrine .pg{display:flex;gap:6px;margin-top:14px}
+.vitrine .pg i{flex:1;height:4px;border-radius:2px;background:var(--linha);transition:.4s}
+.vitrine .pg i.on{background:var(--coral)}
+.etapas{display:grid;gap:16px}
+.et{padding:24px;border-radius:24px;background:var(--creme);transition:.4s}
+.et img.mob{border-radius:18px;margin-bottom:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.et .n{font-family:var(--disp);font-style:italic;color:var(--coral);font-size:20px}
+.et h3{font-size:30px;margin:4px 0 8px}
+.et p{color:var(--cacau2)}
+.et ul{list-style:none;margin-top:12px;display:grid;gap:6px;font-size:14.5px}
+.et li::before{content:"✓ ";color:#3F6B3A;font-weight:800}
+div.mob{display:block}
+@media(min-width:980px){div.mob{display:none!important}.jornada .grid{grid-template-columns:1fr 1fr;gap:60px}.vitrine{display:block;position:sticky;top:100px;align-self:start}.et{min-height:62vh;display:flex;flex-direction:column;justify-content:center;background:none;opacity:.35}.et.on{opacity:1}.et:first-child{min-height:88vh;justify-content:flex-start;padding-top:12vh}.et img.mob{display:none}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:60px}
+.numeros div{background:var(--creme);border-radius:22px;padding:20px 16px;text-align:center}
+.numeros b{display:block;font-family:var(--disp);font-size:clamp(24px,4.4vw,48px);white-space:nowrap;font-weight:700;color:var(--coral)}
+.numeros span{font-size:13.5px;color:var(--cacau2)}
+.deps{display:grid;gap:16px;margin-top:40px}
+.dep{background:var(--creme);border-radius:26px;padding:24px}
+.dep blockquote{font-family:var(--disp);font-size:20px;line-height:1.35;font-variation-settings:'SOFT' 100}
+.dep .q{display:flex;gap:12px;align-items:center;margin-top:16px}
+.dep .av{width:44px;height:44px;border-radius:50%;background:var(--salvia);display:grid;place-items:center;font-weight:800;color:var(--cacau)}
+.dep b{display:block;font-size:15px}.dep small{font-size:12.5px;color:var(--cacau2);display:block;line-height:1.35}
+@media(min-width:900px){.deps{grid-template-columns:repeat(3,1fr)}}
 
-/* sticky stack */
-.stack{padding-top:20px}
-.stack-card{position:sticky;top:calc(64px + var(--i)*14px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;margin-bottom:14px;min-height:46vh;box-shadow:var(--shadow);display:grid;gap:12px;align-content:center}
-.stack-card .n{font-family:var(--display),serif;font-size:42px;color:var(--acc)}
-.stack-card img{width:100%;height:180px;object-fit:cover;border-radius:var(--r)}
+/* 5 FAQ + final */
+.faq{padding:90px 0 70px}
+.faq .grid{display:grid;gap:30px}
+.faq details{background:#fff;border-radius:20px;margin-bottom:10px;border:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--coral);font-size:24px;line-height:1;transition:.25s}
+.faq details[open] summary::after{transform:rotate(135deg)}
+.faq details p{padding:0 20px 20px;color:var(--cacau2)}
+@media(min-width:980px){.faq .grid{grid-template-columns:.8fr 1.2fr}}
+.final{margin:0 20px 20px;border-radius:40px;background:var(--coral);color:#fff;padding:70px 24px;text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(38px,6.5vw,78px);max-width:13em;margin:0 auto}
+.final h2 i{color:var(--cacau)}
+.final p{margin:16px auto 0;max-width:32em;font-size:18px}
+.final .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.final .bolha{position:absolute;border-radius:50%;background:rgba(255,255,255,.14)}
+footer{padding:30px 0 100px;font-size:14px;color:var(--cacau2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.wa-flut{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--cacau);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.wa-flut i{width:26px;height:26px;border-radius:50%;background:#25D366;display:grid;place-items:center}
+.wa-flut .wa-ico{width:16px;height:16px}
 
-/* before after */
-.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;background:#ddd;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.ba input[type=range]{position:absolute;inset:auto 0 12px 0;width:calc(100% - 24px);margin-inline:auto;z-index:2;accent-color:var(--acc)}
-.ba-tag{position:absolute;top:12px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border-radius:999px}
-.ba-tag-a{left:12px}
-.ba-tag-d{right:12px}
-.ba-note{color:var(--mut);font-size:13px;margin-top:8px}
-
-/* packs */
-.packs{display:grid;gap:12px}
-.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px;align-content:start}
-.pack.best{background:var(--ink);color:var(--bg);border-color:transparent}
-.pack.best p,.pack.best li{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.pack .valor{font-family:var(--display),serif;font-size:36px}
-.pack ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.pack .tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-
-/* team + quotes */
-.team{display:grid;gap:12px}
-.member{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center}
-.member img{width:72px;height:72px;object-fit:cover;border-radius:50%}
-.member span{display:block;color:var(--mut);font-size:14px}
-.quotes{display:grid;gap:14px}
-.quote{margin:0}
-.quote p{font-family:var(--display),serif;font-size:clamp(22px,3vw,32px);line-height:1.25}
-.quote footer{margin-top:10px;color:var(--mut);font-size:14px}
-.stars{color:var(--acc);letter-spacing:.1em;font-size:13px}
-
-/* faq loc final */
-.faq details{border-top:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq p{color:var(--mut);margin-top:8px}
-.loc{display:grid;gap:12px}
-.loc iframe{width:100%;height:240px;border:0;border-radius:var(--r-lg);background:var(--soft)}
-.final{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:28px 20px;display:grid;gap:12px}
-.final p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
-.final .btn{background:var(--acc);color:var(--on-acc)}
-
-/* urgency */
-.urgency{background:var(--acc);color:var(--on-acc);font-size:13.5px;font-weight:700;text-align:center;padding:8px 14px}
-
-/* steps / guarantee */
-.steps{display:grid;gap:10px;counter-reset:s}
-.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 14px 58px;position:relative}
-.steps{padding:0;margin:0}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:800;font-size:14px}
-.guarantee{display:grid;gap:10px}
-.guarantee article{padding:14px 0;border-top:1px solid var(--line)}
-
-/* film */
-.film .track{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
-.film figure{margin:0;scroll-snap-align:start}
-.film img{height:240px;width:100%;object-fit:cover;border-radius:var(--r)}
-.film figcaption{font-size:13px;color:var(--mut);margin-top:6px}
-.film-nav{display:flex;gap:8px;margin-top:10px}
-.film-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
-
-/* tabs */
-.tablist{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
-.tablist button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
-.tablist button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.proto{display:grid;gap:8px;margin-top:8px}
-.proto div{display:grid;grid-template-columns:42px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
-.proto b{font-family:var(--display),serif;font-size:20px;color:var(--acc)}
-
-/* agenda */
-.agenda{display:grid;gap:14px}
-.ag-serv,.ag-dias,.ag-horas{display:flex;flex-wrap:wrap;gap:8px}
-.ag-serv button,.ag-dias button,.ag-horas button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:8px 10px;min-height:44px;cursor:pointer}
-.ag-dias button{display:grid;min-width:58px;text-align:center;line-height:1.1}
-.ag-dias button span{font-size:11px;color:var(--mut);text-transform:uppercase}
-.ag-serv button[aria-pressed="true"],.ag-dias button[aria-pressed="true"],.ag-horas button[aria-pressed="true"],.sim button[aria-pressed="true"],.chips button[aria-pressed="true"],.config button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
-.ag-horas button:disabled{opacity:.35;text-decoration:line-through}
-.ag-resumo{font-weight:700}
-
-/* shop */
-.shop-grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
-.pcard img{height:140px;width:100%;object-fit:cover}
-.pcard .pad{padding:10px;display:grid;gap:6px}
-.pcard h3{font-size:16px;font-family:var(--sans),sans-serif;letter-spacing:0;font-weight:730}
-.pcard .preco{font-weight:800}
-.pcard button,.add{border:0;background:var(--acc);color:var(--on-acc);border-radius:999px;min-height:40px;cursor:pointer;font-weight:750}
-.pcard button.added{transform:scale(.97)}
-.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
-.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;min-height:40px;cursor:pointer;white-space:nowrap}
-.bag-fab{position:fixed;left:16px;bottom:16px;z-index:45;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 16px;font-weight:800;cursor:pointer;min-height:48px}
-.bag-fab[hidden]{display:none !important}
-.bag{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;display:grid;align-items:end}
-.bag[hidden]{display:none}
-.bag-panel{background:var(--card);color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px 24px;max-height:82svh;overflow:auto}
-.bag-panel header{display:flex;justify-content:space-between;align-items:center}
-.bag-panel header button{border:0;background:transparent;font-size:28px;width:44px;height:44px;cursor:pointer}
-.bag-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.bag-row small{display:block;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer}
-.bag-panel footer{display:grid;gap:10px;margin-top:8px}
-.bag-empty{color:var(--mut)}
-
-/* sim + quiz */
-.sim{display:grid;gap:16px}
-.sim-step{display:grid;gap:8px}
-.sim-step h3{font-size:18px;font-family:var(--sans),sans-serif;letter-spacing:0}
-.sim-step .opts{display:flex;flex-wrap:wrap;gap:8px}
-.sim-step button{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;min-height:44px;cursor:pointer;text-align:left}
-.sim-box{background:var(--ink);color:var(--bg);border-radius:var(--r-lg);padding:18px;display:grid;gap:8px}
-.sim-box output{font-family:var(--display),serif;font-size:48px}
-.quiz-step{display:grid;gap:10px}
-.quiz-step button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px;min-height:52px;cursor:pointer}
-.quiz-result{display:grid;gap:10px}
-
-/* wa float */
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa59;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 16px;min-height:48px;display:inline-flex;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-
-footer.site{padding:28px 0 96px;color:var(--mut);font-size:13px;display:grid;gap:6px}
-footer.site a{color:var(--mut)}
-
-/* motion */
-.rise{opacity:1}
-.js .rise{opacity:0;transform:translateY(18px)}
-.js .rise.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-@supports (animation-timeline:view()){
-  .js .rise{opacity:1;transform:none;animation:rise both;animation-timeline:view();animation-range:entry 0% cover 32%}
-}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .rise,.rise{opacity:1;transform:none;animation:none;transition:none}
-  [data-parallax]{transform:none!important}
-}
-
-@media (max-width:879px){
-  .nav-cta{display:none}
-}
-@media (min-width:880px){
-  .nav-links{display:flex}
-  .nav-burger,.nav-panel{display:none!important}
-  .hero-split{grid-template-columns:1.05fr .95fr;gap:48px;padding:48px 0 72px}
-  .hero-media img{aspect-ratio:5/6;max-height:78svh}
-  .hero-panel{grid-template-columns:1.1fr .9fr;align-items:center;padding:48px 0 64px}
-  .menu-cards{grid-template-columns:repeat(3,1fr)}
-  .menu-snap{grid-auto-columns:32%}
-  .packs{grid-template-columns:repeat(3,1fr)}
-  .team{grid-template-columns:1fr 1fr}
-  .quotes.cards{grid-template-columns:1fr 1fr 1fr}
-  .loc{grid-template-columns:.8fr 1.2fr;align-items:center}
-  .shop-grid{grid-template-columns:repeat(3,1fr)}
-  .pcard img{height:190px}
-  .stack-card{grid-template-columns:1.1fr .9fr;align-items:center;min-height:62vh}
-  .film .track{grid-auto-columns:31%}
-  .guarantee{grid-template-columns:1fr 1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  section{padding:88px 0}
-}
-@media (min-width:1100px){
-  .shop-grid.four{grid-template-columns:repeat(4,1fr)}
-}
-
-/* Diferenças estruturais. Cores ficam no style de cada página. */
-
-body[data-layout="editorial"]{--r:0px;--r-lg:2px;--shadow:none}
-body[data-layout="editorial"] h1{font-weight:500}
-body[data-layout="editorial"] .menu-rows article{grid-template-columns:auto 1fr auto;align-items:end}
-body[data-layout="editorial"] .menu-rows article p{grid-column:1 / -1}
-body[data-layout="editorial"] .dots{height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px);margin:0 8px 8px}
-body[data-layout="editorial"] .quote p{font-size:clamp(28px,4vw,46px);font-weight:500}
-
-body[data-layout="clinic"]{--r:18px;--r-lg:28px}
-body[data-layout="clinic"] .hero-panel .panel{border-width:0;background:var(--soft)}
-body[data-layout="clinic"] .stack-card{min-height:auto}
-body[data-layout="clinic"] h1{font-weight:560}
-
-body[data-layout="mosaic"]{--r:22px;--r-lg:28px}
-body[data-layout="mosaic"] .nav{background:rgba(12,10,9,.8);color:#f6f1ea;border-color:transparent}
-body[data-layout="mosaic"] .nav-links a{color:#d9cfc3}
-body[data-layout="mosaic"] .menu-cards{grid-template-columns:1fr}
-body[data-layout="mosaic"] .menu-cards article:nth-child(3n){grid-column:auto}
-
-body[data-layout="press"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="press"] h1{font-weight:650}
-body[data-layout="press"] .kicker{border-top:2px solid var(--acc);border-bottom:1px solid var(--ink);padding:6px 0;letter-spacing:.18em}
-body[data-layout="press"] .sim-box{border-radius:0}
-
-body[data-layout="express"]{--r:4px;--r-lg:6px}
-body[data-layout="express"] h1,body[data-layout="express"] h2,body[data-layout="express"] h3{font-family:var(--sans),sans-serif;text-transform:uppercase;letter-spacing:-.045em;font-weight:800}
-body[data-layout="express"] .hero-split{padding-top:18px}
-body[data-layout="express"] .urgency{font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-
-body[data-layout="shop"]{--r:16px;--r-lg:22px}
-body[data-layout="luxury"]{--r:0px;--r-lg:0px;--shadow:none}
-body[data-layout="luxury"] .nav{background:rgba(12,10,8,.78);position:absolute;left:0;right:0;color:#f4efe6;border:0;backdrop-filter:blur(12px)}
-body[data-layout="luxury"] .brand,body[data-layout="luxury"] .nav-links a{color:#f4efe6}
-body[data-layout="luxury"] .hero-bleed{min-height:100svh}
-body[data-layout="luxury"] .pcard{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:120px 1fr;align-items:center}
-body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr}
-body[data-layout="luxury"] .pcard img{height:120px}
-
-body[data-layout="showroom"] .stack-card{padding:0;overflow:hidden;background:var(--ink);color:#fff;border:0}
-body[data-layout="showroom"] .stack-card .n{color:#fff}
-body[data-layout="showroom"] .stack-card img{height:100%;min-height:240px;border-radius:0}
-body[data-layout="showroom"] .stack-card h3,
-body[data-layout="showroom"] .stack-card p{padding-inline:18px}
-
-body[data-layout="night"]{--r:24px;--r-lg:32px}
-body[data-layout="night"] .quiz-step button{background:transparent;color:inherit}
-
-body[data-layout="oak"]{--r:2px;--r-lg:4px;--shadow:none}
-body[data-layout="oak"] h1{font-weight:520}
-
-body[data-layout="pop"] .hero{padding-bottom:0}
-body[data-layout="pop"] .agenda{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px}
-
-body[data-layout="occasion"] .menu-snap img{height:300px}
-body[data-layout="occasion"] .menu-snap h3{font-size:32px}
-
-body[data-layout="spa"]{--r:28px;--r-lg:36px}
-body[data-layout="spa"] .stack-card{border:0;background:var(--soft)}
-
-body[data-layout="market"]{--r:10px;--r-lg:12px}
-body[data-layout="market"] .pcard .preco{background:var(--acc);color:var(--on-acc);display:inline-block;padding:2px 6px;border-radius:6px;justify-self:start}
-body[data-layout="market"] .shop-grid{gap:8px}
-
-body[data-layout="field"]{--r:8px;--r-lg:14px}
-body[data-layout="field"] .steps li{background:transparent}
-
-body[data-layout="industrial"]{--r:0;--r-lg:0;--shadow:none}
-body[data-layout="industrial"] h1,body[data-layout="industrial"] h2{text-transform:uppercase;letter-spacing:-.04em}
-body[data-layout="industrial"] .menu-table{font-variant-numeric:tabular-nums}
-
-body[data-layout="school"]{--r:18px;--r-lg:26px}
-body[data-layout="school"] .sim-step button{border-radius:18px;min-height:72px;font-weight:750}
-
-body[data-layout="sport"]{--r:2px;--r-lg:2px}
-body[data-layout="sport"] h1,body[data-layout="sport"] h2{font-family:var(--display),sans-serif;text-transform:uppercase;letter-spacing:.01em;font-style:italic}
-body[data-layout="sport"] .nav{background:#0c0f0c;color:#f4f6ef;border:0}
-body[data-layout="sport"] .nav-links a{color:#c9d3c4}
-
-@media (min-width:880px){
-  body[data-layout="mosaic"] .menu-cards{grid-template-columns:1.3fr .7fr}
-  body[data-layout="mosaic"] .menu-cards article:first-child{grid-row:span 2}
-  body[data-layout="mosaic"] .menu-cards article:first-child img{height:100%;min-height:420px}
-  body[data-layout="luxury"] .shop-grid{grid-template-columns:1fr 1fr;gap:28px 40px}
-  body[data-layout="luxury"] .pcard{grid-template-columns:160px 1fr}
-  body[data-layout="showroom"] .stack-card{min-height:78vh}
-  body[data-layout="market"] .shop-grid{grid-template-columns:repeat(4,1fr)}
-}
-
-body{--bg:#fff5f8;--ink:#2a1220;--mut:#7a4d5e;--acc:#c2185b;--on-acc:#fff;--line:#f3d5e2;--card:#ffffff;--soft:#ffe9f1;--display:'Young Serif',serif;--sans:'Nunito Sans',sans-serif}
-
+html.js [data-rv]{opacity:0;transform:translateY(30px) scale(.98);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms)}
+html.js [data-rv].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.js [data-rv]{opacity:1;transform:none}}
 </style>
 </head>
-<body data-layout="shop" data-modulos="8" data-metodologia="Vitrine de campanha com sacola e quiz de brinde">
-<a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="progress" aria-hidden="true"></div>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol></svg>
 
-<nav class="nav">
-  <a class="brand" href="#conteudo">Mimo Brindes</a>
-  <div class="nav-links"><a href="#quiz">Qual brinde</a><a href="#catalogo">Vitrine</a><a href="#fotos">Fotos</a></div>
-  <a class="nav-cta" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20montar%20um%20kit%20de%20brindes%20na%20Mimo.">Montar kit</a>
-  <button class="nav-burger" type="button" data-nav-btn aria-expanded="false" aria-label="Abrir menu">☰</button>
-  <div class="nav-panel" data-nav-panel hidden><a href="#quiz">Qual brinde</a><a href="#catalogo">Vitrine</a><a href="#fotos">Fotos</a><a href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20montar%20um%20kit%20de%20brindes%20na%20Mimo.">Montar kit</a></div>
-</nav>
-<main id="conteudo">
-<header class="hero"><div class="wrap hero-split">
-    <div>
-      <span class="kicker rise">Consolação · brindes que não vão para a gaveta</span>
-      <h1 class="rise">Caneca, camiseta e kit que a equipe <em>usa</em>.</h1>
-      <p class="lede rise">Personalizado com a sua marca, em quantidade de evento ou de onboarding. Você monta a sacola aqui e fecha no WhatsApp.</p>
-      <div class="hero-actions">
-      <a class="btn" href="#catalogo">Ver a vitrine</a>
-      <a class="btn ghost" href="#quiz">Qual brinde combina</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#topo" aria-label="Mimo Brindes, início"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#FF5C39"/><path d="M11 28V14l9 9 9-9v14" fill="none" stroke="#FFF4E8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>mimo</b><small>brindes</small></span></a>
+  <nav><a href="#ocasioes">Ocasiões</a><a href="#kit">Monte o kit</a><a href="#como">Como funciona</a><a href="#faq">Dúvidas</a></nav>
+  <a class="btn btn-k" href="#kit">Montar kit</a>
+</div></header>
+
+<main id="topo">
+<!-- 1 HERO / ESTÚDIO -->
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">✿ Brindes personalizados · Pinheiros, SP</span>
+    <h1>O brinde que a equipe <i>usa</i>. Com a sua marca.</h1>
+    <p class="lead">Canecas, ecobags, cadernos e garrafas pra onboarding, fim de ano e presente de cliente. Digite o nome da sua empresa ao lado e veja como fica, antes de pedir qualquer coisa.</p>
+    <div class="provas"><span>Mockup grátis em 24h</span><span>A partir de 10 kits</span><span>Entrega embalada por pessoa</span></div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+      <a class="btn btn-c" href="#kit">Montar meu kit →</a>
+      <a class="btn btn-o" href="#ocasioes">Ver ideias por ocasião</a>
     </div>
-      <div class="stats"><div><b data-count="7">7</b><span>dias úteis na média</span></div><div><b>30</b><span>peças no pedido mínimo</span></div><div><b data-count="4.8">4,8</b><span>no Google</span></div></div>
+  </div>
+  <div class="estudio" data-rv>
+    <div class="palco" id="palco">
+      <div class="cena on" data-p="caneca" style="--x:52%;--y:50%;--w:34%;--fs:6.2cqw"><img src="img/caneca.webp" alt="Caneca branca de cerâmica personalizada" width="880" height="1100"></div>
+      <div class="cena" data-p="ecobag" style="--x:50%;--y:63%;--w:44%;--fs:7cqw;--rot:-2deg"><img src="img/ecobag.webp" alt="Ecobag de algodão cru personalizada" width="880" height="1100" loading="lazy"></div>
+      <div class="cena" data-p="caderno" style="--x:49.5%;--y:52%;--w:38%;--fs:6.2cqw"><img src="img/caderno.webp" alt="Caderno espiral com capa personalizada" width="880" height="1100" loading="lazy"></div>
+      <div class="cena" data-p="garrafa" style="--x:50%;--y:57%;--w:24%;--fs:4.6cqw"><img src="img/garrafa.webp" alt="Garrafa térmica verde com gravação a laser" width="880" height="1100" loading="lazy"></div>
+      <div class="marca st-moderna" id="marca"><span class="nm" id="mNome">Sua Marca</span><span class="sb" id="mSub">equipe 2027</span></div>
+      <span class="selo-live"><i></i>prévia ao vivo</span>
+    <div class="prods" id="prods">
+      <button aria-pressed="true" data-p="caneca"><img src="img/caneca.webp" alt="" width="880" height="1100"><span>Caneca</span></button>
+      <button aria-pressed="false" data-p="ecobag"><img src="img/ecobag.webp" alt="" width="880" height="1100" loading="lazy"><span>Ecobag</span></button>
+      <button aria-pressed="false" data-p="caderno"><img src="img/caderno.webp" alt="" width="880" height="1100" loading="lazy"><span>Caderno</span></button>
+      <button aria-pressed="false" data-p="garrafa"><img src="img/garrafa.webp" alt="" width="880" height="1100" loading="lazy"><span>Garrafa</span></button>
     </div>
-    <div class="hero-media rise" data-parallax="0.12"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Cores aprovadas para um brinde de campanha" width="1000" height="1200" loading="eager" decoding="async" fetchpriority="high"><span class="cap">Arte antes de produzir</span></div>
-  </div></header>
-<section id="quiz"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dois minutos</span><h2>Para quem é o brinde?</h2><p>A resposta muda o produto. Brinde de feira não é kit de novo funcionário.</p></div>
-    <div data-quiz data-wa="5511930729435" data-nome="Mimo Brindes">
-      <div class="quiz-step" data-quiz-step data-q="Onde esse brinde vai parar?" >
-      <h3>Onde esse brinde vai parar?</h3>
-      <button type="button" data-quiz-choice data-key="mesa" data-label="Na mesa da pessoa, todo dia">Na mesa da pessoa, todo dia</button><button type="button" data-quiz-choice data-key="feira" data-label="Numa feira, na mão de desconhecido">Numa feira, na mão de desconhecido</button><button type="button" data-quiz-choice data-key="caixa" data-label="Na caixa de um cliente que comprou">Na caixa de um cliente que comprou</button>
-    </div><div class="quiz-step" data-quiz-step data-q="Quantas pessoas, mais ou menos?" hidden>
-      <h3>Quantas pessoas, mais ou menos?</h3>
-      <button type="button" data-quiz-choice data-key="pouco" data-label="Até 50">Até 50</button><button type="button" data-quiz-choice data-key="medio" data-label="De 50 a 200">De 50 a 200</button><button type="button" data-quiz-choice data-key="muito" data-label="Mais de 200">Mais de 200</button>
     </div>
-      <div class="quiz-result" data-quiz-result hidden></div>
-      <template data-result="mesa"><h3>Kit de mesa</h3><p>Caneca esmaltada ou caderno. Coisa que fica no escritório e a marca aparece na call.</p><a class="btn" data-quiz-go href="#">Quero um kit de mesa</a></template><template data-result="feira"><h3>Leve e barato de carregar</h3><p>Ecobag ou squeeze. Ninguém volta para o estande buscar caneca pesada.</p><a class="btn" data-quiz-go href="#">Quero brinde de feira</a></template><template data-result="caixa"><h3>Algo que abre sorriso na unboxing</h3><p>Um item só, bem feito, melhor que três fraquinhos.</p><a class="btn" data-quiz-go href="#">Quero brinde de unboxing</a></template><template data-result="pouco"><h3>Tiragem pequena, acabamento melhor</h3><p>Com menos de 50 peças, vale subir o material em vez de espalhar logo em tudo.</p><a class="btn" data-quiz-go href="#">Quero tiragem pequena</a></template><template data-result="medio"><h3>O meio do caminho</h3><p>Camiseta ou caderno nessa faixa tem o melhor custo sem cara de feira.</p><a class="btn" data-quiz-go href="#">Quero ver essa faixa</a></template><template data-result="muito"><h3>Volume pede simplicidade</h3><p>Acima de 200, a gente tira enfeite. Uma cor, uma peça, prazo cumprido.</p><a class="btn" data-quiz-go href="#">Quero orçar volume</a></template>
-    </div>
-  </div></section>
-<section id="catalogo"><div class="wrap" data-shop data-filter data-wa="5511930729435" data-nome="Mimo Brindes">
-    <div class="sec-h rise"><span class="kicker">Vitrine</span><h2>Coloque na sacola o que entra na campanha.</h2><p>Preço de referência para personalização em 1 cor, a partir de 30 peças. A arte pode mudar o valor.</p></div>
-    
-    <div class="chips"><button type="button" data-cat="all" aria-pressed="true">Tudo</button><button type="button" data-cat="mesa" aria-pressed="false">Mesa</button><button type="button" data-cat="vestir" aria-pressed="false">Vestir</button><button type="button" data-cat="evento" aria-pressed="false">Evento</button></div>
-    <div class="shop-grid"><article class="pcard" data-item="mesa">
-      <img src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?auto=format&fit=crop&w=700&h=560&q=70" alt="Peça impressa de referência para brinde de mesa" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        <small class="kicker">Mais pedido</small>
-        <h3>Caneca esmaltada 300 ml</h3>
-        <p style="color:var(--mut);font-size:13.5px">Logo em silk ou laser.</p>
-        <b class="preco">R$ 42</b>
-        <button type="button" data-add data-id="caneca" data-nome="Caneca esmaltada 300 ml" data-preco="42">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="mesa">
-      <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=700&h=560&q=70" alt="Caderno com capa para personalizar" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Caderno A5 capa dura</h3>
-        <p style="color:var(--mut);font-size:13.5px">Miolo pautado, 80 folhas.</p>
-        <b class="preco">R$ 28</b>
-        <button type="button" data-add data-id="caderno" data-nome="Caderno A5 capa dura" data-preco="28">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="vestir">
-      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&h=560&q=70" alt="Camiseta branca para estampa" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Camiseta malha 30.1</h3>
-        <p style="color:var(--mut);font-size:13.5px">Silk ou DTF, do PP ao GG.</p>
-        <b class="preco">R$ 49</b>
-        <button type="button" data-add data-id="camiseta" data-nome="Camiseta malha 30.1" data-preco="49">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="evento">
-      <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=700&h=560&q=70" alt="Tecido cru, referência de ecobag" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Ecobag algodão cru</h3>
-        <p style="color:var(--mut);font-size:13.5px">Alça longa, silk 1 cor.</p>
-        <b class="preco">R$ 18</b>
-        <button type="button" data-add data-id="ecobag" data-nome="Ecobag algodão cru" data-preco="18">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="evento">
-      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&h=560&q=70" alt="Objetos organizados para kit de brinde" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Squeeze 500 ml</h3>
-        <p style="color:var(--mut);font-size:13.5px">Tampa rosqueada, gravação.</p>
-        <b class="preco">R$ 24</b>
-        <button type="button" data-add data-id="squeeze" data-nome="Squeeze 500 ml" data-preco="24">Colocar na sacola</button>
-      </div>
-    </article><article class="pcard" data-item="vestir">
-      <img src="https://images.unsplash.com/photo-1622445275576-721325763afe?auto=format&fit=crop&w=700&h=560&q=70" alt="Boné com área de bordado" width="700" height="560" loading="lazy" decoding="async">
-      <div class="pad">
-        
-        <h3>Boné com bordado</h3>
-        <p style="color:var(--mut);font-size:13.5px">Aba curva, 1 posição de logo.</p>
-        <b class="preco">R$ 32</b>
-        <button type="button" data-add data-id="bone" data-nome="Boné com bordado" data-preco="32">Colocar na sacola</button>
-      </div>
-    </article></div>
-    <button type="button" class="bag-fab" data-bag-open hidden>Sacola <span data-bag-count>0</span></button>
-    <div class="bag" data-bag hidden>
-      <div class="bag-panel" role="dialog" aria-label="Sacola">
-        <header><b>Sua sacola</b><button type="button" data-bag-close aria-label="Fechar">×</button></header>
-        <div data-bag-list></div>
-        <footer>
-          <div>Total <b data-bag-total>R$ 0</b></div>
-          <a class="btn" data-bag-go href="#">Pedir no WhatsApp</a>
-        </footer>
+    <div class="ctrl">
+      <label class="t" for="nome">Nome da sua empresa</label>
+      <input type="text" id="nome" maxlength="22" placeholder="Ex.: Clínica Âmbar" autocomplete="organization">
+      <div class="linha2">
+        <div class="cores" id="cores" aria-label="Cor da marca">
+          <button style="background:#FF5C39" data-c="#FF5C39" aria-label="Coral" aria-pressed="false"></button>
+          <button style="background:#1D3C8F" data-c="#1D3C8F" aria-label="Azul" aria-pressed="true"></button>
+          <button style="background:#2F6B4F" data-c="#2F6B4F" aria-label="Verde" aria-pressed="false"></button>
+          <button style="background:#7A2E8E" data-c="#7A2E8E" aria-label="Roxo" aria-pressed="false"></button>
+          <button style="background:#1A1A1A" data-c="#1A1A1A" aria-label="Preto" aria-pressed="false"></button>
+        </div>
+        <div class="estilos" id="estilos"><button data-s="moderna" aria-pressed="true">Moderna</button><button data-s="classica" aria-pressed="false">Clássica</button><button data-s="manuscrita" aria-pressed="false">Escrita</button></div>
       </div>
     </div>
-  </div></section>
-<section id="fotos"><div class="wrap"><div class="sec-h rise"><span class="kicker">Produção</span><h2>Antes de ir para a caixa.</h2></div>
-    <div class="film" data-carousel>
-      <div class="track"><figure><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&h=700&q=70" alt="Arte do brinde em revisão na tela" width="900" height="700" loading="lazy" decoding="async"><figcaption>Arte do brinde em revisão na tela</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&h=700&q=70" alt="Cores do logo conferidas" width="900" height="700" loading="lazy" decoding="async"><figcaption>Cores do logo conferidas</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1616628188859-7a11abb6fcc9?auto=format&fit=crop&w=900&h=700&q=70" alt="Esboço da aplicação do logo" width="900" height="700" loading="lazy" decoding="async"><figcaption>Esboço da aplicação do logo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&h=700&q=70" alt="Briefing do pedido na mesa" width="900" height="700" loading="lazy" decoding="async"><figcaption>Briefing do pedido na mesa</figcaption></figure></div>
-      <div class="film-nav"><button type="button" data-prev aria-label="Anterior">←</button><button type="button" data-next aria-label="Próxima">→</button></div>
+    <a class="btn btn-c" id="waMock" data-wa="Oi, Mimo! Quero o mockup grátis."><svg class="wa-ico"><use href="#wa"/></svg>Receber este mockup em alta</a>
+  </div>
+</div></section>
+
+<!-- 2 OCASIÕES -->
+<section class="ocas" id="ocasioes">
+  <div class="wrap head"><div><span class="kick">ideias prontas</span><h2 style="margin-top:14px">Qual é a <i>ocasião?</i></h2></div><p class="dica">⟷ arraste pro lado · toque em “usar este kit”</p></div>
+  <div class="carrossel" id="carrossel">
+    <article class="oc"><figure><img src="img/onboarding.webp" alt="Kit de boas-vindas com cadernos, camiseta e adesivos da marca" loading="lazy" width="1200" height="800"></figure><div class="tx"><span class="antec">peça com 15 dias</span><h3>Boas-vindas de novatos</h3><p class="kitd">Caneca, caderno, camiseta e adesivos numa caixa com o nome da pessoa.</p><div class="meta"><span>por kit, a partir de</span><b>R$ 109</b></div><button data-kit="caneca,caderno,camiseta,adesivos,caixa">Usar este kit</button></div></article>
+    <article class="oc"><figure><img src="img/fimdeano.webp" alt="Caixas de presente com laço rosa para fim de ano" loading="lazy" width="1000" height="1000"></figure><div class="tx"><span class="antec">peça até 20/11</span><h3>Fim de ano da equipe</h3><p class="kitd">Garrafa térmica, caderno e cartão escrito à mão, em caixa com laço.</p><div class="meta"><span>por kit, a partir de</span><b>R$ 113</b></div><button data-kit="garrafa,caderno,caixa">Usar este kit</button></div></article>
+    <article class="oc"><figure><img src="img/cliente.webp" alt="Mãos abrindo caixa kraft com ecobag personalizada" loading="lazy" width="1000" height="667"></figure><div class="tx"><span class="antec">peça com 10 dias</span><h3>Presente pra cliente</h3><p class="kitd">Ecobag e caneca com a sua marca discreta. O cliente usa, os outros veem.</p><div class="meta"><span>por kit, a partir de</span><b>R$ 70</b></div><button data-kit="ecobag,caneca,caixa">Usar este kit</button></div></article>
+    <article class="oc"><figure><img src="img/evento.webp" alt="Equipe comemorando em escritório com chapéus de festa" loading="lazy" width="1000" height="563"></figure><div class="tx"><span class="antec">peça com 12 dias</span><h3>Evento e convenção</h3><p class="kitd">Ecobag, caneta e caderno pra crachá de feira e treinamento.</p><div class="meta"><span>por kit, a partir de</span><b>R$ 62</b></div><button data-kit="ecobag,caneta,caderno">Usar este kit</button></div></article>
+    <article class="oc"><figure><img src="img/equipe.webp" alt="Equipe comemorando meta batida no escritório" loading="lazy" width="1000" height="563"></figure><div class="tx"><span class="antec">peça com 10 dias</span><h3>Meta batida</h3><p class="kitd">Camiseta e garrafa da campanha. Pra equipe vestir no dia da foto.</p><div class="meta"><span>por kit, a partir de</span><b>R$ 106</b></div><button data-kit="camiseta,garrafa">Usar este kit</button></div></article>
+  </div>
+</section>
+
+<!-- 3 MONTE O KIT -->
+<section class="kit" id="kit"><div class="wrap">
+  <span class="kick">monte em 1 minuto</span>
+  <h2 style="margin-top:14px;max-width:14em">Escolha os itens. <i>A caixa enche</i> e o preço aparece.</h2>
+  <div class="grid">
+    <div class="itens" id="itens"></div>
+    <aside class="caixa" aria-live="polite">
+      <h3>Seu kit</h3>
+      <div class="box"><div class="fundo"></div><div class="dentro" id="dentro"></div><div class="frente" id="frente">Sua Marca</div><div class="vazio" id="vazio">toque no + pra colocar itens</div></div>
+      <div class="qtd"><div class="l"><span>Quantos kits?</span><span id="qv">50 kits</span></div><input type="range" id="qtd" min="10" max="500" step="10" value="50" aria-label="Quantidade de kits"><div class="faixas"><span>10</span><span>30: −8%</span><span>100: −15%</span><span>300: −22%</span></div></div>
+      <label class="op-emb"><input type="checkbox" id="emb" checked>Embalar por pessoa com cartão escrito (+R$ 6)</label>
+      <div class="linhas"><div><span>Itens no kit</span><span id="k-itens">0</span></div><div><span>Preço por kit</span><span id="k-un">R$ 0</span></div><div><span>Desconto por volume</span><span id="k-desc">—</span></div><div><span>Prazo estimado</span><span id="k-prazo">—</span></div><div style="align-items:end"><span>Total</span><span class="tot" id="k-tot">R$ 0</span></div></div>
+      <a class="btn btn-c" id="waKit" data-wa="Oi, Mimo! Quero orçar um kit."><svg class="wa-ico"><use href="#wa"/></svg>Pedir mockup deste kit</a>
+    </aside>
+  </div>
+</div></section>
+
+<!-- 4 DO MOCKUP À MESA -->
+<section class="jornada" id="como"><div class="wrap">
+  <span class="kick">do logo à mesa da pessoa</span>
+  <h2 style="margin-top:14px;max-width:14em">Você aprova cada passo. <i>Sem surpresa</i> no dia da entrega.</h2>
+  <div class="grid">
+    <div class="vitrine"><div class="fr" id="vitrine" style="container-type:inline-size"><img class="on" src="img/caderno.webp" alt="" width="880" height="1100"><div class="marca st-moderna" id="marca2" style="--x:49.5%;--y:52%;--w:38%;--fs:6.2cqw;z-index:2;transition:opacity .5s"><span class="nm" id="m2">Sua Marca</span><span class="sb">mockup em 24h</span></div><img src="img/silk.webp" alt="" width="1000" height="1500" loading="lazy"><img src="img/embalado.webp" alt="" width="1000" height="1400" loading="lazy"><img src="img/entrega.webp" alt="" width="1000" height="938" loading="lazy"></div><div class="pg" id="pg"><i class="on"></i><i></i><i></i><i></i></div></div>
+    <div class="etapas" id="etapas">
+      <article class="et on"><div class="mob" style="position:relative;container-type:inline-size;margin-bottom:16px;border-radius:18px;overflow:hidden"><img src="img/caderno.webp" alt="Mockup de caderno com a marca do cliente" loading="lazy" width="880" height="1100" style="aspect-ratio:16/10;object-fit:cover;width:100%;object-position:50% 50%"><div class="marca st-moderna mk3" style="--x:49.5%;--y:52%;--w:30%;--fs:4.2cqw"><span class="nm m3">Sua Marca</span><span class="sb" style="font-size:1.5cqw">mockup em 24h</span></div></div><span class="n">01</span><h3>Mockup grátis em 24h</h3><p>Mande o logo (ou só o nome). Em até 1 dia útil você recebe a prévia de cada item com cor e posição da gravação.</p><ul><li>Até 2 rodadas de ajuste sem custo</li><li>Sugestão de cor que funciona em cada material</li></ul></article>
+      <article class="et"><img class="mob" src="img/silk.webp" alt="Tela de serigrafia com tinta amarela" loading="lazy" width="1000" height="1500"><span class="n">02</span><h3>Gravação que não sai</h3><p>Silk, sublimação, bordado ou laser, conforme o item. Caneca testada em 500 ciclos de lava-louças antes de vender.</p><ul><li>Amostra física grátis acima de 50 kits</li><li>Cor Pantone conferida na amostra</li></ul></article>
+      <article class="et"><img class="mob" src="img/embalado.webp" alt="Caixa aberta com bonés e camisetas dobradas" loading="lazy" width="1000" height="1400"><span class="n">03</span><h3>Embalado por pessoa</h3><p>Cada kit vai numa caixa kraft com berço, adesivo da marca e cartão escrito com o nome de quem recebe.</p><ul><li>Planilha de nomes e tamanhos de camiseta</li><li>Foto de conferência antes de despachar</li></ul></article>
+      <article class="et"><img class="mob" src="img/entrega.webp" alt="Mãos entregando caixa de presente com laço" loading="lazy" width="1000" height="938"><span class="n">04</span><h3>Entregue onde a pessoa está</h3><p>No escritório, numa caixa única, ou no endereço de cada um, pra time remoto. Rastreio de todos os envios numa planilha.</p><ul><li>Grande SP em até 2 dias úteis</li><li>Brasil por transportadora com seguro</li></ul></article>
     </div>
-  </div></section>
-<section id="garantia"><div class="wrap"><div class="sec-h rise"><span class="kicker">Para não errar a campanha</span><h2>O que segura o pedido.</h2></div><div class="guarantee"><article class="rise"><h3>Amostra antes do lote</h3><p>Em pedido acima de 50 peças, uma amostra física. Sem aprovar, não produz.</p></article><article class="rise"><h3>Prazo escrito</h3><p>Onboarding de 30 pessoas cabe em 7 dias úteis se a arte chegar fechada.</p></article><article class="rise"><h3>Reposição de defeito</h3><p>Peça com falha de gravação a gente troca. Uso e lavagem errada, não.</p></article></div></div></section>
-<section id="clientes"><div class="wrap"><div class="sec-h rise"><span class="kicker">Quem pediu</span><h2>O teste é simples: a pessoa usa de novo.</h2></div><div class="quotes cards"><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“A caneca voltou na foto da posse. Das ecobags genéricas de antes, ninguém lembrava.”</p><footer><b>Marina Okabe</b> · RH, 80 kits de onboarding</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="5 de 5">★★★★★</div><p>“Eles desaconselharam a caneca. Fomos de squeeze. Sobrou zero e o estande não ficou com caixa pesada.”</p><footer><b>Diego Farias</b> · Feira de 2 dias</footer></blockquote><blockquote class="quote rise"><div class="stars" aria-label="4 de 5">★★★★</div><p>“O caderno dentro da caixa aumentou mensagem de cliente. Só achei o prazo justo, não milagroso — e cumpriram.”</p><footer><b>Patrícia Leal</b> · Loja, unboxing</footer></blockquote></div></div></section>
-<section id="duvidas"><div class="wrap"><div class="sec-h rise"><span class="kicker">Dúvidas</span><h2>Antes de personalizar.</h2></div><div class="faq"><details class="rise"><summary>Qual o mínimo?</summary><p>30 peças do mesmo item. Abaixo disso o setup come o preço e a gente fala antes.</p></details><details class="rise"><summary>Vocês criam a arte do zero?</summary><p>Aplicamos o seu logo. Redesenho de marca não entra no brinde.</p></details><details class="rise"><summary>Dá para misturar tamanhos de camiseta?</summary><p>Dá. Manda a grade. O preço unitário não muda.</p></details></div></div></section>
-<section id="fechar"><div class="wrap"><div class="final rise">
-    <span class="kicker">Próximo passo</span>
-    <h2>Montou a sacola? Manda para a gente.</h2>
-    <p>A estimativa vira orçamento quando a gente vê a arte e a grade.</p>
-    <p>Rua Augusta, 1520 — Consolação, São Paulo/SP · Seg a sex, 9h às 18h30</p>
-    <a class="btn" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20or%C3%A7ar%20um%20brinde%20na%20Mimo.%20Vou%20dizer%20o%20item%20e%20a%20quantidade.">Fechar no WhatsApp</a>
-  </div></div></section>
+  </div>
+  <div class="numeros"><div data-rv><b data-count="420" data-pre="+">+420</b><span>empresas atendidas</span></div><div data-rv style="--d:80ms"><b data-count="38" data-suf=" mil">38 mil</b><span>brindes entregues em 2025</span></div><div data-rv style="--d:160ms"><b data-count="4.9" data-dec="1">4,9</b><span>nota média dos clientes</span></div></div>
+  <div class="deps" id="deps"></div>
+</div></section>
+
+<!-- 5 FAQ + FINAL -->
+<section class="faq" id="faq"><div class="wrap grid">
+  <div><span class="kick">antes de fechar</span><h2 style="margin-top:14px">Dúvidas de <i>quem compra</i> brinde.</h2><p style="margin-top:16px;color:var(--cacau2)">Atendimento seg a sex, 9h às 18h. Showroom em Pinheiros com hora marcada: R. dos Pinheiros, 712.</p></div>
+  <div>
+    <details open><summary>Qual o pedido mínimo?</summary><p>10 kits ou 20 unidades do mesmo item. Abaixo disso, fazemos amostras pagas (abatidas no pedido).</p></details>
+    <details><summary>Quanto tempo leva?</summary><p>De 10 a 15 dias úteis depois do mockup aprovado. Pra datas fixas (onboarding, fim de ano), peça com antecedência e a gente reserva a produção.</p></details>
+    <details><summary>E se a gravação ficar torta ou com a cor errada?</summary><p>Refazemos sem custo. Toda peça passa por conferência e você recebe foto do lote antes do envio.</p></details>
+    <details><summary>Vocês emitem nota pra empresa?</summary><p>Sim, NF-e para CNPJ, boleto em 28 dias após cadastro, Pix ou cartão em até 6x.</p></details>
+    <details><summary>Dá pra mandar pra cada funcionário em casa?</summary><p>Sim. Você manda a planilha com nome e endereço, a gente embala por pessoa e despacha com rastreio individual.</p></details>
+  </div>
+</div></section>
+<section class="final">
+  <span class="bolha" style="width:280px;height:280px;left:-80px;top:-90px"></span><span class="bolha" style="width:180px;height:180px;right:-40px;bottom:-60px"></span>
+  <h2>Sua marca na mesa de quem <i>importa.</i></h2>
+  <p>Mande o logo hoje e receba o mockup amanhã. Sem compromisso, sem pedido mínimo pra ver.</p>
+  <div class="ctas"><a class="btn btn-k" data-wa="Oi, Mimo! Quero mandar meu logo pra receber o mockup grátis."><svg class="wa-ico"><use href="#wa"/></svg>Mandar meu logo</a><a class="btn btn-o" href="#kit">Montar kit</a></div>
+</section>
 </main>
-<footer class="site"><div class="wrap">
-  <b>Mimo Brindes</b> · Rua Augusta, 1520 — Consolação, São Paulo/SP<br>
-  Seg a sex, 9h às 18h30 · (11) 3255-9090 · @mimobrindes<br>
-  <a href="../../modelos/">ver outros modelos</a><br>
-  Demonstração. Nomes, depoimentos, endereços e preços são fictícios.
-</div></footer>
-<a class="wa-float" href="https://wa.me/5511930729435?text=Ol%C3%A1!%20Quero%20montar%20um%20kit%20de%20brindes%20na%20Mimo.">WhatsApp</a>
-<script>/* Interações das demos. Tudo opcional: se o bloco não existe, não faz nada. */
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const brl = (n) =>
-    Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-  const wa = (num, msg) =>
-    `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+<footer><div class="wrap"><span>Mimo Brindes · R. dos Pinheiros, 712 · Pinheiros · São Paulo, SP</span><span>Demo criada por Marcos Paulo · marca e dados ilustrativos</span></div></footer>
+<a class="wa-flut" data-wa="Oi, Mimo! Vim pelo site e quero um orçamento de brindes."><i><svg class="wa-ico"><use href="#wa"/></svg></i>Falar com a Mimo</a>
 
-  /* progresso */
-  const bar = $('.progress');
-  if (bar) {
-    const onScroll = () => {
-      const m = document.documentElement.scrollHeight - innerHeight;
-      bar.style.transform = `scaleX(${m > 0 ? Math.min(scrollY / m, 1) : 0})`;
-    };
-    addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
+<script src="../../assets/vendor/gsap.min.js" defer></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../assets/vendor/lenis.min.js" defer></script>
+<script type="module">
+import { ligarWhats, rolagemSuave, revelar, contadores, depoimentos, reduz, wa, brl } from '../_kit/kit.mjs';
+import { DEPOIMENTOS } from '../depoimentos.mjs';
+depoimentos(document.getElementById('deps'), DEPOIMENTOS.mimo, (d, i) => `<article class="dep" data-rv style="--d:${i * 90}ms"><blockquote>“${d.texto}”</blockquote><div class="q"><span class="av">${d.nome[0]}</span><span><b>${d.nome}</b><small>${d.papel}</small></span></div></article>`);
 
-  /* reveal: scroll-driven quando existe; senão IntersectionObserver */
-  const rises = $$('.rise');
-  const canTimeline = CSS.supports && CSS.supports('animation-timeline: view()');
-  if (!reduce && rises.length && !canTimeline) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add('in');
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-    );
-    rises.forEach((el) => io.observe(el));
-  } else {
-    rises.forEach((el) => el.classList.add('in'));
-  }
+/* ===== estúdio de prévia ===== */
+const est = { p: 'caneca', nome: '', cor: '#1D3C8F', estilo: 'moderna' };
+const CORES = { '#FF5C39': 'coral', '#1D3C8F': 'azul', '#2F6B4F': 'verde', '#7A2E8E': 'roxo', '#1A1A1A': 'preto' };
+const NOMES = { caneca: 'caneca', ecobag: 'ecobag', caderno: 'caderno', garrafa: 'garrafa térmica' };
+const marca = document.getElementById('marca'), palco = document.getElementById('palco');
+function pinta(pop) {
+  const cena = palco.querySelector(`.cena[data-p="${est.p}"]`);
+  palco.querySelectorAll('.cena').forEach((c) => c.classList.toggle('on', c === cena));
+  ['--x', '--y', '--w', '--fs', '--rot'].forEach((v) => marca.style.setProperty(v, cena.style.getPropertyValue(v) || (v === '--rot' ? '0deg' : '')));
+  marca.style.setProperty('--cor', est.cor);
+  marca.className = `marca st-${est.estilo}${est.p === 'garrafa' ? ' laser' : ''}`;
+  const nm = est.nome || 'Sua Marca';
+  document.getElementById('mNome').textContent = nm;
+  document.getElementById('mSub').textContent = est.p === 'garrafa' ? 'gravação laser' : 'equipe 2027';
+  document.getElementById('frente').textContent = nm;
+  document.querySelectorAll('.m3').forEach((e) => e.textContent = nm); document.querySelectorAll('.mk3').forEach((e) => { e.style.setProperty('--cor', est.cor); e.className = `marca st-${est.estilo} mk3`; });
+  const m2 = document.getElementById('marca2'); document.getElementById('m2').textContent = nm; m2.style.setProperty('--cor', est.cor); m2.className = `marca st-${est.estilo}`;
+  if (pop && !reduz) { void marca.offsetWidth; marca.classList.add('pop'); }
+  document.querySelectorAll('#prods button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.p === est.p));
+  document.getElementById('waMock').href = wa(`Oi, Mimo! Testei a prévia no site e quero o mockup grátis em alta:\n• Empresa: ${nm}\n• Item: ${NOMES[est.p]}\n• Cor da marca: ${CORES[est.cor]}\n• Estilo da letra: ${est.estilo}\nPosso mandar o logo aqui?`);
+  atualizaKit();
+}
+document.getElementById('prods').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { est.p = b.dataset.p; pinta(true); } });
+document.getElementById('nome').addEventListener('input', (e) => { est.nome = e.target.value.trim(); pinta(false); });
+document.getElementById('cores').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; est.cor = b.dataset.c; document.querySelectorAll('#cores button').forEach((x) => x.setAttribute('aria-pressed', x === b)); pinta(true); });
+document.getElementById('estilos').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; est.estilo = b.dataset.s; document.querySelectorAll('#estilos button').forEach((x) => x.setAttribute('aria-pressed', x === b)); pinta(true); });
+/* demo ao vivo: se ninguém digitar, a prévia passeia pelos produtos */
+let passeio = setInterval(() => { if (est.nome || document.activeElement?.id === 'nome') return; const ord = ['caneca', 'ecobag', 'caderno', 'garrafa']; est.p = ord[(ord.indexOf(est.p) + 1) % 4]; pinta(true); }, 3200);
+['nome', 'prods', 'cores', 'estilos'].forEach((id) => document.getElementById(id).addEventListener('pointerdown', () => clearInterval(passeio), { once: true }));
+if (reduz) clearInterval(passeio);
 
-  /* contadores */
-  $$('[data-count]').forEach((el) => {
-    const target = parseFloat(el.dataset.count);
-    const decimals = (el.dataset.count.split('.')[1] || '').length;
-    const suffix = el.dataset.suffix || '';
-    const prefix = el.dataset.prefix || '';
-    if (reduce || Number.isNaN(target)) return;
-    const run = () => {
-      const t0 = performance.now();
-      const dur = 1100;
-      const step = (now) => {
-        const p = Math.min((now - t0) / dur, 1);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = target * eased;
-        el.textContent =
-          prefix +
-          val.toLocaleString('pt-BR', {
-            minimumFractionDigits: decimals,
-            maximumFractionDigits: decimals,
-          }) +
-          suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    const io = new IntersectionObserver(
-      (ents) => {
-        if (ents.some((e) => e.isIntersecting)) {
-          run();
-          io.disconnect();
-        }
-      },
-      { threshold: 0.6 }
-    );
-    io.observe(el);
-  });
+/* ===== monte o kit ===== */
+const ITENS = [
+  ['caneca', 'Caneca cerâmica 325 ml', 'sublimação, aguenta lava-louças', 32, 'img/caneca.webp'],
+  ['ecobag', 'Ecobag algodão cru', '35 x 40 cm, silk 1 cor', 24, 'img/ecobag.webp'],
+  ['caderno', 'Caderno A5 espiral', 'capa personalizada, 80 folhas', 29, 'img/caderno.webp'],
+  ['garrafa', 'Garrafa térmica 500 ml', 'inox, gravação a laser', 64, 'img/garrafa.webp'],
+  ['camiseta', 'Camiseta algodão', 'silk frente, P ao GG', 42, 'img/camiseta.webp'],
+  ['caneta', 'Caneta metal', 'gravação a laser', 9, 'img/caneta.webp'],
+  ['adesivos', 'Cartela de adesivos', '5 adesivos de vinil', 6, 'img/adesivos.webp'],
+  ['caixa', 'Caixa kraft com berço', 'adesivo com o logo na tampa', 14, 'img/caixa.webp'],
+];
+const sel = new Set(['caneca', 'caderno', 'caixa']);
+const itensEl = document.getElementById('itens');
+itensEl.innerHTML = ITENS.map(([k, n, s, p, img]) => `<article class="it" data-k="${k}"><figure><img src="${img}" alt="${n}" loading="lazy"></figure><div class="tx"><b>${n}</b><small>${s}</small><div class="pr"><span>${brl(p)}</span><button aria-label="Adicionar ${n}">+</button></div></div></article>`).join('');
+itensEl.addEventListener('click', (e) => { const it = e.target.closest('.it'); if (!it) return; const k = it.dataset.k; sel.has(k) ? sel.delete(k) : sel.add(k); atualizaKit(true); });
+document.getElementById('qtd').addEventListener('input', () => atualizaKit());
+document.getElementById('emb').addEventListener('change', () => atualizaKit());
+document.querySelectorAll('[data-kit]').forEach((b) => b.addEventListener('click', () => { sel.clear(); b.dataset.kit.split(',').forEach((k) => sel.add(k)); atualizaKit(true); document.getElementById('kit').scrollIntoView({ behavior: reduz ? 'auto' : 'smooth' }); }));
+let antes = new Set();
+function atualizaKit(anim) {
+  const q = +document.getElementById('qtd').value, emb = document.getElementById('emb').checked;
+  itensEl.querySelectorAll('.it').forEach((el) => el.classList.toggle('on', sel.has(el.dataset.k)));
+  const dentro = document.getElementById('dentro');
+  dentro.innerHTML = ITENS.filter((i) => sel.has(i[0]) && i[0] !== 'caixa').map(([k, n, , , img]) => `<img src="${img}" alt="" style="${antes.has(k) || !anim ? 'animation:none' : ''}">`).join('');
+  antes = new Set(sel);
+  document.getElementById('vazio').style.display = sel.size ? 'none' : '';
+  const base = ITENS.filter((i) => sel.has(i[0])).reduce((s, i) => s + i[3], 0) + (emb && sel.size ? 6 : 0);
+  const desc = q >= 300 ? 0.22 : q >= 100 ? 0.15 : q >= 30 ? 0.08 : 0;
+  const un = base * (1 - desc), tot = un * q;
+  document.getElementById('qv').textContent = `${q} kits`;
+  document.getElementById('k-itens').textContent = sel.size;
+  document.getElementById('k-un').textContent = brl(un);
+  document.getElementById('k-desc').textContent = desc ? `−${Math.round(desc * 100)}%` : 'a partir de 30 kits';
+  document.getElementById('k-prazo').textContent = q > 200 ? '15 dias úteis' : q > 50 ? '12 dias úteis' : '10 dias úteis';
+  document.getElementById('k-tot').textContent = brl(tot);
+  const nomes = ITENS.filter((i) => sel.has(i[0])).map((i) => i[1]);
+  document.getElementById('waKit').href = wa([`Oi, Mimo! Montei um kit no site:`, ...nomes.map((n) => `• ${n}`), `• Quantidade: ${q} kits${emb ? ' (embalados por pessoa, com cartão)' : ''}`, `• Estimativa do site: ${brl(un)} por kit, total ${brl(tot)}`, `• Marca: ${est.nome || '(vou mandar o logo)'}, cor ${CORES[est.cor]}`, `Quero o mockup grátis.`].join('\n'));
+}
+pinta(false);
+ligarWhats(); revelar(); contadores();
 
-  /* parallax sutil */
-  const paras = $$('[data-parallax]');
-  if (!reduce && paras.length) {
-    let ticking = false;
-    const apply = () => {
-      const mid = innerHeight / 2;
-      paras.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        const delta = (r.top + r.height / 2 - mid) / innerHeight;
-        const amt = parseFloat(el.dataset.parallax) || 0.08;
-        el.style.transform = `translate3d(0, ${delta * amt * -80}px, 0)`;
-      });
-      ticking = false;
-    };
-    addEventListener(
-      'scroll',
-      () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(apply);
-        }
-      },
-      { passive: true }
-    );
-    apply();
-  }
+/* ===== carrossel arrastável (mouse) ===== */
+const car = document.getElementById('carrossel'); let ini = null;
+car.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.target.closest('button')) return; ini = { x: e.clientX, s: car.scrollLeft }; car.style.scrollSnapType = 'none'; car.style.cursor = 'grabbing'; });
+addEventListener('pointermove', (e) => { if (ini) car.scrollLeft = ini.s - (e.clientX - ini.x); });
+addEventListener('pointerup', () => { if (!ini) return; ini = null; car.style.scrollSnapType = ''; car.style.cursor = ''; });
 
-  /* antes / depois */
-  $$('[data-ba]').forEach((box) => {
-    const range = $('input[type="range"]', box);
-    if (!range) return;
-    const set = (v) => box.style.setProperty('--p', v + '%');
-    set(range.value);
-    range.addEventListener('input', () => set(range.value));
-    box.addEventListener('pointerdown', (ev) => {
-      if (ev.target === range) return;
-      const move = (e) => {
-        const r = box.getBoundingClientRect();
-        const x = Math.min(Math.max(e.clientX - r.left, 0), r.width);
-        const pct = Math.round((x / r.width) * 100);
-        range.value = pct;
-        set(pct);
-      };
-      move(ev);
-      const up = () => {
-        removeEventListener('pointermove', move);
-        removeEventListener('pointerup', up);
-      };
-      addEventListener('pointermove', move);
-      addEventListener('pointerup', up);
-    });
-  });
-
-  /* abas e filtros */
-  $$('[data-tabs]').forEach((root) => {
-    const tabs = $$('[data-tab]', root);
-    const panels = $$('[data-panel]', root);
-    const activate = (id) => {
-      tabs.forEach((t) => {
-        const on = t.dataset.tab === id;
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
-        t.tabIndex = on ? 0 : -1;
-      });
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== id;
-      });
-    };
-    tabs.forEach((t) =>
-      t.addEventListener('click', () => activate(t.dataset.tab))
-    );
-  });
-
-  $$('[data-filter]').forEach((root) => {
-    const buttons = $$('[data-cat]', root);
-    const items = $$('[data-item]', root);
-    buttons.forEach((b) =>
-      b.addEventListener('click', () => {
-        const cat = b.dataset.cat;
-        buttons.forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        items.forEach((it) => {
-          it.hidden = cat !== 'all' && it.dataset.item !== cat;
-        });
-      })
-    );
-  });
-
-  /* carrossel */
-  $$('[data-carousel]').forEach((root) => {
-    const track = $('.track', root);
-    if (!track) return;
-    const step = () => track.clientWidth * 0.86;
-    $('[data-prev]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-    $('[data-next]', root)?.addEventListener('click', () =>
-      track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' })
-    );
-  });
-
-  /* agenda */
-  $$('[data-agenda]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const horas = JSON.parse(root.dataset.horarios || '[]');
-    const fechado = (root.dataset.fechado || '0')
-      .split(',')
-      .map((n) => Number(n));
-    const diasBox = $('[data-ag-dias]', root);
-    const horasBox = $('[data-ag-horas]', root);
-    const resumo = $('[data-ag-resumo]', root);
-    const cta = $('[data-ag-cta]', root);
-    const state = { servico: '', preco: '', dur: '', dia: '', hora: '' };
-    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
-
-    const paint = () => {
-      const ok = state.servico && state.dia && state.hora;
-      if (resumo) {
-        resumo.textContent = ok
-          ? `${state.servico} · ${state.dia} · ${state.hora} · ${state.preco}`
-          : 'Escolha o serviço, o dia e o horário.';
-      }
-      if (cta) {
-        cta.classList.toggle('is-off', !ok);
-        cta.setAttribute('aria-disabled', ok ? 'false' : 'true');
-        if (ok) {
-          cta.href = wa(
-            num,
-            `Olá! Quero agendar na ${casa}: ${state.servico} (${state.preco}, ${state.dur}) no dia ${state.dia} às ${state.hora}.`
-          );
-        }
-      }
-    };
-
-    $$('[data-ag-servico]', root).forEach((b) =>
-      b.addEventListener('click', () => {
-        $$('[data-ag-servico]', root).forEach((x) =>
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-        );
-        state.servico = b.dataset.nome;
-        state.preco = b.dataset.preco;
-        state.dur = b.dataset.dur || '';
-        paint();
-      })
-    );
-    $('[data-ag-servico][aria-pressed="true"]', root)?.click();
-
-    const hoje = new Date();
-    hoje.setHours(0, 0, 0, 0);
-    let primeiroDia = true;
-    for (let i = 0; i < 14; i++) {
-      const d = new Date(hoje);
-      d.setDate(hoje.getDate() + i);
-      if (fechado.includes(d.getDay())) continue;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      const label = `${d.getDate()} ${wd[d.getDay()]}`;
-      const iso = d.toLocaleDateString('pt-BR');
-      btn.innerHTML = `<b>${d.getDate()}</b><span>${wd[d.getDay()]}</span>`;
-      btn.addEventListener('click', () => {
-        $$('[data-ag-dias] button', root).forEach((x) =>
-          x.setAttribute('aria-pressed', 'false')
-        );
-        btn.setAttribute('aria-pressed', 'true');
-        state.dia = iso;
-        state.hora = '';
-        horasBox.innerHTML = '';
-        horas.forEach((h, idx) => {
-          const hb = document.createElement('button');
-          hb.type = 'button';
-          hb.textContent = h;
-          /* alguns horários “cheios” só pra parecer agenda real */
-          const cheio = (d.getDate() + idx) % 7 === 0;
-          if (cheio) {
-            hb.disabled = true;
-            hb.title = 'Horário preenchido';
-          }
-          hb.addEventListener('click', () => {
-            $$('[data-ag-horas] button', root).forEach((x) =>
-              x.setAttribute('aria-pressed', 'false')
-            );
-            hb.setAttribute('aria-pressed', 'true');
-            state.hora = h;
-            paint();
-          });
-          horasBox.appendChild(hb);
-        });
-        paint();
-      });
-      diasBox.appendChild(btn);
-      if (primeiroDia) {
-        primeiroDia = false;
-        btn.click();
-      }
-    }
-    paint();
-    cta?.addEventListener('click', (e) => {
-      if (cta.classList.contains('is-off')) e.preventDefault();
-    });
-  });
-
-  /* sacola */
-  $$('[data-shop]').forEach((root) => {
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const items = new Map();
-    const list = $('[data-bag-list]', root);
-    const totalEl = $('[data-bag-total]', root);
-    const countEl = $('[data-bag-count]', root);
-    const go = $('[data-bag-go]', root);
-    const bag = $('[data-bag]', root);
-
-    const render = () => {
-      const arr = [...items.values()];
-      const total = arr.reduce((s, it) => s + it.preco * it.qtd, 0);
-      const qtd = arr.reduce((s, it) => s + it.qtd, 0);
-      if (countEl) countEl.textContent = String(qtd);
-      const fab = $('[data-bag-open]', root);
-      if (fab) fab.hidden = qtd === 0;
-      if (totalEl) totalEl.textContent = brl(total);
-      if (list) {
-        list.innerHTML = arr.length
-          ? arr
-              .map(
-                (it) => `<div class="bag-row">
-              <div><b>${it.nome}</b><small>${brl(it.preco)}</small></div>
-              <div class="qty">
-                <button type="button" data-q="-1" data-id="${it.id}" aria-label="Diminuir">−</button>
-                <span>${it.qtd}</span>
-                <button type="button" data-q="1" data-id="${it.id}" aria-label="Aumentar">+</button>
-              </div>
-            </div>`
-              )
-              .join('')
-          : '<p class="bag-empty">Sua sacola está vazia.</p>';
-      }
-      if (go) {
-        const linhas = arr
-          .map((it) => `• ${it.qtd}× ${it.nome} (${brl(it.preco)})`)
-          .join('\n');
-        go.href = wa(
-          num,
-          `Olá! Quero fechar este pedido na ${casa}:\n${linhas}\nTotal: ${brl(total)}`
-        );
-        go.classList.toggle('is-off', !arr.length);
-      }
-    };
-
-    root.addEventListener('click', (e) => {
-      const add = e.target.closest('[data-add]');
-      if (add && root.contains(add)) {
-        const id = add.dataset.id;
-        const cur = items.get(id) || {
-          id,
-          nome: add.dataset.nome,
-          preco: Number(add.dataset.preco),
-          qtd: 0,
-        };
-        cur.qtd += 1;
-        items.set(id, cur);
-        render();
-        bag?.removeAttribute('hidden');
-        add.classList.add('added');
-        setTimeout(() => add.classList.remove('added'), 500);
-        return;
-      }
-      const q = e.target.closest('[data-q]');
-      if (q) {
-        const it = items.get(q.dataset.id);
-        if (!it) return;
-        it.qtd += Number(q.dataset.q);
-        if (it.qtd <= 0) items.delete(q.dataset.id);
-        render();
-      }
-    });
-
-    $('[data-bag-open]', root)?.addEventListener('click', () =>
-      bag?.removeAttribute('hidden')
-    );
-    $('[data-bag-close]', root)?.addEventListener('click', () =>
-      bag?.setAttribute('hidden', '')
-    );
-    bag?.addEventListener('click', (e) => {
-      if (e.target === bag) bag.setAttribute('hidden', '');
-    });
-    render();
-  });
-
-  /* simulador de orçamento */
-  $$('[data-sim]').forEach((root) => {
-    const base = Number(root.dataset.base || 0);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    const out = $('[data-sim-preco]', root);
-    const cta = $('[data-sim-cta]', root);
-    const unit = $('[data-sim-unit]', root);
-    const steps = $$('[data-sim-step]', root);
-
-    const selected = () =>
-      steps.map((step) => {
-        const b = $('[aria-pressed="true"]', step) || $('button', step);
-        return {
-          titulo: step.dataset.titulo || '',
-          label: b?.dataset.label || b?.textContent?.trim() || '',
-          fator: Number(b?.dataset.fator || 1),
-          soma: Number(b?.dataset.soma || 0),
-        };
-      });
-
-    const paint = () => {
-      const sel = selected();
-      let preco = base;
-      sel.forEach((s) => {
-        preco = preco * s.fator + s.soma;
-      });
-      preco = Math.round(preco);
-      if (out) out.textContent = brl(preco);
-      if (unit) {
-        const q = sel.find((s) => /mil|unid|qtd|quantidade/i.test(s.titulo));
-        unit.textContent = q ? `${q.label}` : '';
-      }
-      if (cta) {
-        const resumo = sel.map((s) => `${s.titulo}: ${s.label}`).join(' · ');
-        cta.href = wa(
-          num,
-          `Olá! Quero um orçamento na ${casa}.\n${resumo}\nEstimativa no site: ${brl(preco)}.`
-        );
-      }
-    };
-
-    steps.forEach((step) => {
-      const buttons = $$('button', step);
-      if (buttons[0] && buttons[0].getAttribute('aria-pressed') !== 'true') {
-        buttons.forEach((b, i) =>
-          b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-        );
-      }
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* mini-quiz */
-  $$('[data-quiz]').forEach((root) => {
-    const steps = $$('[data-quiz-step]', root);
-    const result = $('[data-quiz-result]', root);
-    const num = root.dataset.wa;
-    const casa = root.dataset.nome;
-    let i = 0;
-    const picks = [];
-    const show = (n) => {
-      steps.forEach((s, idx) => {
-        s.hidden = idx !== n;
-      });
-    };
-    show(0);
-    root.addEventListener('click', (e) => {
-      const choice = e.target.closest('[data-quiz-choice]');
-      if (!choice) return;
-      picks.push({
-        q: steps[i].dataset.q || `Pergunta ${i + 1}`,
-        a: choice.dataset.label || choice.textContent.trim(),
-        key: choice.dataset.key || 'a',
-      });
-      i += 1;
-      if (i < steps.length) {
-        show(i);
-        return;
-      }
-      steps.forEach((s) => {
-        s.hidden = true;
-      });
-      const tally = {};
-      picks.forEach((p) => {
-        tally[p.key] = (tally[p.key] || 0) + 1;
-      });
-      const ordered = Object.entries(tally).sort((a, b) => b[1] - a[1]);
-      let winner = ordered[0][0];
-      let tpl = $(`template[data-result="${winner}"]`, root);
-      if (!tpl) {
-        const alt = picks.find((p) => $(`template[data-result="${p.key}"]`, root));
-        if (alt) {
-          winner = alt.key;
-          tpl = $(`template[data-result="${winner}"]`, root);
-        }
-      }
-      if (result && tpl) {
-        result.hidden = false;
-        result.innerHTML = tpl.innerHTML;
-        const link = $('[data-quiz-go]', result);
-        const nomeRes = result.querySelector('h3')?.textContent?.trim() || winner;
-        if (link) {
-          const respostas = picks.map((p) => `${p.q}: ${p.a}`).join(' · ');
-          link.href = wa(
-            num,
-            `Olá! Fiz o quiz da ${casa} e o resultado foi “${nomeRes}”.\n${respostas}\nQuero seguir com isso.`
-          );
-        }
-      }
-    });
-  });
-
-  /* configurador (uniforme / produto) */
-  $$('[data-config]').forEach((root) => {
-    const label = $('[data-config-label]', root);
-    const groups = $$('[data-config-group]', root);
-    const paint = () => {
-      const parts = groups.map((g) => {
-        const b = $('[aria-pressed="true"]', g);
-        return b ? `${g.dataset.key}: ${b.dataset.val}` : '';
-      });
-      if (label) label.textContent = parts.filter(Boolean).join(' · ');
-      const add = $('[data-config-add]', root);
-      if (add) {
-        add.dataset.nome = `${root.dataset.base} (${parts.filter(Boolean).join(', ')})`;
-      }
-    };
-    groups.forEach((g) => {
-      const buttons = $$('button', g);
-      buttons.forEach((b, i) =>
-        b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false')
-      );
-      buttons.forEach((b) =>
-        b.addEventListener('click', () => {
-          buttons.forEach((x) =>
-            x.setAttribute('aria-pressed', x === b ? 'true' : 'false')
-          );
-          paint();
-        })
-      );
-    });
-    paint();
-  });
-
-  /* nav mobile */
-  const navBtn = $('[data-nav-btn]');
-  const navPanel = $('[data-nav-panel]');
-  navBtn?.addEventListener('click', () => {
-    const open = navPanel.hasAttribute('hidden');
-    if (open) navPanel.removeAttribute('hidden');
-    else navPanel.setAttribute('hidden', '');
-    navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navPanel?.addEventListener('click', (e) => {
-    if (e.target.closest('a')) {
-      navPanel.setAttribute('hidden', '');
-      navBtn?.setAttribute('aria-expanded', 'false');
-    }
-  });
-})();
+/* ===== jornada fixada + parallax do estúdio ===== */
+function cenas() {
+  const { gsap, ScrollTrigger } = window;
+  rolagemSuave();
+  if (!gsap || !ScrollTrigger) return;
+  const ets = [...document.querySelectorAll('.et')], imgs = [...document.querySelectorAll('#vitrine img')], pgs = [...document.querySelectorAll('#pg i')];
+  ets.forEach((et, i) => ScrollTrigger.create({ trigger: et, start: 'top 55%', end: 'bottom 55%', onToggle: (s) => {
+    if (!s.isActive) return;
+    ets.forEach((x, k) => x.classList.toggle('on', k === i)); document.getElementById('marca2').style.opacity = i === 0 ? 1 : 0; imgs.forEach((x, k) => x.classList.toggle('on', k === i)); pgs.forEach((x, k) => x.classList.toggle('on', k <= i));
+  } }));
+  if (reduz) return;
+  gsap.to('.estudio', { y: -40, rotate: -1.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.from('.oc', { y: 60, opacity: 0, rotate: 2, stagger: 0.08, duration: 0.9, ease: 'power3.out', scrollTrigger: { trigger: '#carrossel', start: 'top 85%' } });
+}
+if (document.readyState === 'complete') cenas(); else addEventListener('load', cenas);
 </script>
 </body>
 </html>
