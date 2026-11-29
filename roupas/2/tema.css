@@ -1,0 +1,17 @@
+:root{
+  --bg:#F3F6FB; --bg2:#E6EBF3; --paper:#fff; --ink:#0B1C33; --ink2:#5A6A7A; --line:#D5DCE6;
+  --acc:#FF7A14; --acc-d:#D45E00; --acc-ink:#0B1C33; --navy:#0B1C33; --lime:#C8F542;
+  --cream:#fff; --focus:#FF7A14; --gut:20px; --r:16px; --btn-r:14px;
+  --f-display:'Bricolage Grotesque',system-ui,sans-serif; --f-body:'DM Sans',system-ui,sans-serif;
+}
+.eyebrow{font:800 .72rem/1 var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--acc-d)}
+.display{font-family:var(--f-display);font-weight:750;letter-spacing:-.03em}
+.display em{font-style:normal;color:var(--acc-d);background:linear-gradient(transparent 58%,#FFE0C2 58%)}
+.logo b{font:800 1.45rem/1 var(--f-display);letter-spacing:-.04em}
+.logo b span{color:var(--acc)}
+.logo small{display:block;font:700 .68rem/1 var(--f-body);color:var(--ink2);margin-top:2px}
+.lead{font-size:1.05rem;color:var(--ink2)}
+.demo-banner{background:var(--navy);color:#fff;font-family:var(--f-body)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:#163154}
+.hd .btn-acc{color:var(--navy)}

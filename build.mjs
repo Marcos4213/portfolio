@@ -15,7 +15,7 @@ import { renderSpec } from './templates/render-page.mjs';
 import { WHATSAPP } from './templates/contato.mjs';
 
 /* Nichos que aparecem no hub /modelos/ e no QR (os demais continuam no repo, ocultos). */
-const VISIVEIS = ['beleza', 'otica'];
+const VISIVEIS = ['beleza', 'otica', 'concessionaria', 'roupas'];
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const NICHOS = join(ROOT, 'nichos');
@@ -288,7 +288,7 @@ for (const nicho of all) {
 }
 
 await mkdir(join(ROOT, 'modelos'), { recursive: true });
-const vis = all.filter(n => VISIVEIS.includes(n.slug));
+const vis = VISIVEIS.map(s => all.find(n => n.slug === s)).filter(Boolean);
 /* A home /modelos/ agora é feita à mão (arquivo modelos/MANUAL): o gerador antigo só roda se ele não existir. */
 const hubFile = join(ROOT, 'modelos', 'index.html');
 if (!existsSync(join(ROOT, 'modelos', 'MANUAL'))) await writeFile(hubFile, renderHub(vis), 'utf8');

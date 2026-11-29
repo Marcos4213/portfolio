@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A loja · Giro Osasco</title>
+<meta name="description" content="Moda de giro no Centro de Osasco. Chegou hoje, promo da semana, sacola no celular e pedido no WhatsApp com a Tânia.">
+<meta name="theme-color" content="#0B1C33">
+<meta name="wa" content="5511913221587">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="tema.css">
+</head>
+<body>
+<div class="demo-banner">Demonstração · modelo de loja de roupa · <a href="../../modelos/">ver outros modelos</a></div>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0B1C33"/><path d="M12 20a8 8 0 1 1 8 8" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round"/><path d="M20 24.5v4.2h4.2" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>GIRO</b><small>Centro de Osasco</small></span></a>
+    <nav class="nav"><a href="index.html#chegou">Chegou hoje</a><a href="index.html#promo">Promo da semana</a><a href="loja.html" aria-current="page">A loja</a><a href="index.html#tamanhos">Tamanhos</a><a href="index.html#entrega">Entrega</a></nav>
+    <div class="hd-actions">
+      <a class="btn btn-sm btn-dark" data-wa="Oi, Tânia, é do site do Giro. Quero tirar uma dúvida.">Chamar a Tânia</a>
+      <a class="icon-btn" href="sacola.html" data-open-cart aria-label="Abrir a sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l-1 13H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" data-cart-count data-n="0"></span></a>
+      <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Abrir o menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="nav-m"><a href="index.html#chegou">Chegou hoje</a><a href="index.html#promo">Promo da semana</a><a href="loja.html">A loja</a><a href="index.html#tamanhos">Tamanhos</a><a href="index.html#entrega">Entrega</a><a href="sacola.html">Abrir a sacola</a></div>
+</header>
+
+<main class="wrap" style="padding:28px 0 80px">
+  <p class="eyebrow">A loja</p>
+  <h1 class="display" style="font-size:clamp(2rem,4vw,3.2rem);margin:8px 0 10px">O que tem na loja agora.</h1>
+  <p class="lead" style="max-width:40em">Busca, filtra por tamanho, cor e preço. Mete na sacola e manda o pedido no WhatsApp. A Tânia separa no balcão.</p>
+  <div id="catalogo">
+    <div id="filtros" class="loja-top"></div>
+    <div class="loja-meta" id="loja-meta"></div>
+    <div class="loja-grid" id="loja-grid"></div>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <h4>Giro</h4>
+      <p>Rua Dona Primitiva Vianco, 164 — Centro, Osasco</p>
+      <p style="margin-top:6px">Seg a sáb, 9h–19h. Dom, 10h–14h.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <p><a data-wa="Oi, Tânia, é do site do Giro. Quero tirar uma dúvida.">WhatsApp</a><br>@giro.osasco</p>
+    </div>
+    <div>
+      <h4>Nesta página</h4>
+      <p>Demonstração de loja online. O pedido fecha no WhatsApp, sem pagamento no site.</p>
+    </div>
+  </div>
+  <a class="selo-demo" href="../../modelos/">Modelo de demonstração · ver outros modelos →</a>
+</footer>
+<div class="drawer-bg" id="drawer-bg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-label="Sua sacola">
+  <header>
+    <strong>Sua sacola</strong>
+    <button type="button" class="icon-btn" data-close-drawer aria-label="Fechar">✕</button>
+  </header>
+  <div class="list" id="drawer-list"></div>
+  <footer id="drawer-foot"></footer>
+</aside>
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+
+<script type="module">
+import { LOJA, PRODUTOS } from './dados.js';
+import { boot, iniciarLoja, iniciarCatalogo, bindDrawer } from '../_kit/loja.js';
+const api = iniciarLoja(LOJA, PRODUTOS);
+bindDrawer();
+iniciarCatalogo(LOJA, PRODUTOS, api);
+boot();
+</script>
+</body></html>
