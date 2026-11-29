@@ -138,10 +138,10 @@ const P = {
     ['1487412947147-5cebf100ffc2', 'Detalhe do olho maquiado para a festa'],
   ],
   'beleza/2': [
-    ['1503951914875-452162b0f3f1', 'Barba feita na toalha quente'],
-    ['1585747860715-2ba37e788b70', 'Interior da barbearia com cadeiras de couro'],
-    ['1599351431202-1e0f0137899a', 'Acabamento de corte na máquina'],
-    ['1521590832167-7bcbfaa6381f', 'Espelhos e bancada da barbearia'],
+    ['1570172619644-dfd03ed5d881', 'Atendimento facial na maca da clínica'],
+    ['1544161515-4ab6ce6db874', 'Massagem corporal em ambiente de estética'],
+    ['1616394584738-fc6e612e71b9', 'Bancada de cuidados com a pele'],
+    ['1519415387722-a1c3bbef716c', 'Rotina de pele antes do protocolo'],
   ],
   'beleza/3': [
     ['1487412947147-5cebf100ffc2', 'Detalhe do olho com cílios aplicados'],

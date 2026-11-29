@@ -1,8 +1,8 @@
 export default {
   slug: 'beleza',
-  label: 'Salão & Barbearia',
+  label: 'Salão & Estética',
   icone: '✂️',
-  nichoFoco: 'serviços, equipe e agendamento',
+  nichoFoco: 'cabelo, estética e agendamento',
 
   variants: [
     // ============================================================
@@ -127,110 +127,59 @@ export default {
     },
 
     // ============================================================
-    // 2 — BARBEARIA CLÁSSICA · CORTE, BARBA E PLANO MENSAL · COURO + PRETO
+    // 2 — CLÍNICA DE ESTÉTICA · PELE, CORPO E DEPILAÇÃO
     // ============================================================
     {
       slug: '2',
-      posicionamento: 'clássico',
+      posicionamento: 'estética',
       arquetipo: 'agenda',
-      nome: 'Barbearia Malta',
-      nomeCurto: 'Malta',
-      bairro: 'Tatuapé',
+      nome: 'Clínica Siena',
+      nomeCurto: 'Siena',
+      bairro: 'Pinheiros',
       cidade: 'São Paulo',
-      fundado: 2011,
-      tagline: 'Corte na tesoura, barba na toalha quente e cadeira reservada no seu nome',
+      fundado: 2014,
+      tagline: 'Protocolos de pele, corpo e depilação com horário marcado',
       hero: {
-        eyebrow: 'Tatuapé · Seg a sáb, 9h às 20h',
-        titulo: 'Aqui o seu horário é <em>seu</em>. Não é fila.',
-        sub: 'Barbearia de bairro desde 2011. Você marca a hora, senta na cadeira na hora e sai com corte e barba feitos por quem conhece o seu cabelo.',
-        ctaPrimario: 'Marcar horário',
-        ctaSecundario: 'Ver plano mensal',
+        eyebrow: 'Pinheiros · Seg a sáb',
+        titulo: 'Protocolo com começo, sessão e <em>resultado</em>.',
+        sub: 'Pele, corpo e depilação com plano escrito e horário marcado. A página completa está em templates/pages/beleza.mjs.',
+        ctaPrimario: 'Marcar avaliação',
+        ctaSecundario: 'Ver protocolos',
         stats: [
-          { valor: '14', label: 'anos no Tatuapé' },
-          { valor: '6', label: 'barbeiros fixos' },
-          { valor: '4,8', label: 'no Google' },
+          { valor: '12', label: 'anos de clínica' },
+          { valor: '4,9', label: 'no Google' },
+          { valor: '40 min', label: 'a primeira visita' },
         ],
       },
       agenda: {
         servicos: [
-          { nome: 'Corte tradicional', dur: '40min', preco: 'R$ 55' },
-          { nome: 'Barba completa', dur: '30min', preco: 'R$ 45' },
-          { nome: 'Corte + barba', dur: '1h10', preco: 'R$ 90' },
-          { nome: 'Sobrancelha na navalha', dur: '15min', preco: 'R$ 25' },
-          { nome: 'Pigmentação de barba', dur: '30min', preco: 'R$ 40' },
-          { nome: 'Corte infantil (até 10 anos)', dur: '30min', preco: 'R$ 45' },
+          { nome: 'Avaliação de pele', dur: '40min', preco: 'R$ 0' },
+          { nome: 'Limpeza de pele', dur: '1h10', preco: 'R$ 220' },
+          { nome: 'Drenagem linfática', dur: '1h', preco: 'R$ 180' },
         ],
         profissionais: [
-          { nome: 'Rogério', func: 'Barbeiro master', dias: 'Ter a sáb' },
-          { nome: 'Diego', func: 'Barbeiro', dias: 'Ter a sáb' },
-          { nome: 'Willian', func: 'Barbeiro', dias: 'Qua a sáb' },
-          { nome: 'Éder', func: 'Barbeiro', dias: 'Ter a sáb' },
+          { nome: 'Helena Vargas', func: 'Esteticista', dias: 'Seg a sáb' },
         ],
-        horarios: [
-          '09:00', '09:30', '10:00', '10:30', '11:00', '11:30',
-          '13:30', '14:00', '14:30', '15:00', '15:30',
-          '16:00', '16:30', '17:00', '17:30', '18:00', '18:30',
-        ],
-        politica: [
-          'Atraso acima de 15 min entra como encaixe e pode esperar até 40 min.',
-          'Cancelou com menos de 2h de antecedência? Cobramos metade na próxima visita.',
-          'Terça a sábado, das 9h às 19h. Domingo e segunda a navalha descansa.',
-        ],
+        horarios: ['09:00','11:00','14:00','16:00','18:00'],
+        politica: ['Atraso acima de 15 minutos reagenda.'],
       },
-      servicos: [
-        { nome: 'Corte tradicional', desc: 'Máquina, tesoura e navalha no acabamento. Lavagem incluída.', preco: 'R$ 55', meta: '40min' },
-        { nome: 'Barba completa', desc: 'Toalha quente, óleo, navalha e balm pra fechar.', preco: 'R$ 45', meta: '30min' },
-        { nome: 'Corte + barba', desc: 'O combo da casa. Sai pronto pra semana inteira.', preco: 'R$ 90', meta: '1h10' },
-        { nome: 'Degradê na máquina', desc: 'Fade fechado, do zero ao topo, com desenho na navalha.', preco: 'R$ 65', meta: '45min' },
-        { nome: 'Pigmentação de barba', desc: 'Preenche falha e disfarça grisalho por 3 a 4 semanas.', preco: 'R$ 40', meta: '30min' },
-        { nome: 'Corte infantil (até 10 anos)', desc: 'Com paciência de quem tem filho. Desenho grátis se pedir.', preco: 'R$ 45', meta: '30min' },
-      ],
-      equipe: [
-        { nome: 'Rogério Bastos', funcao: 'Barbeiro master e dono', especialidade: 'Corte na tesoura e clássico' },
-        { nome: 'Diego Alencar', funcao: 'Barbeiro', especialidade: 'Degradê e desenho' },
-        { nome: 'Willian Prado', funcao: 'Barbeiro', especialidade: 'Barba, navalha e pigmentação' },
-        { nome: 'Éder Munhoz', funcao: 'Barbeiro', especialidade: 'Corte infantil e social' },
-      ],
-      galeria: [
-        { seed: 'classic-barbershop-leather-chairs-black', alt: 'Cadeiras de couro e espelhos da barbearia' },
-        { seed: 'barber-hot-towel-shave-straight-razor', alt: 'Barba feita com toalha quente e navalha' },
-        { seed: 'men-fade-haircut-barbershop-mirror', alt: 'Degradê finalizado, cliente olhando no espelho' },
-        { seed: 'barber-tools-scissors-combs-leather', alt: 'Tesouras, pentes e navalha sobre a bancada de couro' },
-        { seed: 'barbershop-waiting-room-wood-beer-fridge', alt: 'Sala de espera com madeira, TV e geladeira de cerveja' },
-      ],
-      depoimentos: [
-        { nome: 'Cláudio Ferraz', papel: 'Cliente há 11 anos', nota: 5, texto: 'Corto com o Rogério desde quando a barbearia era uma porta só. Nunca precisei explicar duas vezes como eu gosto. Isso não tem preço.' },
-        { nome: 'Thiago Ramos', papel: 'Plano mensal', nota: 5, texto: 'Pago o plano e vou toda quinta. Chego, sento, quinze minutos depois tô na rua. Melhor investimento que fiz pra minha própria cara.' },
-        { nome: 'Marcos Aurélio', papel: 'Pai do Enzo, 6 anos', nota: 4, texto: 'Meu filho tinha medo de máquina. O Éder deixou ele segurar o pente, conversou, e saiu de lá rindo. Só acho que podia ter mais vaga no sábado.' },
-      ],
-      pacotes: [
-        { nome: 'Plano Corte', desc: '4 cortes por mês, horário fixo reservado e 10% em produto.', preco: 'R$ 160/mês', meta: 'mensal' },
-        { nome: 'Plano Corte + Barba', desc: '4 combos no mês, cadeira reservada e prioridade no encaixe.', preco: 'R$ 290/mês', meta: 'mensal' },
-        { nome: 'Pai e filho', desc: 'Corte dos dois no mesmo horário, toda semana ou a cada 15 dias.', preco: 'R$ 85', meta: 'combo' },
-      ],
-      faq: [
-        { q: 'O plano mensal tem fidelidade?', a: 'Não. Você paga mês a mês e cancela quando quiser, avisando até o dia 25. As visitas não acumulam pro mês seguinte.' },
-        { q: 'Atende por ordem de chegada?', a: 'Só se sobrar janela. O certo é marcar pelo WhatsApp. Encaixe sem hora marcada a gente cobra R$ 10 a mais e você pode esperar até 40 minutos.' },
-        { q: 'Dá pra reservar sempre o mesmo barbeiro?', a: 'Dá. Quem é do plano já tem o barbeiro e o horário fixos. Fora do plano, é só pedir o nome dele na hora de marcar.' },
-        { q: 'Vocês vendem produto pra levar?', a: 'Sim, pomada, óleo de barba e shampoo. Só vendemos o que a gente usa na cadeira. Se não serve pro seu cabelo, falamos na sua cara.' },
-      ],
       contato: {
-        whatsapp: '5511993287041',
-        telefone: '(11) 3287-0416',
-        endereco: 'Rua Serra de Bragança, 1.084 — Tatuapé, São Paulo/SP',
-        horario: 'Seg a sex, 9h às 20h · Sáb, 8h às 18h · Dom, fechado',
-        instagram: '@barbeariamalta',
-        maps: 'https://maps.google.com/?q=Rua+Serra+de+Braganca+1084+Tatuape',
+        whatsapp: '5511930729435',
+        telefone: '(11) 3090-4412',
+        endereco: 'Rua dos Pinheiros, 498 — Pinheiros, São Paulo/SP',
+        horario: 'Seg a sex, 9h às 20h · Sáb, 9h às 16h',
+        instagram: '@clinicasiena',
+        maps: 'https://maps.google.com/?q=Rua+dos+Pinheiros+498+Pinheiros',
       },
       seo: {
-        title: 'Barbearia Malta — Corte, barba e plano mensal no Tatuapé',
-        description: 'Barbearia clássica no Tatuapé desde 2011. Corte na tesoura, barba com toalha quente, plano mensal com horário fixo e agendamento por WhatsApp.',
+        title: 'Clínica Siena — Estética facial, corporal e depilação em Pinheiros',
+        description: 'Protocolos de pele, corpo e depilação em Pinheiros, com horário marcado pelo WhatsApp.',
       },
-      tema: {
-        accent: '#B07840', accentDark: '#7A4A22',
-        glow: 'rgba(176,120,64,.26)', glow2: 'rgba(214,180,128,.16)',
-        grad: '#C98F4F,#8B5A2B 60%,#1A1614',
-        fonte: 'Oswald',
+            tema: {
+        accent: '#1F6F5B', accentDark: '#154C3F',
+        glow: 'rgba(31,111,91,.26)', glow2: 'rgba(180,210,196,.2)',
+        grad: '#7dceB4,#1F6F5B 60%,#14332B',
+        fonte: 'Newsreader',
       },
     },
 
@@ -239,14 +188,14 @@ export default {
     // ============================================================
     {
       slug: '3',
-      posicionamento: 'boutique',
+      posicionamento: 'espaço completo',
       arquetipo: 'servicos',
       nome: 'Studio Íris',
       nomeCurto: 'Íris',
       bairro: 'Moema',
       cidade: 'São Paulo',
       fundado: 2019,
-      tagline: 'Um olhar feito pra você acordar pronta — sem rímel e sem retoque',
+      tagline: 'Cabelo, pele, cílios e unhas no mesmo horário',
       hero: {
         eyebrow: 'Moema · Atendimento individual, uma cliente por vez',
         titulo: 'Cílios e sobrancelha com <em>mapa</em> feito pro seu rosto.',
