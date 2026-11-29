@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Giro · Moda no Centro de Osasco, pedido no WhatsApp</title>
+<meta name="description" content="Loja de giro no Centro de Osasco. Chegou hoje, promo da semana, sacola no celular e pedido no WhatsApp com a Tânia. Retirada no mesmo dia se pedir até as 16h.">
+<meta name="theme-color" content="#0B1C33">
+<meta name="wa" content="5511913221587">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" imagesizes="(min-width:900px) 48vw, 100vw">
+<link rel="preload" href="../_kit/fonts/BricolageGrotesque-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/DMSans-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="tema.css">
+<style>
+.ticker{background:var(--navy);color:#fff;font-weight:700;font-size:13px;padding:10px 0;overflow:hidden;white-space:nowrap}
+.tk{display:inline-flex;gap:36px;animation:mq 32s linear infinite}
+.tk span::before{content:"●";color:var(--acc);margin-right:10px;font-size:8px;vertical-align:2px}
+.hero{padding:28px 0 48px;background:radial-gradient(900px 420px at 90% 0,#ffe0c4,transparent 60%),linear-gradient(#fff,#F3F6FB)}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem);margin:10px 0 14px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.badge-promo{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:var(--navy);font:800 12px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase;padding:.5em .8em;border-radius:8px}
+#countdown{font-weight:800;color:var(--navy);margin-top:14px}
+.hero-fig{position:relative}
+.hero-fig .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2);box-shadow:0 30px 60px -28px rgba(11,28,51,.45)}
+.hero-fig img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.chipg{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 14px 30px rgba(11,28,51,.16);font-weight:800;font-size:14px}
+.c1{left:-16px;top:14%}.c2{right:-10px;bottom:16%}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:48px}}
+.chegou{padding:80px 0}
+.chegou .loja-grid{grid-template-columns:repeat(2,1fr)}
+@media(min-width:800px){.chegou .loja-grid{grid-template-columns:repeat(4,1fr)}}
+.promo{padding:80px 0;background:var(--navy);color:#fff}
+.promo .lead,.promo .eyebrow{color:#FFD2A8}
+.promo .pcard{color:var(--ink);background:transparent}
+.promo .pcard .meta{color:var(--ink)}
+.phone-sec{padding:110px 0;overflow:hidden;background:linear-gradient(180deg,#fff,var(--bg))}
+.phone-sec .wrap{display:grid;gap:48px;align-items:center}
+@media(min-width:900px){.phone-sec .wrap{grid-template-columns:1fr 1fr;gap:64px}}
+.stage{perspective:1400px;display:grid;place-items:center;min-height:560px}
+.phone{width:290px;height:590px;border-radius:46px;background:#0B1C33;padding:12px;box-shadow:0 60px 90px -40px rgba(11,28,51,.7),inset 0 0 0 2px #1E334F;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(14deg) rotateZ(4deg)}
+.screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#E8F5E9}
+.notch{position:absolute;top:10px;left:50%;width:96px;height:26px;background:#0B1C33;border-radius:20px;transform:translateX(-50%);z-index:3}
+.wa-top{background:#075E54;color:#fff;padding:46px 14px 12px;display:flex;align-items:center;gap:10px}
+.wa-top .av{width:34px;height:34px;border-radius:50%;background:var(--acc);color:var(--navy);display:grid;place-items:center;font-weight:800}
+.wa-top b{font-size:.86rem;display:block}.wa-top small{font-size:.68rem;opacity:.8}
+.chat{padding:12px 10px;display:flex;flex-direction:column;gap:8px}
+.bub{max-width:86%;padding:8px 11px 16px;border-radius:12px;font-size:.74rem;line-height:1.38;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.08);opacity:0;transform:translateY(12px) scale(.96)}
+.bub time{position:absolute;right:8px;bottom:3px;font-size:.58rem;opacity:.55}
+.bub.me{align-self:flex-end;background:#DCF8C6}
+.bub.them{align-self:flex-start;background:#fff}
+.phone-copy li{display:grid;grid-template-columns:44px 1fr;gap:12px;margin:14px 0;align-items:start}
+.phone-copy li b{display:block;margin-bottom:2px}.phone-copy li span{color:var(--ink2);font-weight:500}.phone-copy li i{width:44px;height:44px;border-radius:12px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:var(--f-display)}
+.guia-sec{padding:90px 0;background:#fff}
+.guia-sec .wrap{display:grid;gap:32px}
+@media(min-width:900px){.guia-sec .wrap{grid-template-columns:1.1fr .9fr;align-items:start}}
+.guia-form{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--bg)}
+.entrega{padding:90px 0;background:var(--bg)}
+.entrega .wrap{display:grid;gap:28px}
+@media(min-width:900px){.entrega .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.areas{display:grid;gap:10px;margin:18px 0}
+.areas li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;font-weight:650}
+.ent-fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ent-fotos .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--bg2)}
+.ent-fotos img{width:100%;height:100%;object-fit:cover}
+.dep{padding:90px 0;background:#fff}
+.dgrid{display:grid;gap:14px;margin-top:24px}
+@media(min-width:800px){.dgrid{grid-template-columns:repeat(2,1fr)}}
+.dcard{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--bg)}
+.dcard q{display:block;margin:8px 0 12px}
+.faq{padding:80px 0;background:var(--bg)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:800;font-family:var(--f-display)}
+.faq details p{color:var(--ink2);padding:8px 0;max-width:52em}
+.final{padding:90px 0;background:var(--acc);color:var(--navy);text-align:center}
+.final .lead{margin:12px auto 24px;max-width:36em}
+.lojas{padding:80px 0}
+</style>
+</head>
+<body>
+<div class="demo-banner">Demonstração · modelo de loja de roupa · <a href="../../modelos/">ver outros modelos</a></div>
+<div class="ticker" aria-hidden="true"><div class="tk"><span>Chegou hoje: camiseta gráfica, bomber, shorts jeans</span><span>Semana de Natal até 7 de dezembro</span><span>Retira no mesmo dia se pedir até as 16h</span><span>Cupom NATAL20 a partir de R$ 99</span><span>Troca em 7 dias, no balcão</span><span>Chegou hoje: camiseta gráfica, bomber, shorts jeans</span><span>Semana de Natal até 7 de dezembro</span><span>Retira no mesmo dia se pedir até as 16h</span><span>Cupom NATAL20 a partir de R$ 99</span><span>Troca em 7 dias, no balcão</span></div></div>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0B1C33"/><path d="M12 20a8 8 0 1 1 8 8" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round"/><path d="M20 24.5v4.2h4.2" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>GIRO</b><small>Centro de Osasco</small></span></a>
+    <nav class="nav">
+      <a href="#chegou">Chegou hoje</a>
+      <a href="#promo">Promo</a>
+      <a href="loja.html">A loja</a>
+      <a href="#tamanhos">Tamanhos</a>
+      <a href="#entrega">Entrega</a>
+    </nav>
+    <div class="hd-actions">
+      <a class="btn btn-sm btn-acc" data-wa="Oi, Tânia, é do site do Giro. Quero saber o que chegou hoje.">Chamar a Tânia</a>
+      <a class="icon-btn" href="sacola.html" data-open-cart aria-label="Abrir a sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1 13H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" data-cart-count data-n="0"></span></a>
+      <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Abrir o menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="nav-m">
+    <a href="#chegou">Chegou hoje</a><a href="#promo">Promo</a><a href="loja.html">A loja</a><a href="#tamanhos">Tamanhos</a><a href="#entrega">Entrega</a><a href="sacola.html">Sacola</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge-promo">Semana de Natal · até 7/12</span>
+        <h1 class="display">Chegou hoje. Lê o preço. <em>Leva no mesmo dia.</em></h1>
+        <p class="lead">A Tânia fica no caixa e na porta, no Centro de Osasco. Você monta a sacola no celular, manda no WhatsApp, e ela separa no balcão — ou entrega no seu bairro.</p>
+        <p id="countdown"></p>
+        <div class="ctas">
+          <a class="btn btn-dark" href="#chegou">Ver o que chegou hoje</a>
+          <a class="btn btn-acc" href="loja.html">Meter a mão na loja</a>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <div class="ph">
+          <img src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="(min-width:900px) 46vw, 100vw" alt="Cliente na rua com sacolas de compra, casaco vinho e óculos escuros" width="800" height="533">
+        </div>
+        <div class="chipg c1">Retira hoje, se pedir até as 16h</div>
+        <div class="chipg c2">Dona Primitiva Vianco, 164</div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chegou" id="chegou">
+    <div class="wrap">
+      <p class="eyebrow">A arara da frente</p>
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:end">
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3.2rem)">Chegou hoje de manhã</h2>
+        <a class="btn btn-line" href="loja.html?tag=novo">Ver só as novidades</a>
+      </div>
+      <p class="lead" style="margin-top:10px;max-width:40em">Peça com pouco tamanho a Tânia segura até as 18h, se você mandar no zap. Sem “últimas unidades” em peça que ainda tem prateleira cheia.</p>
+      <div class="loja-grid" id="chegou-grid" style="margin-top:28px"></div>
+    </div>
+  </section>
+
+  <section class="promo" id="promo">
+    <div class="wrap">
+      <p class="eyebrow">A Black foi sexta, 27</p>
+      <h2 class="display" style="font-size:clamp(2rem,4vw,3.2rem);margin:8px 0 10px">O que restou da etiqueta sai até segunda, dia 7</h2>
+      <p class="lead" style="max-width:40em">Preço antigo riscado, preço de agora do lado. Cupom NATAL20 a partir de R$ 99, ou GIRO15 no pedido todo. O valor que você vê é o que vai no WhatsApp.</p>
+      <div class="loja-grid" id="promo-grid" style="margin-top:28px"></div>
+    </div>
+  </section>
+
+  <section class="lojas">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:end">
+        <div>
+          <p class="eyebrow">A loja toda</p>
+          <h2 class="display" style="font-size:clamp(2rem,4vw,3rem)">Mete na sacola e manda.</h2>
+        </div>
+        <a class="btn btn-dark" href="loja.html">Abrir o catálogo com filtros</a>
+      </div>
+      <div class="loja-grid" id="teaser-grid" style="margin-top:28px"></div>
+    </div>
+  </section>
+
+  <section class="phone-sec" id="whatsapp">
+    <div class="wrap">
+      <div class="stage">
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <span class="notch"></span>
+            <div class="wa-top"><span class="av">G</span><span><b>Giro · Tânia</b><small>online · Centro de Osasco</small></span></div>
+            <div class="chat">
+              <div class="bub me">Oi Tânia, tem o jeans mom no 40?<time>17:12</time></div>
+              <div class="bub them">Tem, restam três no 40. O 38 só dois. Quer que eu separe até as 18h?<time>17:12</time></div>
+              <div class="bub me">Separa o 40. Posso retirar hoje?<time>17:13</time></div>
+              <div class="bub them">Pode. Se mandar o pedido até as 16h, eu deixo no balcão com o seu nome. Depois disso, fica para amanhã cedo.<time>17:13</time></div>
+              <div class="bub me">Mandei a sacola no zap 👌<time>17:14</time></div>
+              <div class="bub them">Recebi. Total R$ 174,80, retirada hoje no Centro. Te vejo aqui.<time>17:14</time></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="phone-copy" data-reveal>
+        <p class="eyebrow">Do jeito que a Tânia já atende</p>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3.1rem)">A sacola vira conversa. <em>Ela já tem o tamanho.</em></h2>
+        <ul>
+          <li><i>1</i><div><b>Você mete na sacola</b><span>Tamanho, cor e quantidade já vão escritos. Nada de “me manda o que você tem”. </span></div></li>
+          <li><i>2</i><div><b>O pedido abre no WhatsApp</b><span>Com total, cupom e se é retirada ou entrega. A Tânia só confirma.</span></div></li>
+          <li><i>3</i><div><b>Retira hoje ou recebe no bairro</b><span>Pediu até as 16h, passa no Centro no mesmo dia. Osasco, em geral, chega amanhã.</span></div></li>
+        </ul>
+        <a class="btn btn-acc" href="loja.html" style="margin-top:18px">Começar pela loja</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="guia-sec" id="tamanhos">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Guia de tamanhos</p>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3.1rem);margin:8px 0 12px">Se vive no 38 apertado, <em>pega o 40.</em></h2>
+        <p class="lead">A Tânia não enrola. Entre dois tamanhos, o maior. A troca é no balcão, 7 dias, com etiqueta e nota — sem novela.</p>
+        <div id="guia-app" style="margin-top:22px"></div>
+      </div>
+      <div>
+        <div class="ph" style="border-radius:20px;overflow:hidden;aspect-ratio:3/4;background:var(--bg2)">
+          <img src="img/look-jeans-800.webp" srcset="img/look-jeans-800.webp 800w, img/look-jeans-1600.webp 1600w" sizes="(min-width:900px) 40vw, 100vw" alt="Cliente de blusa rosa e calça jeans, referência de caimento" width="800" height="533" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="entrega" id="entrega">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Retirada e entrega</p>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3.1rem);margin:8px 0 12px">No Centro hoje. No bairro, <em>amanhã.</em></h2>
+        <p class="lead">Retirada na Dona Primitiva Vianco, 164, sempre grátis. Entrega no oeste da Grande SP com prazo crível — não é motoboy para o Brasil inteiro no mesmo dia.</p>
+        <ul class="areas">
+          <li><span>Osasco</span><span>até amanhã · R$ 9,90</span></li>
+          <li><span>Barueri e Carapicuíba</span><span>1 a 2 dias · R$ 12,90</span></li>
+          <li><span>Itapevi</span><span>1 a 2 dias · R$ 14,90</span></li>
+          <li><span>Jundiaí</span><span>2 a 3 dias · R$ 19,90</span></li>
+        </ul>
+        <p class="msg">A partir de R$ 199 o frete é grátis. Frete de demais regiões aparece quando você põe o CEP.</p>
+        <form id="cep-home" class="cupom-row" style="margin-top:16px">
+          <label class="sr" for="cep-in">CEP</label>
+          <input id="cep-in" inputmode="numeric" placeholder="Seu CEP" maxlength="9" style="flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px">
+          <button class="btn btn-dark btn-sm" type="submit">Calcular</button>
+        </form>
+        <p class="msg" id="cep-out"></p>
+      </div>
+      <div class="ent-fotos">
+        <div class="ph" style="grid-column:1/-1;aspect-ratio:16/10"><img src="img/loja-1-800.webp" srcset="img/loja-1-800.webp 800w, img/loja-1-1600.webp 1600w" sizes="(min-width:900px) 40vw, 100vw" alt="Interior da loja Giro, com araras e atendimento" width="800" height="534"></div>
+        <div class="ph"><img src="img/entrega-800.webp" srcset="img/entrega-800.webp 800w, img/entrega-1600.webp 1600w" sizes="(min-width:900px) 20vw, 50vw" alt="Van de entrega saindo para o bairro" width="800" height="533"></div>
+        <div class="ph"><img src="img/vitrine-800.webp" srcset="img/vitrine-800.webp 800w, img/vitrine-1600.webp 1600w" sizes="(min-width:900px) 20vw, 50vw" alt="Cabides coloridos na vitrine da frente" width="800" height="533"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dep" id="depoimentos">
+    <div class="wrap">
+      <p class="eyebrow">Quem já levou</p>
+      <h2 class="display" style="font-size:clamp(2rem,4vw,3rem)">Fala de cliente — exemplos para trocar</h2>
+      <p class="lead" style="margin-top:8px">Relatos de demonstração (TROCAR). Quando os reais chegarem, entram no lugar destes.</p>
+      <div class="dgrid" id="deps" data-stagger></div>
+    </div>
+  </section>
+
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <p class="eyebrow">O que mais perguntam no balcão</p>
+      <h2 class="display" style="font-size:clamp(2rem,4vw,3rem);margin:8px 0 16px">Troca, tamanho, Pix.</h2>
+      <div id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2 class="display" style="font-size:clamp(2.1rem,5vw,3.5rem)">Manda a sacola. A Tânia <em>separa no balcão.</em></h2>
+      <p class="lead">Nome, tamanho, cor e total já vão escritos. Você só confirma no WhatsApp e acerta no Pix ou no cartão, na retirada ou na entrega.</p>
+      <div class="ctas" style="justify-content:center;display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn btn-dark" href="loja.html">Abrir a loja</a>
+        <a class="btn btn-line" data-wa="Oi, Tânia, é do site do Giro. Quero saber o que chegou hoje." style="border-color:var(--navy)">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <h4>Giro</h4>
+      <p>Rua Dona Primitiva Vianco, 164 — Centro, Osasco</p>
+      <p style="margin-top:6px">Segunda a sábado, 9h às 19h. Domingo, 10h às 14h.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <p><a data-wa="Oi, Tânia, é do site do Giro. Quero tirar uma dúvida.">WhatsApp</a><br>@giro.osasco</p>
+    </div>
+    <div>
+      <h4>Nesta página</h4>
+      <p>Demonstração de loja online. O pedido fecha no WhatsApp, sem pagamento no site.</p>
+    </div>
+  </div>
+  <a class="selo-demo" href="../../modelos/">Modelo de demonstração · ver outros modelos →</a>
+</footer>
+<a class="wa-float" data-wa="Oi, Tânia, é do site do Giro. Quero saber o que chegou hoje." aria-label="Chamar a Tânia no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Chamar a Tânia</a>
+<div class="drawer-bg" id="drawer-bg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-label="Sua sacola">
+  <header><strong>Sua sacola</strong><button type="button" class="icon-btn" data-close-drawer aria-label="Fechar">✕</button></header>
+  <div class="list" id="drawer-list"></div>
+  <footer id="drawer-foot"></footer>
+</aside>
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module" src="home.js"></script>
+</body>
+</html>

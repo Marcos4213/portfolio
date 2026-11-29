@@ -1,0 +1,13 @@
+:root{
+  --bg:#F3EEE6; --bg2:#E8DFD2; --paper:#FBF7F1; --ink:#1A1512; --ink2:#6B5E52; --line:#D9CCBA;
+  --acc:#8F3D2C; --acc-d:#6E2E22; --acc-ink:#FFF9F2; --areia:#C4A574; --espresso:#16110E;
+  --cream:#FFF9F2; --focus:#8F3D2C; --gut:22px; --r:22px; --btn-r:999px;
+  --f-display:'Playfair Display',Georgia,serif; --f-body:'Manrope',system-ui,sans-serif;
+}
+.eyebrow{font:700 .72rem/1 var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+.display{font-family:var(--f-display);font-weight:500;letter-spacing:-.02em}
+.display em{font-style:italic;color:var(--acc)}
+.logo b{font:italic 500 1.55rem/1 var(--f-display)}
+.logo small{display:block;font:700 .55rem/1 var(--f-body);letter-spacing:.28em;color:var(--ink2);margin-top:3px}
+.lead{font-size:1.06rem;color:var(--ink2)}
+.demo-banner{background:var(--espresso);color:var(--cream);font-family:var(--f-body)}
