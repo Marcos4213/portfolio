@@ -7,7 +7,7 @@
 <meta name="description" content="Atelier especializado em loiros, morena iluminada e correção de cor em Moema. Avaliação de fio grátis, teste de mecha e orçamento fechado antes da química.">
 <meta name="theme-color" content="#2B201A">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../_kit/fonts/CormorantGaramond-italic-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/PlayfairDisplay-italic-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../_kit/fonts/Manrope-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" imagesizes="(min-width:900px) 46vw, 100vw">
 <link rel="stylesheet" href="../_kit/fonts.css">
@@ -16,12 +16,13 @@
 :root{
   --bg:#F6F0E7; --bg2:#EEE3D3; --paper:#FBF8F3; --ink:#2B201A; --ink2:#6A594B; --line:#DCCBB6;
   --honey:#B5824F; --honey-d:#8C5F35; --cream:#FFF9F0; --espresso:#1E1612;
-  --f-display:'Cormorant Garamond',Georgia,serif; --f-body:'Manrope',system-ui,sans-serif;
+  --f-display:'Playfair Display',Georgia,serif; --f-body:'Manrope',system-ui,sans-serif;
   --focus:#8C5F35; --gut:22px; --r:22px;
 }
 body{font-size:16px}
 .eyebrow{font:600 .72rem/1 var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--honey-d)}
-.display{font-family:var(--f-display);font-weight:500;letter-spacing:-.01em}
+.display{font-family:var(--f-display);font-weight:500;letter-spacing:-.015em}
+.glass strong,.proof .facts b,.prow .pr,.gscore strong,.card-step .num,.result h3,.result .meta,.phone-copy li i,.display{font-variant-numeric:lining-nums}
 .display em{font-style:italic;color:var(--honey-d)}
 .btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;border:1px solid transparent;transition:background .3s,color .3s,transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .3s;will-change:transform}
 .btn-dark{background:var(--ink);color:var(--cream)}
@@ -37,7 +38,7 @@ section{position:relative}
 .hd.is-scrolled{background:rgba(246,240,231,.82);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 1px 0 var(--line)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo svg{width:34px;height:34px}
-.logo b{font:italic 600 1.7rem/1 var(--f-display);letter-spacing:-.01em}
+.logo b{font:italic 500 1.5rem/1 var(--f-display);letter-spacing:-.01em}
 .logo small{display:block;font:700 .55rem/1 var(--f-body);letter-spacing:.32em;color:var(--ink2);margin-top:3px}
 .nav{display:none;gap:30px;font-size:.88rem;font-weight:600}
 .nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1}
@@ -47,7 +48,7 @@ section{position:relative}
 /* hero */
 .hero{padding:104px 0 40px;min-height:100svh;display:flex;align-items:center}
 .hero .wrap{display:grid;gap:34px}
-.hero h1{font-size:clamp(2.9rem,8.6vw,6.3rem);line-height:.95}
+.hero h1{font-size:clamp(2.45rem,7.4vw,5.3rem);line-height:1.02}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
@@ -62,7 +63,7 @@ section{position:relative}
 @keyframes mask{to{clip-path:inset(0 0 0 0 round 240px 240px 22px 22px)}}
 .hero-media img{width:100%;height:115%;object-fit:cover;object-position:50% 30%}
 .glass{position:absolute;background:rgba(255,250,243,.55);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.6);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(43,32,26,.45);opacity:0;animation:pop .9s 1.3s cubic-bezier(.2,.7,.2,1) forwards}
-.glass strong{display:block;font:600 1.9rem/1 var(--f-display)}
+.glass strong{display:block;font:600 1.6rem/1 var(--f-display)}
 .glass span{font-size:.74rem;font-weight:600;color:var(--ink2)}
 .glass.g1{left:-6px;bottom:22%}.glass.g2{right:-6px;bottom:6%;animation-delay:1.5s}
 .stars{color:var(--honey);letter-spacing:2px;font-size:.8rem}
@@ -71,28 +72,28 @@ section{position:relative}
 
 /* faixa */
 .strip{background:var(--espresso);color:var(--cream);padding:20px 0;--mq-dur:46s}
-.strip span{font:italic 500 1.5rem/1 var(--f-display);white-space:nowrap;display:flex;align-items:center;gap:48px}
+.strip span{font:italic 400 1.25rem/1 var(--f-display);white-space:nowrap;display:flex;align-items:center;gap:48px}
 .strip span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--honey)}
 
 /* medo */
 .fear{padding:clamp(90px,14vw,170px) 0}
 .fear .wrap{max-width:980px}
-.fear p.big{font:500 clamp(1.9rem,4.6vw,3.4rem)/1.12 var(--f-display);letter-spacing:-.01em}
+.fear p.big{font:400 clamp(1.6rem,3.9vw,2.8rem)/1.22 var(--f-display);letter-spacing:-.01em}
 .fear .sign{margin-top:28px;display:flex;align-items:center;gap:14px;font-size:.9rem;color:var(--ink2)}
 .fear .sign img{width:52px;height:52px;border-radius:50%;object-fit:cover}
 
 /* método empilhado */
 .method{padding:20px 0 120px}
 .sec-head{display:grid;gap:14px;margin-bottom:46px}
-.sec-head h2{font-size:clamp(2.3rem,5.4vw,4rem)}
+.sec-head h2{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.08}
 .sec-head p{color:var(--ink2);max-width:36em}
 .stack{display:grid;gap:24px}
 .card-step{position:sticky;top:calc(88px + var(--i)*16px);background:var(--paper);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;box-shadow:0 30px 60px -40px rgba(43,32,26,.5);transform-origin:50% 0}
 .card-step figure{margin:0;aspect-ratio:16/10;overflow:hidden}
 .card-step img{width:100%;height:100%;object-fit:cover}
 .card-step .tx{padding:26px 24px 30px;display:grid;gap:12px;align-content:center}
-.card-step .num{font:italic 500 3.6rem/1 var(--f-display);color:var(--honey)}
-.card-step h3{font:600 1.9rem/1.05 var(--f-display)}
+.card-step .num{font:italic 400 3rem/1 var(--f-display);color:var(--honey)}
+.card-step h3{font:500 1.6rem/1.12 var(--f-display)}
 .card-step p{color:var(--ink2)}
 .card-step .tag{justify-self:start;font-size:.75rem;font-weight:700;background:var(--bg2);border-radius:999px;padding:.45em .9em;color:var(--honey-d)}
 @media(min-width:900px){.card-step{grid-template-columns:1.1fr 1fr;min-height:440px}.card-step figure{aspect-ratio:auto}.card-step .tx{padding:48px}}
@@ -105,8 +106,9 @@ section{position:relative}
 .ba .lbl.l{left:16px}.ba .lbl.r{right:16px}
 .proof ul.facts{display:grid;gap:14px;margin-top:26px}
 .proof .facts li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
-.proof .facts b{font:600 1.5rem/1 var(--f-display);min-width:72px;color:var(--honey-d)}
-.ba-tone img.brassy{filter:sepia(.55) saturate(1.7) hue-rotate(-6deg) brightness(1.02)}
+.proof .facts b{font:600 1.3rem/1 var(--f-display);min-width:72px;color:var(--honey-d)}
+.ba-tone img.brassy{filter:sepia(.55) saturate(1.55) hue-rotate(-10deg) brightness(1.01)}
+.ba-tone img.pearl{filter:sepia(.24) saturate(.82) hue-rotate(-4deg) brightness(1.02)}
 .note{font-size:.75rem;color:var(--ink2);margin-top:12px}
 @media(min-width:900px){.proof .wrap{grid-template-columns:.9fr 1.1fr;gap:80px}}
 
@@ -114,14 +116,14 @@ section{position:relative}
 .quiz{padding:120px 0}
 .qbox{background:var(--espresso);color:var(--cream);border-radius:32px;padding:clamp(26px,5vw,60px);display:grid;gap:30px;position:relative;overflow:hidden}
 .qbox::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;background:radial-gradient(circle,rgba(181,130,79,.45),transparent 65%);pointer-events:none}
-.qbox h2{font-size:clamp(2.1rem,4.6vw,3.4rem)}
+.qbox h2{font-size:clamp(1.9rem,4vw,3rem)}
 .qbox .eyebrow{color:#E2B98C}
 .qprog{height:3px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden}
 .qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#E2B98C,var(--honey));transition:width .5s}
 .qstep{display:none;gap:14px}
 .qstep.on{display:grid;animation:fade .5s}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}}
-.qstep legend{font:500 1.6rem/1.15 var(--f-display);margin-bottom:6px;padding:0}
+.qstep legend{font:500 1.35rem/1.2 var(--f-display);margin-bottom:6px;padding:0}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 .opts{display:grid;gap:10px}
 @media(min-width:700px){.opts{grid-template-columns:repeat(3,1fr)}}
@@ -130,7 +132,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .opt b{font-size:1rem}.opt small{opacity:.7;font-size:.82rem}
 .result{display:none;gap:18px}
 .result.on{display:grid;animation:fade .6s}
-.result h3{font:500 2.4rem/1 var(--f-display);color:#F1CFA5}
+.result h3{font:500 2rem/1.1 var(--f-display);color:#F1CFA5}
 .result .meta{display:flex;flex-wrap:wrap;gap:10px}
 .result .meta span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.5em 1em;font-size:.85rem}
 .result .btn-dark{background:var(--cream);color:var(--ink)}
@@ -145,8 +147,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .plist{display:none}
 .plist.on{display:block;animation:fade .45s}
 .prow{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.prow h3{font:600 1.55rem/1.1 var(--f-display)}
-.prow .pr{font:600 1.5rem/1 var(--f-display);white-space:nowrap}
+.prow h3{font:500 1.3rem/1.2 var(--f-display)}
+.prow .pr{font:500 1.3rem/1 var(--f-display);white-space:nowrap}
 .prow .pr small{font:600 .7rem var(--f-body);color:var(--ink2);display:block;text-align:right;letter-spacing:.06em}
 .prow p{grid-column:1/-1;color:var(--ink2);font-size:.93rem;max-width:44em}
 .prow .dur{font-size:.78rem;font-weight:700;color:var(--honey-d)}
@@ -171,15 +173,15 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .bub.them{align-self:flex-start;background:#fff}
 .bub.slot{display:grid;gap:6px}
 .bub.slot i{font-style:normal;display:block;background:var(--bg2);border-radius:8px;padding:5px 8px;font-weight:700;color:var(--honey-d)}
-.side-card{position:absolute;opacity:0;z-index:4}
-.side-card.c1{left:0;top:16%}.side-card.c2{right:0;bottom:14%}
+.side-card{position:absolute;opacity:0;z-index:4;width:158px}
+.side-card.c1{left:calc(50% - 145px - 162px);top:12%}.side-card.c2{right:calc(50% - 145px - 162px);bottom:12%}
 .side-card .glass{position:static;opacity:1;animation:none}
 .phone-copy ul{display:grid;gap:18px;margin-top:28px}
 .phone-copy li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.phone-copy li i{width:44px;height:44px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font:italic 600 1.3rem var(--f-display);color:var(--honey-d)}
+.phone-copy li i{width:44px;height:44px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font:italic 500 1.15rem var(--f-display);color:var(--honey-d)}
 .phone-copy li b{display:block;margin-bottom:2px}
 .phone-copy li span{color:var(--ink2);font-size:.93rem}
-@media(min-width:900px){.phone-sec .wrap{grid-template-columns:1fr 1fr;gap:80px}.side-card.c1{left:2%}.side-card.c2{right:2%}}
+@media(min-width:900px){.phone-sec .wrap{grid-template-columns:1fr 1fr;gap:80px}.side-card .glass{padding:12px 14px}}
 @media(max-width:899px){.side-card{display:none}.stage{min-height:620px}}
 
 /* equipe */
@@ -187,10 +189,10 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .tgrid{display:grid;gap:18px}
 @media(min-width:760px){.tgrid{grid-template-columns:repeat(3,1fr)}}
 .tcard{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:var(--bg2)}
-.tcard img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s;filter:grayscale(1) sepia(.18) contrast(1.02)}
+.tcard img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 30%);transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s;filter:grayscale(1) sepia(.18) contrast(1.02)}
 .tcard:hover img{transform:scale(1.05);filter:none}
-.tcard .cap{position:absolute;inset:auto 0 0;padding:22px;color:#fff;background:linear-gradient(transparent,rgba(30,22,18,.85))}
-.tcard h3{font:600 1.7rem/1 var(--f-display)}
+.tcard .cap{position:absolute;inset:auto 0 0;padding:70px 22px 22px;color:#fff;background:linear-gradient(180deg,transparent,rgba(30,22,18,.6) 40%,rgba(30,22,18,.92))}
+.tcard h3{font:500 1.45rem/1.1 var(--f-display)}
 .tcard p{font-size:.85rem;opacity:.88;margin-top:4px}
 .tcard .chip{display:inline-block;margin-top:10px;font-size:.72rem;font-weight:700;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:.4em .8em;border-radius:999px}
 
@@ -203,11 +205,11 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .pimg.big{min-height:420px}
 @media(min-width:900px){.pimg.big{grid-row:span 2;min-height:640px}}
 .ptext{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;gap:12px;align-content:center}
-.ptext h3{font:600 2rem/1.05 var(--f-display)}
+.ptext h3{font:500 1.7rem/1.12 var(--f-display)}
 .ptext p{color:var(--ink2)}
 
 /* galeria */
-.gal{padding:110px 0;background:var(--espresso);color:var(--cream);overflow:hidden}
+.gal{padding:110px 0 80px;background:var(--espresso);color:var(--cream);overflow:hidden}
 .gal .sec-head p{color:#CDBBA6}
 .gal .sec-head .eyebrow{color:#E2B98C}
 .grow{display:flex;gap:16px;width:max-content}
@@ -216,15 +218,15 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .grow figcaption{position:absolute;left:12px;bottom:12px;font-size:.74rem;font-weight:700;background:rgba(30,22,18,.6);backdrop-filter:blur(6px);padding:.45em .8em;border-radius:999px}
 
 /* depoimentos */
-.dep{padding:120px 0}
+.dep{padding:72px 0 110px}
 .dgrid{display:grid;gap:18px}
 @media(min-width:900px){.dgrid{grid-template-columns:repeat(3,1fr)}}
 .dcard{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;gap:16px;align-content:start}
-.dcard q{font:500 1.35rem/1.3 var(--f-display);quotes:none}
+.dcard q{font:400 1.15rem/1.45 var(--f-display);quotes:none}
 .dcard footer{font-size:.85rem;color:var(--ink2)}
 .dcard footer b{color:var(--ink);display:block}
 .gscore{display:flex;align-items:center;gap:16px;margin-bottom:34px;flex-wrap:wrap}
-.gscore strong{font:600 3.2rem/1 var(--f-display)}
+.gscore strong{font:500 2.8rem/1 var(--f-display)}
 
 /* faq */
 .faq{padding:0 0 120px}
@@ -232,7 +234,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 @media(min-width:900px){.faq .wrap{grid-template-columns:.8fr 1.2fr}}
 .faq details{border-top:1px solid var(--line);padding:20px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{display:flex;justify-content:space-between;gap:20px;font:600 1.35rem/1.2 var(--f-display)}
+.faq summary{display:flex;justify-content:space-between;gap:20px;font:500 1.15rem/1.3 var(--f-display)}
 .faq summary::after{content:"+";font:300 1.6rem/1 var(--f-body);transition:transform .3s;color:var(--honey-d)}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--ink2);margin-top:10px;max-width:40em}
@@ -243,7 +245,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .fbox>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fbox::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,18,.15) 10%,rgba(30,22,18,.92) 75%)}
 .fbox .in{position:relative;z-index:2;padding:clamp(26px,5vw,60px);display:grid;gap:18px;max-width:760px}
-.fbox h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+.fbox h2{font-size:clamp(2.1rem,5vw,3.8rem);line-height:1.08}
 .fbox h2 em{color:#F1CFA5}
 .fbox .btn-dark{background:var(--cream);color:var(--ink)}
 .fbox .btn-line{border-color:#fff;color:#fff}
@@ -256,8 +258,10 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .ft h4{font:700 .72rem var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
 .ft a{text-decoration:none}
 .ft .demo{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:.78rem}
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;background:#1E1612;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.88rem;box-shadow:0 18px 40px -14px rgba(30,22,18,.7);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;background:#1E1612;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.88rem;box-shadow:0 0 0 1px rgba(255,249,240,.22),0 18px 40px -14px rgba(30,22,18,.7);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .wa-float.on{transform:none}
+.wa-float{bottom:calc(16px + env(safe-area-inset-bottom))}
+@media(max-width:699px){.wa-float{padding:14px;gap:0;font-size:0}.wa-float svg{width:26px;height:26px}}
 .wa-float svg{width:22px;height:22px;color:#6FD08C}
 </style>
 </head>
@@ -315,7 +319,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
     <div class="wrap">
       <p class="eyebrow" style="margin-bottom:24px">Por que a Lumiê existe</p>
       <p class="big" data-words>Você já saiu de um salão com o cabelo elástico, amarelado e uma conta que ninguém tinha falado? Metade das nossas clientes chegou assim. Por isso aqui nenhuma química começa antes de olhar o seu fio, testar uma mecha e combinar o valor com você.</p>
-      <div class="sign"><img src="img/equipe1-800.webp" alt="" loading="lazy" width="52" height="52"><span><b style="color:var(--ink)">Bia Albuquerque</b> · fundadora e colorista</span></div>
+      <div class="sign"><img src="img/bia-avatar.webp" alt="" loading="lazy" width="52" height="52"><span><b style="color:var(--ink)">Bia Albuquerque</b> · fundadora e colorista</span></div>
     </div>
   </section>
 
@@ -353,8 +357,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
     <div class="wrap">
       <div>
         <div class="ba ba-tone" data-reveal>
-          <img class="brassy" src="img/res1-800.webp" alt="Antes: loiro amarelado" loading="lazy">
-          <div class="ba-after"><img src="img/res1-800.webp" alt="Depois: loiro bege perolado tonalizado" loading="lazy"></div>
+          <img class="brassy" src="img/tom-800.webp" srcset="img/tom-800.webp 800w, img/tom-1600.webp 1600w" sizes="(min-width:900px) 40vw, 100vw" alt="Antes: loiro amarelado" loading="lazy">
+          <div class="ba-after"><img class="pearl" src="img/tom-800.webp" srcset="img/tom-800.webp 800w, img/tom-1600.webp 1600w" sizes="(min-width:900px) 40vw, 100vw" alt="Depois: loiro bege perolado tonalizado" loading="lazy"></div>
           <span class="lbl l">Amarelado</span><span class="lbl r">Tonalizado</span>
           <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o loiro amarelado e o tonalizado">
           <span class="ba-handle"></span>
@@ -363,7 +367,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
       </div>
       <div data-reveal>
         <p class="eyebrow">Simulador de tonalização</p>
-        <h2 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem);margin:14px 0 16px">O amarelo que te incomoda, <em>neutralizado em 40 minutos.</em></h2>
+        <h2 class="display" style="font-size:clamp(1.95rem,4.3vw,3.1rem);line-height:1.1;margin:14px 0 16px">O amarelo que te incomoda, <em>neutralizado em 40 minutos.</em></h2>
         <p style="color:var(--ink2)">Loiro amarela com sol, piscina e água dura. A tonalização com pigmentos violeta devolve o bege perolado sem descolorir de novo. Arraste a imagem e compare.</p>
         <ul class="facts">
           <li><b>40 min</b><span>de tonalização, com máscara ácida que sela a cutícula</span></li>
@@ -477,7 +481,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
       </div>
       <div class="phone-copy" data-reveal>
         <p class="eyebrow">Agendamento sem enrolação</p>
-        <h2 class="display" style="font-size:clamp(2.2rem,5vw,3.6rem);margin-top:14px">Seu horário resolvido <em>em uma conversa.</em></h2>
+        <h2 class="display" style="font-size:clamp(1.95rem,4.3vw,3.1rem);line-height:1.1;margin-top:14px">Seu horário resolvido <em>em uma conversa.</em></h2>
         <ul>
           <li><i>1</i><div><b>Você toca em “agendar”</b><span>A mensagem já vai pronta, com o serviço que você escolheu aqui no site.</span></div></li>
           <li><i>2</i><div><b>A gente responde com horários reais</b><span>Nada de “vou ver e te falo”. Em média, 2 minutos no horário comercial.</span></div></li>
@@ -497,17 +501,17 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
         <p>Aqui ninguém faz unha, sobrancelha e loiro no mesmo dia. Cada uma estuda cor há pelo menos 8 anos.</p>
       </div>
       <div class="tgrid" data-stagger>
-        <article class="tcard" data-reveal><img src="img/equipe1-800.webp" alt="Bia Albuquerque, colorista fundadora" loading="lazy"><div class="cap"><h3>Bia Albuquerque</h3><p>Fundadora · 14 anos de cor</p><span class="chip">Correção de cor</span></div></article>
-        <article class="tcard" data-reveal><img src="img/equipe2-800.webp" alt="Marina Duarte, colorista" loading="lazy"><div class="cap"><h3>Marina Duarte</h3><p>Colorista sênior · 9 anos</p><span class="chip">Platinados</span></div></article>
-        <article class="tcard" data-reveal><img src="img/equipe3-800.webp" alt="Lia Moretti, colorista" loading="lazy"><div class="cap"><h3>Lia Moretti</h3><p>Colorista · 8 anos</p><span class="chip">Morena iluminada</span></div></article>
+        <article class="tcard" data-reveal><img src="img/equipe1-800.webp" srcset="img/equipe1-800.webp 800w, img/equipe1-1600.webp 1600w" sizes="(min-width:760px) 33vw, 100vw" style="--op:61% 40%" alt="Bia Albuquerque, colorista fundadora, sentada no salão" loading="lazy"><div class="cap"><h3>Bia Albuquerque</h3><p>Fundadora · 14 anos de cor</p><span class="chip">Correção de cor</span></div></article>
+        <article class="tcard" data-reveal><img src="img/equipe2-800.webp" srcset="img/equipe2-800.webp 800w, img/equipe2-1600.webp 1600w" sizes="(min-width:760px) 33vw, 100vw" style="--op:22% 30%" alt="Marina Duarte, colorista, trabalhando no cabelo de uma cliente loira" loading="lazy"><div class="cap"><h3>Marina Duarte</h3><p>Colorista sênior · 9 anos</p><span class="chip">Platinados</span></div></article>
+        <article class="tcard" data-reveal><img src="img/equipe3-800.webp" style="--op:50% 25%" alt="Lia Moretti, colorista, preparando a coloração na bancada" loading="lazy"><div class="cap"><h3>Lia Moretti</h3><p>Colorista · 8 anos</p><span class="chip">Morena iluminada</span></div></article>
       </div>
     </div>
   </section>
   <section class="place">
     <div class="wrap">
-      <div class="pimg big"><img src="img/salao-800.webp" srcset="img/salao-800.webp 800w, img/salao-1600.webp 1600w" sizes="(min-width:900px) 56vw, 100vw" alt="Ambiente do salão com poltronas e luz quente" loading="lazy" data-px></div>
+      <div class="pimg big"><img src="img/salao-800.webp" srcset="img/salao-800.webp 800w, img/salao-1600.webp 1600w" sizes="(min-width:900px) 56vw, 100vw" alt="Recepção do salão com arco, prateleiras de produtos e coloristas atendendo ao fundo" loading="lazy" data-px></div>
       <div class="ptext" data-reveal><p class="eyebrow">Um sábado inteiro aqui?</p><h3>Loiro leva tempo. A gente faz esse tempo valer.</h3><p>Café coado na hora, Wi-Fi que funciona, tomada em cada cadeira e lavatório com maca reclinável. Estacionamento conveniado na esquina.</p></div>
-      <div class="pimg"><img src="img/cafe-800.webp" alt="Café e secador sobre a bancada do salão" loading="lazy" data-px></div>
+      <div class="pimg"><img style="object-position:50% 88%" src="img/lavabo-800.webp" srcset="img/lavabo-800.webp 800w, img/lavabo-1600.webp 1600w" sizes="(min-width:900px) 40vw, 100vw" alt="Lavatórios com poltrona reclinável e bancadas com espelho" loading="lazy" data-px></div>
     </div>
   </section>
 
@@ -518,8 +522,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
       <figure><img src="img/res1-800.webp" alt="Loiro perolado longo" loading="lazy"><figcaption>Loiro perolado</figcaption></figure>
       <figure><img src="img/res4-800.webp" alt="Morena iluminada com ondas" loading="lazy"><figcaption>Morena iluminada</figcaption></figure>
       <figure><img src="img/res2-800.webp" alt="Loiro mel cacheado ao sol" loading="lazy"><figcaption>Loiro mel</figcaption></figure>
-      <figure><img src="img/res3-800.webp" alt="Balayage acobreado" loading="lazy"><figcaption>Balayage</figcaption></figure>
-      <figure><img src="img/res6-800.webp" alt="Loiro acinzentado com ondas" loading="lazy"><figcaption>Loiro cinza</figcaption></figure>
+      <figure><img src="img/res3-800.webp" alt="Balayage caramelo em ondas, visto de costas" loading="lazy"><figcaption>Balayage caramelo</figcaption></figure>
+      <figure><img src="img/res6-800.webp" alt="Cliente sorrindo com iluminado dourado em ondas" loading="lazy"><figcaption>Iluminado dourado</figcaption></figure>
       <figure><img src="img/res5-800.webp" alt="Loiro platinado ao vento" loading="lazy"><figcaption>Platinado</figcaption></figure>
       <figure><img src="img/bobs-800.webp" alt="Finalização com bobes em cabelo loiro" loading="lazy"><figcaption>Finalização</figcaption></figure>
     </div>
@@ -552,11 +556,11 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
   <section class="final">
     <div class="wrap">
       <div class="fbox">
-        <img src="img/salao2-800.webp" srcset="img/salao2-800.webp 800w, img/salao2-1600.webp 1600w" sizes="100vw" alt="Salão Lumiê com cadeiras e espelhos" loading="lazy">
+        <img src="img/salao2-800.webp" srcset="img/salao2-800.webp 800w, img/salao2-1600.webp 1600w" sizes="100vw" alt="Salão Lumiê com bancadas de espelho, poltronas bege e piso de mármore" loading="lazy">
         <div class="in">
           <span class="scarce"><i></i>3 avaliações livres esta semana</span>
           <h2 class="display">Comece pela avaliação. <em>É grátis e sem compromisso.</em></h2>
-          <p style="opacity:.88;max-width:34em">Al. dos Arapanés, 880 · Moema, São Paulo · Ter a sáb, das 9h às 20h</p>
+          <p style="opacity:.88;max-width:34em">Al. dos Arapanés, 880 · Moema, São Paulo<br>Ter a sex, 9h às 20h · Sáb, 8h às 18h</p>
           <div style="display:flex;flex-wrap:wrap;gap:12px">
             <a class="btn btn-dark" data-magnetic data-wa="Oi, Lumiê! Quero garantir uma das avaliações gratuitas desta semana.">Garantir minha avaliação</a>
             <a class="btn btn-line" href="https://maps.google.com/?q=Moema,+Sao+Paulo" target="_blank" rel="noopener">Como chegar</a>
@@ -573,10 +577,10 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
     <div><h4>Visite</h4><p>Al. dos Arapanés, 880<br>Moema · São Paulo, SP</p></div>
     <div><h4>Horários</h4><p>Ter a sex · 9h às 20h<br>Sáb · 8h às 18h</p></div>
     <div><h4>Contato</h4><p><a data-wa="Oi, Lumiê! Tenho uma dúvida.">WhatsApp</a><br>@lumie.atelier</p></div>
-    <p class="demo">© <span data-year></span> Lumiê Atelier de Cor · Demonstração criada por DevBrasil Sites. Marca e dados fictícios.</p>
+    <p class="demo">© <span data-year></span> Lumiê Atelier de Cor · Demonstração. Marca e dados fictícios.</p>
   </div>
 </footer>
-<a class="wa-float" id="waf" data-wa="Oi, Lumiê! Vim pelo site e quero agendar uma avaliação de fio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Falar com a colorista</a>
+<a class="wa-float" id="waf" aria-label="Falar com a colorista no WhatsApp" data-wa="Oi, Lumiê! Vim pelo site e quero agendar uma avaliação de fio."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Falar com a colorista</a>
 
 <script src="../../assets/vendor/gsap.min.js"></script>
 <script src="../../assets/vendor/ScrollTrigger.min.js"></script>
@@ -594,7 +598,12 @@ const mm = gsap.matchMedia();
 
 // botão flutuante aparece depois do hero
 const waf = $('#waf');
-addEventListener('scroll', () => waf.classList.toggle('on', scrollY > innerHeight * .8), { passive: true });
+// some perto do CTA final, do rodapé e do resultado do quiz, para nunca cobrir outro botão
+const blocked = new Set();
+const updWaf = () => waf.classList.toggle('on', scrollY > innerHeight * .8 && blocked.size === 0);
+const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? blocked.add(e.target) : blocked.delete(e.target)); updWaf(); });
+$$('.final, .ft, .result').forEach(z => io.observe(z));
+addEventListener('scroll', updWaf, { passive: true });
 
 // tabs
 $$('.tabs button').forEach(b => b.addEventListener('click', () => {
@@ -633,7 +642,7 @@ if (!reduce) {
   // cards empilhando: o anterior encolhe e escurece quando o próximo chega
   $$('.card-step').forEach((c, i, all) => {
     if (i === all.length - 1) return;
-    gsap.to(c, { scale: .94 - (all.length - i) * .01, filter: 'brightness(.86)', ease: 'none', scrollTrigger: { trigger: all[i + 1], start: 'top 85%', end: 'top 20%', scrub: true } });
+    gsap.to(c, { scale: .94 - (all.length - i) * .01, filter: 'brightness(.93) sepia(.12)', ease: 'none', scrollTrigger: { trigger: all[i + 1], start: 'top 85%', end: 'top 20%', scrub: true } });
   });
   // celular 3D gira até ficar de frente e a conversa vai "rodando"
   const tl = gsap.timeline({ scrollTrigger: { trigger: '.phone-sec', start: 'top 75%', end: 'center 45%', scrub: .6 } });
