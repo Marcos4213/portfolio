@@ -77,7 +77,17 @@ NICHOS=[
    tech=['Busca por marca e modelo','Duas lojas em Fortaleza','Avaliação online do usado'],
    cor='#D01010'),
  ]),
- ('roupas','roupas','Loja de roupa','Para boutique e loja de giro. Loja online com filtros, página de produto, sacola e pedido no WhatsApp. Dois jeitos de vender: consulta no provador e giro de balcão.',[
+ ('roupas','roupas','Loja de roupa','Para boutique e loja de giro. Loja online com filtros, página de produto, sacola e pedido no WhatsApp. Dois jeitos de vender: consulta no provador e giro de balcão. Ao lado, sites reais de clientes no ar.',[
+  dict(n='morena',nome='Morena Rosa',tipo='Marca de roupa feminina',local='Lojas em 14 estados',
+   url='https://www.morenarosa.com.br/', host='www.morenarosa.com.br', img='roupas-morena.webp', badge='no ar',
+   funil=['Roupas','Festa','Moda Praia','Lojas'],
+   tech=['Roupas, sapatos, moda praia, fitness e acessórios','Personal shopper no site','Lojas físicas em 14 estados','Marca fundada em 1993'],
+   cor='#514637'),
+  dict(n='paula',nome='Loja da Paula',tipo='Skincare, maquiagem e perfumaria',local='São Paulo',
+   url='https://marcos4213.github.io/loja-paula/', host='marcos4213.github.io', img='roupas-paula.webp', badge='no ar',
+   funil=['Skincare','Maquiagem','Carrinho','WhatsApp'],
+   tech=['Skincare, maquiagem, cabelos e perfumaria','Pedido combinado no WhatsApp','Frete para todo o Brasil','Troca em 30 dias'],
+   cor='#36302E'),
   dict(n='1',nome='Bruma Atelier',tipo='Boutique feminina com consulta',local='Alphaville · Barueri',mod=10,un='módulos',
    funil=['Desejo','Lookbook','Quiz','Provador','Sacola','WhatsApp'],
    tech=['Lookbook pinado no scroll','Quiz de estilo e montador de look','Loja com filtros, guia de medidas e sacola','Pedido no WhatsApp da consultora'],
