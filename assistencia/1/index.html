@@ -102,30 +102,17 @@ ul,ol{margin:0;padding:0;list-style:none}
 .live{display:flex;align-items:center;gap:10px;margin-top:14px;font-family:var(--m);font-size:.72rem;letter-spacing:.06em;color:var(--mut);text-transform:uppercase}
 .live b{color:var(--tx);font-weight:500}
 
-.bench{display:none}
-@media (min-width:1080px){
-  .hero .wrap{position:relative}
-  .bench{display:block;position:absolute;right:0;bottom:40px;width:340px;padding:18px;border-radius:20px;background:rgba(13,17,23,.62);border:1px solid var(--line2);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
-  .bench .mono{color:var(--mut);display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-  .bench li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:11px 0;border-top:1px solid var(--line)}
-  .bench li b{font-size:.9rem;font-weight:600}
-  .bench li small{grid-column:1;font-family:var(--m);font-size:.66rem;color:var(--mut);letter-spacing:.04em}
-  .bench li em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-size:.72rem;padding:4px 8px;border-radius:8px;background:rgba(75,227,193,.12);color:var(--ac);border:1px solid rgba(75,227,193,.25)}
-  .bench li em.w{background:rgba(255,138,61,.1);color:var(--warn);border-color:rgba(255,138,61,.3)}
-  .bench li em.n{background:rgba(90,184,255,.1);color:var(--ac2);border-color:rgba(90,184,255,.3)}
-  .bench a{display:block;margin-top:8px;font-size:.84rem;color:var(--ac);text-decoration:none}
-}
 /* urgência */
-.urg{padding:56px 0 24px}
-.pains{display:grid;gap:12px;margin-top:28px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:860px){.pains{grid-template-columns:repeat(3,1fr)}}
-.pain{padding:22px;display:flex;flex-direction:column;gap:10px;min-height:100%}
-.pain .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,138,61,.1);color:var(--warn);border:1px solid rgba(255,138,61,.25)}
-.pain .ic svg{width:22px;height:22px}
-.pain h3{font-size:1.18rem;letter-spacing:-.02em}
-.pain p{color:var(--mut);font-size:.95rem}
-.pain .fix{margin-top:auto;padding-top:8px;font-family:var(--m);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ac)}
-.sos{margin-top:14px;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:linear-gradient(90deg,rgba(255,138,61,.14),rgba(255,138,61,.04));border:1px solid rgba(255,138,61,.3)}
+.urg{padding:48px 0 8px}
+.pains{display:grid;gap:8px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.pains{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+.pain{padding:14px 16px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 14px;align-items:start}
+.pain .ic{grid-row:1/3;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,138,61,.1);color:var(--warn);border:1px solid rgba(255,138,61,.25)}
+.pain .ic svg{width:21px;height:21px}
+.pain h3{font-size:1.04rem;letter-spacing:-.02em;line-height:1.25}
+.pain p{color:var(--mut);font-size:.88rem;line-height:1.45}
+.pain .fix{margin-left:4px;white-space:nowrap;color:var(--ac);font-family:var(--m);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+.sos{margin-top:10px;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:linear-gradient(90deg,rgba(255,138,61,.14),rgba(255,138,61,.04));border:1px solid rgba(255,138,61,.3)}
 .sos svg{width:26px;height:26px;color:var(--warn);flex-shrink:0;margin-top:2px}
 .sos b{display:block;margin-bottom:2px}
 .sos p{color:#d6c3b6;font-size:.94rem}
@@ -175,51 +162,29 @@ ul,ol{margin:0;padding:0;list-style:none}
 .schem .hl{fill:var(--ac);opacity:0;transition:opacity .35s}
 .schem .hl.on{opacity:.85}
 
-/* laboratório */
-.lab{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:900px){.lab{grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(0,auto)}}
-.tile{position:relative;overflow:hidden;border-radius:var(--r);border:1px solid var(--line);background:var(--card)}
-.tile img{width:100%;height:100%;object-fit:cover}
-.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(180deg,transparent,rgba(7,9,12,.92))}
-.tile .cap b{display:block;font-size:1.08rem;letter-spacing:-.02em}
-.tile .cap span{font-size:.86rem;color:#b9c3ce}
-.t-img{aspect-ratio:4/3}
-.t-stats{padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.t-stats b{display:block;font-size:2rem;font-weight:600;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
-.t-stats span{display:block;font-size:.8rem;color:var(--mut);margin-top:6px;line-height:1.3}
-.t-eq{padding:22px}
-.t-eq h3{font-size:1.1rem;margin-bottom:12px}
-.eq li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.92rem}
-.eq li span:last-child{font-family:var(--m);font-size:.74rem;color:var(--ac);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
-@media (min-width:900px){
-  .lab .a{grid-column:span 7;aspect-ratio:auto;min-height:420px}
-  .lab .b{grid-column:span 5}
-  .lab .c{grid-column:span 5}
-  .lab .d{grid-column:span 7;aspect-ratio:auto;min-height:300px}
-}
-/* processo */
-.proc{display:grid;gap:12px;margin-top:14px;counter-reset:p;grid-template-columns:minmax(0,1fr)}
-@media (min-width:860px){.proc{grid-template-columns:repeat(4,1fr)}}
-.proc li{padding:20px;position:relative;counter-increment:p}
-.proc li::before{content:"0" counter(p);font-family:var(--m);font-size:.72rem;color:var(--ac);letter-spacing:.1em}
-.proc h3{font-size:1.06rem;margin:10px 0 6px;letter-spacing:-.02em}
-.proc p{font-size:.9rem;color:var(--mut)}
-.chk{margin-top:16px;padding:22px}
-.chk-hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.chk-hd b{font-size:1.06rem}
-.chk-bar{height:6px;border-radius:9px;background:rgba(255,255,255,.06);overflow:hidden;margin-bottom:16px}
-.chk-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .25s linear}
-.chk-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
-@media (min-width:700px){.chk-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:1000px){.chk-g{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.chk-g li{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--mut);transition:color .3s}
-.chk-g li::before{content:"";width:16px;height:16px;flex-shrink:0;border-radius:5px;border:1px solid var(--line2);transition:background .3s,border-color .3s}
-.chk-g li.ok{color:var(--tx)}
-.chk-g li.ok::before{background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2303140f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;border-color:var(--ac)}
-
+/* laboratório + antes/depois + garantia (bloco único) */
+.why{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.why{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:stretch}}
+.why .ba{max-width:none;aspect-ratio:1/1;max-height:none}
+.why .ba img{object-position:50% 38%}
+@media (min-width:900px){.why .ba{aspect-ratio:auto;height:100%;min-height:520px}}
+.why-r{display:grid;gap:12px;align-content:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--line)}
+@media (min-width:600px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stats div{background:var(--card);padding:14px}
+.stats b{display:block;font-size:1.6rem;font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:.76rem;color:var(--mut);margin-top:6px;line-height:1.3}
+.risk{padding:18px 18px 8px;background:linear-gradient(160deg,rgba(75,227,193,.14),rgba(75,227,193,.02) 60%),var(--card);border-color:rgba(75,227,193,.3)}
+.risk-h{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.risk-h svg{width:48px;height:48px;color:var(--ac);flex-shrink:0}
+.risk-h h3{font-size:clamp(1.25rem,5vw,1.6rem);letter-spacing:-.03em}
+.risk-h p{font-size:.86rem;color:var(--mut);margin-top:3px}
+.gl li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.gl li:first-child{border-top:0}
+.gl svg{width:22px;height:22px;color:var(--ac);margin-top:1px}
+.gl b{display:block;font-size:.95rem;font-weight:600}
+.gl span{display:block;font-size:.85rem;color:var(--mut);line-height:1.4}
 /* antes e depois */
-.ba-wrap{display:grid;gap:22px;align-items:center;grid-template-columns:minmax(0,1fr)}
-@media (min-width:900px){.ba-wrap{grid-template-columns:1fr 1fr;gap:60px}}
 .ba{--pos:50%;position:relative;overflow:hidden;border-radius:var(--r);border:1px solid var(--line);aspect-ratio:800/1060;max-height:78svh;margin-inline:auto;width:100%;max-width:520px;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#9ed7ea;cursor:ew-resize}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ba .aft{clip-path:inset(0 0 0 var(--pos))}
@@ -228,40 +193,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .ba .lb{position:absolute;top:14px;padding:6px 10px;border-radius:9px;background:rgba(7,9,12,.75);font-family:var(--m);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;backdrop-filter:blur(6px)}
 .ba .lb.l{left:14px}.ba .lb.r{right:14px;color:var(--ac)}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.ba-list{display:grid;gap:12px;margin-top:24px}
-.ba-list li{display:flex;gap:12px;align-items:flex-start;color:#c3ccd6;font-size:.95rem}
-.ba-list svg{width:20px;height:20px;color:var(--ac);flex-shrink:0;margin-top:2px}
-
-/* rastreio */
-.trk{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:940px){.trk{grid-template-columns:.9fr 1.1fr}}
-.trk-f{padding:22px}
-.trk-f label{display:block;font-size:.86rem;color:var(--mut);margin-bottom:8px}
-.inp{display:flex;gap:8px}
-.inp input{flex:1;min-width:0;min-height:52px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.04);padding:0 16px;font-family:var(--m);font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
-.inp input::placeholder{color:#5d6876}
-.inp input:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px rgba(75,227,193,.18)}
-.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center;font-size:.8rem;color:var(--mut)}
-.try button{font-family:var(--m);font-size:.74rem;padding:6px 10px;border-radius:8px;border:1px dashed var(--line2);background:transparent;color:var(--tx)}
-.trk-r{padding:22px;min-height:300px}
-.trk-empty{height:100%;min-height:250px;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:.92rem}
-.trk-empty svg{width:44px;height:44px;margin:0 auto 12px;color:#3a4552}
-.os-hd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
-.os-hd b{font-size:1.1rem;display:block;letter-spacing:-.02em}
-.os-hd span{font-size:.84rem;color:var(--mut)}
-.tl li{position:relative;padding:0 0 18px 34px}
-.tl li::before{content:"";position:absolute;left:8px;top:22px;bottom:-2px;width:2px;background:var(--line2)}
-.tl li:last-child::before{display:none}
-.tl li i{position:absolute;left:0;top:2px;width:18px;height:18px;border-radius:50%;border:2px solid var(--line2);background:var(--bg)}
-.tl li.done i{background:var(--ac);border-color:var(--ac)}
-.tl li.done::before{background:var(--ac)}
-.tl li.now i{border-color:var(--ac);box-shadow:0 0 0 5px rgba(75,227,193,.18)}
-.tl li.now i::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--ac);animation:blink 1.2s infinite}
-@keyframes blink{50%{opacity:.25}}
-.tl b{display:block;font-size:.96rem;font-weight:600}
-.tl span{font-size:.82rem;color:var(--mut)}
-.tl li:not(.done):not(.now) b{color:#6c7785}
-.os-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 
 /* 360 */
 .v360{display:grid;gap:22px;align-items:center;grid-template-columns:minmax(0,1fr)}
@@ -371,20 +302,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .cart .btn{width:100%}
 .cart-empty{color:var(--mut);text-align:center;padding:30px 0}
 
-/* garantia */
-.gar{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
-@media (min-width:860px){.gar{grid-template-columns:1.2fr 1fr 1fr}}
-.gar .card{padding:24px}
-.gar .main{background:linear-gradient(160deg,rgba(75,227,193,.16),rgba(75,227,193,.03) 60%),var(--card);border-color:rgba(75,227,193,.3)}
-.seal{width:64px;height:64px;margin-bottom:18px;color:var(--ac)}
-.gar h3{font-size:1.3rem;letter-spacing:-.02em;margin-bottom:8px}
-.gar .main h3{font-size:clamp(1.5rem,6vw,2rem)}
-.gar p{color:var(--mut);font-size:.94rem}
-.gar .ic{width:40px;height:40px;color:var(--ac);margin-bottom:14px}
-
 /* avaliações */
-.rv-top{display:grid;gap:16px;margin-bottom:16px}
-@media (min-width:860px){.rv-top{grid-template-columns:320px 1fr;align-items:center}}
+.rv-top{display:grid;gap:14px;margin-bottom:14px}
+@media (min-width:860px){.rv-top{grid-template-columns:1fr 360px;align-items:end}}
 .score{padding:22px;display:flex;gap:18px;align-items:center}
 .score .n{font-size:3.4rem;font-weight:600;letter-spacing:-.05em;line-height:1}
 .score span{color:var(--mut);font-size:.84rem;display:block}
@@ -394,7 +314,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .bars i::after{content:"";position:absolute;inset:0;width:var(--w);background:#ffc65c;border-radius:inherit}
 .rvs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scrollbar-width:none}
 .rvs::-webkit-scrollbar{display:none}
-.rv{flex:0 0 84%;scroll-snap-align:start;padding:20px;display:flex;flex-direction:column;gap:10px}
+.rv{flex:0 0 84%;scroll-snap-align:start;padding:18px;display:flex;flex-direction:column;gap:10px}
 @media (min-width:700px){.rv{flex-basis:46%}}
 @media (min-width:1080px){.rvs{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}.rv{flex:auto}}
 .rv-h{display:flex;gap:12px;align-items:center}
@@ -478,7 +398,7 @@ ul,ol{margin:0;padding:0;list-style:none}
       <span>Núcleo<small>LAB</small></span>
     </a>
     <nav class="nav" aria-label="Seções">
-      <a href="#orcamento">Orçamento</a><a href="#laboratorio">Laboratório</a><a href="#acompanhe">Acompanhe</a><a href="#seminovos">Seminovos</a><a href="#loja">Loja</a><a href="#endereco">Endereço</a>
+      <a href="#avaliacoes">Avaliações</a><a href="#orcamento">Orçamento</a><a href="#laboratorio">Garantia</a><a href="#seminovos">Seminovos</a><a href="#loja">Loja</a><a href="#endereco">Endereço</a>
     </nav>
     <div class="hd-r">
       <span class="pill" id="aberto"><span class="dot"></span><span>Aberto agora</span></span>
@@ -507,15 +427,6 @@ ul,ol{margin:0;padding:0;list-style:none}
       <div><b data-count="8400" data-suffix="+">8.400+</b><span>aparelhos reparados</span></div>
       <div><b>6 meses</b><span>de garantia por escrito</span></div>
     </div>
-    <aside class="bench" aria-label="Bancada ao vivo">
-      <p class="mono"><span>Bancada ao vivo</span><span class="dot"></span></p>
-      <ul>
-        <li><b>iPhone 14 Pro · Tela</b><small>OS NL-2481 · técnico Rafael</small><em class="n">Em reparo</em></li>
-        <li><b>Galaxy S23 · Placa</b><small>OS NL-2490 · microsolda</small><em class="w">Aguardando ok</em></li>
-        <li><b>Edge 40 · Bateria</b><small>OS NL-2477 · 30/30 testes</small><em>Pronto</em></li>
-      </ul>
-      <a href="#acompanhe">Acompanhar meu reparo →</a>
-    </aside>
     <p class="live" aria-live="polite"><span class="dot"></span><span>Bancada agora: <b id="emReparo">7</b> em reparo · <b id="prontos">12</b> entregues hoje</span></p>
   </div>
 </section>
@@ -529,31 +440,45 @@ ul,ol{margin:0;padding:0;list-style:none}
       <article class="card pain" data-reveal>
         <span class="ic"><svg aria-hidden="true"><use href="#i-tela"/></svg></span>
         <h3>A trinca só aumenta</h3>
-        <p>Vidro trincado deixa entrar poeira e umidade, o touch começa a falhar sozinho e um conserto simples vira troca de tela completa.</p>
-        <span class="fix">Troca de tela em 1 a 2 h</span>
+        <p>Entra poeira, o touch falha e o conserto simples vira tela inteira. <span class="fix">Tela em 1 a 2 h</span></p>
       </article>
       <article class="card pain" data-reveal>
         <span class="ic"><svg aria-hidden="true"><use href="#i-bat"/></svg></span>
         <h3>A bateria não chega ao almoço</h3>
-        <p>Abaixo de 80% de saúde, o celular desliga com carga, esquenta e fica lento. Não é hora de trocar de aparelho, é hora de trocar a bateria.</p>
-        <span class="fix">Bateria nova em 40 min</span>
+        <p>Desliga com carga, esquenta e trava. Troque a bateria, não o celular. <span class="fix">Bateria em 40 min</span></p>
       </article>
       <article class="card pain" data-reveal>
         <span class="ic"><svg aria-hidden="true"><use href="#i-chip"/></svg></span>
         <h3>“Disseram que não tem conserto”</h3>
-        <p>Não liga, reinicia sozinho, sem sinal ou sem áudio. Quase sempre é um componente na placa, e componente se troca no microscópio.</p>
-        <span class="fix">Microsolda em placa</span>
+        <p>Não liga ou reinicia: quase sempre é um componente na placa. <span class="fix">Microsolda</span></p>
       </article>
     </div>
     <div class="sos" data-reveal>
       <svg aria-hidden="true"><use href="#i-alert"/></svg>
       <div><b>Caiu na água? Desligue agora e não coloque para carregar.</b>
-      <p>Arroz não resolve: a oxidação começa nas primeiras horas. Traga hoje ou <a data-wa="URGENTE: meu celular caiu na água. O que eu faço?">chame no WhatsApp</a> que orientamos na hora.</p></div>
+      <p>Arroz não resolve. Traga hoje ou <a data-wa="URGENTE: meu celular caiu na água. O que eu faço?">chame no WhatsApp</a> que orientamos na hora.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 3. SIMULADOR DE ORÇAMENTO -->
+<!-- 3. AVALIAÇÕES: prova social logo depois da dor -->
+<section class="sec" id="avaliacoes" aria-labelledby="h-rv" style="padding:48px 0 20px">
+  <div class="wrap">
+    <div class="rv-top">
+      <div>
+        <span class="kick" data-reveal>Avaliações no Google</span>
+        <h2 class="h2" id="h-rv" data-reveal>Quem deixou o celular aqui <em>volta e indica.</em></h2>
+      </div>
+      <div class="card score" data-reveal>
+        <div><p class="n" id="rvN">4,9</p><span class="stars" aria-hidden="true">★★★★★</span><span id="rvT">1.286 avaliações</span></div>
+        <div class="bars" id="rvBars"></div>
+      </div>
+    </div>
+    <div class="rvs" id="rvs"></div>
+  </div>
+</section>
+
+<!-- 4. SIMULADOR DE ORÇAMENTO -->
 <section class="sec" id="orcamento" aria-labelledby="h-orc">
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="wrap">
@@ -608,106 +533,47 @@ ul,ol{margin:0;padding:0;list-style:none}
   </div>
 </section>
 
-<!-- 4. LABORATÓRIO: prova e autoridade -->
+<!-- 5. LABORATÓRIO + ANTES/DEPOIS + GARANTIA -->
 <section class="sec" id="laboratorio" aria-labelledby="h-lab">
   <div class="wrap">
     <div class="sec-hd">
-      <span class="kick" data-reveal>Laboratório, não balcão</span>
-      <h2 class="h2" id="h-lab" data-reveal>Reparo de placa com microscópio, <em>do jeito que a fábrica faz.</em></h2>
-      <p class="sub" data-reveal>Bancada antiestática, peças com procedência e técnicos certificados. Você recebe foto e vídeo do reparo pelo WhatsApp.</p>
+      <span class="kick" data-reveal>Laboratório e garantia</span>
+      <h2 class="h2" id="h-lab" data-reveal>Reparo de laboratório, <em>com risco zero.</em></h2>
+      <p class="sub" data-reveal>Arraste a foto: mesma tela, mesmo brilho, mesmo toque. Microscópio para placa, peça com procedência e você testa antes de pagar.</p>
     </div>
-    <div class="lab">
-      <figure class="tile t-img a" data-reveal style="margin:0">
-        <img src="img/interno-800.webp" srcset="img/interno-800.webp 800w, img/interno-1600.webp 1600w" sizes="(min-width:900px) 680px, 100vw" width="1600" height="1067" alt="Smartphone aberto mostrando placa, flex e bateria" loading="lazy" decoding="async">
-        <figcaption class="cap"><b>Aparelho aberto na bancada antiestática</b><span>Cada parafuso volta para o mesmo lugar.</span></figcaption>
-      </figure>
-      <div class="tile t-stats b" data-reveal>
-        <div><b data-count="8400" data-suffix="+">8.400+</b><span>aparelhos reparados desde 2017</span></div>
-        <div><b data-count="96" data-suffix="%">96%</b><span>dos reparos entregues no mesmo dia</span></div>
-        <div><b data-count="83" data-suffix="%">83%</b><span>das placas “sem conserto” recuperadas</span></div>
-        <div><b data-count="30">30</b><span>testes antes de devolver o aparelho</span></div>
+    <div class="why">
+      <div class="ba" id="ba" data-reveal>
+        <img src="img/antes-800.webp" srcset="img/antes-800.webp 800w, img/antes-1600.webp 1600w" sizes="(min-width:900px) 520px, 92vw" width="800" height="1060" alt="Antes: celular com a tela toda trincada" loading="lazy" decoding="async">
+        <img class="aft" src="img/depois-800.webp" srcset="img/depois-800.webp 800w, img/depois-1600.webp 1600w" sizes="(min-width:900px) 520px, 92vw" width="800" height="1060" alt="Depois: o mesmo celular com a tela nova, acesa" loading="lazy" decoding="async">
+        <span class="lb l">Antes</span><span class="lb r">Depois</span>
+        <span class="hand" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
       </div>
-      <div class="tile t-eq c" data-reveal>
-        <h3>Equipamento de laboratório</h3>
-        <ul class="eq">
-          <li><span>Microscópio estéreo para microsolda</span><span>Placa</span></li>
-          <li><span>Câmera térmica para achar curto</span><span>Diagnóstico</span></li>
-          <li><span>Separadora e laminadora de tela</span><span>Tela</span></li>
-          <li><span>Laser para vidro traseiro</span><span>Traseira</span></li>
-          <li><span>Programador de bateria e Face ID</span><span>Bateria</span></li>
-        </ul>
-      </div>
-      <figure class="tile t-img d" data-reveal style="margin:0">
-        <img src="img/microsolda-800.webp" srcset="img/microsolda-800.webp 800w, img/microsolda-1600.webp 1600w" sizes="(min-width:900px) 680px, 100vw" width="1600" height="1201" alt="Pinça posicionando um chip em uma placa de circuito" loading="lazy" decoding="async">
-        <figcaption class="cap"><b>Microsolda de componentes</b><span>Troca de CI de carga, áudio e conector na placa.</span></figcaption>
-      </figure>
-    </div>
-    <ol class="proc" data-stagger>
-      <li class="card" data-reveal><h3>Diagnóstico grátis</h3><p>Em até 30 minutos você sabe o defeito real e o preço final. Sem compromisso.</p></li>
-      <li class="card" data-reveal><h3>Você aprova no WhatsApp</h3><p>Orçamento por escrito com prazo e garantia. Nada é feito sem o seu ok.</p></li>
-      <li class="card" data-reveal><h3>Reparo na bancada</h3><p>Peça com procedência, foto e vídeo do processo e acompanhamento pela OS.</p></li>
-      <li class="card" data-reveal><h3>30 testes e entrega</h3><p>Testamos tudo na sua frente e você leva a garantia impressa com o aparelho.</p></li>
-    </ol>
-    <div class="card chk" id="chk" data-reveal>
-      <div class="chk-hd"><b>Teste de qualidade antes da entrega</b><span class="mono" id="chkN" style="color:var(--ac)">0/30 aprovados</span></div>
-      <div class="chk-bar"><i id="chkBar"></i></div>
-      <ul class="chk-g" id="chkList"></ul>
-    </div>
-  </div>
-</section>
-
-<!-- 5. ANTES E DEPOIS -->
-<section class="sec" aria-labelledby="h-ba" style="padding-top:20px">
-  <div class="wrap ba-wrap">
-    <div>
-      <span class="kick" data-reveal>Antes e depois</span>
-      <h2 class="h2" id="h-ba" data-reveal>Arraste e veja a tela <em>nova</em>.</h2>
-      <p class="sub" data-reveal>Tela com o mesmo brilho, cor e resposta ao toque. Recalibramos True Tone e sensor de proximidade, e você testa antes de pagar.</p>
-      <ul class="ba-list" data-stagger>
-        <li data-reveal><svg aria-hidden="true"><use href="#i-ok"/></svg>Seus dados ficam no aparelho: não formatamos nem acessamos fotos.</li>
-        <li data-reveal><svg aria-hidden="true"><use href="#i-ok"/></svg>Vedação refeita com adesivo novo contra poeira e respingos.</li>
-        <li data-reveal><svg aria-hidden="true"><use href="#i-ok"/></svg>Película 3D aplicada na hora com desconto para quem troca a tela.</li>
-      </ul>
-    </div>
-    <div class="ba" id="ba" data-reveal>
-      <img src="img/antes-800.webp" srcset="img/antes-800.webp 800w, img/antes-1600.webp 1600w" sizes="(min-width:900px) 520px, 92vw" width="800" height="1060" alt="Antes: celular com a tela toda trincada" loading="lazy" decoding="async">
-      <img class="aft" src="img/depois-800.webp" srcset="img/depois-800.webp 800w, img/depois-1600.webp 1600w" sizes="(min-width:900px) 520px, 92vw" width="800" height="1060" alt="Depois: o mesmo celular com a tela nova, acesa" loading="lazy" decoding="async">
-      <span class="lb l">Antes</span><span class="lb r">Depois</span>
-      <span class="hand" aria-hidden="true"></span>
-      <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
-    </div>
-  </div>
-</section>
-
-<!-- 6. ACOMPANHE SEU REPARO -->
-<section class="sec" id="acompanhe" aria-labelledby="h-trk">
-  <div class="wrap">
-    <div class="sec-hd">
-      <span class="kick" data-reveal>Acompanhe seu reparo</span>
-      <h2 class="h2" id="h-trk" data-reveal>Nada de ligar para saber se está pronto. <em>Digite a OS.</em></h2>
-      <p class="sub" data-reveal>O número da ordem de serviço vem no comprovante e no WhatsApp. Cada etapa atualiza aqui em tempo real.</p>
-    </div>
-    <div class="trk">
-      <form class="card trk-f" id="trkF" data-reveal>
-        <label for="os">Número da ordem de serviço</label>
-        <div class="inp">
-          <input id="os" name="os" placeholder="NL-0000" autocomplete="off" inputmode="text" maxlength="9" aria-describedby="osHelp">
-          <button class="btn btn-a" type="submit" aria-label="Consultar"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="why-r">
+        <div class="stats" data-reveal>
+          <div><b data-count="8400" data-suffix="+">8.400+</b><span>aparelhos reparados</span></div>
+          <div><b data-count="96" data-suffix="%">96%</b><span>entregues no mesmo dia</span></div>
+          <div><b data-count="83" data-suffix="%">83%</b><span>das placas “sem conserto” salvas</span></div>
+          <div><b data-count="30">30</b><span>testes antes da entrega</span></div>
         </div>
-        <p class="try" id="osHelp">Teste com: <button type="button" data-os="NL-2481">NL-2481</button><button type="button" data-os="NL-2490">NL-2490</button><button type="button" data-os="NL-2477">NL-2477</button></p>
-        <div style="margin-top:22px;display:grid;gap:12px">
-          <p class="row" style="display:flex;gap:10px;font-size:.9rem;color:var(--mut)"><svg aria-hidden="true" style="width:20px;height:20px;color:var(--ac);flex-shrink:0"><use href="#i-wa"/></svg>Aviso automático no WhatsApp quando o aparelho fica pronto.</p>
-          <p class="row" style="display:flex;gap:10px;font-size:.9rem;color:var(--mut)"><svg aria-hidden="true" style="width:20px;height:20px;color:var(--ac);flex-shrink:0"><use href="#i-moto"/></svg>Motoboy busca e devolve em Osasco, Barueri e Carapicuíba.</p>
+        <div class="card risk" data-reveal>
+          <div class="risk-h">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="m23 32.5 6 6 12-13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><h3>Se não resolver, você não paga.</h3><p>Garantia por escrito em todo reparo.</p></div>
+          </div>
+          <ul class="gl">
+            <li><svg aria-hidden="true"><use href="#i-shield"/></svg><div><b>6 meses de garantia</b><span>Peça e mão de obra, com termo impresso. Peça original com selo: 1 ano.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-search"/></svg><div><b>Diagnóstico grátis em 30 min</b><span>Não aprovou o orçamento? Leva o aparelho sem pagar nada.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-lock"/></svg><div><b>Seus dados protegidos</b><span>Não pedimos senha para tela ou bateria e não acessamos fotos e conversas.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-chip"/></svg><div><b>Microscópio e foto do reparo</b><span>Microsolda em placa e foto ou vídeo do processo no seu WhatsApp.</span></div></li>
+          </ul>
         </div>
-      </form>
-      <div class="card trk-r" id="trkR" aria-live="polite" data-reveal>
-        <div class="trk-empty"><div><svg aria-hidden="true"><use href="#i-search"/></svg>Digite o número da OS para ver em que etapa está o seu aparelho.</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 7. SEMINOVO EM 360° -->
+<!-- 6. SEMINOVO EM 360° -->
 <section class="sec" id="seminovos" aria-labelledby="h-360">
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="wrap v360">
@@ -755,7 +621,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   </div>
 </section>
 
-<!-- 8. LOJA -->
+<!-- 7. LOJA -->
 <section class="sec" id="loja" aria-labelledby="h-loja" style="padding-top:30px">
   <div class="wrap">
     <div class="sec-hd">
@@ -771,69 +637,23 @@ ul,ol{margin:0;padding:0;list-style:none}
   </div>
 </section>
 
-<!-- 9. GARANTIA: reversão de risco -->
-<section class="sec" aria-labelledby="h-gar">
-  <div class="wrap">
-    <div class="sec-hd">
-      <span class="kick" data-reveal>Risco zero</span>
-      <h2 class="h2" id="h-gar" data-reveal>Se não resolver, <em>você não paga.</em></h2>
-    </div>
-    <div class="gar" data-stagger>
-      <article class="card main" data-reveal>
-        <svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="m23 32.5 6 6 12-13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>6 meses de garantia por escrito</h3>
-        <p>Peça e mão de obra, com termo impresso e registro na sua OS. Deu problema dentro da garantia, a gente resolve sem custo e com prioridade na bancada.</p>
-      </article>
-      <article class="card" data-reveal>
-        <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
-        <h3>Diagnóstico sem custo</h3>
-        <p>Se o reparo não compensar ou você não aprovar o orçamento, leva o aparelho de volta sem pagar nada.</p>
-      </article>
-      <article class="card" data-reveal>
-        <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
-        <h3>Seus dados protegidos</h3>
-        <p>Não pedimos sua senha para trocar tela ou bateria e não acessamos fotos e conversas. Termo de privacidade assinado na entrada.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 10. AVALIAÇÕES -->
-<section class="sec" aria-labelledby="h-rv" style="padding-top:20px">
-  <div class="wrap">
-    <div class="rv-top">
-      <div class="card score" data-reveal>
-        <div><p class="n" id="rvN">4,9</p><span class="stars" aria-hidden="true">★★★★★</span><span id="rvT">1.286 avaliações</span></div>
-        <div class="bars" id="rvBars"></div>
-      </div>
-      <div>
-        <span class="kick" data-reveal>Avaliações no Google</span>
-        <h2 class="h2" id="h-rv" data-reveal>Quem deixou o celular aqui <em>volta e indica.</em></h2>
-      </div>
-    </div>
-    <div class="rvs" id="rvs"></div>
-  </div>
-</section>
-
-<!-- 11. FAQ -->
+<!-- 8. FAQ -->
 <section class="sec" id="faq" aria-labelledby="h-faq" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-hd">
       <span class="kick" data-reveal>Dúvidas</span>
-      <h2 class="h2" id="h-faq" data-reveal>Perguntas que todo mundo faz.</h2>
+      <h2 class="h2" id="h-faq" data-reveal>Antes de trazer seu celular.</h2>
     </div>
     <div class="faq" data-stagger>
       <details data-reveal><summary>Vou perder minhas fotos e conversas?</summary><p>Não. Troca de tela, bateria, conector e câmera não apaga nada. Em reparo de placa, avisamos antes se houver qualquer risco e, sempre que possível, fazemos backup com você presente.</p></details>
       <details data-reveal><summary>Quanto tempo demora?</summary><p>Bateria em cerca de 40 minutos, tela em 1 a 2 horas e conector no mesmo dia. Reparo de placa leva de 2 a 5 dias úteis. O prazo sai por escrito no orçamento.</p></details>
-      <details data-reveal><summary>A peça é original?</summary><p>Você escolhe: peça original com selo, com 1 ano de garantia, ou peça premium de alta qualidade, com 6 meses. A diferença de preço aparece no simulador e no orçamento.</p></details>
+      <details data-reveal><summary>A peça é original?</summary><p>Você escolhe: peça original com selo, com 1 ano de garantia, ou peça premium de alta qualidade, com 6 meses. Pagamento em até 10x ou 5% off no Pix.</p></details>
       <details data-reveal><summary>E se disserem que não tem conserto?</summary><p>Traga mesmo assim. Muitos aparelhos dados como perdidos têm só um componente queimado na placa, que trocamos com microsolda. Se não houver conserto, você não paga nada.</p></details>
-      <details data-reveal><summary>Posso parcelar?</summary><p>Sim, em até 10x no cartão. No Pix, 5% de desconto.</p></details>
-      <details data-reveal><summary>Vocês buscam o aparelho?</summary><p>Sim. O motoboy busca e devolve em Osasco, Barueri e Carapicuíba. Para empresas, temos contrato com prioridade na bancada.</p></details>
     </div>
   </div>
 </section>
 
-<!-- 12. ENDEREÇO -->
+<!-- 9. ENDEREÇO -->
 <section class="sec" id="endereco" aria-labelledby="h-end" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-hd">
@@ -872,7 +692,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   </div>
 </section>
 
-<!-- 13. CTA FINAL -->
+<!-- 10. CTA FINAL -->
 <section class="fin" aria-labelledby="h-fin">
   <div class="wrap">
     <span class="kick" data-reveal>Resposta em minutos</span>
@@ -987,16 +807,6 @@ $('.sim').addEventListener('click', (e) => {
 });
 drawSim();
 
-/* ================= TESTE DE 30 PONTOS ================= */
-const TESTES = ['Touch em toda a tela', 'Brilho e cores', 'True Tone', 'Face ID / biometria', 'Sensor de proximidade', 'Câmera traseira', 'Câmera frontal', 'Flash', 'Foco e estabilização', 'Alto-falante', 'Auricular', 'Microfones', 'Vibração', 'Botões laterais', 'Chave de silencioso', 'Carregamento por cabo', 'Carregamento sem fio', 'Saúde da bateria', 'Wi-Fi', 'Bluetooth', 'Sinal 4G/5G', 'GPS', 'NFC', 'Giroscópio', 'Acelerômetro', 'Bússola', 'Temperatura em uso', 'Vedação', 'Parafusos e fixação', 'Limpeza final'];
-$('#chkList').innerHTML = TESTES.map((t) => `<li>${t}</li>`).join('');
-const runChk = () => {
-  const li = $$('#chkList li'); let i = 0;
-  const tick = () => { li[i].classList.add('ok'); i++; $('#chkN').textContent = `${i}/30 aprovados`; $('#chkBar').style.width = `${(i / 30) * 100}%`; if (i < li.length) setTimeout(tick, reduce ? 0 : 70); };
-  tick();
-};
-new IntersectionObserver((en, o) => { if (en[0].isIntersecting) { o.disconnect(); runChk(); } }, { threshold: .35 }).observe($('#chk'));
-
 /* ================= ANTES E DEPOIS ================= */
 const ba = $('#ba'), rng = $('#ba input');
 const setBA = (v) => ba.style.setProperty('--pos', v + '%');
@@ -1008,35 +818,6 @@ new IntersectionObserver((en, o) => {
   const go = (t) => { const k = (t - t0) / 1600; if (k > 1) { setBA(50); rng.value = 50; return; } const v = 50 + Math.sin(k * Math.PI * 2) * 22; setBA(v); requestAnimationFrame(go); };
   setTimeout(() => requestAnimationFrame(go), 500);
 }, { threshold: .5 }).observe(ba);
-
-/* ================= ACOMPANHE SEU REPARO (mock) ================= */
-const ETAPAS = ['Recebido na loja', 'Diagnóstico concluído', 'Orçamento aprovado', 'Em reparo na bancada', 'Teste de qualidade (30 pontos)', 'Pronto para retirar'];
-const OS = {
-  'NL-2481': { ap: 'iPhone 14 Pro · Troca de tela', tec: 'Rafael', et: 3, prev: 'Hoje, até 16h', hs: ['09:12', '09:38', '09:51', '10:20'] },
-  'NL-2490': { ap: 'Galaxy S23 · Não liga', tec: 'Bruno', et: 2, aguarda: true, prev: 'Após sua aprovação', hs: ['Ontem 17:40', 'Hoje 10:05'] },
-  'NL-2477': { ap: 'Edge 40 · Troca de bateria', tec: 'Ana', et: 5, prev: 'Pronto desde 11:30', hs: ['10:02', '10:15', '10:16', '10:31', '11:10', '11:30'] },
-};
-function showOS(code) {
-  code = code.trim().toUpperCase().replace(/^NL-?/, 'NL-').replace(/^(\d{3,5})$/, 'NL-$1');
-  const box = $('#trkR');
-  if (!/^NL-\d{3,5}$/.test(code)) { box.innerHTML = `<div class="trk-empty"><div><svg aria-hidden="true"><use href="#i-alert"/></svg>Não encontramos essa OS. O número tem o formato <b>NL-0000</b> e está no seu comprovante.</div></div>`; return; }
-  const n = +code.slice(3);
-  const o = OS[code] || { ap: 'Seu aparelho', tec: ['Rafael', 'Ana', 'Bruno'][n % 3], et: n % 6, prev: n % 6 === 5 ? 'Pronto para retirar' : 'Hoje, até 18h', hs: ['09:30', '10:10', '10:25', '11:00', '11:40', '12:10'] };
-  const li = ETAPAS.map((t, i) => {
-    let cls = i < o.et ? 'done' : i === o.et ? (o.et === 5 ? 'done' : 'now') : '';
-    let label = t, sub = o.hs[i] || '';
-    if (o.aguarda && i === 2) { label = 'Aguardando sua aprovação'; sub = 'Orçamento enviado no WhatsApp: R$ 690 · 3 dias úteis'; cls = 'now'; }
-    if (cls === 'now' && !o.aguarda) sub = `Técnico ${o.tec} · agora`;
-    return `<li class="${cls}"><i></i><b>${label}</b><span>${sub}</span></li>`;
-  }).join('');
-  let act = '';
-  if (o.aguarda) act = `<a class="btn btn-a btn-sm" href="${wa(`Olá! Aprovo o orçamento da OS ${code} (${o.ap}).`)}" target="_blank" rel="noopener">Aprovar orçamento</a><a class="btn btn-g btn-sm" href="${wa(`Olá! Tenho uma dúvida sobre o orçamento da OS ${code}.`)}" target="_blank" rel="noopener">Tirar dúvida</a>`;
-  else if (o.et === 5) act = `<a class="btn btn-a btn-sm" href="${wa(`Olá! Vou retirar o aparelho da OS ${code} hoje.`)}" target="_blank" rel="noopener">Vou retirar hoje</a><a class="btn btn-g btn-sm" href="${wa(`Olá! Quero receber o aparelho da OS ${code} por motoboy.`)}" target="_blank" rel="noopener">Receber por motoboy</a>`;
-  else act = `<a class="btn btn-g btn-sm" href="${wa(`Olá! Quero falar com o técnico da OS ${code}.`)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar com o técnico</a>`;
-  box.innerHTML = `<div class="os-hd"><div><b>${o.ap}</b><span>OS ${code} · técnico ${o.tec}</span></div><span class="pill"><span class="dot${o.aguarda ? ' off' : ''}"></span>${o.prev}</span></div><ol class="tl">${li}</ol><div class="os-act">${act}</div>`;
-}
-$('#trkF').addEventListener('submit', (e) => { e.preventDefault(); showOS($('#os').value); });
-$$('[data-os]').forEach((b) => b.addEventListener('click', () => { $('#os').value = b.dataset.os; showOS(b.dataset.os); }));
 
 /* ================= SEMINOVO 360° ================= */
 const CORES = [

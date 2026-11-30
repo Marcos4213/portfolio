@@ -12,7 +12,7 @@ NICHOS=[
    funil=['Serviços','Reservar','WhatsApp'],
    tech=['Alongamento, esmaltação em gel, blindagem e banho de gel','Agenda online pela Trinks','Salão no Brascan Century Plaza, em Alphaville'],
    cor='#4A1F24'),
-  dict(n='1',nome='Lumiê Atelier de Cor',tipo='Salão premium de loiros e cor',local='Moema · SP',mod=13,un='blocos',
+  dict(n='1',nome='Lumiê Atelier de Cor',tipo='Salão premium de loiros e cor',local='Moema · SP',mod=10,un='blocos',
    funil=['Inspiração','Método','Antes e depois','Consultoria','Agenda'],tech=['Quiz que indica o tom ideal','Antes e depois na mesma foto','Consultoria e agenda pelo WhatsApp'],cor='#B98A4E'),
   dict(n='lavie',nome='La Vie Clinic',tipo='Clínica de estética e bem-estar',local='Vila Galvão · Guarulhos',
    url='https://lavieclinic.org/', host='lavieclinic.org', img='beleza-lavie.webp', badge='no ar',
@@ -91,10 +91,10 @@ NICHOS=[
    tech=['Promoção da semana com contagem regressiva','Novidades do dia em destaque','Guia de tamanho e entrega por CEP','Sacola com o pedido pronto no WhatsApp'],
    cor='#FF7A14'),
  ]),
- ('assist','assistencia','Assistência técnica','Simulador de orçamento por modelo e defeito, acompanhamento do reparo pelo número da OS, seminovos em 360° e loja de acessórios com carrinho. O orçamento e o pedido chegam prontos no seu WhatsApp, com o aparelho e o defeito já escritos.',[
-  dict(n='1',nome='Núcleo Lab',tipo='Reparo avançado e microsolda',local='Centro · Osasco',mod=13,un='blocos',
-   funil=['Orçamento','Laboratório','Acompanhe','Seminovo 360°','Loja','WhatsApp'],
-   tech=['Simulador de orçamento por modelo e defeito','Status do reparo pelo número da OS','Seminovo em 360° e loja com carrinho','Teste de 30 pontos e garantia em destaque'],
+ ('assist','assistencia','Assistência técnica','Avaliações logo na abertura, simulador de orçamento por modelo e defeito, antes e depois com garantia em destaque, seminovos em 360° e loja de acessórios com carrinho. O orçamento e o pedido chegam prontos no seu WhatsApp, com o aparelho e o defeito já escritos.',[
+  dict(n='1',nome='Núcleo Lab',tipo='Reparo avançado e microsolda',local='Centro · Osasco',mod=10,un='blocos',
+   funil=['Avaliações','Orçamento','Garantia','Seminovo 360°','Loja','WhatsApp'],
+   tech=['Avaliações do Google logo no começo','Simulador de orçamento por modelo e defeito','Seminovo em 360° e loja com carrinho','Antes e depois com garantia em destaque'],
    cor='#4BE3C1'),
  ]),
 ]

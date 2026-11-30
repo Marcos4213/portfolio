@@ -12,6 +12,6 @@ export const DEPOIMENTOS = {
     { nome: 'Patrícia L.', quando: 'há 3 semanas', aparelho: 'iPhone 11 · bateria', texto: 'Atendimento transparente: mostraram a saúde da bateria antes e depois. Troca em 40 minutos, tomei um café ali do lado e voltei.', nota: 5 },
     { nome: 'Diego A.', quando: 'há 1 mês', aparelho: 'Moto Edge 40 · caiu na água', texto: 'Caiu na piscina no sábado. Segui a orientação deles de não carregar, levei na segunda cedo e salvaram. Me explicaram tudo sem empurrar nada.', nota: 5 },
     { nome: 'Fernanda S.', quando: 'há 1 mês', aparelho: 'Seminovo iPhone 14 Pro', texto: 'Comprei um seminovo com laudo e garantia. Veio com bateria em 95% e nota fiscal. Melhor do que arriscar em marketplace.', nota: 5 },
-    { nome: 'Lucas T.', quando: 'há 2 meses', aparelho: 'Redmi Note 13 · conector', texto: 'Não carregava mais. Resolveram no mesmo dia e acompanhei tudo pelo número da OS no site. Preço justo.', nota: 4 },
+    { nome: 'Lucas T.', quando: 'há 2 meses', aparelho: 'Redmi Note 13 · conector', texto: 'Não carregava mais. Resolveram no mesmo dia e me mandaram foto de cada etapa pelo WhatsApp. Preço justo.', nota: 4 },
   ],
 };
