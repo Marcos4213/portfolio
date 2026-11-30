@@ -642,7 +642,7 @@ if (!reduce) {
   // cards empilhando: o anterior encolhe e escurece quando o próximo chega
   $$('.card-step').forEach((c, i, all) => {
     if (i === all.length - 1) return;
-    gsap.to(c, { scale: .94 - (all.length - i) * .01, filter: 'brightness(.93) sepia(.12)', ease: 'none', scrollTrigger: { trigger: all[i + 1], start: 'top 85%', end: 'top 20%', scrub: true } });
+    gsap.fromTo(c, { scale: 1, filter: 'brightness(1) sepia(0)' }, { scale: .94 - (all.length - i) * .01, filter: 'brightness(.94) sepia(.1)', ease: 'none', immediateRender: false, scrollTrigger: { trigger: all[i + 1], start: 'top 85%', end: 'top 20%', scrub: true } });
   });
   // celular 3D gira até ficar de frente e a conversa vai "rodando"
   const tl = gsap.timeline({ scrollTrigger: { trigger: '.phone-sec', start: 'top 75%', end: 'center 45%', scrub: .6 } });
