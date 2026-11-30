@@ -91,6 +91,12 @@ NICHOS=[
    tech=['Promoção da semana com contagem regressiva','Novidades do dia em destaque','Guia de tamanho e entrega por CEP','Sacola com o pedido pronto no WhatsApp'],
    cor='#FF7A14'),
  ]),
+ ('assist','assistencia','Assistência técnica','Simulador de orçamento por modelo e defeito, acompanhamento do reparo pelo número da OS, seminovos em 360° e loja de acessórios com carrinho. O orçamento e o pedido chegam prontos no seu WhatsApp, com o aparelho e o defeito já escritos.',[
+  dict(n='1',nome='Núcleo Lab',tipo='Reparo avançado e microsolda',local='Centro · Osasco',mod=13,un='blocos',
+   funil=['Orçamento','Laboratório','Acompanhe','Seminovo 360°','Loja','WhatsApp'],
+   tech=['Simulador de orçamento por modelo e defeito','Status do reparo pelo número da OS','Seminovo em 360° e loja com carrinho','Teste de 30 pontos e garantia em destaque'],
+   cor='#4BE3C1'),
+ ]),
 ]
 import unicodedata
 def dom(n): return ''.join(c for c in unicodedata.normalize('NFD',n.lower()) if c.isalnum() and ord(c)<128)
