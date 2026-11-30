@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sites Express · Modelos ao vivo por nicho</title>
-<meta name="description" content="Veja ao vivo como fica o site do seu negócio: salão e estética, ótica, concessionária e loja de roupa. Agenda, orçamento e pedido direto no WhatsApp.">
+<title>Dev Brasil · Sites que levam o cliente pro seu WhatsApp</title>
+<meta name="description" content="Site, loja online e página de vendas para salão e estética, ótica, concessionária e loja de roupa. Rápido no celular, preparado para o Google e com pedido direto no seu WhatsApp.">
 <meta name="theme-color" content="#070B16">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070B16'/%3E%3Cpath d='M18 40l10-16 8 11 4-6 6 11z' fill='%2312D68A'/%3E%3C/svg%3E">
@@ -30,6 +30,21 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lede{color:var(--mut);font-size:16.5px;max-width:40rem}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
 main,header,footer{position:relative;z-index:1}
+
+/* PRODUTO */
+.prods{display:grid;gap:14px;margin-top:40px}
+@media(min-width:900px){.prods{grid-template-columns:repeat(3,1fr)}}
+.prod{padding:24px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.prod .tg{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.prod h3{font-size:20px;margin-bottom:8px}
+.prod p{font-size:14.5px;color:var(--mut)}
+.feats{display:grid;gap:10px;margin-top:14px;grid-template-columns:1fr}
+@media(min-width:560px){.feats{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.feats{grid-template-columns:repeat(4,1fr)}}
+.feat{padding:18px;border-radius:18px;border:1px solid var(--line);background:rgba(18,214,138,.04)}
+.feat h3{font-size:15.5px;margin-bottom:4px;display:flex;gap:8px;align-items:flex-start}
+.feat h3::before{content:"✓";color:var(--acc);font-weight:800}
+.feat p{font-size:13.5px;color:var(--mut)}
 
 /* NAV */
 .nav{position:fixed;top:12px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 12px;pointer-events:none}
@@ -259,11 +274,11 @@ body.qr-on{overflow:hidden}
 
 <header class="nav">
   <nav class="nav-in" aria-label="Menu">
-    <a class="brand" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#12D68A" fill-opacity=".14"/><path d="M16 42l11-18 9 12 5-7 7 13z" fill="#12D68A"/></svg>Sites <em>Express</em></a>
-    <a class="nl" href="#modelos">Modelos</a>
-    <a class="nl" href="#tecnologia">Tecnologia</a>
-    <a class="nl" href="#cases">Cases</a>
-    <button type="button" class="qr-nav btn-qr" data-qr-path="./" data-qr-name="Sites Express · Modelos" title="Mostrar o QR code desta página para o lead" id="qrHomeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 4h3v3h-3z" stroke="none" fill="currentColor"/></svg>QR <span class="qr-nav-full">desta página</span></button>
+    <a class="brand" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#12D68A" fill-opacity=".14"/><path d="M16 42l11-18 9 12 5-7 7 13z" fill="#12D68A"/></svg>Dev <em>Brasil</em></a>
+    <a class="nl" href="#produto">O site</a>
+    <a class="nl" href="#modelos">Por ramo</a>
+    <a class="nl" href="#cases">Clientes</a>
+    <button type="button" class="qr-nav btn-qr" data-qr-path="./" data-qr-name="Dev Brasil · Sites por ramo" title="Abrir esta página no seu celular pelo QR code" id="qrHomeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 4h3v3h-3z" stroke="none" fill="currentColor"/></svg>QR <span class="qr-nav-full">desta página</span></button>
     <a class="nwa" href="{{WA:Oi Marcos! Vi os modelos de site e quero um pro meu negócio.}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Chamar</a>
   </nav>
 </header>
@@ -271,44 +286,69 @@ body.qr-on{overflow:hidden}
 <main id="topo">
   <section class="hero">
     <div class="wrap">
-      <span class="pill rv"><i></i>19 demos ao vivo · 4 nichos</span>
-      <h1 class="rv" style="--d:80ms">Seu negócio com um site que <span class="gr">vende sozinho</span> no WhatsApp.</h1>
-      <p class="sub rv" style="--d:160ms">Marca própria, fotos reais e uma página feita pro jeito que o seu cliente compra: agenda, orçamento ou pedido, tudo chegando pronto no seu WhatsApp.</p>
+      <span class="pill rv"><i></i>Site · Loja online · Página de vendas</span>
+      <h1 class="rv" style="--d:80ms">Um site que leva o cliente <span class="gr">direto pro seu WhatsApp</span>.</h1>
+      <p class="sub rv" style="--d:160ms">Com a sua marca, rápido no celular e preparado para o Google. O cliente escolhe o serviço, o produto ou o horário, e a mensagem chega escrita no seu WhatsApp. Você só responde.</p>
       <div class="ctas rv" style="--d:240ms">
-        <a class="btn btn-p" href="#modelos">Ver os modelos do meu ramo <span aria-hidden="true">↓</span></a>
-        <a class="btn btn-g" href="{{WA:Oi Marcos! Quero ver como ficaria o site do meu negócio.}}" target="_blank" rel="noopener">Falar com o Marcos</a>
+        <a class="btn btn-p" href="#modelos">Ver sites do meu ramo <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-g" href="{{WA:Oi Marcos! Quero ver como ficaria o site do meu negócio.}}" target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <section class="stage" id="palco" aria-label="Demonstração rodando no notebook">
+  <section class="stage" id="palco" aria-label="Sites rodando no notebook">
     <div class="stage-in">
       <div class="laptop" id="laptop">
         <div class="lid" id="lid">
           <div class="screen" id="screen">
-            <div class="reel on" data-nome="Lumiê Atelier de Cor" data-url="../beleza/1/"><img src="img/tela-beleza-1.webp" width="1024" height="3200" alt="Demo Lumiê Atelier de Cor rolando"></div>
-            <div class="reel" data-nome="Sálvia Estética Avançada" data-url="../beleza/2/"><img src="img/tela-beleza-2.webp" width="1024" height="3200" alt="Demo Sálvia Estética Avançada rolando" loading="lazy"></div>
-            <div class="reel" data-nome="Ótica Visão Certa" data-url="../otica/2/"><img src="img/tela-otica-2.webp" width="1024" height="3200" alt="Demo Ótica Visão Certa rolando" loading="lazy"></div>
+            <div class="reel on" data-nome="Lumiê Atelier de Cor" data-url="../beleza/1/"><img src="img/tela-beleza-1.webp" width="1024" height="3200" alt="Site Lumiê Atelier de Cor rolando"></div>
+            <div class="reel" data-nome="Sálvia Estética Avançada" data-url="../beleza/2/"><img src="img/tela-beleza-2.webp" width="1024" height="3200" alt="Site Sálvia Estética Avançada rolando" loading="lazy"></div>
+            <div class="reel" data-nome="Ótica Visão Certa" data-url="../otica/2/"><img src="img/tela-otica-2.webp" width="1024" height="3200" alt="Site Ótica Visão Certa rolando" loading="lazy"></div>
           </div>
         </div>
         <div class="base"></div>
       </div>
-      <div class="glass g1" data-px="-40"><b><i class="n" data-count="19">19</i></b><span>demos prontas pra mostrar</span></div>
-      <div class="glass g2" data-px="-90"><b><i class="n" data-count="4">4</i> nichos</b><span>estruturas diferentes em cada</span></div>
-      <div class="glass g3" data-px="-60"><b><i class="n" data-count="100">100</i>%</b><span>pensado pro celular</span></div>
+      <div class="glass g1" data-px="-40"><b>Celular</b><span>feito primeiro pra tela do cliente</span></div>
+      <div class="glass g2" data-px="-90"><b>Google</b><span>preparado pra ser encontrado</span></div>
+      <div class="glass g3" data-px="-60"><b>Sem comissão</b><span>venda direta, sem marketplace</span></div>
       <div class="glass g4" data-px="-120"><b>1 toque</b><span>e a mensagem chega pronta</span></div>
     </div>
     <p class="live"><span>Rodando agora:</span> <b id="liveNome">Lumiê Atelier de Cor</b> <a id="liveUrl" href="../beleza/1/">abrir ↗</a></p>
   </section>
 
+  <section class="sec" id="produto">
+    <div class="wrap">
+      <div class="shead rv">
+        <span class="kick">O que é</span>
+        <h2 class="h2">Seu negócio aberto <em>24 horas</em> no celular do cliente.</h2>
+        <p class="lede">Um site com a cara da sua marca que mostra o que você faz, tira as dúvidas mais comuns e leva quem se interessou para uma conversa no seu WhatsApp, com o pedido já escrito.</p>
+      </div>
+      <div class="prods">
+        <article class="prod rv"><span class="tg">Site do negócio</span><h3>Quem você é e o que oferece</h3><p>Serviços, fotos, resultados, endereço com mapa e botão de WhatsApp em todas as telas. Ideal para salão, clínica e ótica.</p></article>
+        <article class="prod rv" style="--d:80ms"><span class="tg">Loja online</span><h3>Vitrine com busca e filtros</h3><p>Produtos ou carros com foto, preço, filtros e página de detalhe. O cliente monta o pedido e fecha no seu WhatsApp.</p></article>
+        <article class="prod rv" style="--d:160ms"><span class="tg">Página de vendas</span><h3>Um serviço em destaque</h3><p>Uma página focada em um tratamento, uma oferta ou uma campanha, ótima para anúncio e link do Instagram.</p></article>
+      </div>
+      <div class="feats">
+        <div class="feat rv"><h3>Pedido pronto no WhatsApp</h3><p>Serviço, produto, horário e valor já vêm escritos na mensagem.</p></div>
+        <div class="feat rv" style="--d:60ms"><h3>Aparece no Google</h3><p>Título, descrição e endereço certos para quem procura no bairro.</p></div>
+        <div class="feat rv" style="--d:120ms"><h3>Feito pro celular</h3><p>Abre rápido no 4G e é fácil de usar com uma mão.</p></div>
+        <div class="feat rv" style="--d:180ms"><h3>Canal só seu</h3><p>Sem depender de marketplace nem pagar comissão por venda.</p></div>
+        <div class="feat rv"><h3>Catálogo com filtros</h3><p>Busca por tamanho, cor, marca, ano ou preço.</p></div>
+        <div class="feat rv" style="--d:60ms"><h3>Agenda e orçamento</h3><p>Horários livres, simulador de parcela e montador de pedido.</p></div>
+        <div class="feat rv" style="--d:120ms"><h3>Quiz que indica</h3><p>Poucas perguntas e o cliente recebe a sugestão certa.</p></div>
+        <div class="feat rv" style="--d:180ms"><h3>Sua marca</h3><p>Suas cores, sua logo e suas fotos. Nada de cara de modelo.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="modelos">
     <div class="wrap">
       <div class="shead rv">
-        <span class="kick">Modelos por nicho</span>
-        <h2 class="h2">Escolha o ramo. Abra a demo. <em>Ela se imagina ali.</em></h2>
-        <p class="lede">Salão e ótica com três marcas cada; concessionária e loja de roupa com loja online completa. Mude o nome, as fotos e os preços, e vira o site dela.</p>
+        <span class="kick">Por ramo</span>
+        <h2 class="h2">Veja sites do seu ramo <em>funcionando</em>.</h2>
+        <p class="lede">Toque no seu ramo e abra no seu celular pelo QR code. Tem sites de clientes no ar e modelos prontos para ganhar o seu nome, as suas fotos e os seus preços.</p>
       </div>
-      <div class="tabs rv" role="tablist" aria-label="Nichos">{{TABS}}</div>
+      <div class="tabs rv" role="tablist" aria-label="Ramos">{{TABS}}</div>
       {{PANELS}}
     </div>
   </section>
@@ -316,9 +356,9 @@ body.qr-on{overflow:hidden}
   <section class="sec" id="tecnologia">
     <div class="wrap">
       <div class="shead rv">
-        <span class="kick">O que vem no site</span>
+        <span class="kick">Recursos</span>
         <h2 class="h2">Não é só bonito. <em>Ele trabalha</em> enquanto você atende.</h2>
-        <p class="lede">A mesma tecnologia das demos entra no site do seu negócio, ajustada ao que você vende.</p>
+        <p class="lede">Tudo o que você viu nos sites acima pode entrar no seu, ajustado ao que você vende.</p>
       </div>
       <div class="bento">
         <article class="bc b1 rv">
@@ -368,16 +408,16 @@ body.qr-on{overflow:hidden}
     </div>
   </section>
 
-  <section class="sec" id="apresentar" style="padding-top:20px">
+  <section class="sec" id="como" style="padding-top:20px">
     <div class="wrap">
       <div class="shead rv">
-        <span class="kick">Na visita</span>
-        <h2 class="h2">Como mostrar em <em>2 minutos</em>.</h2>
+        <span class="kick">Como funciona</span>
+        <h2 class="h2">Da conversa ao <em>WhatsApp tocando</em>.</h2>
       </div>
       <div class="steps">
-        <div class="step rv"><h3>Abra o ramo dela</h3><p>Toque no nicho e escolha a demo mais parecida com o posicionamento do negócio: premium, popular ou de bairro.</p></div>
-        <div class="step rv" style="--d:80ms"><h3>Deixe ela rolar</h3><p>Entregue o celular ou abra o <a href="qr.html">QR code</a> pra ela ver no aparelho dela. A rolagem e os efeitos fazem o resto.</p></div>
-        <div class="step rv" style="--d:160ms"><h3>Mostre o WhatsApp chegando</h3><p>Faça uma reserva ou orçamento na demo. A mensagem pronta abre no WhatsApp: é exatamente o que os clientes dela vão mandar.</p></div>
+        <div class="step rv"><h3>A gente conversa</h3><p>Você conta o que vende, como atende e o que os seus clientes mais perguntam.</p></div>
+        <div class="step rv" style="--d:80ms"><h3>Seu site fica pronto</h3><p>Com a sua marca, as suas fotos e os seus serviços. Você vê no seu celular e pede os ajustes antes de ir pro ar.</p></div>
+        <div class="step rv" style="--d:160ms"><h3>Clientes no WhatsApp</h3><p>Coloque o link no Instagram, no Google e no balcão. Os pedidos chegam escritos no seu WhatsApp.</p></div>
       </div>
     </div>
   </section>
@@ -385,9 +425,9 @@ body.qr-on{overflow:hidden}
   <section class="sec light" id="cases">
     <div class="wrap">
       <div class="shead rv">
-        <span class="kick">Cases reais</span>
+        <span class="kick">Clientes</span>
         <h2 class="h2">Sites que já estão <em>no ar</em>.</h2>
-        <p class="lede">Páginas de negócios reais que eu criei. Abra e veja funcionando.</p>
+        <p class="lede">Negócios reais que já atendem pelo site feito pela Dev Brasil. Abra e veja funcionando.</p>
       </div>
       <div class="cases">
         <a class="case rv" href="https://lavieclinic.org/" target="_blank" rel="noopener">
@@ -426,9 +466,11 @@ body.qr-on{overflow:hidden}
 
       <div class="faq">
         <details class="rv"><summary>Preciso ter logo e fotos profissionais?</summary><p>Não. Uso sua logo e as fotos do seu Instagram ou celular. Se faltar alguma, monto com banco de imagem e você troca quando quiser.</p></details>
-        <details class="rv"><summary>A demo vira o meu site?</summary><p>Vira a base. Troco nome, cores, textos, preços, endereço e fotos pelos seus, e ajusto os blocos ao que você vende. Você aprova pelo celular antes de ir pro ar.</p></details>
+        <details class="rv"><summary>Um desses modelos pode virar o meu site?</summary><p>Pode ser a base. Troco nome, cores, textos, preços, endereço e fotos pelos seus, e ajusto os blocos ao que você vende. Você aprova pelo celular antes de ir pro ar.</p></details>
         <details class="rv"><summary>Os pedidos chegam onde?</summary><p>No seu WhatsApp, com a mensagem pronta: o serviço ou produto, o horário e o valor que a cliente escolheu no site.</p></details>
-        <details class="rv"><summary>E se eu já tiver site?</summary><p>Melhor ainda: aproveito o seu conteúdo e faço uma página focada em trazer conversa no WhatsApp, que costuma converter mais que um site institucional antigo.</p></details>
+        <details class="rv"><summary>E se eu já tiver site?</summary><p>Melhor ainda: aproveito o seu conteúdo e faço uma página focada em levar o cliente para a conversa no seu WhatsApp.</p></details>
+        <details class="rv"><summary>Pago comissão por venda?</summary><p>Não. O pedido vai direto para o seu WhatsApp, sem marketplace no meio cobrando por venda.</p></details>
+        <details class="rv"><summary>Meu cliente vai me achar no Google?</summary><p>O site sai preparado para o Google, com título, descrição, endereço e link para o seu Perfil da Empresa. Assim fica mais fácil ser encontrado por quem procura no seu bairro.</p></details>
       </div>
     </div>
   </section>
@@ -448,8 +490,8 @@ body.qr-on{overflow:hidden}
 
 <footer>
   <div class="wrap">
-    <span>Sites Express · Marcos · Barueri/SP</span>
-    <span><a href="qr.html">QR codes das demos</a> · <a href="../">Início</a></span>
+    <span>Dev Brasil · Barueri/SP</span>
+    <span><a href="#topo">Voltar ao topo ↑</a></span>
   </div>
 </footer>
 
@@ -462,11 +504,11 @@ body.qr-on{overflow:hidden}
   <div class="qr-box">
     <button type="button" class="qr-close" data-qr-close aria-label="Fechar">×</button>
     <p class="qr-kicker">Aponte a câmera do celular</p>
-    <h2 id="qrModalTitle">Demo</h2>
+    <h2 id="qrModalTitle">Site</h2>
     <div class="qr-frame" id="qrFrame" aria-hidden="true"></div>
     <p class="qr-url" id="qrModalUrl"></p>
     <div class="qr-acts">
-      <a class="btn-open" id="qrOpen" href="#" target="_blank" rel="noopener">Abrir demo</a>
+      <a class="btn-open" id="qrOpen" href="#" target="_blank" rel="noopener">Abrir site</a>
       <button type="button" class="btn-mini" id="qrCopy">Copiar link</button>
       <button type="button" class="btn-mini" id="qrShare">Compartilhar</button>
     </div>
@@ -529,7 +571,7 @@ body.qr-on{overflow:hidden}
   var links=$$('.nl');
   if('IntersectionObserver' in window){
     var io3=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) links.forEach(function(l){ l.classList.toggle('on', l.getAttribute('href')==='#'+e.target.id) }) })},{rootMargin:'-45% 0px -50% 0px'});
-    ['modelos','tecnologia','cases'].forEach(function(id){ io3.observe(document.getElementById(id)) });
+    ['produto','modelos','cases'].forEach(function(id){ io3.observe(document.getElementById(id)) });
   }
 
   /* fundo vivo: pontos com pulso de luz */
@@ -578,7 +620,7 @@ body.qr-on{overflow:hidden}
     if(qrLast){ try{ qrLast.focus() }catch(e){} }
   }
   function openQR(btn){
-    var name=btn.getAttribute('data-qr-name')||'Demo';
+    var name=btn.getAttribute('data-qr-name')||'Site';
     var url=siteAbs(btn.getAttribute('data-qr-path')||'./');
     if(typeof qrcode!=='function'){ location.href=url; return }
     var qr=qrcode(0,'M');
@@ -587,7 +629,7 @@ body.qr-on{overflow:hidden}
     titleEl.textContent=name;
     urlEl.textContent=url;
     openEl.href=url;
-    openEl.textContent=btn.id==='qrHomeBtn'?'Abrir página':'Abrir demo';
+    openEl.textContent=btn.id==='qrHomeBtn'?'Abrir página':'Abrir site';
     copyEl.textContent='Copiar link';
     shareEl.hidden=!navigator.share;
     modal.hidden=false;
