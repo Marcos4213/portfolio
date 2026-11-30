@@ -14,4 +14,14 @@ export const DEPOIMENTOS = {
     { nome: 'Fernanda S.', quando: 'há 1 mês', aparelho: 'Seminovo iPhone 14 Pro', texto: 'Comprei um seminovo com laudo e garantia. Veio com bateria em 95% e nota fiscal. Melhor do que arriscar em marketplace.', nota: 5 },
     { nome: 'Lucas T.', quando: 'há 2 meses', aparelho: 'Redmi Note 13 · conector', texto: 'Não carregava mais. Resolveram no mesmo dia e me mandaram foto de cada etapa pelo WhatsApp. Preço justo.', nota: 4 },
   ],
+  // TROCAR: depoimentos reais do Google da loja (Ligado Store, assistencia/2)
+  ligado: [
+    { nome: 'Juliana P.', quando: 'há 4 dias', aparelho: 'Capa + película', texto: 'Pedi pelo WhatsApp de manhã e o motoboy entregou à tarde. Película aplicada certinha, sem bolha.', nota: 5 },
+    { nome: 'Marcos V.', quando: 'há 2 semanas', aparelho: 'Fone TWS', texto: 'Preço melhor que no marketplace e com nota fiscal. Troquei a cor sem burocracia.', nota: 5 },
+    { nome: 'Bianca F.', quando: 'há 1 mês', aparelho: 'Seminovo iPhone 13', texto: 'Seminovo impecável, bateria em 90% e garantia por escrito. Atendimento muito rápido.', nota: 5 },
+  ],
 };
+
+// TROCAR: nota e total reais do Google da Ligado Store
+export const RESUMO_LIGADO = { nota: 4.9, total: 1024 };
+

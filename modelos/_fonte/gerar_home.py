@@ -91,11 +91,15 @@ NICHOS=[
    tech=['Promoção da semana com contagem regressiva','Novidades do dia em destaque','Guia de tamanho e entrega por CEP','Sacola com o pedido pronto no WhatsApp'],
    cor='#FF7A14'),
  ]),
- ('assist','assistencia','Assistência técnica','Avaliações logo na abertura, simulador de orçamento por modelo e defeito, antes e depois com garantia em destaque, seminovos em 360° e loja de acessórios com carrinho. O orçamento e o pedido chegam prontos no seu WhatsApp, com o aparelho e o defeito já escritos.',[
+ ('assist','assistencia','Assistência técnica','Avaliações logo na abertura, simulador de orçamento por modelo e defeito, antes e depois com garantia em destaque, seminovos em 360° e loja de acessórios com carrinho. Para quem vende acessórios, uma vitrine com busca, filtro pelo modelo do celular e sacola com retirada ou motoboy. O orçamento e o pedido chegam prontos no seu WhatsApp, com o aparelho, o defeito ou os produtos já escritos.',[
   dict(n='1',nome='Núcleo Lab',tipo='Reparo avançado e microsolda',local='Centro · Osasco',mod=10,un='blocos',
    funil=['Avaliações','Orçamento','Garantia','Seminovo 360°','Loja','WhatsApp'],
    tech=['Avaliações do Google logo no começo','Simulador de orçamento por modelo e defeito','Seminovo em 360° e loja com carrinho','Antes e depois com garantia em destaque'],
    cor='#4BE3C1'),
+  dict(n='2',nome='Ligado Store',tipo='Capinhas, fones e seminovos',local='Calçadão · Osasco',mod=8,un='blocos',
+   funil=['Ofertas','Busca','Meu celular','Sacola','Retirada ou motoboy','WhatsApp'],
+   tech=['Vitrine com busca e categorias','Filtro pelo modelo do celular do cliente','Preço no Pix e parcelamento em cada produto','Sacola com retirada ou motoboy no WhatsApp'],
+   cor='#D4FF3A'),
  ]),
 ]
 import unicodedata
