@@ -43,7 +43,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .h2{font-size:clamp(2rem,7.4vw,3.6rem)}
 .h2 em{font-style:normal;color:var(--ac)}
 .sub{color:var(--mut);max-width:36em;margin-top:14px;font-size:1.02rem}
-.sec{padding:80px 0;position:relative}
+.sec{padding:80px 0;position:relative}.sec>.wrap{position:relative;z-index:1}
 .sec-hd{margin-bottom:34px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;border:0;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s;font-size:.97rem;text-align:center;line-height:1.15}
 .btn:active{transform:scale(.97)}
@@ -60,7 +60,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(75,227,193,0)}100%{box-shadow:0 0 0 0 rgba(75,227,193,0)}}
 .stars{color:#ffc65c;letter-spacing:1px}
 .card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r)}
-.grid-bg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);opacity:.55}
+.grid-bg{position:absolute;top:0;left:0;right:0;height:min(100svh,900px);z-index:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);opacity:.55;contain:paint}
 
 /* header */
 .hd{position:sticky;top:0;z-index:60;background:rgba(7,9,12,.72);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
@@ -123,7 +123,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (min-width:980px){.sim{grid-template-columns:1.15fr .85fr;align-items:start}}
 .sim-f{padding:20px}
 @media (min-width:600px){.sim-f{padding:28px}}
-.step{padding:16px 0;border-bottom:1px dashed var(--line2)}
+.step{padding:16px 0;border-bottom:1px solid var(--line);scroll-margin-top:84px}
 .step:first-child{padding-top:0}
 .step:last-child{border-bottom:0;padding-bottom:0}
 .step h3{font-size:.98rem;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;margin-bottom:12px}
@@ -142,9 +142,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .seg .chip{justify-content:center;flex-direction:column;align-items:flex-start;min-height:62px;padding:10px 14px;text-align:left;line-height:1.2}
 .seg .chip small{color:var(--mut);font-size:.76rem}
-.res{padding:22px;position:sticky;top:84px;overflow:hidden}
+.res{padding:22px;position:sticky;top:84px;border:1px solid transparent;background:linear-gradient(180deg,var(--card2),var(--card)) padding-box,linear-gradient(140deg,rgba(75,227,193,.6),transparent 40%,transparent 60%,rgba(90,184,255,.5)) border-box;contain:layout}
 @media (min-width:600px){.res{padding:28px}}
-.res::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(75,227,193,.6),transparent 40%,transparent 60%,rgba(90,184,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+/* borda em degradê via background-clip (sem mask-composite: no iOS o mask + overflow + sticky gerava riscos na tela) */
 .res .mono{color:var(--mut)}
 .res .dev{font-size:1.2rem;font-weight:600;margin-top:6px;letter-spacing:-.02em}
 .res .val{font-size:clamp(2.1rem,9vw,2.9rem);font-weight:600;letter-spacing:-.04em;margin-top:14px;line-height:1;font-variant-numeric:tabular-nums}
@@ -506,7 +506,7 @@ ul,ol{margin:0;padding:0;list-style:none}
           <div class="seg" id="quals" role="group" aria-label="Qualidade da peça"></div>
         </div>
       </div>
-      <aside class="card res" id="res" aria-live="polite" data-reveal>
+      <aside class="card res" id="res" aria-live="polite">
         <div class="res-hd"><div><span class="mono">Estimativa</span>
         <p class="dev" id="rDev">iPhone 13 · Tela</p></div>
         <svg class="schem" viewBox="0 0 100 200" aria-hidden="true">
@@ -795,15 +795,31 @@ function calc() {
   const msg = `Olá, Núcleo Lab! Fiz a simulação no site:\n\n• Aparelho: ${S.modelo}\n• Defeito: ${p.n}${p.q ? `\n• Peça: ${q.n}` : ''}\n• Estimativa: ${brl(a)} a ${brl(b)}\n• Prazo: ${p.prazo}\n\nPodem confirmar o valor e quando posso levar?`;
   $('#rGo').href = wa(msg);
 }
+function press(els, attr, val) { els.forEach((el) => el.setAttribute('aria-pressed', el.getAttribute(attr) === val ? 'true' : 'false')); }
 $('.sim').addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b) return;
-  if (b.dataset.marca) { S.marca = b.dataset.marca; S.modelo = MARCAS[S.marca][Math.min(2, MARCAS[S.marca].length - 1)][0]; }
-  else if (b.dataset.modelo) S.modelo = b.dataset.modelo;
-  else if (b.dataset.prob) S.prob = b.dataset.prob;
-  else if (b.dataset.qual) S.qual = b.dataset.qual;
-  else return;
-  drawSim();
-  const rv = $('#rVal'); rv.animate?.([{ opacity: .3, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  if (b.dataset.marca) {
+    S.marca = b.dataset.marca;
+    S.modelo = MARCAS[S.marca][Math.min(2, MARCAS[S.marca].length - 1)][0];
+    press($$('#marcas [data-marca]'), 'data-marca', S.marca);
+    $('#modelos').innerHTML = MARCAS[S.marca].map(([m]) => chip(m, m === S.modelo, `data-modelo="${m}"`)).join('');
+  } else if (b.dataset.modelo) {
+    S.modelo = b.dataset.modelo;
+    press($$('#modelos [data-modelo]'), 'data-modelo', S.modelo);
+  } else if (b.dataset.prob) {
+    S.prob = b.dataset.prob;
+    press($$('#probs [data-prob]'), 'data-prob', S.prob);
+    $('#qualStep').hidden = !PROB[S.prob].q;
+  } else if (b.dataset.qual) {
+    S.qual = b.dataset.qual;
+    press($$('#quals [data-qual]'), 'data-qual', S.qual);
+  } else return;
+  calc();
+  if (!reduce) {
+    const rv = $('#rVal');
+    rv.getAnimations?.().forEach((a) => a.cancel());
+    rv.animate?.([{ opacity: .3, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  }
 });
 drawSim();
 
