@@ -600,9 +600,11 @@ const mm = gsap.matchMedia();
 const waf = $('#waf');
 // some perto do CTA final, do rodapé e do resultado do quiz, para nunca cobrir outro botão
 const blocked = new Set();
-const updWaf = () => waf.classList.toggle('on', scrollY > innerHeight * .8 && blocked.size === 0);
+// no celular o botão sairia por cima dos preços (alinhados à direita): some enquanto a lista de preços está na tela
+const blockedNow = () => [...blocked].some(el => !el.classList.contains('menu') || innerWidth < 700);
+const updWaf = () => waf.classList.toggle('on', scrollY > innerHeight * .8 && !blockedNow());
 const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? blocked.add(e.target) : blocked.delete(e.target)); updWaf(); });
-$$('.final, .ft, .result').forEach(z => io.observe(z));
+$$('.final, .ft, .result, .menu').forEach(z => io.observe(z));
 addEventListener('scroll', updWaf, { passive: true });
 
 // tabs
