@@ -20,7 +20,7 @@ export const LOJA = {
   vendedora: 'Helena',
   cidade: 'Alphaville, Barueri',
   endereco: 'Alameda Rio Negro, 503 — Alphaville, Barueri',
-  horario: 'Terça a sábado, 11h às 20h. Quinta até 21h. Provador com hora marcada no fim da tarde.',
+  horario: 'Terça a sábado, 11h às 20h. Quinta até 21h.',
   instagram: '@bruma.atelier',
   storageKey: 'bruma-carrinho-v1',
   freteGratisAcima: 600,
@@ -34,36 +34,36 @@ export const LOJA = {
     { id: '500a700', nome: 'R$ 500 a 700', min: 500, max: 700 },
     { id: '700mais', nome: 'Acima de R$ 700', min: 700, max: 99999 },
   ],
-  ctaAdd: 'Separar para o provador',
-  ctaSacola: 'Revisar o que separei',
-  ctaWaProduto: 'Pedir opinião da Helena',
+  ctaAdd: 'Adicionar à sacola',
+  ctaSacola: 'Ver a sacola',
+  ctaWaProduto: 'Perguntar pelo WhatsApp',
   ctaWaPedido: 'Enviar o pedido no WhatsApp',
-  ctaLook: 'Separar o look inteiro',
-  ctaVoltarLoja: 'Ver as peças da loja',
-  toastAdd: 'Separei esta peça. Você confere o tamanho e a cor na sacola.',
-  toastLook: 'Separei o look. Pode ajustar o tamanho de cada peça na sacola.',
-  toastNome: 'Me diz seu nome para eu saber como te chamar no WhatsApp.',
-  sacolaLabel: 'O que separamos',
-  sacolaVazia: 'Ainda não separei nenhuma peça. Quando você escolher, eu deixo tudo aqui para a gente revisar juntas.',
-  sacolaIntro: 'Confere tamanho e cor com calma. Se quiser provar, eu separo no cabide com o seu nome.',
-  placeholderBusca: 'Buscar por peça, cor ou ocasião (reunião, noite…)',
+  ctaLook: 'Adicionar o conjunto',
+  ctaVoltarLoja: 'Continuar comprando',
+  toastAdd: 'Peça na sacola. Você confere tamanho e cor lá.',
+  toastLook: 'Conjunto na sacola. Ajuste o tamanho de cada peça lá.',
+  toastNome: 'Informe seu nome para a Helena te chamar no WhatsApp.',
+  sacolaLabel: 'Sua sacola',
+  sacolaVazia: 'Sua sacola está vazia. Escolha uma peça na loja e ela aparece aqui.',
+  sacolaIntro: 'Confira tamanho e cor. No final, o pedido vai pronto no WhatsApp.',
+  placeholderBusca: 'Buscar vestido, blazer, calça…',
   placeholderCupom: 'BRUMA10 ou BEMVINDA',
-  textoCupom: 'Se a Helena te passou um código, é aqui.',
+  textoCupom: 'Tem um código? Digite aqui.',
   placeholderNome: 'Como a Helena pode te chamar',
   placeholderBairro: 'Alphaville, Tamboré, Melvile…',
   placeholderObs: 'Conta para a Helena o que você vai usar (reunião, almoço, viagem).',
   labelRetirar: 'Retirar no atelier',
   labelEntregar: 'Receber em casa',
-  freteRetirada: 'Retirada na Alameda Rio Negro, 503, Alphaville. Sem custo. Posso deixar no cabide com o seu nome.',
+  freteRetirada: 'Retirada na Alameda Rio Negro, 503, Alphaville. Sem custo.',
   freteGratisTxt: 'Frete por nossa conta neste valor',
   pagamentoAviso: 'O pedido fecha no WhatsApp, com a Helena. Na retirada ou na entrega, você paga no Pix ou no cartão — o site não cobra nada.',
-  reservaFrase: 'Pode separar para eu provar?',
-  estoqueBaixo: 'Desta combinação restam {n}. É o que está no cabide hoje.',
-  estoqueOk: 'Tem no cabide nesta combinação.',
-  lookTitulo: 'O look que a Helena montaria',
-  lookTexto: 'Se você leva esta peça, estas outras duas fecham o conjunto. Dá para separar as três e provar juntas.',
-  relTitulo: 'Você também pode gostar',
-  guiaIntro: 'Medidas do corpo, em centímetros. Se você está entre dois tamanhos, no linho e na alfaiataria a Helena recomenda o maior — o caimento fica mais honesto, e a troca é em 7 dias.',
+  reservaFrase: 'Pode confirmar a disponibilidade?',
+  estoqueBaixo: 'Desta combinação restam {n}.',
+  estoqueOk: 'Disponível nesta combinação.',
+  lookTitulo: 'Combine com',
+  lookTexto: 'Estas outras duas peças fecham o conjunto com esta.',
+  relTitulo: 'Produtos relacionados',
+  guiaIntro: 'Medidas do corpo, em centímetros. Se você está entre dois tamanhos, no linho e na alfaiataria recomendamos o maior — o caimento fica mais honesto, e a troca é em 7 dias.',
   guia: [
     ['Tam.', 'Busto', 'Cintura', 'Quadril'],
     ['36', '84', '66', '90'],
@@ -74,12 +74,6 @@ export const LOJA = {
   ],
   todasCats: 'Todas as peças',
 };
-
-export const DEPOIMENTOS = [ // TROCAR
-  { nome: 'Carolina M.', foto: 'img/dep-2', contexto: 'Alphaville · blazer e calça', nota: 5, texto: 'Cheguei com medo do 38 não servir — em outra loja nunca cabia igual. A Helena me colocou no 40 da calça e no 38 do blazer, e ainda mandou o look no WhatsApp antes de eu voltar no fim do dia. Usei na reunião no dia seguinte.', data: '08/11/2026' },
-  { nome: 'Renata S.', foto: 'img/dep-3', contexto: 'Tamboré · vestido midi', nota: 5, texto: 'Eu tinha pavor de comprar vestido e ele ficar parado no cabide. Ela me perguntou onde eu ia usar, tirou um que era só bonito e deixou o que eu ando de verdade. Troca simples, sem constrangimento, mas eu não precisei.', data: '21/10/2026' },
-  { nome: 'Patrícia L.', foto: 'img/dep-4', contexto: 'Melvile · trench', nota: 5, texto: 'O casaco era o último 42. Ela falou isso sem drama, reservou até as 19h e eu passei depois do trabalho. O valor que estava no site foi o que paguei na loja.', data: '03/11/2026' },
-];
 
 function av(nome, contexto, texto, data) { // TROCAR
   return { nome, contexto, texto, data, nota: 5 };
@@ -409,67 +403,4 @@ export const PRODUTOS = [
     novo: false, promo: true, precoDe: 450, tags: ['sapato', 'noite'],
     avaliacoes: [av('Helena C.', '36, floral', 'Combinei com o vestido lisinho e recebi mais elogio no sapato do que no vestido.', '29/10/2026')],
   },
-];
-
-export const LOOKS = [
-  { id: 'reuniao', titulo: 'Reunião no Alphaville', texto: 'O blazer cinza, a wide leg areia e o scarpin nude. É o look que a Helena monta quando a cliente diz “tenho apresentação amanhã e não quero parecer fantasiada”.', foto: 'img/look-reuniao', pecas: ['blazer-palha', 'calca-wide-areia', 'scarpin-nude'] },
-  { id: 'almoco', titulo: 'Almoço que pede um vestido', texto: 'O midi floral e a satchel caramelo. Sem cinto, sem jaqueta, a não ser que o ar-condicionado peça o poncho.', foto: 'img/look-almoco', pecas: ['vestido-midi-floral', 'bolsa-satchel', 'scarpin-nude'] },
-  { id: 'noite', titulo: 'Noite no teatro', texto: 'O ametista e o scarpin floral. A Helena tira o brinco grande demais e deixa o ombro trabalhar.', foto: 'img/look-noite', pecas: ['vestido-ametista', 'scarpin-floral', 'bolsa-jacquard'] },
-  { id: 'viagem', titulo: 'Fim de semana fora', texto: 'O trench camel por cima do slip céu, ou da wide leg. Um casaco que aguenta o carro, o restaurante e o vento na saída.', foto: 'img/look-viagem', pecas: ['trench-camel', 'slip-ceu', 'bolsa-satchel'] },
-];
-
-export const QUIZ = {
-  titulo: 'O provador começa com quatro perguntas',
-  texto: 'Não é teste de personalidade. É o que a Helena pergunta quando você entra. No final, ela já deixa três peças e um look prontos para você mandar no WhatsApp ou separar para provar.',
-  perguntas: [
-    { id: 'uso', q: 'Onde esta peça precisa funcionar de verdade?', ops: [
-      { id: 'trabalho', t: 'Reunião, escritório, cliente' },
-      { id: 'fds', t: 'Fim de semana e almoço' },
-      { id: 'noite', t: 'Jantar, teatro, festa' },
-      { id: 'viagem', t: 'Uma viagem curta' },
-    ]},
-    { id: 'silhueta', q: 'Qual silhueta te veste melhor hoje?', ops: [
-      { id: 'alfa', t: 'Alfaiataria (blazer e calça)' },
-      { id: 'vestido', t: 'Vestido, e acabou' },
-      { id: 'jeans', t: 'Jeans com uma boa camisa' },
-      { id: 'malha', t: 'Malha e um casaco por cima' },
-    ]},
-    { id: 'cor', q: 'Com qual paleta você se reconhece?', ops: [
-      { id: 'cru', t: 'Cru, areia, off-white' },
-      { id: 'terra', t: 'Camel, caramelo, terracota' },
-      { id: 'escuro', t: 'Preto e ametista' },
-      { id: 'floral', t: 'Floral e um ponto de cor' },
-    ]},
-    { id: 'tam', q: 'Qual tamanho você mais leva hoje?', ops: TAMS.map((t) => ({ id: t, t })) },
-  ],
-  resultado(a) {
-    const map = {
-      trabalho: ['blazer-palha', 'calca-wide-areia', 'camisa-egipcio'],
-      fds: ['vestido-midi-floral', 'chemise-jeans', 'jeans-reto'],
-      noite: ['vestido-ametista', 'slip-ceu', 'scarpin-floral'],
-      viagem: ['trench-camel', 'poncho-creme', 'slip-ceu'],
-    };
-    const ids = map[a.uso] || map.trabalho;
-    const look = LOOKS.find((l) => l.id === (a.uso === 'trabalho' ? 'reuniao' : a.uso === 'noite' ? 'noite' : a.uso === 'viagem' ? 'viagem' : 'almoco'));
-    return {
-      titulo: a.uso === 'trabalho' ? 'Um look que aguenta a reunião' : a.uso === 'noite' ? 'Um look de noite, sem fantasia' : a.uso === 'viagem' ? 'Peças que viajam juntas' : 'Um look de sábado que você vai usar de novo',
-      texto: 'Separei três peças a partir do que você me contou. O tamanho que você marcou já vai na mensagem para a Helena. Se quiser provar, ela reserva o cabide no fim da tarde.',
-      ids, look, tam: a.tam,
-    };
-  },
-};
-
-export const EQUIPE = [
-  { nome: 'Helena Viana', cargo: 'Dona e consultora', foto: 'img/equipe-2', texto: 'Atende uma cliente por vez. Se a peça não ficou, ela diz.' },
-  { nome: 'Clara Menezes', cargo: 'Atendimento e provador', foto: 'img/equipe-1', texto: 'É quem reserva o cabide e responde o WhatsApp no horário da loja.' },
-  { nome: 'Ana Luiza', cargo: 'Ajustes e medidas', foto: 'img/equipe-3', texto: 'Barra, cós, ombro. O ajuste sai com data, não com “depois a gente vê”.' },
-];
-
-export const FAQ = [
-  { q: 'E se não servir?', a: 'Troca em 7 dias, com etiqueta e nota, em outro tamanho ou em crédito na loja. A Helena prefere que você prove no atelier, mas se levar para casa e o cós apertar, é só voltar. Sem constrangimento no balcão.' },
-  { q: 'Estou entre o 38 e o 40. Qual levo?', a: 'No linho e na alfaiataria, o 40 costuma ser o mais honesto. Na malha, o 38. Se ainda tiver dúvida, reserva os dois no provador — é exatamente para isso que o cabide existe.' },
-  { q: 'Como pago, se o site não cobra?', a: 'Você confirma o pedido no WhatsApp com a Helena. Paga no Pix ou no cartão, na retirada ou na entrega. O site só monta o pedido, com tamanho, cor e valor já escritos.' },
-  { q: 'Consigo provar no fim do expediente?', a: 'Sim. O provador no fim da tarde é com hora marcada, justamente para quem trabalha em Alphaville. Manda um WhatsApp com o look e o horário que você consegue sair.' },
-  { q: 'Vocês entregam no meu bairro?', a: 'Sim, no oeste da Grande São Paulo e na capital. Em Barueri o prazo é de 1 a 2 dias úteis. A partir de R$ 600 o frete fica por nossa conta. Retirada no atelier é sempre grátis.' },
-  { q: 'O preço do site vale no WhatsApp?', a: 'Vale. O valor que você vê na peça é o valor que aparece na mensagem. Cupom, quando a Helena te passa um, também entra na conta antes de você enviar.' },
 ];

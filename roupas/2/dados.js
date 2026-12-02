@@ -35,19 +35,19 @@ export const LOJA = {
     { id: '100a160', nome: 'R$ 100 a 160', min: 100, max: 160 },
     { id: '160mais', nome: 'Acima de R$ 160', min: 160, max: 99999 },
   ],
-  ctaAdd: 'Meter na sacola',
-  ctaSacola: 'Fechar a sacola',
-  ctaWaProduto: 'Mandar esta peça no WhatsApp',
+  ctaAdd: 'Adicionar à sacola',
+  ctaSacola: 'Ver a sacola',
+  ctaWaProduto: 'Perguntar pelo WhatsApp',
   ctaWaPedido: 'Mandar o pedido no WhatsApp',
-  ctaLook: 'Meter o conjunto na sacola',
-  ctaVoltarLoja: 'Ver o que tem na loja',
-  toastAdd: 'Foi para a sacola. Se quiser, eu te seguro no balcão até as 18h.',
+  ctaLook: 'Adicionar o conjunto',
+  ctaVoltarLoja: 'Continuar comprando',
+  toastAdd: 'Peça na sacola.',
   toastLook: 'Conjunto na sacola. Confere o tamanho de cada peça antes de mandar.',
   toastNome: 'Me diz seu nome para a Tânia te achar no balcão.',
   sacolaLabel: 'Sua sacola',
-  sacolaVazia: 'Sacola vazia. Mete uma peça aqui que a Tânia separa no balcão.',
+  sacolaVazia: 'Sua sacola está vazia. Escolha uma peça na loja e ela aparece aqui.',
   sacolaIntro: 'Muda quantidade, tamanho e cor à vontade. No final, o pedido vai pronto no WhatsApp.',
-  placeholderBusca: 'Buscar por peça, cor ou “jeans 40”',
+  placeholderBusca: 'Buscar camiseta, jeans, tênis…',
   placeholderCupom: 'GIRO15 ou NATAL20',
   textoCupom: 'Cupom da semana? GIRO15 ou NATAL20.',
   placeholderNome: 'Seu nome (para a Tânia te chamar)',
@@ -58,12 +58,12 @@ export const LOJA = {
   freteRetirada: 'Retirada na Dona Primitiva Vianco, 164, Centro de Osasco. Sem custo. Pediu até as 16h, retira no mesmo dia.',
   freteGratisTxt: 'Frete grátis neste valor',
   pagamentoAviso: 'O site não cobra. Você manda o pedido no WhatsApp e paga no Pix ou no cartão, na retirada ou na entrega.',
-  reservaFrase: 'Pode separar no balcão até as 18h?',
+  reservaFrase: 'Pode confirmar a disponibilidade?',
   estoqueBaixo: 'Dessa só restam {n}. Se for o seu tamanho, melhor segurar agora.',
   estoqueOk: 'Tem no estoque desta combinação.',
-  lookTitulo: 'Leva junto e sai mais em conta',
-  lookTexto: 'A Tânia monta o conjunto com o que combina no preço e no corpo. Dá para meter as três na sacola de uma vez.',
-  relTitulo: 'Quem levou esta também levou',
+  lookTitulo: 'Combine com',
+  lookTexto: 'Estas peças combinam com esta. Dá para levar as três de uma vez.',
+  relTitulo: 'Produtos relacionados',
   guiaIntro: 'Se você vive no 38 apertado, pega o 40. Entre P e M, o M. A troca é no balcão, 7 dias, com etiqueta e nota.',
   guia: [
     ['Tam.', 'Equivale a', 'Busto', 'Cintura'],
@@ -77,13 +77,6 @@ export const LOJA = {
   promoTitulo: 'Semana de Natal',
   promoTexto: 'A Black foi sexta, 27. O que restou de etiqueta sai com o preço riscado até segunda, 7 de dezembro. Cupom NATAL20 a partir de R$ 99.',
 };
-
-export const DEPOIMENTOS = [ // TROCAR
-  { nome: 'Vanessa R.', foto: 'img/dep-3', contexto: 'Km 18 · jeans mom 40', nota: 5, texto: 'Mandei a foto no zap, a Tânia respondeu na hora: “é 40, não 38”. Retirei no mesmo dia, voltando do trabalho. A troca é no balcão, sem novela — mas o 40 serviu.', data: '22/11/2026' },
-  { nome: 'Bruno S.', foto: 'img/dep-2', contexto: 'Centro · tênis e camiseta', nota: 5, texto: 'O preço que estava na vitrine foi o que eu paguei. Pedi no WhatsApp de manhã e peguei no almoço. Simples assim.', data: '18/11/2026' },
-  { nome: 'Jéssica P.', contexto: 'Carapicuíba · conjunto', nota: 5, texto: 'Levei o moletom amarelo e a calça. Ela falou o valor do conjunto antes de eu meter na sacola. Entregaram em casa no dia seguinte.', data: '15/11/2026' },
-  { nome: 'Rafael M.', foto: 'img/dep-4', contexto: 'Barueri · jaqueta jeans', nota: 5, texto: 'Cheguei no sábado e o G que eu queria tinha acabado. Ela segurou um que estava no camarim e me ligou. Passei em 20 minutos.', data: '08/11/2026' },
-];
 
 function av(nome, contexto, texto, data) { // TROCAR
   return { nome, contexto, texto, data, nota: 5 };
@@ -498,12 +491,3 @@ export const PRODUTOS = [
 
 export const CHEGOU = ['tee-grafica', 'tee-paz', 'shorts-jeans', 'moletom-amarelo', 'camisa-jeans', 'bomber-caramelo', 'tenis-court', 'bone-trucker'];
 export const PROMO = PRODUTOS.filter((p) => p.promo).map((p) => p.id);
-
-export const FAQ = [
-  { q: 'Posso trocar se não servir?', a: 'Pode. 7 dias, no balcão, com etiqueta e nota. Você escolhe outro tamanho, outra peça ou crédito na loja. Dinheiro de volta só em crédito — a Tânia fala isso na hora, para não ter briga depois.' },
-  { q: 'Estou entre o P e o M. Qual eu levo?', a: 'Se o P costuma apertar no peito ou no cós, pega o M. No jeans, se você vive no 38 apertado, pega o 40. Dá para provar na loja ou levar e trocar em 7 dias.' },
-  { q: 'O preço da vitrine vale no WhatsApp?', a: 'Vale. O que está no site é o que vai na mensagem. Promo da semana e cupom (GIRO15, NATAL20) entram na conta antes de você enviar.' },
-  { q: 'Consigo retirar no mesmo dia?', a: 'Se o pedido chegar no WhatsApp até as 16h, a Tânia separa e você retira no mesmo dia, no Centro, até as 19h (sábado até as 19h, domingo até as 14h).' },
-  { q: 'Vocês entregam no meu bairro?', a: 'Sim. Osasco, em geral, até amanhã. Barueri, Carapicuíba e Itapevi, 1 a 2 dias úteis. Jundiaí, 2 a 3. A partir de R$ 199 o frete é grátis. Coloca o CEP na sacola que a conta aparece.' },
-  { q: 'Como eu pago?', a: 'Pix ou cartão, na retirada ou na entrega. O site não cobra. Você manda o pedido pronto no WhatsApp e acerta com a Tânia.' },
-];
