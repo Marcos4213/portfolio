@@ -31,21 +31,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
 main,header,footer{position:relative;z-index:1}
 
-/* PRODUTO */
-.prods{display:grid;gap:14px;margin-top:40px}
-@media(min-width:900px){.prods{grid-template-columns:repeat(3,1fr)}}
-.prod{padding:24px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
-.prod .tg{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
-.prod h3{font-size:20px;margin-bottom:8px}
-.prod p{font-size:14.5px;color:var(--mut)}
-.feats{display:grid;gap:10px;margin-top:14px;grid-template-columns:1fr}
-@media(min-width:560px){.feats{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:900px){.feats{grid-template-columns:repeat(4,1fr)}}
-.feat{padding:18px;border-radius:18px;border:1px solid var(--line);background:rgba(18,214,138,.04)}
-.feat h3{font-size:15.5px;margin-bottom:4px;display:flex;gap:8px;align-items:flex-start}
-.feat h3::before{content:"✓";color:var(--acc);font-weight:800}
-.feat p{font-size:13.5px;color:var(--mut)}
-
 /* NAV */
 .nav{position:fixed;top:12px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 12px;pointer-events:none}
 .nav-in{pointer-events:auto;display:flex;align-items:center;gap:6px;background:rgba(10,15,30,.66);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 16px;box-shadow:0 10px 40px rgba(0,0,0,.35);max-width:100%}
@@ -105,20 +90,25 @@ main,header,footer{position:relative;z-index:1}
 .center{text-align:center;margin-inline:auto}
 .center .lede{margin-inline:auto}
 
-/* TABS + DEMOS */
-.tabs{display:flex;gap:8px;margin:34px 0 10px;overflow-x:auto;scrollbar-width:none;padding:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:1;justify-content:center;display:flex;align-items:center;gap:8px;white-space:nowrap;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14.5px;color:#C2CBE0;transition:background .35s var(--ease),color .35s}
-.tab small{font-size:11px;font-weight:600;color:var(--mut);transition:color .35s}
-.tab[aria-selected=true]{background:#fff;color:#0A0F1E}
+/* TABS + DEMOS — pirâmide: todas as categorias visíveis, sem rolagem lateral */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:8px;margin:34px 0 10px;padding:0;background:none;border:0;width:100%;max-width:100%;overflow:visible}
+.tab{flex:1 1 calc(50% - 8px);max-width:calc(50% - 4px);min-width:0;min-height:52px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;white-space:normal;text-align:center;padding:10px 8px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-weight:700;font-size:13px;line-height:1.2;color:#C2CBE0;transition:background .35s var(--ease),color .35s,border-color .35s}
+.tab small{display:block;font-size:11px;font-weight:600;color:var(--mut);transition:color .35s}
+.tab[aria-selected=true]{background:#fff;color:#0A0F1E;border-color:#fff}
 .tab[aria-selected=true] small{color:#5B657F}
-@media(max-width:559px){.tabs{width:100%;gap:2px}.tab{padding:11px 8px;font-size:13.5px}.tab small{display:none}}
+@media(min-width:700px){
+  .tabs{gap:10px}
+  .tab{flex:0 1 calc(33.333% - 10px);max-width:calc(33.333% - 7px);font-size:14.5px;padding:12px 16px;border-radius:22px;min-height:56px}
+}
+@media(min-width:1100px){
+  .tab{flex:1 1 0;max-width:none;flex-direction:row;gap:8px;white-space:nowrap;border-radius:999px;padding:12px 18px}
+  .tab small{display:inline}
+}
 .pdesc{color:var(--mut);font-size:14.5px;margin:12px 0 22px}
 .demos{display:grid;gap:18px}
 @media(min-width:760px){.demos{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1080px){.demos{grid-template-columns:repeat(3,1fr)}
 .demos:has(> :last-child:nth-child(-n+2)){grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),420px))}}
-@media(max-width:900px) and (min-width:560px){.tab{padding:11px 12px;font-size:13.5px}}
 .demo{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s}
 .demo:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .shot{position:relative;display:block;margin:10px 10px 0;border-radius:14px;overflow:hidden;background:#fff}
@@ -275,7 +265,6 @@ body.qr-on{overflow:hidden}
 <header class="nav">
   <nav class="nav-in" aria-label="Menu">
     <a class="brand" href="#topo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#12D68A" fill-opacity=".14"/><path d="M16 42l11-18 9 12 5-7 7 13z" fill="#12D68A"/></svg>Dev <em>Brasil</em></a>
-    <a class="nl" href="#produto">O site</a>
     <a class="nl" href="#modelos">Por ramo</a>
     <a class="nl" href="#cases">Clientes</a>
     <button type="button" class="qr-nav btn-qr" data-qr-path="./" data-qr-name="Dev Brasil · Sites por ramo" title="Abrir esta página no seu celular pelo QR code" id="qrHomeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 4h3v3h-3z" stroke="none" fill="currentColor"/></svg>QR <span class="qr-nav-full">desta página</span></button>
@@ -316,30 +305,6 @@ body.qr-on{overflow:hidden}
     <p class="live"><span>Rodando agora:</span> <b id="liveNome">Lumiê Atelier de Cor</b> <a id="liveUrl" href="../beleza/1/">abrir ↗</a></p>
   </section>
 
-  <section class="sec" id="produto">
-    <div class="wrap">
-      <div class="shead rv">
-        <span class="kick">O que é</span>
-        <h2 class="h2">Seu negócio aberto <em>24 horas</em> no celular do cliente.</h2>
-        <p class="lede">Um site com a cara da sua marca que mostra o que você faz, tira as dúvidas mais comuns e leva quem se interessou para uma conversa no seu WhatsApp, com o pedido já escrito.</p>
-      </div>
-      <div class="prods">
-        <article class="prod rv"><span class="tg">Site do negócio</span><h3>Quem você é e o que oferece</h3><p>Serviços, fotos, resultados, endereço com mapa e botão de WhatsApp em todas as telas. Ideal para salão, clínica e ótica.</p></article>
-        <article class="prod rv" style="--d:80ms"><span class="tg">Loja online</span><h3>Vitrine com busca e filtros</h3><p>Produtos ou carros com foto, preço, filtros e página de detalhe. O cliente monta o pedido e fecha no seu WhatsApp.</p></article>
-        <article class="prod rv" style="--d:160ms"><span class="tg">Página de vendas</span><h3>Um serviço em destaque</h3><p>Uma página focada em um tratamento, uma oferta ou uma campanha, ótima para anúncio e link do Instagram.</p></article>
-      </div>
-      <div class="feats">
-        <div class="feat rv"><h3>Pedido pronto no WhatsApp</h3><p>Serviço, produto, horário e valor já vêm escritos na mensagem.</p></div>
-        <div class="feat rv" style="--d:60ms"><h3>Aparece no Google</h3><p>Título, descrição e endereço certos para quem procura no bairro.</p></div>
-        <div class="feat rv" style="--d:120ms"><h3>Feito pro celular</h3><p>Abre rápido no 4G e é fácil de usar com uma mão.</p></div>
-        <div class="feat rv" style="--d:180ms"><h3>Canal só seu</h3><p>Sem depender de marketplace nem pagar comissão por venda.</p></div>
-        <div class="feat rv"><h3>Catálogo com filtros</h3><p>Busca por tamanho, cor, marca, ano ou preço.</p></div>
-        <div class="feat rv" style="--d:60ms"><h3>Agenda e orçamento</h3><p>Horários livres, simulador de parcela e montador de pedido.</p></div>
-        <div class="feat rv" style="--d:120ms"><h3>Quiz que indica</h3><p>Poucas perguntas e o cliente recebe a sugestão certa.</p></div>
-        <div class="feat rv" style="--d:180ms"><h3>Sua marca</h3><p>Suas cores, sua logo e suas fotos. Nada de cara de modelo.</p></div>
-      </div>
-    </div>
-  </section>
 
   <section class="sec" id="modelos">
     <div class="wrap">
@@ -571,7 +536,7 @@ body.qr-on{overflow:hidden}
   var links=$$('.nl');
   if('IntersectionObserver' in window){
     var io3=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) links.forEach(function(l){ l.classList.toggle('on', l.getAttribute('href')==='#'+e.target.id) }) })},{rootMargin:'-45% 0px -50% 0px'});
-    ['produto','modelos','cases'].forEach(function(id){ io3.observe(document.getElementById(id)) });
+    ['modelos','cases'].forEach(function(id){ var el=document.getElementById(id); if(el) io3.observe(el) });
   }
 
   /* fundo vivo: pontos com pulso de luz */
