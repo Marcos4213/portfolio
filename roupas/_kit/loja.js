@@ -32,7 +32,7 @@ export function cardHTML(p, prefix = '') {
   const href = `${prefix}produto.html?id=${encodeURIComponent(p.id)}`;
   const cores = (p.cores || []).slice(0, 5).map((c) => `<i style="background:${c.hex}" title="${esc(c.nome)}"></i>`).join('');
   return `<a class="pcard" href="${href}" data-id="${p.id}">
-    <div class="ph">${tagsHTML(p)}${imgTag(foto, p.nome, '(min-width:800px) 25vw, 50vw')}</div>
+    <div class="ph">${tagsHTML(p)}${imgTag(foto, p.nome, '(min-width:800px) 25vw, 50vw', 'loading="lazy" decoding="async"')}</div>
     <div class="meta"><h3>${esc(p.nome)}</h3>${precoHTML(p)}${cores ? `<div class="cores">${cores}</div>` : ''}</div>
   </a>`;
 }

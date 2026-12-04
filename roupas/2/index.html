@@ -13,10 +13,12 @@
 <link rel="preload" href="../_kit/fonts/DMSans-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../_kit/fonts.css">
 <link rel="stylesheet" href="../_kit/kit.css">
+<link rel="stylesheet" href="../_kit/home.css">
 <link rel="stylesheet" href="tema.css">
 </head>
 <body>
 <div class="demo-banner">Demonstração · modelo de loja de roupa · <a href="../../modelos/">ver outros modelos</a></div>
+<div class="aviso" aria-label="Avisos da loja"><div class="marquee"><div><span>PIX com 5% de desconto</span><span>Retira hoje no Centro de Osasco</span><span>Frete grátis acima de R$ 199</span><span>Troca em 7 dias no balcão</span><span>Cupom NATAL20: R$ 20 off acima de R$ 99</span></div><div aria-hidden="true"><span>PIX com 5% de desconto</span><span>Retira hoje no Centro de Osasco</span><span>Frete grátis acima de R$ 199</span><span>Troca em 7 dias no balcão</span><span>Cupom NATAL20: R$ 20 off acima de R$ 99</span></div></div></div>
 <header class="hd">
   <div class="wrap">
     <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0B1C33"/><path d="M12 20a8 8 0 1 1 8 8" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round"/><path d="M20 24.5v4.2h4.2" fill="none" stroke="#FF7A14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>GIRO</b><small>Centro de Osasco</small></span></a>
@@ -52,18 +54,149 @@
     <div class="bn-dots" id="bn-dots"><button type="button" aria-label="Banner 1" aria-current="true"></button><button type="button" aria-label="Banner 2" aria-current="false"></button><button type="button" aria-label="Banner 3" aria-current="false"></button><button type="button" aria-label="Banner 4" aria-current="false"></button></div>
   </section>
 
-  <div class="sec-t" id="catalogo-t"><h2>Todas as peças</h2></div>
-  <div id="catalogo" style="scroll-margin-top:150px;padding-bottom:70px">
+  <nav class="tiles" aria-label="Categorias"><a class="tile" href="index.html#catalogo" data-ver="cat:Camisetas" style="--pos:50% 25%"><img src="img/prod-over-rosa-800.webp" srcset="img/prod-over-rosa-800.webp 800w, img/prod-over-rosa-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Camisetas</span></a><a class="tile" href="index.html#catalogo" data-ver="cat:Calças" style="--pos:50% 60%"><img src="img/prod-cargo-calca-800.webp" srcset="img/prod-cargo-calca-800.webp 800w, img/prod-cargo-calca-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Calças e jeans</span></a><a class="tile" href="index.html#catalogo" data-ver="cat:Moletom" style="--pos:50% 30%"><img src="img/prod-moletom-print-800.webp" srcset="img/prod-moletom-print-800.webp 800w, img/prod-moletom-print-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Moletom</span></a><a class="tile" href="index.html#catalogo" data-ver="cat:Jaquetas" style="--pos:50% 30%"><img src="img/prod-jaqueta-2-800.webp" srcset="img/prod-jaqueta-2-800.webp 800w, img/prod-jaqueta-2-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Jaquetas</span></a><a class="tile" href="index.html#catalogo" data-ver="cat:Calçados" style="--pos:50% 75%"><img src="img/capa-tenis-800.webp" srcset="img/capa-tenis-800.webp 800w, img/capa-tenis-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Tênis</span></a><a class="tile" href="index.html#catalogo" data-ver="cat:Acessórios" style="--pos:50% 30%"><img src="img/prod-bucket-800.webp" srcset="img/prod-bucket-800.webp 800w, img/prod-bucket-1600.webp 1600w" sizes="(min-width:1000px) 16vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span>Acessórios</span></a></nav>
+
+  <section class="bloco relampago" id="sec-oferta" aria-labelledby="sec-oferta-t">
+    <div class="bloco-h" data-rail="rail-oferta">
+      <div><span class="eyebrow">Oferta relâmpago</span><h2 id="sec-oferta-t">Preço riscado até meia-noite</h2><p class="crono">Acaba em <b data-ate-meia-noite>--:--:--</b></p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="tag:promo">Ver promoções</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="rail" id="rail-oferta" data-vitrine="tag:promo" data-max="10"></div>
+  </section>
+
+  <section class="bloco" id="sec-drop" aria-labelledby="sec-drop-t">
+    <div class="bloco-h" data-rail="rail-drop">
+      <div><span class="eyebrow">Chegou esta semana</span><h2><span id="sec-drop-t">Drop da semana</span></h2><p>Peças novas no balcão. Grade curta: quando acaba o tamanho, acabou.</p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="tag:novo">Ver novidades</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="rail" id="rail-drop" data-vitrine="tag:novo" data-max="12"></div>
+  </section>
+
+  <section class="bloco" id="sec-camisetas" aria-labelledby="sec-camisetas-t">
+    <div class="bloco-h" data-rail="rail-sec-camisetas">
+      <div><span class="eyebrow">Camisetas</span><h2><span id="sec-camisetas-t">Camiseta e regata</span></h2><p>Oversized, básica, estampada e regata canelada. A partir de R$ 39,90.</p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="cat:Camisetas">Ver camisetas</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="colecao">
+      <a class="capa" href="index.html#catalogo" data-ver="cat:Camisetas" style="--pos:50% 35%"><img src="img/capa-rua-800.webp" srcset="img/capa-rua-800.webp 800w, img/capa-rua-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><div><small>Camisetas</small><strong>Oversized é o uniforme</strong><span>Ver camisetas</span></div></a>
+      <div class="rail" id="rail-sec-camisetas" data-vitrine="cats:Camisetas" data-max="10"></div>
+    </div>
+  </section>
+
+  <section class="bn-largo" aria-labelledby="bn-meio-t" style="--pos:50% 30%">
+    <img src="img/amigas-800.webp" srcset="img/amigas-800.webp 800w, img/amigas-1600.webp 1600w" sizes="(min-width:1000px) 1200px, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+    <div class="in">
+      <span class="eyebrow" style="color:var(--lime)">Semana de Natal · até 7/12</span>
+      <h2 id="bn-meio-t">R$ 20 de desconto no pedido a partir de R$ 99</h2>
+      <p>Vale para retirada no Centro e para entrega. Cola o cupom na sacola.</p>
+      <div class="cupom">NATAL20 <button type="button" data-copiar="NATAL20">Copiar</button></div>
+      <div class="acts"><a class="btn btn-claro" href="index.html#catalogo" data-ver="todas">Ir às compras</a></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="sec-calcas" aria-labelledby="sec-calcas-t">
+    <div class="bloco-h" data-rail="rail-sec-calcas">
+      <div><span class="eyebrow">Calças, jeans e bermudas</span><h2><span id="sec-calcas-t">Da cargo ao jeans</span></h2><p>Cargo, mom, jeans clássico, jogger e bermuda.</p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="cat:Jeans">Ver calças</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="colecao">
+      <a class="capa" href="index.html#catalogo" data-ver="cat:Jeans" style="--pos:50% 30%"><img src="img/look-jeans-800.webp" srcset="img/look-jeans-800.webp 800w, img/look-jeans-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><div><small>Calças</small><strong>Jeans e cargo</strong><span>Ver calças</span></div></a>
+      <div class="rail" id="rail-sec-calcas" data-vitrine="cats:Jeans,Calças,Shorts" data-max="10"></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="sec-frio" aria-labelledby="sec-frio-t">
+    <div class="bloco-h" data-rail="rail-sec-frio">
+      <div><span class="eyebrow">Moletom e jaquetas</span><h2><span id="sec-frio-t">Para o frio da noite</span></h2><p>Moletom canguru, bomber, parka e jaqueta jeans.</p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="cat:Jaquetas">Ver jaquetas</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="colecao">
+      <a class="capa" href="index.html#catalogo" data-ver="cat:Jaquetas" style="--pos:50% 40%"><img src="img/prod-hoodie-y-800.webp" srcset="img/prod-hoodie-y-800.webp 800w, img/prod-hoodie-y-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><div><small>Frio</small><strong>Capuz e jaqueta</strong><span>Ver jaquetas</span></div></a>
+      <div class="rail" id="rail-sec-frio" data-vitrine="cats:Moletom,Jaquetas" data-max="10"></div>
+    </div>
+  </section>
+
+  <section class="bloco kit" id="sec-kit" aria-labelledby="sec-kit-t" data-kit data-desconto="10">
+    <div class="kit-h">
+      <span class="eyebrow" style="color:var(--lime)">Monte seu kit</span>
+      <h2 id="sec-kit-t">Camiseta + calça + tênis com 10% off</h2>
+      <p>Escolha uma peça de cada. O kit vai pronto para a Tânia no WhatsApp, e ela confirma os tamanhos.</p>
+    </div>
+    <div class="kit-grupos">
+      <div class="kit-g" data-kit-grupo="tee-oversized-preta,tee-oversized-rosa,tee-grafica,tee-branca" data-nome="cima"><p>1 · Camiseta</p><div class="kit-ops"></div></div>
+      <div class="kit-g" data-kit-grupo="calca-cargo-caramelo,calca-cargo-camuflada,jeans-mom,shorts-jeans" data-nome="baixo"><p>2 · Calça ou bermuda</p><div class="kit-ops"></div></div>
+      <div class="kit-g" data-kit-grupo="tenis-cano-alto,tenis-branco,tenis-court,tenis-run" data-nome="pe"><p>3 · Tênis</p><div class="kit-ops"></div></div>
+    </div>
+    <div class="kit-pe"><p class="kit-total" data-kit-total></p><button type="button" class="btn btn-acc" data-kit-add disabled><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg> Pedir o kit no WhatsApp</button></div>
+  </section>
+
+  <section class="bloco" id="sec-preco" aria-labelledby="sec-preco-t">
+    <div class="bloco-h" data-rail="rail-preco">
+      <div><span class="eyebrow">Cabe no bolso</span><h2 id="sec-preco-t">Compre por preço</h2></div>
+      <div class="bloco-acts"><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="chips abas" data-abas="rail-preco" role="group" aria-label="Faixa de preço">
+      <button type="button" class="chip" data-spec="ate:59.9" aria-pressed="true">Até R$ 59,90</button>
+      <button type="button" class="chip" data-spec="ate:99.9" aria-pressed="false">Até R$ 99,90</button>
+      <button type="button" class="chip" data-spec="ate:149.9" aria-pressed="false">Até R$ 149,90</button>
+    </div>
+    <div class="rail" id="rail-preco" data-vitrine="ate:59.9" data-max="12"></div>
+  </section>
+
+  <section class="bloco" id="sec-tenis" aria-labelledby="sec-tenis-t">
+    <div class="bloco-h" data-rail="rail-sec-tenis">
+      <div><span class="eyebrow">Tênis e acessórios</span><h2><span id="sec-tenis-t">Do pé à cabeça</span></h2><p>Tênis, mocassim, bolsa, bucket, boné e meia.</p></div>
+      <div class="bloco-acts"><a class="ver-todos" href="index.html#catalogo" data-ver="cat:Calçados">Ver tênis</a><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="colecao">
+      <a class="capa" href="index.html#catalogo" data-ver="cat:Calçados" style="--pos:50% 70%"><img src="img/capa-tenis-800.webp" srcset="img/capa-tenis-800.webp 800w, img/capa-tenis-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><div><small>Calçados</small><strong>Tênis a partir de R$ 129,90</strong><span>Ver tênis</span></div></a>
+      <div class="rail" id="rail-sec-tenis" data-vitrine="cats:Calçados,Acessórios" data-max="10"></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="sec-top" aria-labelledby="sec-top-t">
+    <div class="bloco-h" data-rail="rail-top">
+      <div><span class="eyebrow">Top 8 do balcão</span><h2><span id="sec-top-t">Os mais vendidos</span></h2><p>O que mais saiu no Centro em novembro.</p></div>
+      <div class="bloco-acts"><button type="button" class="seta" data-prev aria-label="Anterior">←</button><button type="button" class="seta" data-next aria-label="Próximo">→</button></div>
+    </div>
+    <div class="rail" id="rail-top" data-vitrine="ids:jeans-mom,tee-oversized-preta,moletom-amarelo,tenis-branco,calca-cargo-caramelo,jaqueta-jeans,tee-grafica,bucket-verde" data-rank data-max="8"></div>
+  </section>
+
+  <section class="bloco" id="sec-rua" aria-labelledby="sec-rua-t">
+    <div class="bloco-h"><div><span class="eyebrow">#NaRuaComAGiro</span><h2 id="sec-rua-t">Quem compra, posta</h2><p>Exemplos de fotos de cliente. Trocar pelas fotos reais marcadas no @giro.osasco.</p></div></div>
+    <div class="ugc">
+      <figure data-trocar="TROCAR"><img src="img/ugc-1-800.webp" srcset="img/ugc-1-800.webp 800w, img/ugc-1-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 50vw" alt="Clientes com moletom e boné" width="800" height="1000" loading="lazy" decoding="async"><figcaption>@cliente · TROCAR</figcaption></figure>
+      <figure data-trocar="TROCAR"><img src="img/ugc-4-800.webp" srcset="img/ugc-4-800.webp 800w, img/ugc-4-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 50vw" alt="Cliente com camiseta oversized" width="800" height="1000" loading="lazy" decoding="async"><figcaption>@cliente · TROCAR</figcaption></figure>
+      <figure data-trocar="TROCAR"><img src="img/ugc-2-800.webp" srcset="img/ugc-2-800.webp 800w, img/ugc-2-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 50vw" alt="Amigos com moletom e jaqueta" width="800" height="1000" loading="lazy" decoding="async"><figcaption>@cliente · TROCAR</figcaption></figure>
+      <figure data-trocar="TROCAR"><img src="img/capa-rua-800.webp" srcset="img/capa-rua-800.webp 800w, img/capa-rua-1600.webp 1600w" sizes="(min-width:1000px) 25vw, 50vw" alt="Cliente com jaqueta na praça" width="800" height="1000" loading="lazy" decoding="async"><figcaption>@cliente · TROCAR</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="sec-t" id="catalogo-t" style="margin-top:44px"><h2>Todas as peças</h2></div>
+  <div id="catalogo" style="scroll-margin-top:150px;padding-bottom:20px">
     <div id="filtros" class="loja-top"></div>
     <div class="loja-grid" id="loja-grid"></div>
   </div>
+
+  <section class="bn-largo bn-fim" aria-labelledby="bn-fim-t" style="--pos:50% 50%">
+    <img src="img/loja-1-800.webp" srcset="img/loja-1-800.webp 800w, img/loja-1-1600.webp 1600w" sizes="(min-width:1000px) 1200px, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+    <div class="in">
+      <span class="eyebrow" style="color:var(--lime)">Rua Dona Primitiva Vianco, 164 · Centro</span>
+      <h2 id="bn-fim-t">Pediu de manhã, retira à tarde</h2>
+      <p>Segunda a sábado, das 9h às 19h. Domingo, das 10h às 14h. A Tânia separa e avisa no WhatsApp quando estiver pronto.</p>
+      <div class="acts">
+        <a class="btn btn-wa" data-wa="Oi, Tânia, é do site do Giro. Quero separar umas peças para retirar hoje."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg> Falar com a Tânia</a>
+        <a class="btn btn-vidro" href="https://www.google.com/maps/search/?api=1&query=Rua+Dona+Primitiva+Vianco+164+Osasco" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="ft">
   <div class="wrap">
     <div><h4>Giro</h4><p>Rua Dona Primitiva Vianco, 164 — Centro, Osasco</p><p style="margin-top:6px">Seg a sáb, 9h–19h. Dom, 10h–14h.</p></div>
-    <div><h4>Atendimento</h4><p><a data-wa="Oi, Tânia, é do site do Giro. Quero tirar uma dúvida.">WhatsApp</a><br>@giro.osasco</p></div>
-    <div><h4>Compra</h4><p>O pedido fecha no WhatsApp. O site não cobra nada.</p></div>
+    <div><h4>Categorias</h4><p><a href="#sec-camisetas">Camisetas</a><br><a href="#sec-calcas">Calças e jeans</a><br><a href="#sec-frio">Moletom e jaquetas</a><br><a href="#sec-tenis">Tênis e acessórios</a></p></div>
+    <div><h4>Atendimento</h4><p><a data-wa="Oi, Tânia, é do site do Giro. Quero tirar uma dúvida.">WhatsApp</a><br>@giro.osasco<br>Troca em 7 dias no balcão<br>O pedido fecha no WhatsApp. O site não cobra nada.</p></div>
   </div>
   <a class="selo-demo" href="../../modelos/">Modelo de demonstração · ver outros modelos →</a>
 </footer>
@@ -80,6 +213,7 @@
 <script type="module">
 import { LOJA, PRODUTOS } from './dados.js';
 import { boot, iniciarLoja, iniciarCatalogo, bindDrawer } from '../_kit/loja.js';
+import { iniciarHome } from '../_kit/home.js';
 const api = iniciarLoja(LOJA, PRODUTOS);
 bindDrawer();
 const cat = iniciarCatalogo(LOJA, PRODUTOS);
@@ -108,6 +242,7 @@ slides.forEach((s) => s.addEventListener('click', (e) => {
   else if (f) cat.aplicar({ ...base, tag: f });
   cat.irParaCatalogo();
 }));
+iniciarHome({ LOJA, PRODUTOS, api, cat });
 boot();
 </script>
 </body></html>

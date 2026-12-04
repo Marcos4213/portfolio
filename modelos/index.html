@@ -101,7 +101,7 @@ main,header,footer{position:relative;z-index:1}
   .tab{flex:0 1 calc(33.333% - 10px);max-width:calc(33.333% - 7px);font-size:14.5px;padding:12px 16px;border-radius:22px;min-height:56px}
 }
 @media(min-width:1100px){
-  .tab{flex:1 1 0;max-width:none;flex-direction:row;gap:8px;white-space:nowrap;border-radius:999px;padding:12px 18px}
+  .tab{flex:1 1 calc(25% - 10px);max-width:calc(25% - 8px);flex-direction:row;gap:8px;white-space:nowrap;border-radius:999px;padding:12px 18px}
   .tab small{display:inline}
 }
 .pdesc{color:var(--mut);font-size:14.5px;margin:12px 0 22px}
@@ -313,7 +313,7 @@ body.qr-on{overflow:hidden}
         <h2 class="h2">Veja sites do seu ramo <em>funcionando</em>.</h2>
         <p class="lede">Toque no seu ramo e abra no seu celular pelo QR code. Tem sites de clientes no ar e modelos prontos para ganhar o seu nome, as suas fotos e os seus preços.</p>
       </div>
-      <div class="tabs rv" role="tablist" aria-label="Ramos"><button class="tab" role="tab" id="t-salao" aria-controls="p-salao" aria-selected="true" data-k="salao">Salão &amp; Estética<small>5 sites</small></button><button class="tab" role="tab" id="t-otica" aria-controls="p-otica" aria-selected="false" data-k="otica">Ótica<small>6 sites</small></button><button class="tab" role="tab" id="t-conce" aria-controls="p-conce" aria-selected="false" data-k="conce">Concessionária<small>4 sites</small></button><button class="tab" role="tab" id="t-roupas" aria-controls="p-roupas" aria-selected="false" data-k="roupas">Loja de roupa<small>4 sites</small></button><button class="tab" role="tab" id="t-assist" aria-controls="p-assist" aria-selected="false" data-k="assist">Assistência técnica<small>2 sites</small></button></div>
+      <div class="tabs rv" role="tablist" aria-label="Ramos"><button class="tab" role="tab" id="t-salao" aria-controls="p-salao" aria-selected="true" data-k="salao">Salão &amp; Estética<small>5 sites</small></button><button class="tab" role="tab" id="t-otica" aria-controls="p-otica" aria-selected="false" data-k="otica">Ótica<small>6 sites</small></button><button class="tab" role="tab" id="t-conce" aria-controls="p-conce" aria-selected="false" data-k="conce">Concessionária<small>4 sites</small></button><button class="tab" role="tab" id="t-roupas" aria-controls="p-roupas" aria-selected="false" data-k="roupas">Loja de roupa<small>4 sites</small></button><button class="tab" role="tab" id="t-assist" aria-controls="p-assist" aria-selected="false" data-k="assist">Assistência técnica<small>2 sites</small></button><button class="tab" role="tab" id="t-autopecas" aria-controls="p-autopecas" aria-selected="false" data-k="autopecas">Autopeças<small>2 sites</small></button><button class="tab" role="tab" id="t-pintura" aria-controls="p-pintura" aria-selected="false" data-k="pintura">Pintura automotiva<small>2 sites</small></button><button class="tab" role="tab" id="t-tintas" aria-controls="p-tintas" aria-selected="false" data-k="tintas">Tintas e materiais<small>2 sites</small></button></div>
       
     <div class="panel" role="tabpanel" id="p-salao" aria-labelledby="t-salao">
       <p class="pdesc">Sua cliente vê os serviços, os resultados de antes e depois e os preços, escolhe o horário e manda o pedido de agendamento já escrito no seu WhatsApp. Dá para ter quiz que indica o tratamento certo e os horários livres do dia na tela.</p>
@@ -692,6 +692,123 @@ body.qr-on{overflow:hidden}
           <div class="acts">
             <a class="btn-open" href="../assistencia/2/">Abrir site <span aria-hidden="true">↗</span></a>
             <button type="button" class="btn-mini btn-qr" data-qr-path="../assistencia/2/" data-qr-name="Ligado Store" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-autopecas" aria-labelledby="t-autopecas" hidden>
+      <p class="pdesc">O cliente escolhe o carro ou manda a placa e vê só a peça que serve. Freio, suspensão, óleo, bateria e iluminação, com o pedido fechado no WhatsApp. Na outra versão, acessórios, som e multimídia com instalação agendada.</p>
+      <div class="demos">
+      <article class="demo rv" style="--c:#F5C518;--d:0ms">
+        <a class="shot" href="../autopecas/1/" aria-label="Abrir o site Rota Autopeças">
+          <span class="bar"><i></i><i></i><i></i><em>rotaautopecas.com.br</em></span>
+          <img src="img/autopecas-1.webp" width="800" height="500" alt="Primeira tela do site Rota Autopeças" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Loja de peças para carro · Vila Yara · Osasco</p>
+          <h3>Rota Autopeças</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>Carro ou placa</li><li>Categorias</li><li>Catálogo</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Busca pela montadora, modelo, ano e motor, ou pela placa</li><li>Categorias de freio, suspensão, óleo, bateria e iluminação</li><li>Manda a foto da peça velha e o vendedor confere a aplicação</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../autopecas/1/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../autopecas/1/" data-qr-name="Rota Autopeças" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      <article class="demo rv" style="--c:#2EE6A6;--d:90ms">
+        <a class="shot" href="../autopecas/2/" aria-label="Abrir o site Garagem 47">
+          <span class="bar"><i></i><i></i><i></i><em>garagem47.com.br</em></span>
+          <img src="img/autopecas-2.webp" width="800" height="500" alt="Primeira tela do site Garagem 47" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Acessórios, som e multimídia · Carapicuíba</p>
+          <h3>Garagem 47</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>Pacotes</li><li>Produtos</li><li>Instalação</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Pacotes de multimídia, som, LED e luz ambiente</li><li>Instalação no mesmo dia, sem cortar o chicote original</li><li>Agenda a instalação pelo WhatsApp</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../autopecas/2/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../autopecas/2/" data-qr-name="Garagem 47" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-pintura" aria-labelledby="t-pintura" hidden>
+      <p class="pdesc">Funilaria e pintura com orçamento por foto no WhatsApp, e uma versão premium de cabine, PPF e vitrificação. O cliente marca o que aconteceu, diz onde foi e manda as fotos.</p>
+      <div class="demos">
+      <article class="demo rv" style="--c:#E4572E;--d:0ms">
+        <a class="shot" href="../pintura/1/" aria-label="Abrir o site Verniz Funilaria e Pintura">
+          <span class="bar"><i></i><i></i><i></i><em>vernizfunilariaepintura.com.br</em></span>
+          <img src="img/pintura-1.webp" width="800" height="500" alt="Primeira tela do site Verniz Funilaria e Pintura" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Funilaria e pintura automotiva · Santo André</p>
+          <h3>Verniz Funilaria e Pintura</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>O que aconteceu</li><li>Onde foi</li><li>Fotos</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Orçamento por foto no WhatsApp, no mesmo dia</li><li>Marca risco, amassado, para-choque ou colisão</li><li>Atende seguradora e carro particular</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../pintura/1/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../pintura/1/" data-qr-name="Verniz Funilaria e Pintura" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      <article class="demo rv" style="--c:#C9B48A;--d:90ms">
+        <a class="shot" href="../pintura/2/" aria-label="Abrir o site Cabine 21">
+          <span class="bar"><i></i><i></i><i></i><em>cabine21.com.br</em></span>
+          <img src="img/pintura-2.webp" width="800" height="500" alt="Primeira tela do site Cabine 21" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Pintura automotiva, PPF e vitrificação · Vila Leopoldina · SP</p>
+          <h3>Cabine 21</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>Serviços</li><li>Peças do carro</li><li>Cor</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Toque nas peças do carro para montar o orçamento</li><li>Acerto de cor por espectrofotômetro</li><li>PPF, vitrificação e polimento técnico</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../pintura/2/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../pintura/2/" data-qr-name="Cabine 21" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-tintas" aria-labelledby="t-tintas" hidden>
+      <p class="pdesc">Loja de tintas com simulador de cor na parede e calculadora de latas, e loja de materiais para casa com departamentos, lista do pedreiro e entrega na obra. O pedido chega escrito no WhatsApp.</p>
+      <div class="demos">
+      <article class="demo rv" style="--c:#C45C4A;--d:0ms">
+        <a class="shot" href="../tintas/1/" aria-label="Abrir o site Cor &amp; Casa Tintas">
+          <span class="bar"><i></i><i></i><i></i><em>corcasatintas.com.br</em></span>
+          <img src="img/tintas-1.webp" width="800" height="500" alt="Primeira tela do site Cor &amp; Casa Tintas" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Loja de tintas · Guarulhos</p>
+          <h3>Cor &amp; Casa Tintas</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>Testar cor</li><li>Calcular latas</li><li>Loja</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Testa a cor numa parede de verdade antes de comprar</li><li>Calcula quantas latas precisa</li><li>Cor feita na hora e entrega em 24 horas</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../tintas/1/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../tintas/1/" data-qr-name="Cor &amp; Casa Tintas" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
+          </div>
+        </div>
+      </article>
+      <article class="demo rv" style="--c:#F5C518;--d:90ms">
+        <a class="shot" href="../tintas/2/" aria-label="Abrir o site Bom Lar Materiais">
+          <span class="bar"><i></i><i></i><i></i><em>bomlarmateriais.com.br</em></span>
+          <img src="img/tintas-2.webp" width="800" height="500" alt="Primeira tela do site Bom Lar Materiais" loading="lazy" decoding="async">
+          <span class="mods">Modelo</span>
+        </a>
+        <div class="dbody">
+          <p class="tipo"><span class="dot"></span>Tintas, ferramentas e materiais · Diadema</p>
+          <h3>Bom Lar Materiais</h3>
+          <ol class="funil" aria-label="Caminho do cliente"><li>Departamentos</li><li>Ofertas</li><li>Lista</li><li>WhatsApp</li></ol>
+          <ul class="tech" aria-label="Destaques"><li>Pintura, ferramentas, elétrica, hidráulica e jardim</li><li>Manda a lista de material no WhatsApp</li><li>Entrega na obra no mesmo dia</li></ul>
+          <div class="acts">
+            <a class="btn-open" href="../tintas/2/">Abrir site <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn-mini btn-qr" data-qr-path="../tintas/2/" data-qr-name="Bom Lar Materiais" title="Abrir este site no seu celular pelo QR code">Mostrar QR</button>
           </div>
         </div>
       </article>

@@ -101,6 +101,36 @@ NICHOS=[
    tech=['Vitrine com busca e categorias','Filtro pelo modelo do celular do cliente','Preço no Pix e parcelamento em cada produto','Sacola com retirada ou motoboy no WhatsApp'],
    cor='#D4FF3A'),
  ]),
+ ('autopecas','autopecas','Autopeças','O cliente escolhe o carro ou manda a placa e vê só a peça que serve. Freio, suspensão, óleo, bateria e iluminação, com o pedido fechado no WhatsApp. Na outra versão, acessórios, som e multimídia com instalação agendada.',[
+  dict(n='1',nome='Rota Autopeças',tipo='Loja de peças para carro',local='Vila Yara · Osasco',mod=8,un='blocos',
+   funil=['Carro ou placa','Categorias','Catálogo','WhatsApp'],
+   tech=['Busca pela montadora, modelo, ano e motor, ou pela placa','Categorias de freio, suspensão, óleo, bateria e iluminação','Manda a foto da peça velha e o vendedor confere a aplicação'],
+   cor='#F5C518'),
+  dict(n='2',nome='Garagem 47',tipo='Acessórios, som e multimídia',local='Carapicuíba',mod=8,un='blocos',
+   funil=['Pacotes','Produtos','Instalação','WhatsApp'],
+   tech=['Pacotes de multimídia, som, LED e luz ambiente','Instalação no mesmo dia, sem cortar o chicote original','Agenda a instalação pelo WhatsApp'],
+   cor='#2EE6A6'),
+ ]),
+ ('pintura','pintura','Pintura automotiva','Funilaria e pintura com orçamento por foto no WhatsApp, e uma versão premium de cabine, PPF e vitrificação. O cliente marca o que aconteceu, diz onde foi e manda as fotos.',[
+  dict(n='1',nome='Verniz Funilaria e Pintura',tipo='Funilaria e pintura automotiva',local='Santo André',mod=8,un='blocos',
+   funil=['O que aconteceu','Onde foi','Fotos','WhatsApp'],
+   tech=['Orçamento por foto no WhatsApp, no mesmo dia','Marca risco, amassado, para-choque ou colisão','Atende seguradora e carro particular'],
+   cor='#E4572E'),
+  dict(n='2',nome='Cabine 21',tipo='Pintura automotiva, PPF e vitrificação',local='Vila Leopoldina · SP',mod=8,un='blocos',
+   funil=['Serviços','Peças do carro','Cor','WhatsApp'],
+   tech=['Toque nas peças do carro para montar o orçamento','Acerto de cor por espectrofotômetro','PPF, vitrificação e polimento técnico'],
+   cor='#C9B48A'),
+ ]),
+ ('tintas','tintas','Tintas e materiais','Loja de tintas com simulador de cor na parede e calculadora de latas, e loja de materiais para casa com departamentos, lista do pedreiro e entrega na obra. O pedido chega escrito no WhatsApp.',[
+  dict(n='1',nome='Cor & Casa Tintas',tipo='Loja de tintas',local='Guarulhos',mod=8,un='blocos',
+   funil=['Testar cor','Calcular latas','Loja','WhatsApp'],
+   tech=['Testa a cor numa parede de verdade antes de comprar','Calcula quantas latas precisa','Cor feita na hora e entrega em 24 horas'],
+   cor='#C45C4A'),
+  dict(n='2',nome='Bom Lar Materiais',tipo='Tintas, ferramentas e materiais',local='Diadema',mod=8,un='blocos',
+   funil=['Departamentos','Ofertas','Lista','WhatsApp'],
+   tech=['Pintura, ferramentas, elétrica, hidráulica e jardim','Manda a lista de material no WhatsApp','Entrega na obra no mesmo dia'],
+   cor='#F5C518'),
+ ]),
 ]
 import unicodedata
 def dom(n): return ''.join(c for c in unicodedata.normalize('NFD',n.lower()) if c.isalnum() and ord(c)<128)

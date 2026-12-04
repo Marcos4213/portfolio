@@ -1,0 +1,32 @@
+/* Gaveta da sacola e toast das demos de loja. Cores vêm de --vt-* definidas em cada página. */
+.vt-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:90;opacity:0;pointer-events:none;transition:opacity .3s}
+.vt-bg.on{opacity:1;pointer-events:auto}
+.vt-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--vt-bg,#fff);color:var(--vt-ink,#111);z-index:91;transform:translateX(105%);visibility:hidden;transition:transform .38s cubic-bezier(.2,.7,.2,1),visibility 0s .38s;display:flex;flex-direction:column;box-shadow:-24px 0 60px -30px #000;font-family:inherit}
+.vt-drawer.on{transform:none;visibility:visible;transition:transform .38s cubic-bezier(.2,.7,.2,1)}
+.vt-drawer header{display:flex;justify-content:space-between;align-items:center;padding:18px 18px 14px;border-bottom:1px solid var(--vt-line,#e5e5e5);font-size:1.1rem}
+.vt-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--vt-line,#e5e5e5);background:transparent;color:inherit;cursor:pointer;font-size:1rem}
+.vt-lista{flex:1;overflow:auto;padding:4px 18px}
+.vt-item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--vt-line,#eee)}
+.vt-item img{width:64px;height:64px;object-fit:cover;border-radius:10px;background:#eee}
+.vt-item b{display:block;font-size:.92rem;line-height:1.25}
+.vt-item small{display:block;font-size:.78rem;opacity:.7;margin-top:2px}
+.vt-item em{display:block;font-style:normal;font-weight:700;font-size:.88rem;margin-top:4px}
+.vt-q{display:inline-flex;align-items:center;border:1px solid var(--vt-line,#ddd);border-radius:10px;overflow:hidden}
+.vt-q button{width:34px;height:36px;background:transparent;border:0;color:inherit;font-size:1.1rem;cursor:pointer}
+.vt-q span{min-width:24px;text-align:center;font-weight:800}
+.vt-vazio{padding:40px 6px;text-align:center;opacity:.75}
+.vt-drawer footer{padding:14px 18px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--vt-line,#e5e5e5);display:grid;gap:10px;max-height:62vh;overflow:auto}
+.vt-tot{display:flex;justify-content:space-between;font-size:1.1rem}
+.vt-pix{font-size:.88rem;opacity:.85}
+.vt-f{display:grid;gap:4px}
+.vt-f span{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.vt-f input{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--vt-line,#ddd);background:var(--vt-field,#fff);color:inherit}
+.vt-ent{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vt-ent label{border:1px solid var(--vt-line,#ddd);border-radius:10px;padding:10px;font-size:.85rem;display:flex;gap:6px;align-items:center;cursor:pointer}
+.vt-ent label:has(input:checked){border-color:var(--vt-acc,#111);box-shadow:inset 0 0 0 1px var(--vt-acc,#111)}
+.vt-extra{font-size:.88rem}
+.vt-enviar{display:flex;align-items:center;justify-content:center;gap:10px;background:#128C7E;color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:14px;cursor:pointer}
+.vt-enviar svg{width:20px;height:20px}
+.vt-nota{font-size:.78rem;opacity:.65;text-align:center}
+.vt-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:var(--vt-toast,#111);color:#fff;padding:12px 18px;border-radius:99px;font-weight:700;font-size:.88rem;z-index:95;opacity:0;pointer-events:none;transition:.3s;max-width:calc(100% - 32px);text-align:center}
+.vt-toast.on{opacity:1;transform:translate(-50%,0)}

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rota Autopeças · Peças para o seu carro em Osasco</title>
+<meta name="description" content="Rota Autopeças: freio, suspensão, óleo, filtros, bateria e iluminação. Busque pelo seu carro, veja o que serve e feche o pedido no WhatsApp. Motoboy em Osasco.">
+<meta name="theme-color" content="#16181C">
+<meta name="wa" content="5511913221587">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../_kit/fonts/BarlowCondensed-normal-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/Barlow-normal-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/disco-2-800.webp" imagesrcset="img/disco-2-800.webp 800w, img/disco-2-1600.webp 1600w" imagesizes="100vw">
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../../assets/vitrine/vitrine.css">
+<style>
+:root{--bg:#F1F0EC;--paper:#fff;--ink:#141619;--ink2:#5B5F66;--line:#DCDAD3;--graf:#16181C;--graf2:#22262C;--y:#FFC20E;--y2:#E5A800;--ok:#1E8E4E;--red:#D8382B;--r:14px;--gut:18px;
+--vt-acc:#141619;--vt-line:#E2E0DA;--vt-toast:#16181C;
+--fd:'Barlow Condensed',system-ui,sans-serif;--fb:'Barlow',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+[hidden]{display:none!important}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1200px,100% - 2*var(--gut));margin-inline:auto}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px;border-radius:6px}
+.demo-banner{background:#000;color:#fff;text-align:center;font-size:12px;font-weight:600;letter-spacing:.03em;padding:8px 12px}
+.demo-banner a{color:inherit}
+.faixa{background:var(--y);color:var(--graf);font:800 .78rem/1 var(--fb);letter-spacing:.02em;overflow:hidden}
+.faixa .mq{display:flex;width:max-content;animation:mq 28s linear infinite}
+.faixa span{padding:10px 22px;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}
+.faixa span::before{content:"";width:6px;height:6px;background:var(--graf);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.faixa .mq{animation:none}}
+
+.hd{position:sticky;top:0;z-index:50;background:var(--graf);color:#fff}
+.hd .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;min-height:44px}
+.logo svg{width:36px;height:36px}
+.logo b{font:800 1.5rem/0.9 var(--fd);letter-spacing:.02em;text-transform:uppercase;display:block}
+.logo small{display:block;font:700 .62rem/1 var(--fb);letter-spacing:.2em;text-transform:uppercase;color:var(--y);margin-top:3px}
+.hd-acts{margin-left:auto;display:flex;gap:8px}
+.ib{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--graf2);border:1px solid #33383F;position:relative;text-decoration:none;color:#fff}
+.ib svg{width:22px;height:22px}
+.ib .n{position:absolute;top:-5px;right:-5px;min-width:20px;height:20px;border-radius:99px;background:var(--y);color:var(--graf);font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 5px}
+.ib .n[data-n="0"],.ib .n:empty{display:none}
+.busca{order:3;flex:1 1 100%;display:flex;align-items:center;gap:8px;height:46px;border-radius:12px;background:#fff;color:var(--ink);padding:0 6px 0 14px}
+.busca svg{width:18px;height:18px;opacity:.5;flex:none}
+.busca input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;height:100%}
+.busca button{height:36px;padding:0 14px;border-radius:9px;border:0;background:var(--y);font-weight:800;font-size:.85rem}
+@media(min-width:900px){.busca{order:0;flex:1 1 auto;max-width:560px;margin:0 auto}}
+.garagem-bar{background:var(--graf2);border-top:1px solid #30353C;font-size:.86rem}
+.garagem-bar .wrap{display:flex;align-items:center;gap:10px;padding:8px 0;flex-wrap:wrap}
+.garagem-bar b{color:var(--y)}
+.garagem-bar button{margin-left:auto;background:none;border:1px solid #4A5059;color:#fff;border-radius:8px;padding:5px 10px;font-size:.78rem;font-weight:700}
+.garagem-bar[hidden]{display:none}
+
+/* hero com seletor */
+.hero{position:relative;background:var(--graf);color:#fff;isolation:isolate;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;z-index:-2;opacity:.55}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,28,.55),rgba(22,24,28,.92) 70%);z-index:-1}
+.hero .wrap{padding:34px 0 30px;display:grid;gap:22px}
+.tag-y{display:inline-flex;align-items:center;gap:8px;font:800 .74rem/1 var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.tag-y::before{content:"";width:22px;height:3px;background:var(--y)}
+.hero h1{font:800 clamp(2.5rem,11vw,4.6rem)/.92 var(--fd);text-transform:uppercase;letter-spacing:-.01em;margin-top:12px}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero .lead{color:#C9CDD3;font-size:1.02rem;margin-top:12px;max-width:34em}
+.sel-card{background:#fff;color:var(--ink);border-radius:18px;padding:16px;box-shadow:0 30px 60px -30px #000}
+.sel-tabs{display:grid;grid-template-columns:1fr 1fr;background:#EEEDE8;border-radius:12px;padding:4px;margin-bottom:14px}
+.sel-tabs button{border:0;background:transparent;border-radius:9px;height:40px;font-weight:800;font-size:.9rem}
+.sel-tabs button[aria-selected="true"]{background:var(--graf);color:#fff}
+.sel-card h2{font:800 1.45rem/1 var(--fd);text-transform:uppercase;margin-bottom:12px}
+.campos{display:grid;gap:10px}
+.campo{display:grid;gap:4px}
+.campo span{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.campo select,.campo input{height:48px;border-radius:10px;border:1.5px solid var(--line);background:#FAFAF8;padding:0 12px;font-size:16px;font-weight:600;width:100%}
+.campo select:disabled{opacity:.5}
+.placa{font:800 1.5rem/1 var(--fd)!important;letter-spacing:.14em;text-transform:uppercase;text-align:center;border:2.5px solid var(--graf)!important;background:#fff!important;position:relative}
+.placa-wrap{position:relative}
+.placa-wrap::before{content:"BRASIL";position:absolute;top:0;left:0;right:0;height:14px;background:#1C4FA8;color:#fff;font:800 9px/14px var(--fb);letter-spacing:.3em;text-align:center;border-radius:10px 10px 0 0;pointer-events:none}
+.placa-wrap input{padding-top:12px;height:58px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 20px;border-radius:12px;border:0;font-weight:800;font-size:.98rem;text-decoration:none;line-height:1.1}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-y{background:var(--y);color:var(--graf)}
+.btn-y:hover{background:var(--y2)}
+.btn-dark{background:var(--graf);color:#fff}
+.btn-wa{background:#128C7E;color:#fff}
+.btn-line{background:transparent;border:1.5px solid currentColor}
+.btn-full{width:100%}
+.nota{font-size:.82rem;color:var(--ink2);margin-top:10px}
+.hero-pts{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.85rem;color:#C9CDD3}
+.hero-pts li{display:flex;gap:6px;align-items:center}
+.hero-pts li::before{content:"✓";color:var(--y);font-weight:800}
+@media(min-width:960px){
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding:64px 0 60px;gap:56px}
+  .hero>img{object-position:center}
+  .hero::before{background:linear-gradient(90deg,rgba(22,24,28,.95) 30%,rgba(22,24,28,.55))}
+  .sel-card{padding:22px}
+}
+
+section{scroll-margin-top:180px}
+.sec{padding:40px 0 8px}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:16px}
+.sec-h h2{font:800 clamp(1.9rem,6.5vw,3rem)/.95 var(--fd);text-transform:uppercase;letter-spacing:-.005em}
+.sec-h p{color:var(--ink2);margin-top:8px;max-width:38em;font-size:.97rem}
+.eyebrow{display:block;font:800 .72rem/1 var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--y2);margin-bottom:8px}
+.link{font-weight:800;font-size:.88rem;white-space:nowrap;text-decoration:none;border-bottom:2px solid var(--y);padding-bottom:2px}
+
+/* categorias */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:760px){.cats{grid-template-columns:repeat(4,1fr);gap:14px}}
+.cat{position:relative;display:block;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;background:var(--graf);isolation:isolate;border:0;padding:0;text-align:left;width:100%}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cat:hover img{transform:scale(1.06)}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(10,11,13,.85));z-index:0}
+.cat span{position:absolute;left:12px;right:12px;bottom:10px;z-index:1;font:800 1.15rem/1 var(--fd);text-transform:uppercase;letter-spacing:.01em}
+.cat small{display:block;font:600 .74rem/1.2 var(--fb);text-transform:none;color:var(--y);margin-top:4px;letter-spacing:0}
+
+/* confiança */
+.conf{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+@media(min-width:900px){.conf{grid-template-columns:repeat(4,1fr)}}
+.conf li{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:grid;gap:6px}
+.conf svg{width:28px;height:28px;color:var(--ink)}
+.conf b{font-size:.92rem;line-height:1.2}
+.conf small{color:var(--ink2);font-size:.8rem;line-height:1.3}
+
+/* cards de produto */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 8px;scroll-padding-inline:var(--gut)}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start}
+@media(min-width:700px){.rail{grid-auto-columns:40%}}
+@media(min-width:1000px){.rail{grid-auto-columns:calc((100% - 3*14px)/4);gap:14px;margin-inline:0;padding-inline:0}}
+.pc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.pc-f{position:relative;aspect-ratio:4/3;background:#ECEBE6;overflow:hidden}
+.pc-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc-off{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font:800 .78rem/1 var(--fb);padding:6px 8px;border-radius:7px}
+.pc-b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc-b h3{font-size:1rem;font-weight:700;line-height:1.25}
+.ref{font-size:.74rem;color:var(--ink2);font-weight:600;letter-spacing:.02em}
+.compat{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;border-radius:8px;padding:5px 8px;background:#F3F2EE;color:var(--ink2);align-self:flex-start}
+.compat.ok{background:#E3F4EA;color:var(--ok)}
+.compat.no{background:#FBE9E7;color:#A32C21}
+.preco{margin-top:auto;padding-top:6px}
+.preco s{color:var(--ink2);font-size:.82rem;margin-right:6px}
+.preco b{font:800 1.5rem/1 var(--fd)}
+.preco small{display:block;font-size:.78rem;color:var(--ink2);margin-top:3px}
+.preco small b{font:700 .8rem var(--fb);color:var(--ok)}
+.add{margin-top:10px;height:44px;border-radius:10px;border:0;background:var(--graf);color:#fff;font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;gap:8px}
+.add:hover{background:#000}
+.add svg{width:18px;height:18px}
+
+/* banner do kit */
+.kit{position:relative;border-radius:20px;overflow:hidden;background:var(--graf);color:#fff;margin-top:44px;display:grid;isolation:isolate}
+.kit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.5}
+.kit::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,28,.3),rgba(22,24,28,.95) 60%);z-index:-1}
+.kit-in{padding:150px 18px 20px;display:grid;gap:12px}
+.kit h2{font:800 clamp(2rem,8vw,3.4rem)/.92 var(--fd);text-transform:uppercase}
+.kit h2 em{font-style:normal;color:var(--y)}
+.kit ul{display:grid;gap:6px;font-size:.92rem;color:#D7DAE0}
+.kit li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #3B4048;padding-bottom:6px}
+.kit-preco{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.kit-preco s{color:#9BA1AA}
+.kit-preco b{font:800 2.4rem/1 var(--fd);color:var(--y)}
+.kit-preco small{color:#C9CDD3}
+@media(min-width:900px){.kit{grid-template-columns:1fr 1fr}.kit::before{background:linear-gradient(90deg,rgba(22,24,28,0) 20%,rgba(22,24,28,.96) 52%)}.kit-in{grid-column:2;padding:44px 40px}}
+
+/* catálogo em lista */
+.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--gut)) 12px;padding:2px var(--gut) 4px}
+.filtros::-webkit-scrollbar{display:none}
+.chip{flex:none;height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);font-weight:700;font-size:.86rem}
+.chip[aria-pressed="true"]{background:var(--graf);color:#fff;border-color:var(--graf)}
+.tg{display:flex;align-items:center;gap:10px;font-size:.9rem;font-weight:700;margin-bottom:14px}
+.tg input{width:22px;height:22px;accent-color:var(--ok)}
+.lista{display:grid;gap:10px}
+@media(min-width:900px){.lista{grid-template-columns:1fr 1fr;gap:14px}}
+.li{display:grid;grid-template-columns:104px 1fr;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.li img{width:104px;height:104px;object-fit:cover;border-radius:10px;background:#ECEBE6}
+.li h3{font-size:.98rem;font-weight:700;line-height:1.25}
+.li .apl{font-size:.8rem;color:var(--ink2);margin:4px 0 6px;line-height:1.35}
+.li-pe{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:10px}
+.li-pe .preco{padding:0;margin:0}
+.li-pe .add{margin:0;padding:0 16px;height:42px}
+.vazio{padding:30px;text-align:center;color:var(--ink2);background:var(--paper);border-radius:var(--r);border:1px dashed var(--line)}
+
+/* como funciona */
+.passos{display:grid;gap:10px;counter-reset:p}
+@media(min-width:900px){.passos{grid-template-columns:repeat(3,1fr);gap:14px}}
+.passos li{background:var(--graf);color:#fff;border-radius:var(--r);padding:18px;counter-increment:p;display:grid;gap:6px}
+.passos li::before{content:"0" counter(p);font:800 2.4rem/1 var(--fd);color:var(--y)}
+.passos b{font-size:1.05rem}
+.passos span{color:#C3C7CD;font-size:.92rem}
+
+/* banner foto da peça */
+.foto-peca{display:grid;gap:0;border-radius:20px;overflow:hidden;background:var(--y);margin-top:44px}
+.foto-peca img{width:100%;height:220px;object-fit:cover}
+.foto-peca div{padding:22px 18px;display:grid;gap:12px;justify-items:start}
+.foto-peca h2{font:800 clamp(1.9rem,7vw,3rem)/.92 var(--fd);text-transform:uppercase}
+.foto-peca p{font-size:1rem;max-width:32em}
+@media(min-width:900px){.foto-peca{grid-template-columns:1fr 1fr;align-items:center}.foto-peca img{height:100%;min-height:340px}.foto-peca div{padding:40px}}
+
+/* depoimentos */
+.deps{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 6px;scroll-snap-type:x mandatory}
+.deps::-webkit-scrollbar{display:none}
+.deps article{scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:10px;align-content:start}
+.stars{color:#F2A900;letter-spacing:2px}
+.deps footer{font-size:.84rem;color:var(--ink2)}
+.deps footer b{color:var(--ink)}
+.nota-g{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.nota-g b{font:800 2.6rem/1 var(--fd)}
+@media(min-width:900px){.deps{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);margin-inline:0;padding-inline:0}}
+
+/* banner final */
+.fim{position:relative;border-radius:20px;overflow:hidden;color:#fff;margin:44px 0 50px;isolation:isolate;min-height:460px;display:grid;align-items:end;background:var(--graf)}
+.fim>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.fim::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(16,18,21,.92) 65%);z-index:-1}
+.fim-in{padding:22px 18px;display:grid;gap:12px}
+.fim h2{font:800 clamp(2rem,8vw,3.6rem)/.92 var(--fd);text-transform:uppercase}
+.fim dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.92rem;margin:0}
+.fim dt{color:var(--y);font-weight:800}
+.fim dd{margin:0;color:#D7DAE0}
+.fim .acts{display:flex;flex-wrap:wrap;gap:10px}
+@media(min-width:900px){.fim{align-items:center}.fim::before{background:linear-gradient(90deg,rgba(16,18,21,.94) 35%,rgba(16,18,21,.2))}.fim-in{padding:48px;max-width:620px}}
+
+.ft{background:var(--graf);color:#A9AEB6;font-size:.88rem;padding:36px 0 26px}
+.ft .wrap{display:grid;gap:20px}
+@media(min-width:800px){.ft .wrap{grid-template-columns:1.3fr 1fr 1fr}}
+.ft h4{color:#fff;margin:0 0 8px;font:800 1.1rem var(--fd);text-transform:uppercase;letter-spacing:.03em}
+.ft a{text-decoration:none}
+.selo-demo{display:block;text-align:center;font-size:12px;opacity:.7;padding:22px 0 0;color:inherit;text-decoration:none}
+.wa-fab{position:fixed;right:14px;bottom:14px;z-index:40;width:56px;height:56px;border-radius:50%;background:#128C7E;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.wa-fab svg{width:28px;height:28px}
+</style>
+</head>
+<body>
+<div class="demo-banner">Demonstração · modelo de loja de autopeças · <a href="../../modelos/">ver outros modelos</a></div>
+<div class="faixa" aria-label="Avisos da loja"><div class="mq"><span>Motoboy em até 2 horas em Osasco</span><span>Retire no balcão em 30 minutos</span><span>Pix com 5% de desconto</span><span>Conferimos a aplicação antes de enviar</span><span>Troca se a peça não servir</span><span aria-hidden="true">Motoboy em até 2 horas em Osasco</span><span aria-hidden="true">Retire no balcão em 30 minutos</span><span aria-hidden="true">Pix com 5% de desconto</span><span aria-hidden="true">Conferimos a aplicação antes de enviar</span><span aria-hidden="true">Troca se a peça não servir</span></div></div>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Rota Autopeças, início"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#22262C"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="#FFC20E" stroke-width="3"/><circle cx="20" cy="20" r="3.2" fill="#FFC20E"/><path d="M20 6.5v4M20 29.5v4M6.5 20h4M29.5 20h4" stroke="#FFC20E" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>Rota</b><small>Autopeças</small></span></a>
+    <form class="busca" role="search" id="f-busca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><label class="sr" for="q">Buscar peça</label><input id="q" type="search" placeholder="Pastilha, bateria, óleo, código…" enterkeyhint="search" autocomplete="off"><button type="submit">Buscar</button></form>
+    <div class="hd-acts">
+      <a class="ib" data-wa="Oi, vim pelo site da Rota Autopeças. Quero tirar uma dúvida sobre uma peça." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <button type="button" class="ib" data-sacola aria-label="Abrir a sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 7H7"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg><span class="n" data-sacola-n data-n="0"></span></button>
+    </div>
+  </div>
+  <div class="garagem-bar" id="garagem-bar" hidden><div class="wrap"><span>Minha garagem: <b id="garagem-nome"></b></span><button type="button" id="garagem-trocar">Trocar carro</button></div></div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-t">
+    <img src="img/disco-2-800.webp" srcset="img/disco-2-800.webp 800w, img/disco-2-1600.webp 1600w" sizes="100vw" alt="" width="800" height="533" fetchpriority="high">
+    <div class="wrap">
+      <div>
+        <span class="tag-y">Autopeças · Vila Yara, Osasco</span>
+        <h1 id="hero-t">A peça certa <em>na primeira</em> compra</h1>
+        <p class="lead">Escolha o seu carro e veja só o que serve nele. Freio, suspensão, óleo, filtros, bateria e iluminação, com nota fiscal e garantia de fábrica.</p>
+        <ul class="hero-pts" style="margin-top:16px"><li>Aplicação conferida por um vendedor</li><li>Motoboy em até 2h</li><li>Troca se não servir</li></ul>
+      </div>
+      <div class="sel-card" id="seletor">
+        <div class="sel-tabs" role="tablist" aria-label="Como buscar">
+          <button type="button" role="tab" aria-selected="true" aria-controls="tab-carro" id="t-carro">Pelo carro</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tab-placa" id="t-placa">Pela placa</button>
+        </div>
+        <div id="tab-carro" role="tabpanel" aria-labelledby="t-carro">
+          <h2>Qual é o seu carro?</h2>
+          <div class="campos">
+            <label class="campo"><span>Montadora</span><select id="s-marca"><option value="">Escolha a montadora</option></select></label>
+            <label class="campo"><span>Modelo</span><select id="s-modelo" disabled><option value="">Escolha o modelo</option></select></label>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+              <label class="campo"><span>Ano</span><select id="s-ano" disabled><option value="">Ano</option></select></label>
+              <label class="campo"><span>Motor</span><select id="s-motor" disabled><option value="">Motor</option></select></label>
+            </div>
+            <button type="button" class="btn btn-y btn-full" id="b-ver" disabled>Ver peças que servem</button>
+          </div>
+        </div>
+        <div id="tab-placa" role="tabpanel" aria-labelledby="t-placa" hidden>
+          <h2>Manda a placa</h2>
+          <div class="campos">
+            <label class="campo placa-wrap"><span class="sr">Placa do carro</span><input class="placa" id="placa" maxlength="8" placeholder="ABC1D23" autocomplete="off" inputmode="text"></label>
+            <a class="btn btn-wa btn-full" id="b-placa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg> Consultar no WhatsApp</a>
+          </div>
+          <p class="nota">Aceita placa antiga (ABC-1234) e Mercosul (ABC1D23). O vendedor confere o carro pela placa e responde com as peças certas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="sec" id="categorias" aria-labelledby="cat-t">
+      <div class="sec-h"><div><span class="eyebrow">Departamentos</span><h2 id="cat-t">Compre por categoria</h2></div></div>
+      <div class="cats" id="cats"></div>
+      <ul class="conf" aria-label="Garantias da loja">
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/><path d="M11 16l3.5 3.5L21 13" stroke-linecap="round"/></svg><b>Garantia de fábrica</b><small>e nota fiscal em todas as peças</small></li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg><b>Motoboy em até 2h</b><small>em Osasco, Carapicuíba e Barueri</small></li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h18l-5-5M26 20H8l5 5"/></svg><b>Troca se não servir</b><small>com a peça sem uso e na caixa</small></li>
+        <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="3"/><path d="M4 13h24M9 19h5"/></svg><b>Pix 5% off</b><small>ou em até 3x no cartão</small></li>
+      </ul>
+    </section>
+
+    <section class="sec" id="ofertas" aria-labelledby="of-t">
+      <div class="sec-h"><div><span class="eyebrow">Ofertas da semana</span><h2 id="of-t">Preço de balcão, sem fila</h2><p id="of-sub">Os preços valem até sábado ou enquanto durar o estoque.</p></div><a class="link" href="#catalogo">Ver todas</a></div>
+      <div class="rail" id="rail-ofertas"></div>
+    </section>
+
+    <section class="kit" id="kit" aria-labelledby="kit-t">
+      <img src="img/oleo-despeja-800.webp" srcset="img/oleo-despeja-800.webp 800w, img/oleo-despeja-1600.webp 1600w" sizes="(min-width:900px) 1200px, 100vw" alt="" width="800" height="533" loading="lazy">
+      <div class="kit-in">
+        <span class="tag-y">Kit revisão</span>
+        <h2 id="kit-t">Troca de óleo completa <em>com 10% off</em></h2>
+        <ul id="kit-lista"></ul>
+        <div class="kit-preco" id="kit-preco"></div>
+        <button type="button" class="btn btn-y" id="kit-add">Pôr o kit na sacola</button>
+        <p style="font-size:.82rem;color:#A9AEB6">A quantidade de óleo muda conforme o motor. O vendedor confirma no WhatsApp antes de separar.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="catalogo" aria-labelledby="catal-t">
+      <div class="sec-h"><div><span class="eyebrow">Catálogo</span><h2 id="catal-t">Todas as peças</h2><p>Cada peça mostra em quais carros ela serve. Escolha o seu carro lá em cima para filtrar.</p></div></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+      <label class="tg" id="tg-wrap" hidden><input type="checkbox" id="tg-serve" checked> Só o que serve no <span id="tg-carro"></span></label>
+      <div class="lista" id="lista"></div>
+    </section>
+
+    <section class="sec" aria-labelledby="como-t">
+      <div class="sec-h"><div><span class="eyebrow">Como funciona</span><h2 id="como-t">Do site à sua garagem</h2></div></div>
+      <ol class="passos" style="margin:0;padding:0;list-style:none">
+        <li><b>Escolha o carro e as peças</b><span>O site mostra o que serve no seu modelo, ano e motor.</span></li>
+        <li><b>Mande o pedido no WhatsApp</b><span>Um vendedor confere a aplicação e confirma o estoque em minutos.</span></li>
+        <li><b>Retire ou receba</b><span>Balcão em 30 minutos ou motoboy em até 2 horas. Pague no Pix ou no cartão.</span></li>
+      </ol>
+    </section>
+
+    <section class="foto-peca" aria-labelledby="fp-t">
+      <img src="img/prateleira-800.webp" srcset="img/prateleira-800.webp 800w, img/prateleira-1600.webp 1600w" sizes="(min-width:900px) 600px, 100vw" alt="Prateleira de óleos e fluidos" width="800" height="533" loading="lazy">
+      <div>
+        <span class="eyebrow" style="color:var(--graf)">Não achou?</span>
+        <h2 id="fp-t">Manda a foto da peça velha</h2>
+        <p>Ou o código que está gravado nela. A gente acha a equivalente, confere no seu carro e responde com o preço.</p>
+        <a class="btn btn-dark" data-wa="Oi, Rota! Não achei a peça no site. Vou mandar a foto da peça velha (ou o código) e o carro: modelo, ano e motor."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> Mandar foto no WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="dep-t">
+      <div class="sec-h"><div><span class="eyebrow">Avaliações no Google</span><h2 id="dep-t">Quem comprou, voltou</h2><p>Exemplos de avaliação. Trocar pelas avaliações reais do perfil da loja no Google.</p></div></div>
+      <div class="nota-g" data-trocar="TROCAR"><b>4,8</b><span><span class="stars">★★★★★</span><br><small style="color:var(--ink2)">nota de exemplo · TROCAR</small></span></div>
+      <div class="deps">
+        <article data-trocar="TROCAR"><p class="stars">★★★★★</p><p>“Mandei a placa no WhatsApp e em 5 minutos tinha a pastilha certa separada. Motoboy chegou antes do almoço.”</p><footer><b>Rogério A.</b> · Onix 2019 · TROCAR</footer></article>
+        <article data-trocar="TROCAR"><p class="stars">★★★★★</p><p>“Comprei o kit de revisão e o vendedor ainda avisou que meu motor levava 3,5 litros, não 4. Economizei.”</p><footer><b>Priscila M.</b> · HB20 2017 · TROCAR</footer></article>
+        <article data-trocar="TROCAR"><p class="stars">★★★★★</p><p>“A bateria foi trocada na hora, no balcão, e testaram o alternador sem eu pedir.”</p><footer><b>Wagner S.</b> · Gol 2014 · TROCAR</footer></article>
+      </div>
+    </section>
+
+    <section class="fim" aria-labelledby="fim-t">
+      <img src="img/oficina-800.webp" srcset="img/oficina-800.webp 800w, img/oficina-1600.webp 1600w" sizes="(min-width:900px) 1200px, 100vw" alt="" width="800" height="533" loading="lazy">
+      <div class="fim-in">
+        <span class="tag-y">Balcão e retirada</span>
+        <h2 id="fim-t">Passa aqui ou pede pelo WhatsApp</h2>
+        <dl><dt>Endereço</dt><dd>Av. dos Autonomistas, 2140 — Vila Yara, Osasco</dd><dt>Horário</dt><dd>Seg a sex, 8h–18h · Sáb, 8h–13h</dd><dt>Entrega</dt><dd>Motoboy em Osasco, Carapicuíba e Barueri</dd></dl>
+        <div class="acts">
+          <a class="btn btn-wa" data-wa="Oi, Rota! Vim pelo site e quero fazer um pedido."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg> Pedir no WhatsApp</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Av.+dos+Autonomistas+2140+Osasco" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div><h4>Rota Autopeças</h4><p>Av. dos Autonomistas, 2140 — Vila Yara, Osasco</p><p style="margin-top:6px">Seg a sex, 8h–18h · Sáb, 8h–13h</p></div>
+    <div><h4>Categorias</h4><p><a href="#catalogo" data-cat-link="freios">Freios</a><br><a href="#catalogo" data-cat-link="suspensao">Suspensão</a><br><a href="#catalogo" data-cat-link="oleo">Óleo e filtros</a><br><a href="#catalogo" data-cat-link="eletrica">Bateria e elétrica</a></p></div>
+    <div><h4>Atendimento</h4><p><a data-wa="Oi, Rota! Vim pelo site e quero tirar uma dúvida.">WhatsApp</a><br>Nota fiscal em todas as peças<br>O pedido fecha no WhatsApp. O site não cobra nada.</p></div>
+  </div>
+  <a class="selo-demo" href="../../modelos/">Modelo de demonstração · ver outros modelos →</a>
+</footer>
+<a class="wa-fab" data-wa="Oi, Rota! Vim pelo site e quero tirar uma dúvida sobre uma peça." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script type="module" src="app.js"></script>
+</body>
+</html>

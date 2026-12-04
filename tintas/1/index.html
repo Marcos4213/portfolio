@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="pt-BR" data-artesanal>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cor &amp; Casa Tintas · Teste a cor na parede e calcule a tinta</title>
+<meta name="description" content="Cor & Casa Tintas em Guarulhos: teste a cor numa parede de verdade, calcule quantas latas precisa e peça pelo WhatsApp. Cor feita na hora, entrega em 24h.">
+<meta name="theme-color" content="#FBF7F0">
+<meta name="wa" content="5511913221587">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../_kit/fonts/BricolageGrotesque-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../_kit/fonts/Outfit-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/sala-verde-800.webp" imagesrcset="img/sala-verde-800.webp 800w, img/sala-verde-1600.webp 1600w" imagesizes="(min-width:960px) 640px, 100vw">
+<link rel="stylesheet" href="../_kit/fonts.css">
+<link rel="stylesheet" href="../../assets/vitrine/vitrine.css">
+<style>
+:root{--bg:#FBF7F0;--paper:#fff;--ink:#1E1B16;--ink2:#6A6358;--line:#E9E1D3;--acc:#C4553A;--acc2:#A8432B;--sage:#9CAF88;--deep:#22332B;--r:20px;--gut:18px;
+--vt-acc:#C4553A;--vt-line:#E9E1D3;--vt-toast:#22332B;
+--fh:'Bricolage Grotesque',system-ui,sans-serif;--fb:'Outfit',system-ui,sans-serif;--fi:'Instrument Serif',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+[hidden]{display:none!important}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1200px,100% - 2*var(--gut));margin-inline:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.demo-banner{background:#000;color:#fff;text-align:center;font-size:12px;font-weight:600;letter-spacing:.03em;padding:8px 12px}
+.demo-banner a{color:inherit}
+.ser{font-family:var(--fi);font-style:italic;font-weight:400;letter-spacing:0}
+.tag{display:inline-block;font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.aviso{background:var(--deep);color:#EDE6D6;font-size:.8rem;font-weight:500;overflow:hidden}
+.aviso .mq{display:flex;width:max-content;animation:mq 30s linear infinite}
+.aviso span{padding:9px 20px;white-space:nowrap}
+.aviso span::before{content:"●";color:var(--sage);margin-right:10px;font-size:.6rem;vertical-align:2px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.aviso .mq{animation:none}}
+
+.hd{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.25rem/1 var(--fh);letter-spacing:-.03em}
+.logo .dots{display:grid;grid-template-columns:repeat(2,13px);gap:3px}
+.logo .dots i{width:13px;height:13px;border-radius:50%}
+.logo small{display:block;font:500 .64rem/1 var(--fb);letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin-top:4px}
+.nav{display:none;gap:26px;margin-left:26px;font-size:.94rem;color:var(--ink2)}
+.nav a{text-decoration:none}.nav a:hover{color:var(--ink)}
+@media(min-width:980px){.nav{display:flex}}
+.hd-acts{margin-left:auto;display:flex;gap:8px}
+.ib{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;text-decoration:none}
+.ib svg{width:21px;height:21px}
+.ib .n{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--acc);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
+.ib .n:empty,.ib .n[data-n="0"]{display:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;border-radius:99px;border:0;font-weight:600;font-size:.98rem;text-decoration:none;line-height:1.15;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-acc{background:var(--acc);color:#fff}
+.btn-acc:hover{background:var(--acc2)}
+.btn-deep{background:var(--deep);color:#fff}
+.btn-line{border:1.5px solid var(--ink);background:transparent}
+.btn-wa{background:#1F9D55;color:#fff}
+
+.hero .wrap{display:grid;gap:22px;padding:26px 0 0}
+.hero h1{font:700 clamp(2.5rem,10.5vw,5rem)/.98 var(--fh);letter-spacing:-.05em;margin-top:10px}
+.hero h1 .ser{color:var(--acc);font-size:1.08em}
+.hero p{color:var(--ink2);font-size:1.06rem;margin-top:14px;max-width:30em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hero-f{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3.3}
+.hero-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-f .sw{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:16px;padding:10px 14px 10px 10px;display:flex;gap:10px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.hero-f .sw i{width:40px;height:40px;border-radius:10px;background:#3F5B45}
+.hero-f .sw b{display:block;font:700 .95rem/1.1 var(--fh)}
+.hero-f .sw small{font-size:.76rem;color:var(--ink2)}
+.prova{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:.88rem;color:var(--ink2)}
+.prova li::before{content:"✓ ";color:var(--acc);font-weight:700}
+@media(min-width:960px){.hero .wrap{grid-template-columns:1fr 1.05fr;align-items:center;gap:56px;padding:48px 0 0}.hero-f{aspect-ratio:4/4}}
+
+section{scroll-margin-top:80px}
+.sec{padding:68px 0 0}
+.sec-h{display:grid;gap:10px;margin-bottom:22px;max-width:740px}
+.sec-h h2{font:700 clamp(2rem,8vw,3.3rem)/1 var(--fh);letter-spacing:-.045em}
+.sec-h h2 .ser{color:var(--acc);font-size:1.08em}
+.sec-h p{color:var(--ink2)}
+
+.amb{display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 6px}
+.amb::-webkit-scrollbar{display:none}
+@media(min-width:760px){.amb{grid-auto-columns:34%}}
+@media(min-width:1100px){.amb{grid-auto-flow:row;grid-template-columns:repeat(6,1fr);margin-inline:0;padding-inline:0;gap:14px}}
+.am{scroll-snap-align:start;display:grid;gap:10px;text-align:left;border:0;background:none;padding:0}
+.am-f{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#eee}
+.am-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.am:hover .am-f img{transform:scale(1.05)}
+.am-f i{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.am b{font:700 1.05rem/1.15 var(--fh);letter-spacing:-.02em}
+.am small{display:block;color:var(--ink2);font-size:.84rem;margin-top:2px}
+
+.sim{margin-top:68px;background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:16px;display:grid;gap:20px}
+@media(min-width:960px){.sim{grid-template-columns:1.35fr 1fr;padding:28px;gap:36px;align-items:center}}
+.sala{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:800/534;background:#ddd}
+.sala img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sala .tinta{position:absolute;inset:0;mix-blend-mode:multiply;clip-path:polygon(22.5% 18.2%,86% 0.75%,86% 76.8%,22.5% 61.6%);transition:background-color .45s ease;background:#9CAF88}
+.sala .rot{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.92);border-radius:99px;padding:6px 12px;font-size:.8rem;font-weight:600}
+.sala .ab{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.6);color:#fff;border-radius:99px;padding:6px 12px;font-size:.78rem;border:0}
+.paleta{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.cor{aspect-ratio:1;border-radius:14px;border:2px solid transparent;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);position:relative}
+.cor[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 3px #fff}
+.sim-info{display:grid;gap:14px}
+.sim-info h2{font:700 clamp(1.9rem,7.5vw,3rem)/1 var(--fh);letter-spacing:-.045em}
+.sim-info h2 .ser{color:var(--acc)}
+.escolha{display:flex;align-items:center;gap:12px;background:var(--bg);border-radius:16px;padding:12px}
+.escolha i{width:48px;height:48px;border-radius:12px;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.escolha b{display:block;font:700 1.15rem/1.1 var(--fh)}
+.escolha small{color:var(--ink2);font-size:.82rem}
+.sim-acts{display:flex;flex-wrap:wrap;gap:8px}
+.sim-acts .btn{flex:1 1 180px;min-height:48px;font-size:.92rem}
+
+.calc{margin-top:68px;display:grid;gap:18px}
+@media(min-width:960px){.calc{grid-template-columns:1fr 1fr;gap:36px;align-items:start}}
+.calc-f{background:var(--deep);color:#EDE6D6;border-radius:28px;padding:20px 16px;display:grid;gap:16px}
+@media(min-width:960px){.calc-f{padding:32px}}
+.calc-f h2{font:700 clamp(1.9rem,7.5vw,3rem)/1 var(--fh);letter-spacing:-.045em;color:#fff}
+.calc-f h2 .ser{color:#E8B98A}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+@media(min-width:560px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fld{align-content:end}
+.fld{display:grid;gap:6px;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B9C3B9;min-width:0}
+.fld input,.fld select{height:50px;border-radius:14px;border:1px solid #3B4D43;background:#2B3E35;color:#fff;padding:0 12px;font-size:16px;width:100%;min-width:0;letter-spacing:0;text-transform:none;font-weight:500}
+.step{display:grid;grid-template-columns:44px 1fr 44px;border:1px solid #3B4D43;border-radius:14px;overflow:hidden;background:#2B3E35;height:50px}
+.step button{border:0;background:transparent;color:#fff;font-size:1.2rem}
+.step output{display:grid;place-items:center;font-weight:600;font-size:1rem;color:#fff;letter-spacing:0;text-transform:none}
+.chk{display:flex;align-items:center;gap:10px;font-size:.92rem;color:#EDE6D6;text-transform:none;letter-spacing:0;font-weight:500}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+.res{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:20px 16px;display:grid;gap:14px}
+@media(min-width:960px){.res{padding:32px;position:sticky;top:90px}}
+.res-n{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.res-n div{background:var(--bg);border-radius:16px;padding:12px}
+.res-n b{display:block;font:700 1.9rem/1 var(--fh);letter-spacing:-.04em}
+.res-n small{font-size:.8rem;color:var(--ink2)}
+.latas{display:grid;gap:8px}
+.lata{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:8px 12px 8px 8px}
+.lata img{width:56px;height:56px;border-radius:10px;object-fit:cover}
+.lata b{font-weight:600;font-size:.95rem;line-height:1.2;display:block}
+.lata small{color:var(--ink2);font-size:.8rem}
+.lata strong{font:700 1.05rem var(--fh);white-space:nowrap}
+.res-tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);padding-top:12px}
+.res-tot b{font:800 1.7rem var(--fh);letter-spacing:-.03em}
+.res .obs{font-size:.8rem;color:var(--ink2)}
+
+.tabs{display:flex;gap:8px;margin-bottom:16px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;height:42px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);font-weight:600;font-size:.9rem}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:760px){.grade{grid-template-columns:repeat(3,1fr);gap:14px}}
+@media(min-width:1100px){.grade{grid-template-columns:repeat(4,1fr)}}
+.pc{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.pc-f{position:relative;aspect-ratio:1;overflow:hidden;background:#F1EBE0}
+.pc-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc-off{position:absolute;left:8px;top:8px;background:var(--acc);color:#fff;font-size:.74rem;font-weight:700;padding:4px 8px;border-radius:99px}
+.pc-b{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-size:.94rem;font-weight:600;line-height:1.25}
+.pc .rd{font-size:.78rem;color:var(--ink2)}
+.pc .pr{margin-top:auto}
+.pc .pr s{font-size:.78rem;color:var(--ink2);margin-right:4px}
+.pc .pr b{font:700 1.2rem var(--fh);letter-spacing:-.02em}
+.pc .pr small{display:block;font-size:.76rem;color:#1F7A4D}
+.pc select{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:16px;padding:0 8px;width:100%;min-width:0}
+.pc .add{height:42px;border-radius:99px;border:0;background:var(--ink);color:#fff;font-weight:600;font-size:.88rem}
+.pc .add:hover{background:var(--acc)}
+
+.kit{margin-top:68px;display:grid;border-radius:28px;overflow:hidden;background:#F0E3CF}
+.kit img{width:100%;height:230px;object-fit:cover}
+.kit-in{padding:22px 18px;display:grid;gap:12px}
+.kit h2{font:700 clamp(1.9rem,7.5vw,3rem)/1 var(--fh);letter-spacing:-.045em}
+.kit h2 .ser{color:var(--acc)}
+.kit ul{display:grid;gap:6px;font-size:.94rem}
+.kit li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #D9C6A8;padding-bottom:6px}
+.kit-p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.kit-p s{color:var(--ink2)}
+.kit-p b{font:800 2.2rem/1 var(--fh);letter-spacing:-.04em;color:var(--acc2)}
+@media(min-width:960px){.kit{grid-template-columns:1fr 1fr;align-items:center}.kit img{height:100%;min-height:440px}.kit-in{padding:44px}}
+
+.parc{display:grid;gap:14px}
+@media(min-width:960px){.parc{grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}}
+.parc-f{border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.parc-f img{width:100%;height:100%;object-fit:cover}
+.pintores{display:grid;gap:10px}
+.pt{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px}
+.pt i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 1.1rem var(--fh);font-style:normal;color:#fff}
+.pt b{display:block;font-weight:600}
+.pt small{color:var(--ink2);font-size:.82rem}
+.pt a{font-weight:600;font-size:.86rem;color:var(--acc);text-decoration:none;padding:10px 0;white-space:nowrap}
+
+.deps{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 6px}
+.deps::-webkit-scrollbar{display:none}
+.deps article{scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:12px;align-content:start}
+.deps p{font-family:var(--fi);font-size:1.3rem;line-height:1.35}
+.deps footer{font-size:.84rem;color:var(--ink2)}
+@media(min-width:900px){.deps{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);margin-inline:0;padding-inline:0}}
+
+.fim{position:relative;margin:68px 0 56px;border-radius:28px;overflow:hidden;min-height:520px;display:grid;align-items:end;isolation:isolate;color:#fff}
+.fim>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.fim::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,51,43,0) 20%,rgba(34,51,43,.95) 66%);z-index:-1}
+.fim-in{padding:24px 18px;display:grid;gap:14px}
+.fim h2{font:700 clamp(2.1rem,8.5vw,3.8rem)/1 var(--fh);letter-spacing:-.05em}
+.fim h2 .ser{color:#E8B98A}
+.fim dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:.92rem}
+.fim dt{font-weight:600;color:#E8B98A}.fim dd{margin:0;color:#E3E8E2}
+.fim .acts{display:flex;flex-wrap:wrap;gap:10px}
+.fim .btn-line{border-color:#fff;color:#fff}
+@media(min-width:960px){.fim{align-items:center}.fim::before{background:linear-gradient(90deg,rgba(34,51,43,.95) 38%,rgba(34,51,43,.05))}.fim-in{padding:56px;max-width:620px}}
+.ft{background:var(--deep);color:#B9C3B9;font-size:.88rem;padding:36px 0 26px}
+.ft .wrap{display:grid;gap:20px}
+@media(min-width:800px){.ft .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+.ft h4{margin:0 0 8px;color:#fff;font:700 1.05rem var(--fh)}
+.ft a{text-decoration:none}
+.selo-demo{display:block;text-align:center;font-size:12px;opacity:.7;padding:22px 0 0;color:inherit;text-decoration:none}
+.wa-fab{position:fixed;right:14px;bottom:14px;z-index:40;width:56px;height:56px;border-radius:50%;background:#1F9D55;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.45)}
+.wa-fab svg{width:28px;height:28px}
+</style>
+</head>
+<body>
+<div class="demo-banner">Demonstração · modelo de loja de tintas · <a href="../../modelos/">ver outros modelos</a></div>
+<div class="aviso" aria-label="Avisos da loja"><div class="mq"><span>Cor feita na hora, em mais de 2.000 tons</span><span>Entrega em 24h em Guarulhos</span><span>5% off no Pix</span><span>Até 6x sem juros</span><span>Leve a amostra de 200 ml antes de decidir</span><span aria-hidden="true">Cor feita na hora, em mais de 2.000 tons</span><span aria-hidden="true">Entrega em 24h em Guarulhos</span><span aria-hidden="true">5% off no Pix</span><span aria-hidden="true">Até 6x sem juros</span><span aria-hidden="true">Leve a amostra de 200 ml antes de decidir</span></div></div>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Cor e Casa Tintas, início"><span class="dots" aria-hidden="true"><i style="background:#C4553A"></i><i style="background:#9CAF88"></i><i style="background:#2F5D6B"></i><i style="background:#D9A93B"></i></span><span>Cor &amp; Casa<small>Tintas</small></span></a>
+    <nav class="nav" aria-label="Seções"><a href="#ambientes">Ambientes</a><a href="#simulador">Testar cor</a><a href="#calculadora">Calculadora</a><a href="#loja">Produtos</a><a href="#pintores">Pintores</a></nav>
+    <div class="hd-acts">
+      <a class="ib" data-wa="Oi, Cor & Casa! Vim pelo site e quero tirar uma dúvida sobre tinta." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+      <button type="button" class="ib" data-sacola aria-label="Abrir a sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="n" data-sacola-n data-n="0"></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="wrap">
+      <div>
+        <span class="tag">Loja de tintas · Guarulhos</span>
+        <h1 id="hero-t">Veja a cor <span class="ser">na parede</span> antes de comprar</h1>
+        <p>Teste a cor numa parede de verdade, descubra quantas latas precisa e peça pelo WhatsApp. A gente faz a cor na hora e entrega em 24 horas.</p>
+        <div class="acts"><a class="btn btn-acc" href="#simulador">Testar cores</a><a class="btn btn-line" href="#calculadora">Calcular a tinta</a></div>
+        <ul class="prova"><li>Cor feita na máquina</li><li>Amostra de 200 ml</li><li>Pintor parceiro</li></ul>
+      </div>
+      <figure class="hero-f" style="margin:0">
+        <img src="img/sala-verde-800.webp" srcset="img/sala-verde-800.webp 800w, img/sala-verde-1600.webp 1600w" sizes="(min-width:960px) 640px, 100vw" alt="Sala com parede verde-escura, quadros e sofá laranja" width="800" height="450" fetchpriority="high">
+        <figcaption class="sw"><i aria-hidden="true"></i><span><b>Verde Floresta</b><small>acrílica fosca · parede de destaque</small></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="sec" id="ambientes" aria-labelledby="am-t">
+      <div class="sec-h"><span class="tag">Por ambiente</span><h2 id="am-t">O que você vai <span class="ser">pintar?</span></h2><p>Cada ambiente pede uma tinta. Toque e veja a cor sugerida na parede.</p></div>
+      <div class="amb" id="amb"></div>
+    </section>
+
+    <section class="sim" id="simulador" aria-labelledby="sm-t">
+      <div class="sala" id="sala">
+        <img src="img/quarto-vazio-800.webp" srcset="img/quarto-vazio-800.webp 800w, img/quarto-vazio-1600.webp 1600w" sizes="(min-width:960px) 680px, 100vw" alt="Quarto vazio com parede de fundo sendo simulada na cor escolhida" width="800" height="534" loading="lazy">
+        <span class="tinta" id="tinta" aria-hidden="true"></span>
+        <span class="rot" id="rot-cor">Verde Sálvia</span>
+        <button type="button" class="ab" id="antes">Segure para ver antes</button>
+      </div>
+      <div class="sim-info">
+        <span class="tag">Simulador de cor</span>
+        <h2 id="sm-t">Toque numa cor e <span class="ser">veja a parede</span></h2>
+        <div class="paleta" id="paleta" role="group" aria-label="Cores"></div>
+        <div class="escolha"><i id="esc-i"></i><span><b id="esc-n">Verde Sálvia</b><small id="esc-h">fosco · feita na hora em qualquer lata</small></span></div>
+        <div class="sim-acts"><a class="btn btn-deep" href="#calculadora" id="calc-cor">Calcular latas nessa cor</a><button type="button" class="btn btn-line" id="amostra">Amostra 200 ml · R$ 14,90</button></div>
+        <p style="font-size:.8rem;color:var(--ink2)">A cor na tela muda conforme o brilho do celular. Para ter certeza, leve a amostra e pinte um pedaço da parede.</p>
+      </div>
+    </section>
+
+    <section class="calc" id="calculadora" aria-labelledby="cl-t">
+      <form class="calc-f" id="calc" novalidate>
+        <span class="tag" style="color:#E8B98A">Calculadora de tinta</span>
+        <h2 id="cl-t">Quantas latas <span class="ser">eu preciso?</span></h2>
+        <div class="g3">
+          <label class="fld">Largura (m)<input id="c-l" type="number" inputmode="decimal" min="1" max="30" step="0.1" value="3"></label>
+          <label class="fld">Fundo (m)<input id="c-c" type="number" inputmode="decimal" min="1" max="30" step="0.1" value="4"></label>
+          <label class="fld">Altura (m)<input id="c-h" type="number" inputmode="decimal" min="2" max="6" step="0.1" value="2.6"></label>
+        </div>
+        <div class="g3">
+          <div class="fld">Portas<div class="step"><button type="button" data-st="p" data-d="-1" aria-label="Menos uma porta">−</button><output id="c-p">1</output><button type="button" data-st="p" data-d="1" aria-label="Mais uma porta">+</button></div></div>
+          <div class="fld">Janelas<div class="step"><button type="button" data-st="j" data-d="-1" aria-label="Menos uma janela">−</button><output id="c-j">1</output><button type="button" data-st="j" data-d="1" aria-label="Mais uma janela">+</button></div></div>
+          <div class="fld">Demãos<div class="step"><button type="button" data-st="d" data-d="-1" aria-label="Menos uma demão">−</button><output id="c-d">2</output><button type="button" data-st="d" data-d="1" aria-label="Mais uma demão">+</button></div></div>
+        </div>
+        <div class="g2">
+          <label class="fld">Superfície<select id="c-s"><option value="10">Repintura (parede já pintada)</option><option value="8">Reboco novo ou massa</option><option value="7">Cor escura sobre clara</option></select></label>
+          <label class="fld">Cor<select id="c-cor"></select></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="c-teto"> Pintar o teto também</label>
+      </form>
+      <div class="res" aria-live="polite">
+        <span class="tag">Resultado</span>
+        <div class="res-n"><div><b id="r-a">0 m²</b><small>de área para pintar</small></div><div><b id="r-l">0 L</b><small>com 15% de folga</small></div></div>
+        <div class="latas" id="r-latas"></div>
+        <div class="res-tot"><span>Total da tinta</span><b id="r-t">R$ 0,00</b></div>
+        <button type="button" class="btn btn-acc" id="r-add">Pôr na sacola</button>
+        <p class="obs">Conta: área das paredes menos 1,6 m² por porta e 1,5 m² por janela, vezes as demãos, dividido pelo rendimento. O vendedor confere tudo antes de fazer a cor.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="loja" aria-labelledby="lj-t">
+      <div class="sec-h"><span class="tag">Loja</span><h2 id="lj-t">Tinta, ferramenta <span class="ser">e preparo</span></h2><p>Escolha a cor nas tintas e a gente faz na hora.</p></div>
+      <div class="tabs" id="tabs" role="group" aria-label="Categorias"><button type="button" data-tab="tintas" aria-pressed="true">Tintas</button><button type="button" data-tab="ferramentas" aria-pressed="false">Ferramentas</button><button type="button" data-tab="preparo" aria-pressed="false">Preparo da parede</button></div>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="kit" aria-labelledby="kt-t">
+      <img src="img/rolo-parede-800.webp" srcset="img/rolo-parede-800.webp 800w, img/rolo-parede-1600.webp 1600w" sizes="(min-width:960px) 600px, 100vw" alt="Rolo de pintura aplicando tinta na parede" width="800" height="600" loading="lazy">
+      <div class="kit-in">
+        <span class="tag">Kit pintura do quarto</span>
+        <h2 id="kt-t">Tudo menos a tinta, <span class="ser">15% off</span></h2>
+        <ul id="kit-l"></ul>
+        <div class="kit-p" id="kit-p"></div>
+        <button type="button" class="btn btn-deep" id="kit-add">Pôr o kit na sacola</button>
+      </div>
+    </section>
+
+    <section class="sec" id="pintores" aria-labelledby="pn-t">
+      <div class="parc">
+        <div class="parc-f"><img src="img/pintora-800.webp" srcset="img/pintora-800.webp 800w, img/pintora-1600.webp 1600w" sizes="(min-width:960px) 520px, 100vw" alt="Pintora passando rolo na parede" width="800" height="536" loading="lazy"></div>
+        <div>
+          <div class="sec-h"><span class="tag">Pintores parceiros</span><h2 id="pn-t">Não quer pintar? <span class="ser">A gente indica</span></h2><p>Profissionais que compram aqui há anos. Você combina o serviço direto com eles. Nomes de exemplo: TROCAR.</p></div>
+          <div class="pintores">
+            <div class="pt" data-trocar="TROCAR"><i style="background:#C4553A">JR</i><span><b>João R.</b><small>Residencial · Guarulhos e Zona Leste</small></span><a data-wa="Oi, Cor & Casa! Quero o contato do pintor João R. para um orçamento.">Pedir contato</a></div>
+            <div class="pt" data-trocar="TROCAR"><i style="background:#2F5D6B">MS</i><span><b>Márcia S.</b><small>Texturas e parede de destaque</small></span><a data-wa="Oi, Cor & Casa! Quero o contato da pintora Márcia S. para um orçamento.">Pedir contato</a></div>
+            <div class="pt" data-trocar="TROCAR"><i style="background:#3F5B45">EA</i><span><b>Equipe Alves</b><small>Fachadas e prédios</small></span><a data-wa="Oi, Cor & Casa! Quero o contato da Equipe Alves para pintar uma fachada.">Pedir contato</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="dp-t">
+      <div class="sec-h"><span class="tag">Clientes</span><h2 id="dp-t">A cor <span class="ser">que ficou</span></h2><p>Depoimentos de exemplo. TROCAR pelos reais.</p></div>
+      <div class="deps">
+        <article data-trocar="TROCAR"><p>“Testei três verdes no simulador, levei a amostra e acertei de primeira. Sobrou só meio galão.”</p><footer><b>Fernanda L.</b> · sala · TROCAR</footer></article>
+        <article data-trocar="TROCAR"><p>“A calculadora deu 2 galões e foi exatamente isso. Entregaram no dia seguinte de manhã.”</p><footer><b>Paulo H.</b> · quarto do filho · TROCAR</footer></article>
+        <article data-trocar="TROCAR"><p>“Indicaram o pintor, ele usou o kit da loja e o quarto ficou pronto num sábado.”</p><footer><b>Rita C.</b> · quarto · TROCAR</footer></article>
+      </div>
+    </section>
+
+    <section class="fim" aria-labelledby="fim-t">
+      <img src="img/prateleira-2-800.webp" srcset="img/prateleira-2-800.webp 533w, img/prateleira-2-1600.webp 1066w" sizes="(min-width:960px) 1200px, 100vw" alt="" width="533" height="800" loading="lazy" style="object-position:50% 40%">
+      <div class="fim-in">
+        <span class="tag" style="color:#E8B98A">Visite a loja</span>
+        <h2 id="fim-t">Traga a foto da parede. <span class="ser">A gente acha a cor.</span></h2>
+        <dl><dt>Endereço</dt><dd>Av. Tiradentes, 1450 — Centro, Guarulhos</dd><dt>Horário</dt><dd>Seg a sex, 7h30–18h · Sáb, 8h–14h</dd><dt>Entrega</dt><dd>24h em Guarulhos e Zona Leste de SP</dd></dl>
+        <div class="acts"><a class="btn btn-acc" data-wa="Oi, Cor & Casa! Vim pelo site e quero fazer um pedido de tinta."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg> Pedir no WhatsApp</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Av.+Tiradentes+1450+Guarulhos" target="_blank" rel="noopener">Como chegar</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div><h4>Cor &amp; Casa Tintas</h4><p>Av. Tiradentes, 1450 — Centro, Guarulhos<br>Seg a sex, 7h30–18h · Sáb, 8h–14h</p></div>
+    <div><h4>Loja</h4><p><a href="#simulador">Testar cores</a><br><a href="#calculadora">Calculadora de tinta</a><br><a href="#loja">Produtos</a></p></div>
+    <div><h4>Atendimento</h4><p><a data-wa="Oi, Cor & Casa! Vim pelo site.">WhatsApp</a><br>O pedido fecha no WhatsApp. O site não cobra nada.</p></div>
+  </div>
+  <a class="selo-demo" href="../../modelos/">Modelo de demonstração · ver outros modelos →</a>
+</footer>
+<a class="wa-fab" data-wa="Oi, Cor & Casa! Vim pelo site e quero tirar uma dúvida." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+<script type="module" src="app.js"></script>
+</body>
+</html>
