@@ -131,6 +131,18 @@ NICHOS=[
    tech=['Pintura, ferramentas, elétrica, hidráulica e jardim','Manda a lista de material no WhatsApp','Entrega na obra no mesmo dia'],
    cor='#F5C518'),
  ]),
+ ('contabilidade','contabilidade','Contabilidade','Escritório de contabilidade com pedido de proposta já escrito no WhatsApp, lista de documentos para trocar de contador e a rotina do mês explicada em linguagem simples.',[
+  dict(n='1',nome='Âncora Contabilidade',tipo='Escritório de contabilidade',local='nome fictício',mod=8,un='blocos',
+   funil=['Serviços','Proposta','Documentos','WhatsApp'],
+   tech=['Pedido de proposta escrito no WhatsApp em poucos toques','Lista interativa para trocar de contador','Dores do dia a dia do dono logo na abertura'],
+   cor='#0E3B2E'),
+ ]),
+ ('petshop','petshop','Pet shop','Loja online de pet shop com busca, ofertas, departamentos e compra programada, mais agendamento de banho e tosa e da clínica veterinária. O pedido e o agendamento chegam prontos no WhatsApp da loja.',[
+  dict(n='1',nome='Pet Shop Copacabana',tipo='Loja online de pet shop: rações, banho e tosa e clínica veterinária',local='Copacabana · RJ',mod=8,un='blocos',
+   funil=['Busca','Ofertas','Departamentos','Banho e tosa','Clínica vet','WhatsApp'],
+   tech=['Rações, farmácia, areia, petiscos e brinquedos das melhores marcas','Compra programada da ração e do antipulgas','Banho e tosa e clínica veterinária com agendamento pelo WhatsApp'],
+   cor='#0B3D5C'),
+ ]),
 ]
 import unicodedata
 def dom(n): return ''.join(c for c in unicodedata.normalize('NFD',n.lower()) if c.isalnum() and ord(c)<128)
